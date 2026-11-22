@@ -1863,7 +1863,7 @@ Tam ekran açmak için herhangi bir ekran görüntüsüne dokunun.
 
    Zarfın bir hedefi varsa çubuk artık harcamayı değil, hedefin ne kadar tutturulduğunu gösterir. Çubukları “⋮” menüsünde kapatabilirsiniz.
 
-   Geçerli ayda harcama çubuğunda ince dikey bir çizgi vardır — bugün: ayın ne kadarının geçtiği. Dolgu çizgiyi geçtiyse ayın ilerleyişinden hızlı harcıyorsunuz ve zarf ay sonuna kadar yetmeyebilir. Hedef çubuğunda böyle bir çizgi yoktur.
+   Geçerli ayda harcama çubuğunda ince dikey bir çizgi vardır — bugün: ayın ne kadarının geçtiği. Dolgu çizgiyi geçtiyse ayın ilerleyişinden hızlı harcıyorsunuz ve zarf ay sonuna kadar yetmeyebilir. Hedef çubuğunda böyle bir çizgi yoktur. Ayrıntısı [aşağıda](#budget-today-line).
 
 10. **“… tutarın … kadarı harcandı”** — bu ayın harcamaları, bu ay ayırdığınıza karşı.
 
@@ -1880,6 +1880,22 @@ Tam ekran açmak için herhangi bir ekran görüntüsüne dokunun.
 12. **“Bugün”** — geçerli aya dönün. Başka bir aya geçtiğinizde belirir.
 
 13. **Yeni harcama** — “İşlemler”deki aynı üç düğme. [Ayrıntılar “İşlemler” makalesinde](#transactions)
+
+### Çubuktaki bugün çizgisi {#budget-today-line}
+
+Geçerli ayda harcama çubuğunda ince dikey bir çizgi vardır — bugün. Solunda ayın geçen kısmı, sağında kalan kısmı durur.
+
+[Geçerli aydaki bir kategori satırı: bugünün dikey çizgisiyle harcama çubuğu]
+
+#### Harcama çubuğu — çizgili
+
+Dolgu çizgiye ulaşmadıysa ayın ilerleyişinden yavaş harcıyorsunuz. Çizgiyi geçtiyse daha hızlı harcıyorsunuz: böyle giderse zarf ay sonuna kadar yetmez. Görüntü ayın 10’unda alındı: ayın aşağı yukarı üçte biri geçti.
+
+[Hedefli bir kategori satırı: çizgisiz hedef çubuğu]
+
+#### Hedef çubuğu — çizgisiz
+
+Kategorinin bir hedefi varsa çubuk harcamayı değil, hedefin ne kadar tamamlandığını gösterir. Bunun ayın günleriyle ilgisi yoktur, bu yüzden böyle bir çubukta çizgi olmaz. Geçmiş ve gelecek aylarda harcama çubuğunda da çizgi yoktur: bugün yalnızca geçerli ayda vardır.
 
 ### “⋮” menüsü {#budget-menu}
 
@@ -3159,7 +3175,7 @@ Tutar, kategori ve hesap. Alıcı, not ve geri kalan her şey isteğe bağlıdı
 
 [Yeni işlem: Giden ve Gelen anahtarı, tutar 0,00, Alıcı, Kategori, Hesap, Tarih alanları, tutar tuş takımı]
 
-1. **Kapat** — çarpı. Bir şey yazılmışsa uygulama “Kaydetmeden çıkılsın mı?” diye sorar — “Kal” ya da “Kaydetme”.
+1. **Kapat** — çarpı. Bir şey yazılmışsa uygulama “Kaydetmeden çıkılsın mı?” diye sorar — “Kal” ya da “Kaydetme”. Ses, fiş tarayıcı ya da paylaşılan bir dosyayla doldurulan form her zaman sorar: yoksa tanınan bilgiler sessizce kaybolurdu.
 
 2. **“Giden” / “Gelen”** — bir gider ya da bir gelir. Seçim tutarın işaretini ve başlığın rengini belirler: kırmızımsı — gider, yeşil — gelir, gri — transfer.
 
@@ -3232,8 +3248,8 @@ Rakamlar başparmağınızın altında.
 
 İki alan da ekranın altından bir liste açar. Üstte — arama: birkaç harf yazın, liste daralır.
 
-[Alıcı listesi: arama, hesaplar ve bakiyeleriyle bir Transferler bölümü, Bütçe dışı, solda harfli alıcılar]
-**Alıcı.** Önce transferler için hesaplarınız, sonra alıcılar.
+[Alıcı listesi: arama, bütçedeki ve bütçe dışı hesaplar ve bakiyeleriyle Transferler bölümü, solda harfli alıcılar]
+**Alıcı.** Önce transfer için hesaplarınız, altında alıcılar: sık kullanılanlar üstte.
 
 [Kategori listesi: arama, Tutarı böl, Sık kullanılan, kategori grupları]
 **Kategori.** “Tutarı böl”, sık kullanılanlar, sonra tüm gruplar.
@@ -3241,10 +3257,10 @@ Rakamlar başparmağınızın altında.
 (A)
 #### Transferler — alıcı listesinde
 
-Para kendi hesabınıza mı gitti? Onu “Transferler” bölümünde seçin: “Transfer: Visa”.
+Para kendi hesabınıza mı gitti? Onu “Transferler” bölümünde seçin. Bölümün içinde hesaplar “Bütçede” ve “Bütçe dışı” başlıklarıyla ayrılır. Satırda “Transfer:”, hesabın simgesi ve adı yer alır.
 
 *Nasıl çalışır:*
-Hesap adının altında bakiyesi yazar, yanlışını seçmeyesiniz diye. Bütçe dışı hesaplar (birikim, mevduat) altta kendi bölümlerindedir. Transferin nasıl çalıştığı — [aşağıda](#entry-transfer).
+Hesap adının altında bakiyesi durur, yanlışını seçmeyesiniz diye. Bütçe dışı hesaplar (birikim, mevduat, kredi) aşağıda, kendi başlıklarının altındadır. Bölüm sağdaki okla kapanır ve siz açana kadar kapalı kalır: seyrek transfer yapan, her alışverişte hesapları kaydırmaz. Başta bölüm açıktır, aramada ise her zaman açıktır. Aşağıda alıcılar gelir: 12 ayda en çok işlemi olanlar üstte. Transferin nasıl çalıştığı — [aşağıda](#entry-transfer).
 
 (B)
 #### Yeni alıcı
@@ -3872,7 +3888,7 @@ En büyükler üstte: hem en çok ödediğiniz hem de en çok aldığınız. İ�
 
 ### Alıcı ekranı {#payees-tags-payee}
 
-Tek bir alıcıyla ilgili her şey: ne kadar, neye ve ne zaman. “⋮” yeniden adlandırır, alttaki “+” da bu alıcı zaten doldurulmuş yeni bir işlem başlatır.
+Tek bir alıcıyla ilgili her şey: ne kadar, neye ve ne zaman. “⋮” içinde “Yeniden adlandır” ve “Sil” vardır, alttaki “+” da bu alıcı zaten doldurulmuş yeni bir işlem başlatır.
 
 [Netflix alıcı ekranı: dönem Kasım 2026, Harcama eğilimleri, Kategoriye göre, günlere göre işlemler]
 
@@ -4222,7 +4238,7 @@ Satırda düğme yoktur. Satırı parmağınızla yana, alttan beliren bir düğ
 |---|---|
 | Satıra dokunun | “Planlı ödeme” formu: tutarı, tarihi, sıklığı — her şeyi değiştirin. “Kaydet”. |
 | Sola kaydırın | “Kayda geçir” — en yakın vadeyi hemen şimdi girin: kirayı önceden ödediniz, para erken geldi. Ödemenin alanları ve bugünün tarihiyle yeni bir işlem formu açılır. Kaydedildikten sonra işlem kaydedilir, bu vade kapanır, bir sonraki de takvimi izler. |
-| Sağa kaydırın | “Sil” — “Planlı ödeme silinsin mi?” sorusundan sonra. Bu ödemeden zaten kaydedilmiş işlemler kalır. |
+| Sağa kaydırın | “Sil” — “Planlı ödeme silinsin mi?” sorusundan sonra. Bu ödemeden zaten kaydedilmiş işlemler kalır. Aynısını ödeme formunun altındaki “Planlı ödemeyi sil” düğmesi yapar. |
 
 ### Hatırlatmalar {#scheduled-reminders}
 
@@ -4381,6 +4397,8 @@ Başka bir cihazdan gelip henüz buraya ulaşmamış değişiklikler yalnızca b
 
 **“Çakışma”** — aynı kayıt iki cihazda değiştirildi. Kart sürümlerin nasıl farklı olduğunu gösterir: “Bırak” bu cihazın sürümünü tutar, “Al” buluttakini alır.
 
+**“Buluttan alınmayan satırlar: N”** — eşitleme tamamlandı, verilerin geri kalanı geldi ama buluttan birkaç satır işlenemedi. Bu, uygulamadan düzeltilemez: bize olay kaydını gönderin — “Ayarlar → Hakkında → Olay kaydı”.
+
 ### Bulut şifreleme: parola {#sync-password}
 
 “Bulut şifreleme” bloğu “Yetkilendirme”, “Eşitleme” ve “Yedekler” ekranlarında ilk sıradadır. Aynı paroladır.
@@ -4439,26 +4457,25 @@ Ok işaretli saat simgesi — **bütçeyi bu yedeğe döndürür**. Çöp kutusu
 
 1. İstediğiniz günün yedeğini bulun. Hangisi olduğundan emin değil misiniz? İşler ters gitmeden önceki sonuncuyu alın.
 2. Satırındaki ok işaretli saat simgesine dokunun.
-3. “Veriler geri yüklensin mi?” penceresi: “Veriler … geri yüklenecek. Mevcut veriler değiştirilecek.” — “Geri yükle”ye dokunun.
+3. “Veriler geri yüklensin mi?” penceresi: “Veriler … geri yüklenecek. Mevcut veriler değiştirilecek.” “Mevcut durumun bir kopyası cihaza kaydedilecek.” — “Geri yükle”ye dokunun.
 4. Altta “… tarihinden geri yüklendi” belirir. Bütçe artık yedek anındaki gibidir.
 
-**Bir bulut bağlıysa tek bir geri yükleme yetmez.**
+*Mevcut durumun kopyası neden:*
+Geri yüklemeden önce uygulama, şu anki halin sıradan bir elle yedeğini alır — listede görünür. Yanlış yedeği mi seçtiniz? Buna geri dönün. Kopya alınamazsa (örneğin yer kalmadıysa) geri yükleme başlamaz ve ekranda nedeni yazar.
 
-Yedek, son değişikliklerden kurtulmak için geri yüklenir: yanlış hesabı sildiniz, yanlış dosyayı içe aktardınız. Ama geri yükleme bütçeyi yalnızca bu telefonda değiştirir. Bulutta bütçe hâlâ o değişikliklerle durur, eşitlerken uygulama telefonu ve bulutu birleştirir, daha yeni değişiklik de kazanır. “Şimdi eşitle”ye dokunun — kurtulduğunuz her şey yarım dakika içinde buluttan geri gelir.
-
-Geri almanın kalıcı olması için bulutun geri yüklenen bütçeyle değiştirilmesi gerekir. Nasıl — aşağıda.
+**“Bütçe açılmıyor”** — telefondaki bütçe dosyası bozulduysa uygulama ekranları yerine bunu söyler. “Yedekten geri yükle” bütçeyi bir yedekten geri getirir; bulut bağlıysa yanında “Bütçeyi buluttan yükle” durur. Uygulama bozuk dosyayı silmez, kenara koyar: yedek onun yerine ayrı bir dosya olarak geçer.
 
 #### Bulutu da geri alın {#sync-rollback}
 
-Bütçe tek bir telefonda — bu adımlar yeterli. Sıra önemlidir.
+Bir yedek, son değişikliklerden kurtulmak için geri yüklenir: yanlış hesap silindi, yanlış dosya içe aktarıldı. Ama geri yükleme bütçeyi yalnızca bu telefonda değiştirir. Bulutta aynı değişikliklerle bütçe kalır; eşitleme telefonla bulutu birleştirir ve daha yeni değişiklik kazanır: kurtulmak istediğiniz her şey yarım dakikada buluttan geri gelirdi.
 
-1. **Yedeği geri yükleyin** — yukarıdaki adımlar. Bundan sonra **“Şimdi eşitle”ye dokunmayın**.
-2. **Ana ekran düğmesiyle uygulamadan çıkın.** Uygulama küçültülmüşken eşitlemez.
-3. **Buluttaki eşitleme dosyasını silin.** Bulutu bir tarayıcıda açın: “My budget” klasörü → bütçenin adını taşıyan klasör → `ynab_budget_sync.json` dosyası. Yalnızca onu silin — yedek ve fotoğraf klasörlerine dokunmayın. Dropbox’ta “My budget” klasörü “Apps” → “My Budget Envelopes” içindedir.
-4. **Uygulamaya dönün.** Birkaç saniye sonra kendiliğinden eşitler, bulutta dosya bulmaz ve geri yüklenen bütçeyi oraya koyar. “Eşitleme” ekranında “Eşitlendi” yazmalıdır.
+Bu yüzden bulut bağlıysa uygulama geri yüklemenin hemen ardından sorar: “Bulut bu yedekle değiştirilsin mi?”.
 
-*Neden önce geri yükleme, sonra dosyayı silme:*
-Uygulamaya her dönüşünüzde birkaç saniye sonra eşitler. Önce dosyayı silin, tarayıcıdan döndüğünüzde uygulama hemen şimdiki bütçeyi — hâlâ o değişikliklerle — buluta koyar. O zaman her şeye baştan başlamanız gerekirdi.
+- “Değiştir” — bulut geri yüklenen bütçeyi alır. Uygulama buluttaki mevcut dosyayı yedeklerin yanına kaydeder: fikrinizi değiştirirseniz geri yüklenebilir.
+- “Bulutu koru” — bulut olduğu gibi kalır, sıradaki eşitleme verilerini geri getirir. Yedeği yalnızca bakmak için geri yüklediyseniz uygundur.
+
+*Bulut okunamadıysa:*
+O zaman uygulama şunu yazar: “Bulut okunamadı, bu yüzden kopyalanacak bir şey yok. Bulut değişmedi. Eşitleme verilerini geri getirecek.” Bağlantıyı kontrol edip yedeği yeniden geri yükleyin.
 
 #### Bütçeyi birkaç cihaz tutuyorsa {#sync-rollback-devices}
 
@@ -4491,6 +4508,10 @@ Uygulama vakti geldiğinde yedeği kendisi alır — uygulamayı açtığınızd
 **Elle alınan yedekler** — sınırsız saklanır: program onlara dokunmaz. Program bu cihaz için geçerlidir ve eşitlenmez.
 
 **Otomatik yedekleme art arda iki kez başarısız oldu** — “Özet” ekranında nedeniyle (örneğin yer yok) ve bir “Yedek al” düğmesiyle bir “Otomatik yedekleme oluşturulamıyor” uyarısı belirir.
+
+Yedek telefona kaydedildi ama bağlı bulutların hiçbiri kabul etmediyse uyarının adı “Yedekler buluta gitmiyor” olur ve düğmesi “Eşitleme” ekranına götürür: düzeltme orada yapılır — çoğu zaman bulut yeniden giriş yapmanızı ister.
+
+**Buluttaki yedek listesi okunamadı** — boş liste yerine bulutun adını içeren “Yedek listesi okunamadı: …” kartı ve “Yeniden dene” düğmesi görünür. Buluttaki yedekler sağlamdır: yalnızca liste okunamadı, çoğu zaman ağ yüzünden.
 
 #### “Yedek nereye kaydedilsin?” {#sync-where}
 
@@ -4614,6 +4635,8 @@ Tekrarlanan her şey: düzenli ödemeler ve hatırlatmalar.
 
 **Tüm hatırlatıcılar** — “Tam zamanında hatırlatıcılar”. İzin olmadan Android’in bir hatırlatmayı geç teslim etmesine izin verilir. Anahtar, bu iznin verildiği Android ayarlarını açar.
 
+**Telefonda bildirimler kapalı** — uygulamanın bildirimleri Android ayarlarında engellenmişse ekranın üstünde “Uygulamanın bildirimleri telefon ayarlarında kapalı — hatırlatmalar gelmeyecek.” yazar. “Ayarları aç” düğmesi doğrudan açıldıkları yere götürür.
+
 ### Veriler {#settings-s-data}
 
 Bütçenin listeleri ve diğer programlarla veri alışverişi.
@@ -4684,6 +4707,13 @@ Uygulamaya bir kilit.
 
 *Daha fazlası:*
 PIN olmadan biyometri açılamaz: onsuz kilit yoktur. PIN belirlendiği sürece açık uygulamalar listesindeki uygulama kartı kapatılır ve meraklı gözler bakiyelerinizi orada görmez (Android 13 ve daha yenisinde).
+
+PIN uygulamayı bu telefonda kilitler, buluttaki verileri değil: onları yalnızca [bulut şifresi](#sync-password) korur.
+
+*PIN unutulduysa:*
+PIN kurtarılamaz. PIN ekranında “PIN'i mi unuttunuz?” vardır — bu, uygulamayı sıfırlar: telefondaki veriler ve PIN silinir. Önce uygulama sıfırlamayı telefonun ekran kilidiyle onaylamanızı ister — böylece bir yabancı bütçenizi silemez. Sonra tüm bütçelerin yedeğini bağlı her buluta kaydeder; verileri geri almak için buluta yeniden giriş yapıp [bütçeyi yükleyin](#sync-restore).
+
+Tek bir bütçenin bile yedeği gitmediyse (ağ yok), uygulama durur — “Kopya kaydedilmedi” — ve bu bütçeleri sayar. “Kopyasız sil” geri alınamaz; daha iyisi “İptal”, ağ bulup tekrar denemek. Bağlı bulut yoksa hiç yedek olmaz ve uygulama bunu yeniden sorar.
 
 ### Görünüm {#settings-s-look}
 
@@ -4792,7 +4822,7 @@ Tek bir satır, arkasında da sürüm, belgeler ve bakım maddeleriyle bir ekran
 
 **Uygulamayı paylaş** — uygulamanın Google Play bağlantısını gönderin.
 
-**Gizlilik politikası ve Lisans** — belgeler. Kısacası: verileriniz sizindir, geliştiricinin onlara erişimi yoktur.
+**Gizlilik politikası ve Lisans** — belgeler. Kısacası: verileriniz sizindir, geliştiricinin onlara erişimi yoktur. **Kitaplık lisansları** — uygulamada kullanılan yazı tipleri, simgeler ve açık kaynak kodun koşulları.
 
 **Olay kaydı** — uygulama ve eşitleme hataları. Bir sorun hakkında yazıyorsanız işe yarar.
 

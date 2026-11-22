@@ -1863,7 +1863,7 @@ Toque em qualquer captura para abri-la em tela cheia.
 
    Se o envelope tem meta, a barra não mostra mais os gastos, e sim quanto da meta foi cumprido. As barras podem ser desligadas no menu “⋮”.
 
-   No mês atual, a barra de gastos tem um traço vertical fino — hoje: quanto do mês já passou. Se o preenchimento passou do traço, você está gastando mais rápido do que o mês anda, e o envelope pode não durar até o fim do mês. A barra de meta não tem esse traço.
+   No mês atual, a barra de gastos tem um traço vertical fino — hoje: quanto do mês já passou. Se o preenchimento passou do traço, você está gastando mais rápido do que o mês anda, e o envelope pode não durar até o fim do mês. A barra de meta não tem esse traço. Mais [abaixo](#budget-today-line).
 
 10. **“… de … gastos”** — os gastos deste mês comparados com o que você separou neste mês.
 
@@ -1880,6 +1880,22 @@ Toque em qualquer captura para abri-la em tela cheia.
 12. **“Hoje”** — voltar ao mês atual. Aparece quando você foi para outro.
 
 13. **Novo gasto** — os mesmos três botões das “Transações”. [Mais no artigo “Transações”](#transactions)
+
+### O traço de hoje na barra {#budget-today-line}
+
+No mês atual, a barra de gastos tem um traço vertical fino — hoje. À esquerda dele fica a parte do mês que já passou, à direita a que falta.
+
+[Linha de uma categoria no mês atual: barra de gastos com o traço vertical de hoje]
+
+#### Barra de gastos — com traço
+
+O preenchimento não chegou ao traço — você está gastando mais devagar do que o mês anda. Passou do traço — está gastando mais rápido: se continuar assim, o envelope não vai durar até o fim do mês. A imagem foi feita no dia 10: passou mais ou menos um terço do mês.
+
+[Linha de uma categoria com meta: barra da meta sem traço]
+
+#### Barra de meta — sem traço
+
+Se a categoria tem uma meta, a barra não mostra os gastos, e sim quanto da meta foi cumprido. Isso não tem a ver com os dias do mês, por isso essa barra não tem traço. E nos meses passados e futuros a barra de gastos também não tem: hoje só existe no mês atual.
 
 ### O menu “⋮” {#budget-menu}
 
@@ -3159,7 +3175,7 @@ A câmera acima do “+” lê o QR code da nota fiscal, o microfone, uma frase 
 
 [Nova transação: seletor Saídas e Entradas, valor 0,00, campos Beneficiário, Categoria, Conta, Data, teclado do valor]
 
-1. **Fechar** — o X. Se algo já foi digitado, o app pergunta “Sair sem salvar?” — “Ficar” ou “Não salvar”.
+1. **Fechar** — o X. Se algo já foi digitado, o app pergunta “Sair sem salvar?” — “Ficar” ou “Não salvar”. Um formulário preenchido pela voz, pelo leitor de notas ou por um arquivo compartilhado sempre pergunta: senão o que foi reconhecido sumiria sem aviso.
 
 2. **“Saídas” / “Entradas”** — uma despesa ou uma receita. A escolha decide o sinal do valor e a cor do cabeçalho: avermelhado — despesa, verde — receita, cinza — transferência.
 
@@ -3232,8 +3248,8 @@ Os dígitos embaixo do seu polegar.
 
 Os dois campos abrem uma lista vinda de baixo da tela. No alto — a busca: digite duas letras, e a lista se estreita.
 
-[Lista de beneficiários: busca, seção Transferências com contas e saldos, Fora do orçamento, beneficiários com uma letra à esquerda]
-**Beneficiário.** Primeiro as suas contas para transferências, depois os beneficiários.
+[Lista de beneficiários: pesquisa, seção Transferências com as contas no orçamento e fora do orçamento e seus saldos, beneficiários com uma letra à esquerda]
+**Beneficiário.** Primeiro as suas contas para uma transferência, depois os beneficiários: os frequentes em cima.
 
 [Lista de categorias: busca, Dividir o valor, Usados com frequência, grupos de categorias]
 **Categoria.** “Dividir o valor”, as frequentes, depois todos os grupos.
@@ -3241,10 +3257,10 @@ Os dois campos abrem uma lista vinda de baixo da tela. No alto — a busca: digi
 (A)
 #### Transferências — na lista de beneficiários
 
-O dinheiro foi para uma conta sua? Escolha-a na seção “Transferências”: “Transferência: Visa”.
+O dinheiro foi para uma conta sua — escolha-a na seção “Transferências”. Dentro dela, as contas ficam separadas sob os títulos “No orçamento” e “Fora do orçamento”. A linha mostra “Transferência:”, o ícone da conta e o nome dela.
 
 *Como funciona:*
-Embaixo do nome da conta está o saldo dela, para você não errar. As contas fora do orçamento (poupança, uma aplicação) ficam numa seção própria mais abaixo. Como funciona uma transferência — [abaixo](#entry-transfer).
+Debaixo do nome da conta fica o saldo, para não errar. As contas fora do orçamento (poupança, depósito, empréstimo) ficam mais abaixo, sob o seu próprio título. A seção fecha com a seta à direita e continua fechada até você abrir de novo: quem transfere pouco não percorre as contas a cada compra. No início a seção fica aberta, e durante a pesquisa fica sempre aberta. Mais abaixo vêm os beneficiários: em cima os que têm mais transações em 12 meses. Como funciona uma transferência — [abaixo](#entry-transfer).
 
 (B)
 #### Beneficiário novo
@@ -3872,7 +3888,7 @@ Os maiores no alto: tanto quem você mais paga quanto de quem mais recebe. O sin
 
 ### A tela do beneficiário {#payees-tags-payee}
 
-Tudo sobre um beneficiário: quanto, com o quê e quando. O “⋮” renomeia, e o “+” embaixo começa uma transação nova com este beneficiário já preenchido.
+Tudo sobre um beneficiário: quanto, com o quê e quando. O “⋮” tem “Renomear” e “Excluir”, e o “+” embaixo começa uma transação nova com este beneficiário já preenchido.
 
 [Tela do beneficiário Netflix: período novembro de 2026, Tendências de gastos, Por categoria, transações por dia]
 
@@ -4222,7 +4238,7 @@ Não há botões na linha. Você desliza a linha para o lado com o dedo — até
 |---|---|
 | Toque na linha | O formulário “Pagamento programado”: mude o valor, a data, a frequência — qualquer coisa. “Salvar”. |
 | Deslize para a esquerda | “Lançar” — lançar agora o vencimento mais próximo: você pagou o aluguel adiantado, o dinheiro chegou antes. Abre um formulário de transação nova com os campos do pagamento e a data de hoje. Depois de salvar, a transação fica lançada, este vencimento é fechado, e o seguinte segue o cronograma. |
-| Deslize para a direita | “Excluir” — depois da pergunta “Excluir o pagamento programado?”. As transações já lançadas a partir deste pagamento ficam. |
+| Deslize para a direita | “Excluir” — depois da pergunta “Excluir o pagamento programado?”. As transações já lançadas a partir deste pagamento ficam. O mesmo faz o botão “Excluir o pagamento programado” no fim do formulário do pagamento. |
 
 ### Lembretes {#scheduled-reminders}
 
@@ -4381,6 +4397,8 @@ As alterações de outro aparelho que ainda não tinham chegado a este ficam só
 
 **“Conflito”** — o mesmo registro foi alterado em dois aparelhos. O cartão mostra em que as versões diferem: “Manter” fica com a versão deste aparelho, “Pegar” pega a da nuvem.
 
+**“Linhas da nuvem não aceitas: N”** — a sincronização passou e o resto dos dados chegou, mas algumas linhas da nuvem não puderam ser aplicadas. Isso não se corrige pelo app: envie para nós o registro de eventos — “Configurações → Sobre → Registro de eventos”.
+
 ### Criptografia da nuvem: a senha {#sync-password}
 
 O bloco “Criptografia da nuvem” vem primeiro nas telas “Autorização”, “Sincronização” e “Backups”. É uma única e mesma senha.
@@ -4439,26 +4457,25 @@ O ícone de relógio com seta — **voltar o orçamento a este backup**. A lixei
 
 1. Encontre o backup do dia de que você precisa. Na dúvida? Pegue o último antes de as coisas darem errado.
 2. Toque no ícone de relógio com seta na linha dele.
-3. A janela “Restaurar os dados?”: “Os dados serão restaurados … Os dados atuais serão substituídos.” — toque em “Restaurar”.
+3. A janela “Restaurar os dados?”: “Os dados serão restaurados … Os dados atuais serão substituídos. Uma cópia do estado atual será salva no dispositivo.” — toque em “Restaurar”.
 4. Embaixo aparece “Restaurado de …”. O orçamento agora está como estava no momento do backup.
 
-**Se há uma nuvem conectada, uma restauração só não basta.**
+*Para que serve a cópia do estado atual:*
+Antes de restaurar, o app faz um backup manual comum do que você tem agora — ele aparece na lista. Errou de backup? Volte para este. Se não der para fazer a cópia (por exemplo, acabou o espaço), a restauração não começa e a tela mostra o motivo.
 
-Um backup é restaurado para se livrar de alterações recentes: excluiu a conta errada, importou o arquivo errado. Mas a restauração muda o orçamento só neste celular. A nuvem ainda tem o orçamento com essas mesmas alterações, e ao sincronizar o app junta o celular e a nuvem, e vence a alteração mais recente. Toque em “Sincronizar” — e tudo de que você estava se livrando volta da nuvem em meio minuto.
-
-Para a volta pegar, a nuvem precisa ser substituída pelo orçamento restaurado. Como — abaixo.
+**“O orçamento não abre”** — o app diz isso no lugar das telas se o arquivo do orçamento no celular estiver danificado. “Restaurar de um backup” traz o orçamento de volta de um backup e, com uma nuvem conectada, ao lado fica “Carregar orçamento da nuvem”. O app não apaga o arquivo estragado, só o deixa de lado: o backup fica no lugar dele como um arquivo separado.
 
 #### Voltar a nuvem também {#sync-rollback}
 
-O orçamento está num celular só — estes passos bastam. A ordem importa.
+Um backup é restaurado para se livrar das últimas alterações: apagou a conta errada, importou o arquivo errado. Mas a restauração muda o orçamento só neste celular. Na nuvem continua o orçamento com essas mesmas alterações, e a sincronização junta celular e nuvem, e vence a alteração mais recente: tudo de que você queria se livrar voltaria da nuvem em meio minuto.
 
-1. **Restaure o backup** — os passos acima. Depois disso, **não toque em “Sincronizar”**.
-2. **Saia do app** com o botão Início. Enquanto o app está minimizado, ele não sincroniza.
-3. **Apague o arquivo de sincronização na nuvem.** Abra a nuvem num navegador: a pasta “My budget” → a pasta com o nome do orçamento → o arquivo `ynab_budget_sync.json`. Apague só ele — deixe as pastas de backups e de fotos em paz. No Dropbox, a pasta “My budget” fica dentro de “Aplicativos” → “My Budget Envelopes”.
-4. **Volte ao app.** Alguns segundos depois ele sincroniza sozinho, não encontra arquivo na nuvem e coloca lá o orçamento restaurado. A tela “Sincronização” deve dizer “Sincronizado”.
+Por isso, se houver uma nuvem conectada, logo depois da restauração o app pergunta “Substituir a nuvem por este backup?”.
 
-*Por que restaurar primeiro e apagar o arquivo depois:*
-Toda vez que você volta ao app, ele sincroniza alguns segundos depois. Apague o arquivo primeiro, e ao voltar do navegador o app logo coloca na nuvem o orçamento atual — ainda com aquelas alterações. Aí você teria de começar tudo de novo.
+- “Substituir” — a nuvem recebe o orçamento restaurado. O app guarda o arquivo atual da nuvem junto dos backups: se mudar de ideia, dá para restaurá-lo.
+- “Manter a nuvem” — a nuvem fica como está, e a próxima sincronização traz os dados dela de volta. Serve se você restaurou o backup só para dar uma olhada.
+
+*Se não foi possível ler a nuvem:*
+Então o app escreve: “Não foi possível ler a nuvem, então não há do que fazer cópia. A nuvem não foi alterada. A sincronização vai trazer os dados dela de volta.” Verifique a conexão e restaure o backup de novo.
 
 #### Se vários aparelhos mantêm o orçamento {#sync-rollback-devices}
 
@@ -4491,6 +4508,10 @@ O app faz um backup sozinho quando chega a hora — quando você abre o app e qu
 **Backups manuais** — ficam guardados sem limite: a agenda não mexe neles. A agenda vale para este aparelho e não sincroniza.
 
 **O backup automático falhou duas vezes seguidas** — aparece no “Resumo” um aviso “O backup automático falha” com o motivo (por exemplo, falta de espaço) e um botão “Fazer backup”.
+
+Se o backup foi salvo no celular mas nenhuma nuvem conectada o aceitou, o aviso se chama “Os backups não chegam à nuvem”, e o botão dele leva à tela “Sincronização”: é lá que se resolve — quase sempre a nuvem pede para entrar de novo.
+
+**A lista de backups da nuvem não foi lida** — no lugar de uma lista vazia aparece um cartão “A lista de backups não foi lida: …” com o nome da nuvem e um botão “Tentar de novo”. Os backups na nuvem estão intactos: só a lista não foi lida, quase sempre por causa da rede.
 
 #### “Onde salvar o backup?” {#sync-where}
 
@@ -4614,6 +4635,8 @@ Tudo o que se repete: pagamentos regulares e lembretes.
 
 **Todos os lembretes** — “Lembretes no horário exato”. Sem permissão, o Android pode entregar um lembrete com atraso. O seletor abre as configurações do Android onde essa permissão é dada.
 
+**Notificações desativadas no celular** — se as notificações do app estiverem bloqueadas nas configurações do Android, no alto da tela aparece “As notificações do app estão desativadas nas configurações do celular — os lembretes não vão chegar.” O botão “Abrir configurações” leva direto para onde elas são ativadas.
+
 ### Dados {#settings-s-data}
 
 As listas do orçamento e a troca de dados com outros programas.
@@ -4684,6 +4707,13 @@ Um cadeado no app.
 
 *Mais:*
 Sem PIN, a biometria não pode ser ligada: sem ele não há cadeado. Enquanto há um PIN, o cartão do app na lista de apps abertos fica coberto, e olhos curiosos não veem os seus saldos ali (no Android 13 e mais novos).
+
+O PIN fecha o app neste celular, mas não os dados na nuvem: esses só a [senha da nuvem](#sync-password) protege.
+
+*Esqueceu o PIN:*
+O PIN não pode ser recuperado. Na tela do PIN há “Esqueceu o PIN?” — é uma redefinição do app: os dados do celular e o PIN são apagados. Primeiro o app pede para confirmar com o bloqueio de tela do celular, para que um estranho não apague o seu orçamento. Depois salva um backup de todos os orçamentos em cada nuvem conectada; para recuperar os dados, entre na nuvem de novo e [carregue o orçamento](#sync-restore).
+
+Se o backup de pelo menos um orçamento não foi enviado (sem rede), o app para — “A cópia não foi salva” — e diz quais são. “Apagar sem cópia” não tem volta; melhor “Cancelar”, achar rede e repetir. Sem nuvem conectada não haverá backup nenhum, e o app pergunta de novo.
 
 ### Aparência {#settings-s-look}
 
@@ -4792,7 +4822,7 @@ Uma linha, e atrás dela uma tela com a versão, os documentos e os itens de ser
 
 **Compartilhar o app** — mandar um link para o app no Google Play.
 
-**Política de privacidade e Licença** — documentos. Em resumo: os seus dados são seus, e o desenvolvedor não tem acesso a eles.
+**Política de privacidade e Licença** — documentos. Em resumo: os seus dados são seus, e o desenvolvedor não tem acesso a eles. **Licenças de bibliotecas** — os termos das fontes, ícones e código aberto usados no aplicativo.
 
 **Registro de eventos** — os erros do app e da sincronização. Útil se você vai escrever sobre um problema.
 

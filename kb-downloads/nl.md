@@ -1863,7 +1863,7 @@ Tik op een schermafbeelding om haar schermvullend te openen.
 
    Heeft de envelop een doel, dan toont de balk niet meer de uitgaven maar hoe ver het doel gehaald is. Balken zet je uit in het menu “⋮”.
 
-   In de huidige maand heeft de uitgavenbalk een dun verticaal streepje — vandaag: hoeveel van de maand er voorbij is. Is de vulling voorbij het streepje, dan geef je sneller uit dan de maand verstrijkt, en de envelop haalt misschien het eind van de maand niet. Een doelbalk heeft zo'n streepje niet.
+   In de huidige maand heeft de uitgavenbalk een dun verticaal streepje — vandaag: hoeveel van de maand er voorbij is. Is de vulling voorbij het streepje, dan geef je sneller uit dan de maand verstrijkt, en de envelop haalt misschien het eind van de maand niet. Een doelbalk heeft zo'n streepje niet. Meer [hieronder](#budget-today-line).
 
 10. **“… van … uitgegeven”** — de uitgaven van deze maand tegenover wat je deze maand opzijzette.
 
@@ -1880,6 +1880,22 @@ Tik op een schermafbeelding om haar schermvullend te openen.
 12. **“Vandaag”** — terug naar de huidige maand. Verschijnt als je naar een andere ging.
 
 13. **Nieuwe uitgave** — dezelfde drie knoppen als op “Boekingen”. [Meer in het artikel “Boekingen”](#transactions)
+
+### Het streepje van vandaag op de balk {#budget-today-line}
+
+In de huidige maand heeft de uitgavenbalk een dun verticaal streepje — vandaag. Links ervan staat het deel van de maand dat voorbij is, rechts het deel dat nog komt.
+
+[Regel van een categorie in de huidige maand: uitgavenbalk met het verticale streepje van vandaag]
+
+#### Uitgavenbalk — met streepje
+
+De vulling heeft het streepje niet bereikt — je geeft langzamer uit dan de maand verstrijkt. Ze is voorbij het streepje — je geeft sneller uit: gaat het zo door, dan haalt de envelop het eind van de maand niet. De afbeelding is op de 10e gemaakt: ongeveer een derde van de maand is voorbij.
+
+[Regel van een categorie met een doel: doelbalk zonder streepje]
+
+#### Doelbalk — zonder streepje
+
+Heeft de categorie een doel, dan toont de balk niet de uitgaven, maar hoe ver het doel is. Dat heeft niets met de dagen van de maand te maken, dus zo’n balk heeft geen streepje. En in voorbije en toekomstige maanden heeft ook de uitgavenbalk geen streepje: vandaag bestaat alleen in de huidige maand.
 
 ### Het menu “⋮” {#budget-menu}
 
@@ -3159,7 +3175,7 @@ Zo ziet het formulier eruit direct nadat je op “+” tikte. Het toetsenblok vo
 
 [Nieuwe transactie: schakelaar Uitgaand en Inkomend, bedrag 0,00, velden Begunstigde, Categorie, Rekening, Datum, toetsenblok voor het bedrag]
 
-1. **Sluiten** — het kruisje. Is er al iets getypt, dan vraagt de app “Verlaten zonder op te slaan?” — “Blijven” of “Niet opslaan”.
+1. **Sluiten** — het kruisje. Is er al iets getypt, dan vraagt de app “Verlaten zonder op te slaan?” — “Blijven” of “Niet opslaan”. Een formulier dat door spraak, de bonscanner of een gedeeld bestand is ingevuld, vraagt het altijd: anders zou wat herkend is stilletjes verdwijnen.
 
 2. **“Uitgaand” / “Inkomend”** — een uitgave of inkomen. De keuze bepaalt het teken van het bedrag en de kleur van de kop: roodachtig — een uitgave, groen — inkomen, grijs — een overboeking.
 
@@ -3232,8 +3248,8 @@ De cijfers onder je duim.
 
 Beide velden openen een lijst van onderen op het scherm. Bovenaan — zoeken: typ een paar letters, en de lijst wordt korter.
 
-[Lijst met begunstigden: zoeken, een onderdeel Overboekingen met rekeningen en saldi, Buiten budget, begunstigden met een letter links]
-**Begunstigde.** Eerst je rekeningen voor overboekingen, dan begunstigden.
+[Lijst van begunstigden: zoeken, sectie Overboekingen met rekeningen in en buiten budget en hun saldi, begunstigden met een letter links]
+**Begunstigde.** Eerst je rekeningen voor een overboeking, daaronder de begunstigden: de frequente bovenaan.
 
 [Lijst met categorieën: zoeken, Bedrag splitsen, Vaak gebruikt, categoriegroepen]
 **Categorie.** “Bedrag splitsen”, de vaakst gebruikte, dan alle groepen.
@@ -3241,10 +3257,10 @@ Beide velden openen een lijst van onderen op het scherm. Bovenaan — zoeken: ty
 (A)
 #### Overboekingen — in de lijst met begunstigden
 
-Ging het geld naar je eigen rekening? Kies haar in het onderdeel “Overboekingen”: “Overboeking: Visa”.
+Het geld ging naar je eigen rekening — kies die in de sectie “Overboekingen”. Daarin staan de rekeningen apart onder de kopjes “In budget” en “Buiten budget”. In de regel staan “Overboeking:”, het pictogram van de rekening en de naam.
 
 *Hoe het werkt:*
-Onder de naam van de rekening staat haar saldo, zodat je niet de verkeerde kiest. Rekeningen buiten het budget (spaargeld, een deposito) staan in een eigen onderdeel eronder. Hoe een overboeking werkt — [hieronder](#entry-transfer).
+Onder de naam van de rekening staat het saldo, zodat je je niet vergist. Rekeningen buiten het budget (sparen, deposito, lening) staan lager, onder hun eigen kopje. De sectie klapt in met de pijl rechts en blijft ingeklapt tot je haar opent: wie zelden overboekt, scrolt niet bij elke aankoop langs de rekeningen. In het begin is de sectie open, en tijdens het zoeken altijd. Daaronder komen de begunstigden: bovenaan die met de meeste transacties in 12 maanden. Hoe een overboeking werkt — [hieronder](#entry-transfer).
 
 (B)
 #### Nieuwe begunstigde
@@ -3874,7 +3890,7 @@ De grootste bovenaan: zowel aan wie je het meest betaalt als van wie je het mees
 
 ### Het scherm van een begunstigde {#payees-tags-payee}
 
-Alles over één begunstigde: hoeveel, waaraan en wanneer. “⋮” hernoemt, en de “+” onderaan start een nieuwe transactie met deze begunstigde al ingevuld.
+Alles over één begunstigde: hoeveel, waaraan en wanneer. “⋮” heeft “Naam wijzigen” en “Verwijderen”, en de “+” onderaan start een nieuwe transactie met deze begunstigde al ingevuld.
 
 [Scherm van de begunstigde Netflix: periode november 2026, Uitgaventrends, Per categorie, transacties per dag]
 
@@ -4224,7 +4240,7 @@ In de regel staan geen knoppen. Je veegt de regel met je vinger opzij — naar e
 |---|---|
 | Tik op de regel | Het formulier “Geplande betaling”: wijzig bedrag, datum, frequentie — wat je wilt. “Opslaan”. |
 | Veeg naar links | “Invoeren” — voer de dichtstbijzijnde vervaldatum nu meteen in: je betaalde de huur vooruit, het geld kwam vroeg. Een nieuw transactieformulier opent met de velden van de betaling en de datum van vandaag. Na het opslaan is de transactie vastgelegd, deze vervaldatum afgesloten, en volgt de volgende het schema. |
-| Veeg naar rechts | “Verwijderen” — na de vraag “Geplande betaling verwijderen?”. Transacties die al vanuit deze betaling werden vastgelegd, blijven. |
+| Veeg naar rechts | “Verwijderen” — na de vraag “Geplande betaling verwijderen?”. Transacties die al vanuit deze betaling werden vastgelegd, blijven. Hetzelfde doet de knop “Geplande betaling verwijderen” onderaan het formulier van de betaling. |
 
 ### Herinneringen {#scheduled-reminders}
 
@@ -4383,6 +4399,8 @@ Wijzigingen van een ander apparaat die dit apparaat nog niet bereikt hadden, sta
 
 **“Conflict”** — hetzelfde record werd op twee apparaten gewijzigd. De kaart toont hoe de versies verschillen: “Behouden” houdt de versie van dit apparaat, “Overnemen” neemt die van de cloud.
 
+**“Niet overgenomen regels uit de cloud: N”** — de synchronisatie is gelukt en de rest van de gegevens is aangekomen, maar een paar regels uit de cloud konden niet worden verwerkt. Vanuit de app is dit niet te herstellen: stuur ons het gebeurtenislogboek — “Instellingen → Over de app → Gebeurtenislogboek”.
+
 ### Cloudversleuteling: het wachtwoord {#sync-password}
 
 Het blok “Cloudversleuteling” staat als eerste op de schermen “Autorisatie”, “Synchronisatie” en “Back-ups”. Het is één en hetzelfde wachtwoord.
@@ -4441,26 +4459,25 @@ Het pictogram klok-met-pijl — **het budget terugzetten naar deze back-up**. De
 
 1. Zoek de back-up van de dag die je nodig hebt. Weet je niet welke? Neem de laatste van voordat het misging.
 2. Tik op het pictogram klok-met-pijl in de regel.
-3. Het venster “De gegevens herstellen?”: “De gegevens worden hersteld uit … De huidige gegevens worden vervangen.” — tik op “Herstellen”.
+3. Het venster “De gegevens herstellen?”: “De gegevens worden hersteld uit … De huidige gegevens worden vervangen. Er wordt een kopie van de huidige stand op het apparaat bewaard.” — tik op “Herstellen”.
 4. Onderaan verschijnt “Hersteld vanaf …”. Het budget is nu zoals het was op het moment van de back-up.
 
-**Is er een cloud gekoppeld, dan is één keer terugzetten niet genoeg.**
+*Waarom een kopie van de huidige stand:*
+Voor het herstellen maakt de app een gewone handmatige back-up van wat je nu hebt — die verschijnt in de lijst. Verkeerde back-up gekozen? Ga terug naar deze. Lukt de kopie niet (bijvoorbeeld omdat de opslag vol is), dan begint het herstellen niet en staat de reden op het scherm.
 
-Een back-up zet je terug om van recente wijzigingen af te komen: de verkeerde rekening verwijderd, het verkeerde bestand geïmporteerd. Maar terugzetten verandert het budget alleen op deze telefoon. In de cloud staat het budget nog met precies die wijzigingen, en bij het synchroniseren voegt de app telefoon en cloud samen, waarbij de recentere wijziging wint. Tik op “Nu synchroniseren” — en alles waar je vanaf wilde, is binnen een halve minuut terug uit de cloud.
-
-Om het terugzetten blijvend te maken, moet de cloud vervangen worden door het teruggezette budget. Hoe — hieronder.
+**“Het budget gaat niet open”** — dat zegt de app in plaats van haar schermen als het budgetbestand op de telefoon beschadigd is. “Herstellen uit back-up” haalt het budget terug uit een back-up, en met een gekoppelde cloud staat ernaast “Budget uit de cloud laden”. Het kapotte bestand verwijdert de app niet, ze legt het opzij: de back-up komt als apart bestand op zijn plaats.
 
 #### Ook de cloud terugzetten {#sync-rollback}
 
-Het budget staat op één telefoon — deze stappen zijn genoeg. De volgorde doet ertoe.
+Je zet een back-up terug om van de laatste wijzigingen af te komen: de verkeerde rekening verwijderd, het verkeerde bestand geïmporteerd. Maar herstellen verandert het budget alleen op deze telefoon. In de cloud blijft het budget met precies die wijzigingen staan, en de synchronisatie voegt telefoon en cloud samen, waarbij de nieuwere wijziging wint: alles waar je vanaf wilde, zou binnen een halve minuut uit de cloud terugkomen.
 
-1. **Zet de back-up terug** — de stappen hierboven. Tik daarna **niet op “Nu synchroniseren”**.
-2. **Verlaat de app** met de Home-knop. Zolang de app geminimaliseerd is, synchroniseert hij niet.
-3. **Verwijder het synchronisatiebestand in de cloud.** Open de cloud in een browser: de map “My budget” → de map met de naam van het budget → het bestand `ynab_budget_sync.json`. Verwijder alleen dat — laat de mappen met back-ups en foto's met rust. In Dropbox staat de map “My budget” in “Apps” → “My Budget Envelopes”.
-4. **Ga terug naar de app.** Een paar seconden later synchroniseert hij vanzelf, vindt hij geen bestand in de cloud en zet hij het teruggezette budget daar. Op het scherm “Synchronisatie” hoort “Gesynchroniseerd” te staan.
+Daarom vraagt de app bij een gekoppelde cloud meteen na het herstellen “De cloud vervangen door deze back-up?”.
 
-*Waarom eerst terugzetten en daarna het bestand verwijderen:*
-Elke keer dat je terugkomt in de app, synchroniseert hij een paar seconden later. Verwijder je eerst het bestand, dan zet de app bij je terugkomst uit de browser meteen het huidige budget — nog met die wijzigingen — in de cloud. Dan moet je helemaal opnieuw beginnen.
+- “Vervangen” — de cloud krijgt het herstelde budget. Het huidige cloudbestand bewaart de app naast de back-ups: bedenk je je, dan kun je het herstellen.
+- “Cloud behouden” — de cloud blijft zoals hij is, en de volgende synchronisatie haalt de gegevens ervan terug. Handig als je de back-up alleen hebt teruggezet om te kijken.
+
+*Als de cloud niet gelezen kon worden:*
+Dan schrijft de app: “De cloud kon niet worden gelezen, dus er is niets om te kopiëren. De cloud is niet gewijzigd. De synchronisatie haalt de gegevens ervan terug.” Controleer de verbinding en zet de back-up nog een keer terug.
 
 #### Als meerdere apparaten het budget bijhouden {#sync-rollback-devices}
 
@@ -4493,6 +4510,10 @@ De app maakt zelf een back-up als dat aan de beurt is — als je de app opent en
 **Handmatige back-ups** — worden onbeperkt bewaard: het schema raakt ze niet aan. Het schema geldt voor dit apparaat en synchroniseert niet.
 
 **De automatische back-up mislukte twee keer achter elkaar** — op “Overzicht” verschijnt een waarschuwing “Automatische back-up mislukt” met de reden (bijvoorbeeld te weinig ruimte) en een knop “Nu back-uppen”.
+
+Is de back-up op de telefoon opgeslagen, maar heeft geen enkele gekoppelde cloud hem aangenomen, dan heet de waarschuwing “Back-ups komen niet in de cloud”, en de knop gaat naar het scherm “Synchronisatie”: daar los je het op — meestal wil de cloud dat je opnieuw inlogt.
+
+**De lijst met back-ups van de cloud kon niet worden gelezen** — in plaats van een lege lijst staat er een kaart “Lijst met back-ups niet gelezen: …” met de naam van de cloud en een knop “Opnieuw”. De back-ups in de cloud zijn heel: alleen de lijst is niet gelezen, meestal door het netwerk.
 
 #### “Waar de back-up opslaan?” {#sync-where}
 
@@ -4616,6 +4637,8 @@ Alles wat terugkomt: vaste betalingen en herinneringen.
 
 **Alle herinneringen** — “Herinneringen op de exacte tijd”. Zonder toestemming mag Android een herinnering te laat bezorgen. De schakelaar opent de Android-instellingen waar die toestemming wordt gegeven.
 
+**Meldingen uit op de telefoon** — staan de meldingen van de app uit in de Android-instellingen, dan staat bovenaan het scherm “De meldingen van de app staan uit in de telefooninstellingen — herinneringen komen niet aan.” De knop “Instellingen openen” gaat direct naar de plek waar je ze aanzet.
+
 ### Gegevens {#settings-s-data}
 
 De lijsten van het budget en gegevens uitwisselen met andere programma's.
@@ -4686,6 +4709,13 @@ Een slot op de app.
 
 *Meer:*
 Zonder pincode kan biometrie niet aan: zonder pincode is er geen slot. Zolang er een pincode is, wordt de kaart van de app in de lijst met geopende apps afgedekt, en zien nieuwsgierige ogen daar je saldi niet (op Android 13 en nieuwer).
+
+De pincode vergrendelt de app op deze telefoon, maar niet de gegevens in de cloud: die beschermt alleen het [wachtwoord van de cloud](#sync-password).
+
+*PIN vergeten:*
+Een pincode kun je niet terughalen. Op het pincodescherm staat “PIN vergeten?” — dat zet de app terug: de gegevens op de telefoon en de pincode worden gewist. Eerst vraagt de app de reset te bevestigen met de schermvergrendeling van de telefoon, zodat een vreemde je budget niet kan wissen. Daarna bewaart ze een back-up van alle budgetten in elke gekoppelde cloud; je gegevens krijg je terug door opnieuw in te loggen bij de cloud en [het budget te laden](#sync-restore).
+
+Is de back-up van ook maar één budget niet verstuurd (geen netwerk), dan stopt de app — “De kopie is niet opgeslagen” — en noemt die budgetten. “Wissen zonder kopie” is onomkeerbaar; beter “Annuleren”, netwerk zoeken en opnieuw. Zonder gekoppelde cloud komt er helemaal geen back-up, en de app vraagt dat nog eens na.
 
 ### Weergave {#settings-s-look}
 
@@ -4794,7 +4824,7 @@ Eén regel, en daarachter een scherm met de versie, documenten en onderhoudsitem
 
 **App delen** — stuur een link naar de app in Google Play.
 
-**Privacybeleid en Licentie** — documenten. Kort gezegd: je gegevens zijn van jou, en de ontwikkelaar heeft er geen toegang toe.
+**Privacybeleid en Licentie** — documenten. Kort gezegd: je gegevens zijn van jou, en de ontwikkelaar heeft er geen toegang toe. **Bibliotheeklicenties** — de voorwaarden van de lettertypen, pictogrammen en opensourcecode in de app.
 
 **Gebeurtenislogboek** — fouten van de app en de synchronisatie. Handig als je over een probleem schrijft.
 

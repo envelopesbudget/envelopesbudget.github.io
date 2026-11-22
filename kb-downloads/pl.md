@@ -1863,7 +1863,7 @@ Dotknij dowolnego zrzutu, żeby otworzyć go na cały ekran.
 
    Jeśli koperta ma cel, pasek pokazuje już nie wydatki, tylko na ile cel jest wykonany. Paski można wyłączyć w menu „⋮”.
 
-   W bieżącym miesiącu pasek wydatków ma cienką pionową kreskę — dziś: ile miesiąca już minęło. Jeśli wypełnienie przeszło kreskę, wydajesz szybciej, niż mija miesiąc, i koperta może nie dotrwać do końca miesiąca. Pasek celu takiej kreski nie ma.
+   W bieżącym miesiącu pasek wydatków ma cienką pionową kreskę — dziś: ile miesiąca już minęło. Jeśli wypełnienie przeszło kreskę, wydajesz szybciej, niż mija miesiąc, i koperta może nie dotrwać do końca miesiąca. Pasek celu takiej kreski nie ma. Więcej [niżej](#budget-today-line).
 
 10. **„Wydano … z …”** — wydatki tego miesiąca na tle tego, co odłożono w tym miesiącu.
 
@@ -1880,6 +1880,22 @@ Dotknij dowolnego zrzutu, żeby otworzyć go na cały ekran.
 12. **„Dziś”** — wróć do bieżącego miesiąca. Pojawia się, gdy przeszedłeś do innego.
 
 13. **Nowy wydatek** — te same trzy przyciski co na ekranie „Transakcje”. [Więcej w artykule „Transakcje”](#transactions)
+
+### Kreska dzisiejszego dnia na pasku {#budget-today-line}
+
+W bieżącym miesiącu pasek wydatków ma cienką pionową kreskę — dzisiejszy dzień. Na lewo od niej jest ta część miesiąca, która minęła, na prawo — ta, która została.
+
+[Wiersz kategorii w bieżącym miesiącu: pasek wydatków z pionową kreską dzisiejszego dnia]
+
+#### Pasek wydatków — z kreską
+
+Wypełnienie nie doszło do kreski — wydajesz wolniej, niż mija miesiąc. Przeszło kreskę — wydajesz szybciej: jeśli tak zostanie, koperty nie starczy do końca miesiąca. Obraz zrobiono 10. dnia: minęła mniej więcej jedna trzecia miesiąca.
+
+[Wiersz kategorii z celem: pasek celu bez kreski]
+
+#### Pasek celu — bez kreski
+
+Jeśli kategoria ma cel, pasek pokazuje nie wydatki, ale to, na ile cel jest wykonany. Nie ma to związku z dniami miesiąca, więc taki pasek kreski nie ma. A w minionych i przyszłych miesiącach kreski nie ma też pasek wydatków: dzisiejszy dzień jest tylko w bieżącym.
 
 ### Menu „⋮” {#budget-menu}
 
@@ -3159,7 +3175,7 @@ Tak wygląda formularz zaraz po naciśnięciu „+”. Klawiatura kwoty otwiera 
 
 [Nowa transakcja: przełącznik Wychodzące i Przychodzące, kwota 0,00, pola Odbiorca, Kategoria, Konto, Data, klawiatura kwoty]
 
-1. **Zamknij** — krzyżyk. Jeśli coś już wpisano, aplikacja zapyta „Wyjść bez zapisywania?” — „Zostań” albo „Nie zapisuj”.
+1. **Zamknij** — krzyżyk. Jeśli coś już wpisano, aplikacja zapyta „Wyjść bez zapisywania?” — „Zostań” albo „Nie zapisuj”. Formularz wypełniony głosem, skanerem paragonu albo udostępnionym plikiem pyta zawsze: inaczej rozpoznane dane przepadłyby po cichu.
 
 2. **„Wychodzące” / „Przychodzące”** — wydatek albo przychód. Wybór decyduje o znaku kwoty i kolorze nagłówka: czerwonawy — wydatek, zielony — przychód, szary — przelew.
 
@@ -3232,8 +3248,8 @@ Cyfry pod kciukiem.
 
 Oba pola otwierają listę od dołu ekranu. Na górze — wyszukiwanie: wpisz kilka liter, a lista się zawęzi.
 
-[Lista odbiorców: wyszukiwanie, sekcja Przelewy z kontami i saldami, Poza budżetem, odbiorcy z literą po lewej]
-**Odbiorca.** Najpierw Twoje konta do przelewów, potem odbiorcy.
+[Lista odbiorców: wyszukiwanie, sekcja Przelewy z kontami w budżecie i poza budżetem oraz ich saldami, odbiorcy z literą po lewej]
+**Odbiorca.** Najpierw Twoje konta do przelewu, niżej odbiorcy: częsti na górze.
 
 [Lista kategorii: wyszukiwanie, Podziel kwotę, Często używane, grupy kategorii]
 **Kategoria.** „Podziel kwotę”, częste, potem wszystkie grupy.
@@ -3241,10 +3257,10 @@ Oba pola otwierają listę od dołu ekranu. Na górze — wyszukiwanie: wpisz ki
 (A)
 #### Przelewy — na liście odbiorców
 
-Pieniądze poszły na Twoje własne konto? Wybierz je w sekcji „Przelewy”: „Przelew: Visa”.
+Pieniądze poszły na Twoje własne konto — wybierz je w sekcji „Przelewy”. W środku konta są rozdzielone podpisami „W budżecie” i „Poza budżetem”. W wierszu jest „Przelew:”, ikona konta i jego nazwa.
 
 *Jak to działa:*
-Pod nazwą konta jest jego saldo, żeby nie pomylić. Konta poza budżetem (oszczędności, lokata) są we własnej sekcji niżej. Jak działa przelew — [niżej](#entry-transfer).
+Pod nazwą konta jest jego saldo, żeby się nie pomylić. Konta poza budżetem (oszczędności, lokata, kredyt) są niżej, pod własnym podpisem. Sekcja zwija się strzałką po prawej i zostaje zwinięta, dopóki jej nie rozwiniesz: kto rzadko robi przelewy, nie przewija kont przy każdym zakupie. Na początku sekcja jest rozwinięta, a podczas wyszukiwania — zawsze. Niżej są odbiorcy: na górze ci, którzy mają najwięcej transakcji z 12 miesięcy. Jak działa przelew — [niżej](#entry-transfer).
 
 (B)
 #### Nowy odbiorca
@@ -3872,7 +3888,7 @@ Najwięksi na górze: i ci, którym płacisz najwięcej, i ci, od których najwi
 
 ### Ekran odbiorcy {#payees-tags-payee}
 
-Wszystko o jednym odbiorcy: ile, na co i kiedy. „⋮” zmienia nazwę, a „+” na dole zaczyna nową transakcję z tym odbiorcą już wpisanym.
+Wszystko o jednym odbiorcy: ile, na co i kiedy. „⋮” ma „Zmień nazwę” i „Usuń”, a „+” na dole zaczyna nową transakcję z tym odbiorcą już wpisanym.
 
 [Ekran odbiorcy Netflix: okres listopad 2026, Trendy wydatków, Według kategorii, transakcje według dni]
 
@@ -4222,7 +4238,7 @@ W wierszu nie ma przycisków. Przesuwasz wiersz palcem w bok — do przycisku, k
 |---|---|
 | Dotknij wiersza | Formularz „Płatność zaplanowana”: zmień kwotę, datę, częstotliwość — cokolwiek. „Zapisz”. |
 | Przesuń w lewo | „Zapisz” — zapisz najbliższy termin od razu: zapłaciłeś czynsz z góry, pieniądze przyszły wcześniej. Otworzy się formularz nowej transakcji z polami płatności i dzisiejszą datą. Po zapisaniu transakcja jest zapisana, ten termin zamknięty, a następny idzie według harmonogramu. |
-| Przesuń w prawo | „Usuń” — po pytaniu „Usunąć płatność zaplanowaną?”. Transakcje już zapisane z tej płatności zostają. |
+| Przesuń w prawo | „Usuń” — po pytaniu „Usunąć płatność zaplanowaną?”. Transakcje już zapisane z tej płatności zostają. To samo robi przycisk „Usuń płatność zaplanowaną” na dole formularza płatności. |
 
 ### Przypomnienia {#scheduled-reminders}
 
@@ -4381,6 +4397,8 @@ Zmiany z innego urządzenia, które jeszcze tu nie dotarły, zostają tylko w us
 
 **„Konflikt”** — ten sam zapis zmieniono na dwóch urządzeniach. Karta pokazuje, czym różnią się wersje: „Zostaw” zachowuje wersję tego urządzenia, „Weź” bierze wersję z chmury.
 
+**„Nieprzyjęte wiersze z chmury: N”** — synchronizacja przeszła, reszta danych dotarła, ale kilku wierszy z chmury nie udało się przyjąć. Z aplikacji tego nie naprawisz: wyślij nam dziennik zdarzeń — „Ustawienia → O aplikacji → Dziennik zdarzeń”.
+
 ### Szyfrowanie chmury: hasło {#sync-password}
 
 Blok „Szyfrowanie chmury” stoi pierwszy na ekranach „Autoryzacja”, „Synchronizacja” i „Kopie zapasowe”. To jedno i to samo hasło.
@@ -4439,26 +4457,25 @@ Ikona zegara ze strzałką — **przywróć budżet do tej kopii**. Kosz — usu
 
 1. Znajdź kopię z potrzebnego dnia. Nie wiesz, którą? Weź ostatnią przed tym, jak coś poszło nie tak.
 2. Naciśnij ikonę zegara ze strzałką w jej wierszu.
-3. Okno „Przywrócić dane?”: „Dane zostaną przywrócone z … Obecne dane zostaną zastąpione.” — naciśnij „Przywróć”.
+3. Okno „Przywrócić dane?”: „Dane zostaną przywrócone z … Obecne dane zostaną zastąpione. Kopia obecnego stanu zostanie zapisana na urządzeniu.” — naciśnij „Przywróć”.
 4. Na dole pojawi się „Przywrócono z …”. Budżet jest teraz taki, jaki był w chwili kopii.
 
-**Jeśli podłączona jest chmura, samo przywrócenie nie wystarczy.**
+*Po co kopia obecnego stanu:*
+Przed przywróceniem aplikacja robi zwykłą ręczną kopię tego, co jest teraz — pojawi się na liście. Pomyłka z kopią? Wróć do tej. Jeśli kopii nie da się zrobić (na przykład zabrakło miejsca), przywracanie się nie zacznie, a na ekranie będzie powód.
 
-Kopię przywraca się, żeby pozbyć się niedawnych zmian: usunąłeś nie to konto, zaimportowałeś nie ten plik. Ale przywrócenie zmienia budżet tylko na tym telefonie. W chmurze wciąż leży budżet z tymi właśnie zmianami, a przy synchronizacji aplikacja łączy telefon z chmurą, i wygrywa świeższa zmiana. Naciśniesz „Synchronizuj” — i wszystko, czego się pozbywałeś, wróci z chmury w pół minuty.
-
-Żeby cofnięcie się utrzymało, chmurę trzeba zastąpić przywróconym budżetem. Jak — niżej.
+**„Budżet się nie otwiera”** — tak powie aplikacja zamiast ekranów, jeśli plik budżetu w telefonie jest uszkodzony. „Przywróć z kopii” przywróci budżet z kopii zapasowej, a przy podłączonej chmurze obok będzie „Wczytaj budżet z chmury”. Uszkodzonego pliku aplikacja nie usuwa, tylko odkłada go na bok: kopia stanie na jego miejscu jako osobny plik.
 
 #### Cofnij także chmurę {#sync-rollback}
 
-Budżet jest na jednym telefonie — wystarczą te kroki. Kolejność ma znaczenie.
+Kopię przywraca się, żeby pozbyć się ostatnich zmian: usunięte nie to konto, zaimportowany nie ten plik. Ale przywrócenie zmienia budżet tylko w tym telefonie. W chmurze zostaje budżet z tymi samymi zmianami, a synchronizacja składa telefon i chmurę, i wygrywa nowsza zmiana: wszystko, czego się pozbywaliście, wróciłoby z chmury w pół minuty.
 
-1. **Przywróć kopię** — kroki wyżej. Potem **nie naciskaj „Synchronizuj”**.
-2. **Wyjdź z aplikacji** przyciskiem ekranu głównego. Dopóki aplikacja jest zminimalizowana, nie synchronizuje się.
-3. **Usuń plik synchronizacji w chmurze.** Otwórz chmurę w przeglądarce: folder „My budget” → folder z nazwą budżetu → plik `ynab_budget_sync.json`. Usuń tylko jego — folderów kopii i zdjęć nie ruszaj. W Dropbox folder „My budget” jest w „Aplikacje” → „My Budget Envelopes”.
-4. **Wróć do aplikacji.** Po kilku sekundach sama się zsynchronizuje, nie znajdzie pliku w chmurze i położy tam przywrócony budżet. Ekran „Synchronizacja” powinien powiedzieć „Zsynchronizowano”.
+Dlatego przy podłączonej chmurze zaraz po przywróceniu aplikacja zapyta „Zastąpić chmurę tą kopią?”.
 
-*Dlaczego najpierw przywrócić, a potem usunąć plik:*
-Przy każdym powrocie do aplikacji synchronizuje się ona po kilku sekundach. Usuniesz plik najpierw — a po powrocie z przeglądarki aplikacja od razu położy do chmury bieżący budżet, wciąż z tymi zmianami. Wtedy trzeba będzie zaczynać od nowa.
+- „Zastąp” — chmura dostanie przywrócony budżet. Obecny plik chmury aplikacja zachowa obok kopii zapasowych: jeśli zmienisz zdanie, da się go przywrócić.
+- „Zostaw chmurę” — chmura zostaje bez zmian, a najbliższa synchronizacja przywróci jej dane. Pasuje, jeśli kopię przywróciłeś tylko po to, żeby popatrzeć.
+
+*Jeśli nie udało się odczytać chmury:*
+Wtedy aplikacja napisze: „Nie udało się odczytać chmury, więc nie ma z czego zrobić kopii. Chmura pozostała bez zmian. Synchronizacja przywróci jej dane.” Sprawdź połączenie i przywróć kopię jeszcze raz.
 
 #### Jeśli budżet prowadzi kilka urządzeń {#sync-rollback-devices}
 
@@ -4491,6 +4508,10 @@ Aplikacja sama robi kopię, gdy przychodzi jej czas — przy otwarciu aplikacji 
 **Kopie ręczne** — przechowywane bez limitu: harmonogram ich nie rusza. Harmonogram dotyczy tego urządzenia i się nie synchronizuje.
 
 **Automatyczna kopia nie udała się dwa razy z rzędu** — na ekranie „Przegląd” pojawi się ostrzeżenie „Automatyczna kopia się nie tworzy” z powodem (na przykład brak miejsca) i przyciskiem „Zrób kopię”.
+
+Jeśli kopia zapisała się w telefonie, ale żadna podłączona chmura jej nie przyjęła, ostrzeżenie nazywa się „Kopie nie trafiają do chmury”, a jego przycisk prowadzi do ekranu „Synchronizacja”: tam to się naprawia — zwykle chmura prosi o ponowne zalogowanie.
+
+**Nie odczytano listy kopii z chmury** — zamiast pustej listy będzie karta „Nie odczytano listy kopii: …” z nazwą chmury i przyciskiem „Ponów”. Kopie w chmurze są przy tym całe: nie odczytała się tylko lista, zwykle z powodu sieci.
 
 #### „Gdzie zapisać kopię?” {#sync-where}
 
@@ -4614,6 +4635,8 @@ Wszystko, co się powtarza: regularne płatności i przypomnienia.
 
 **Wszystkie przypomnienia** — „Przypomnienia o dokładnej godzinie”. Bez zgody Android może dostarczyć przypomnienie z opóźnieniem. Przełącznik otwiera ustawienia Androida, w których tej zgody się udziela.
 
+**Powiadomienia wyłączone w telefonie** — jeśli powiadomienia aplikacji są zablokowane w ustawieniach Androida, na górze ekranu będzie „Powiadomienia aplikacji są wyłączone w ustawieniach telefonu — przypomnienia nie dotrą.” Przycisk „Otwórz ustawienia” prowadzi prosto tam, gdzie się je włącza.
+
 ### Dane {#settings-s-data}
 
 Listy budżetu i wymiana danych z innymi programami.
@@ -4684,6 +4707,13 @@ Zamek na aplikację.
 
 *Więcej:*
 Bez PIN biometrii nie da się włączyć: bez niego nie ma zamka. Dopóki PIN jest ustawiony, karta aplikacji na liście otwartych aplikacji jest zasłonięta, i ciekawskie oczy nie zobaczą tam Twoich sald (na Androidzie 13 i nowszych).
+
+PIN zamyka aplikację w tym telefonie, ale nie dane w chmurze: chroni je tylko [hasło chmury](#sync-password).
+
+*Nie pamiętasz PIN-u:*
+PIN-u nie da się odzyskać. Na ekranie PIN-u jest „Nie pamiętasz PIN-u?” — to reset aplikacji: dane w telefonie i PIN zostaną usunięte. Najpierw aplikacja poprosi o potwierdzenie resetu blokadą telefonu — tak obca osoba nie wymaże Twojego budżetu. Potem zapisze kopię zapasową wszystkich budżetów we wszystkich podłączonych chmurach; żeby odzyskać dane, zaloguj się znów do chmury i [wczytaj budżet](#sync-restore).
+
+Jeśli kopia choćby jednego budżetu nie wyszła (brak sieci), aplikacja się zatrzyma — „Kopia nie została zapisana” — i wymieni te budżety. „Wymaż bez kopii” jest nieodwracalne; lepiej „Anuluj”, złapać sieć i powtórzyć. Bez podłączonej chmury kopii nie będzie wcale, i aplikacja o to dopyta.
 
 ### Wygląd {#settings-s-look}
 
@@ -4792,7 +4822,7 @@ Jeden wiersz, a za nim ekran z wersją, dokumentami i punktami serwisowymi.
 
 **Udostępnij aplikację** — wyślij link do aplikacji w Google Play.
 
-**Polityka prywatności i Licencja** — dokumenty. W skrócie: Twoje dane są Twoje, a twórca nie ma do nich dostępu. Polityka prywatności jest po angielsku.
+**Polityka prywatności i Licencja** — dokumenty. W skrócie: Twoje dane są Twoje, a twórca nie ma do nich dostępu. Polityka prywatności jest po angielsku. **Licencje bibliotek** — warunki czcionek, ikon i kodu open source, z których korzysta aplikacja.
 
 **Dziennik zdarzeń** — błędy aplikacji i synchronizacji. Przydaje się, jeśli piszesz o problemie.
 

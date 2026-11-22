@@ -1863,7 +1863,7 @@ Tap any screenshot to open it full screen.
 
    If the envelope has a goal, the bar no longer shows spending but how far the goal is met. You can turn bars off in the “⋮” menu.
 
-   In the current month the spending bar has a thin vertical line — today: how much of the month has gone by. If the fill has passed the line, you're spending faster than the month is going, and the envelope may not last to the end of the month. A goal bar has no such line.
+   In the current month the spending bar has a thin vertical line — today: how much of the month has gone by. If the fill has passed the line, you're spending faster than the month is going, and the envelope may not last to the end of the month. A goal bar has no such line. More [below](#budget-today-line).
 
 10. **“… of … spent”** — this month's spending against what you set aside this month.
 
@@ -1880,6 +1880,22 @@ Tap any screenshot to open it full screen.
 12. **“Today”** — go back to the current month. It appears when you've moved to another one.
 
 13. **New spending** — the same three buttons as on “Activity”. [More in the article “Activity”](#transactions)
+
+### The line for today on the bar {#budget-today-line}
+
+In the current month the spending bar has a thin vertical line — today. Left of it is the part of the month that has gone by, right of it the part that’s left.
+
+[A category row in the current month: the spending bar with a vertical line for today]
+
+#### Spending bar — with the line
+
+The fill hasn’t reached the line — you’re spending slower than the month is going. It has passed the line — you’re spending faster: if it goes on like this, the envelope won’t last to the end of the month. The picture was taken on the 10th: about a third of the month has gone by.
+
+[A category row with a goal: the goal bar without the line]
+
+#### Goal bar — no line
+
+If the category has a goal, the bar shows how far the goal is done, not the spending. That has nothing to do with the days of the month, so such a bar has no line. And in past and future months the spending bar has no line either: today exists only in the current month.
 
 ### The “⋮” menu {#budget-menu}
 
@@ -3159,7 +3175,7 @@ This is how the form looks right after you tap “+”. The amount keypad opens 
 
 [New transaction: Outgoing and Incoming switch, amount 0.00, Payee, Category, Account, Date fields, amount keypad]
 
-1. **Close** — the cross. If something is already typed, the app asks “Leave without saving?” — “Stay” or “Don't save”.
+1. **Close** — the cross. If something is already typed, the app asks “Leave without saving?” — “Stay” or “Don't save”. A form filled in by voice, the receipt scanner or a shared file always asks: otherwise what was recognized would vanish silently.
 
 2. **“Outgoing” / “Incoming”** — an expense or income. The choice decides the amount's sign and the header color: reddish — an expense, green — income, gray — a transfer.
 
@@ -3232,8 +3248,8 @@ The digits under your thumb.
 
 Both fields open a list from the bottom of the screen. At the top — search: type a couple of letters, and the list narrows.
 
-[Payee list: search, a Transfers section with accounts and balances, Off budget, payees with a letter on the left]
-**Payee.** First your accounts for transfers, then payees.
+[List of payees: search, the Transfers section with on-budget and off-budget accounts and their balances, payees with a letter on the left]
+**Payee.** First your accounts for a transfer, then payees: the frequent ones on top.
 
 [Category list: search, Split the amount, Frequently used, category groups]
 **Category.** “Split the amount”, frequent ones, then all groups.
@@ -3241,10 +3257,10 @@ Both fields open a list from the bottom of the screen. At the top — search: ty
 (A)
 #### Transfers — in the payee list
 
-The money went to your own account? Choose it in the “Transfers” section: “Transfer: Visa”.
+Money went to your own account — pick it in the “Transfers” section. Inside, accounts are split under the labels “On budget” and “Off budget”. The row shows “Transfer:”, the account’s icon and its name.
 
 *How it works:*
-Under the account name is its balance, so you don't pick the wrong one. Off-budget accounts (savings, a deposit) are in their own section below. How a transfer works — [below](#entry-transfer).
+Under the account name is its balance, so you don’t pick the wrong one. Off-budget accounts (savings, deposit, loan) come below, under their own label. The section collapses with the arrow on the right and stays collapsed until you open it: if you rarely transfer, you don’t scroll past your accounts on every purchase. At first the section is open, and while searching it is always open. Below come the payees: those with the most transactions over 12 months on top. How a transfer works — [below](#entry-transfer).
 
 (B)
 #### New payee
@@ -3872,7 +3888,7 @@ The biggest at the top: both who you pay the most and who you get the most from.
 
 ### The payee screen {#payees-tags-payee}
 
-Everything about one payee: how much, on what and when. “⋮” renames, and the “+” at the bottom starts a new transaction with this payee already filled in.
+Everything about one payee: how much, on what and when. “⋮” has “Rename” and “Delete”, and the “+” at the bottom starts a new transaction with this payee already filled in.
 
 [Netflix payee screen: period November 2026, Spending trends, By category, transactions by day]
 
@@ -4222,7 +4238,7 @@ There are no buttons in the row. You swipe the row sideways with your finger —
 |---|---|
 | Tap the row | The “Scheduled payment” form: change the amount, date, frequency — anything. “Save”. |
 | Swipe left | “Enter” — enter the nearest due date right now: you paid rent in advance, money came early. A new transaction form opens with the payment's fields and today's date. Once saved, the transaction is recorded, this due date is closed, and the next one follows the schedule. |
-| Swipe right | “Delete” — after the question “Delete the scheduled payment?”. Transactions already recorded from this payment stay. |
+| Swipe right | “Delete” — after the question “Delete the scheduled payment?”. Transactions already recorded from this payment stay. Same as the “Delete the scheduled payment” button at the bottom of the payment form. |
 
 ### Reminders {#scheduled-reminders}
 
@@ -4381,6 +4397,8 @@ Edits from another device that hadn't reached this one yet remain only in the da
 
 **“Conflict”** — the same record was changed on two devices. The card shows how the versions differ: “Keep” keeps this device's version, “Take” takes the cloud's.
 
+**“Rows not taken from the cloud: N”** — the sync went through and the rest of the data arrived, but a few rows from the cloud couldn’t be applied. This can’t be fixed from the app: send us the event log — “Settings → About → Event log”.
+
 ### Cloud encryption: the password {#sync-password}
 
 The “Cloud encryption” block comes first on the “Authorization”, “Sync” and “Backups” screens. It's one and the same password.
@@ -4439,26 +4457,25 @@ The clock-with-arrow icon — **return the budget to this backup**. The trash ca
 
 1. Find the backup from the day you need. Not sure which? Take the last one before things went wrong.
 2. Tap the clock-with-arrow icon in its row.
-3. The “Restore the data?” dialog: “The data will be restored from … The current data will be replaced.” — tap “Restore”.
+3. The “Restore the data?” dialog: “The data will be restored from … The current data will be replaced. A copy of the current state will be saved on this device.” — tap “Restore”.
 4. “Restored from …” appears at the bottom. The budget is now as it was at the moment of the backup.
 
-**If a cloud is connected, one restore isn't enough.**
+*Why a copy of the current state:*
+Before restoring, the app makes an ordinary manual backup of what you have now — it appears in the list. Picked the wrong backup? Go back to this one. If the copy can’t be made (for example, the device is out of space), the restore doesn’t start, and the screen says why.
 
-A backup is restored to get rid of recent edits: deleted the wrong account, imported the wrong file. But a restore changes the budget only on this phone. The cloud still holds the budget with those very edits, and when syncing, the app combines the phone and the cloud, and the more recent edit wins. Tap “Sync now” — and everything you were getting rid of comes back from the cloud within half a minute.
-
-For the rollback to stick, the cloud has to be replaced with the restored budget. How — below.
+**“The budget won’t open”** — the app says this instead of its screens if the budget file on the phone is damaged. “Restore from backup” brings the budget back from a backup, and with a cloud connected, “Load budget from cloud” is next to it. The app doesn’t delete the damaged file but sets it aside: the backup takes its place as a separate file.
 
 #### Roll back the cloud too {#sync-rollback}
 
-The budget is on one phone — these steps are enough. The order matters.
+A backup is restored to get rid of recent edits: deleted the wrong account, imported the wrong file. But a restore changes the budget only on this phone. The cloud still holds the budget with those very edits, and syncing combines the phone and the cloud, with the more recent edit winning: everything you were getting rid of would come back from the cloud within half a minute.
 
-1. **Restore the backup** — the steps above. After that, **don't tap “Sync now”**.
-2. **Leave the app** with the Home button. While the app is minimized, it doesn't sync.
-3. **Delete the sync file in the cloud.** Open the cloud in a browser: the “My budget” folder → the folder named after the budget → the `ynab_budget_sync.json` file. Delete only that — leave the backup and photo folders alone. In Dropbox, the “My budget” folder is inside “Apps” → “My Budget Envelopes”.
-4. **Go back to the app.** A few seconds later it syncs by itself, finds no file in the cloud, and puts the restored budget there. The “Sync” screen should say “Synced”.
+So if a cloud is connected, right after the restore the app asks “Replace the cloud with this backup?”.
 
-*Why restore first and delete the file after:*
-Every time you return to the app, it syncs a few seconds later. Delete the file first, and when you come back from the browser, the app immediately puts the current budget — still with those edits — into the cloud. Then you'd have to start all over.
+- “Replace” — the cloud gets the restored budget. The app keeps the current cloud file next to the backups: change your mind, and it can be restored.
+- “Keep the cloud” — the cloud stays as it is, and the next sync brings its data back. Use it if you restored the backup only to have a look.
+
+*If the cloud couldn’t be read:*
+Then the app says: “Couldn’t read the cloud, so there is nothing to save a copy from. The cloud is unchanged. Sync will bring its data back.” Check the connection and restore the backup again.
 
 #### If several devices keep the budget {#sync-rollback-devices}
 
@@ -4491,6 +4508,10 @@ The app makes a backup by itself when it's due — when you open the app and whe
 **Manual backups** — kept without limit: the schedule doesn't touch them. The schedule applies to this device and doesn't sync.
 
 **The automatic backup failed twice in a row** — a warning “Automatic backup fails” appears on “Overview” with the reason (for example, not enough space) and a “Back up now” button.
+
+If the backup was saved on the phone but no connected cloud accepted it, the warning is called “Backups don't reach the cloud”, and its button leads to the “Sync” screen: that’s where to fix it — usually the cloud wants you to sign in again.
+
+**The cloud’s list of backups couldn’t be read** — instead of an empty list there’s a card “Couldn't read the list of backups: …” with the cloud’s name and a “Retry” button. The backups in the cloud are intact: only the list wasn’t read, usually because of the network.
 
 #### “Where to save the backup?” {#sync-where}
 
@@ -4614,6 +4635,8 @@ Everything that repeats: regular payments and reminders.
 
 **All reminders** — “Reminders at the exact time”. Without permission, Android is allowed to deliver a reminder late. The switch opens the Android settings where that permission is granted.
 
+**Notifications turned off on the phone** — if the app’s notifications are blocked in the Android settings, the top of the screen says “The app's notifications are turned off in the phone settings — reminders won't arrive.” The “Open settings” button goes straight to where they are turned on.
+
 ### Data {#settings-s-data}
 
 The budget's lists and exchanging data with other programs.
@@ -4684,6 +4707,13 @@ A lock on the app.
 
 *More:*
 Without a PIN, biometrics can't be turned on: there's no lock without it. While a PIN is set, the app's card in the list of open apps is covered, and prying eyes won't see your balances there (on Android 13 and newer).
+
+The PIN locks the app on this phone, but not the data in the cloud: only the [cloud password](#sync-password) does that.
+
+*Forgot the PIN:*
+A PIN can’t be recovered. The PIN screen has “Forgot the PIN?” — that resets the app: the data on the phone and the PIN are deleted. First the app asks you to confirm the reset with the phone’s screen lock, so a stranger can’t wipe your budget. Then it saves a backup of all budgets to every connected cloud; to get the data back, sign in to the cloud again and [load the budget](#sync-restore).
+
+If the backup of even one budget didn’t go through (no network), the app stops — “The copy was not saved” — and names those budgets. “Wipe without a copy” can’t be undone; better tap “Cancel”, find a network and try again. No cloud connected — there will be no backup at all, and the app asks about that.
 
 ### Appearance {#settings-s-look}
 
@@ -4792,7 +4822,7 @@ One row, and behind it a screen with the version, documents and service items.
 
 **Share the app** — send a link to the app on Google Play.
 
-**Privacy policy and License** — documents. In short: your data is yours, and the developer has no access to it.
+**Privacy policy and License** — documents. In short: your data is yours, and the developer has no access to it. **Library licenses** — the terms for the fonts, icons and open-source code the app is built with.
 
 **Event log** — app and sync errors. Useful if you're writing about a problem.
 

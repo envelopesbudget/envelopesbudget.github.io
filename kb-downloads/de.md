@@ -1863,7 +1863,7 @@ Tippen Sie auf ein Bild, um es groß zu öffnen.
 
    Hat der Umschlag ein Ziel, zeigt der Balken nicht mehr die Ausgaben, sondern wie weit das Ziel erfüllt ist. Ausschalten lassen sich die Balken im Menü „⋮“.
 
-   Im laufenden Monat hat der Ausgabenbalken einen dünnen senkrechten Strich — heute: wie viel vom Monat schon vergangen ist. Ist die Füllung über den Strich hinaus, geben Sie schneller aus, als der Monat vergeht, und der Umschlag reicht womöglich nicht bis zum Monatsende. Der Balken eines Ziels hat keinen solchen Strich.
+   Im laufenden Monat hat der Ausgabenbalken einen dünnen senkrechten Strich — heute: wie viel vom Monat schon vergangen ist. Ist die Füllung über den Strich hinaus, geben Sie schneller aus, als der Monat vergeht, und der Umschlag reicht womöglich nicht bis zum Monatsende. Der Balken eines Ziels hat keinen solchen Strich. Mehr dazu [unten](#budget-today-line).
 
 10. **„… von … ausgegeben“** — die Ausgaben dieses Monats gegenüber dem, was Sie diesen Monat zurückgelegt haben.
 
@@ -1880,6 +1880,22 @@ Tippen Sie auf ein Bild, um es groß zu öffnen.
 12. **„Heute“** — zurück zum aktuellen Monat. Erscheint, wenn Sie zu einem anderen gewechselt sind.
 
 13. **Neue Ausgabe** — dieselben drei Tasten wie in „Umsätze“. [Mehr im Artikel „Umsätze“](#transactions)
+
+### Der Strich für heute auf dem Balken {#budget-today-line}
+
+Im laufenden Monat hat der Ausgabenbalken einen dünnen senkrechten Strich — heute. Links davon liegt der vergangene Teil des Monats, rechts der verbleibende.
+
+[Zeile einer Kategorie im laufenden Monat: Ausgabenbalken mit senkrechtem Strich für heute]
+
+#### Ausgabenbalken — mit Strich
+
+Die Füllung hat den Strich nicht erreicht — Sie geben langsamer aus, als der Monat vergeht. Sie ist über den Strich hinaus — Sie geben schneller aus: Geht es so weiter, reicht der Umschlag nicht bis zum Monatsende. Das Bild entstand am 10.: Etwa ein Drittel des Monats ist vorbei.
+
+[Zeile einer Kategorie mit Ziel: Zielbalken ohne Strich]
+
+#### Zielbalken — ohne Strich
+
+Hat die Kategorie ein Ziel, zeigt der Balken nicht die Ausgaben, sondern wie weit das Ziel erfüllt ist. Mit den Tagen des Monats hat das nichts zu tun, deshalb hat so ein Balken keinen Strich. Und in vergangenen und künftigen Monaten hat auch der Ausgabenbalken keinen Strich: Heute gibt es nur im laufenden Monat.
 
 ### Das Menü „⋮“ {#budget-menu}
 
@@ -3159,7 +3175,7 @@ So sieht das Formular direkt nach dem Tippen auf „+“ aus. Die Betragstastatu
 
 [Neue Buchung: Umschalter Ausgehend und Eingehend, Betrag 0,00, Felder Empfänger, Kategorie, Konto, Datum, Betragstastatur]
 
-1. **Schließen** — das Kreuz. Ist schon etwas eingetippt, fragt die App „Ohne Speichern verlassen?“ — „Bleiben“ oder „Nicht speichern“.
+1. **Schließen** — das Kreuz. Ist schon etwas eingetippt, fragt die App „Ohne Speichern verlassen?“ — „Bleiben“ oder „Nicht speichern“. Ein Formular, das Sprache, Belegscanner oder eine geteilte Datei ausgefüllt haben, fragt immer: Sonst ginge das Erkannte stillschweigend verloren.
 
 2. **„Ausgehend“ / „Eingehend“** — eine Ausgabe oder ein Einkommen. Die Wahl bestimmt das Vorzeichen des Betrags und die Farbe des Kopfes: rötlich — eine Ausgabe, grün — ein Einkommen, grau — eine Überweisung.
 
@@ -3232,8 +3248,8 @@ Die Ziffern unter Ihrem Daumen.
 
 Beide Felder öffnen eine Liste von unten. Oben — die Suche: Tippen Sie ein paar Buchstaben, und die Liste wird kürzer.
 
-[Liste der Empfänger: Suche, Abschnitt Überweisungen mit Konten und Ständen, Außerhalb des Budgets, Empfänger mit einem Buchstaben links]
-**Empfänger.** Zuerst Ihre Konten für Überweisungen, dann die Empfänger.
+[Liste der Empfänger: Suche, Abschnitt Überweisungen mit Konten im Budget und außerhalb des Budgets und ihren Ständen, Empfänger mit einem Buchstaben links]
+**Empfänger.** Zuerst Ihre Konten für eine Überweisung, darunter die Empfänger: die häufigen oben.
 
 [Liste der Kategorien: Suche, Betrag aufteilen, Häufig verwendet, Kategoriegruppen]
 **Kategorie.** „Betrag aufteilen“, die häufigen, dann alle Gruppen.
@@ -3241,10 +3257,10 @@ Beide Felder öffnen eine Liste von unten. Oben — die Suche: Tippen Sie ein pa
 (A)
 #### Überweisungen — in der Liste der Empfänger
 
-Das Geld ging auf Ihr eigenes Konto? Wählen Sie es im Abschnitt „Überweisungen“: „Überweisung: Visa“.
+Das Geld ging auf Ihr eigenes Konto — wählen Sie es im Abschnitt „Überweisungen“. Darin sind die Konten unter den Überschriften „Im Budget“ und „Außerhalb des Budgets“ getrennt. In der Zeile stehen „Überweisung:“, das Symbol des Kontos und sein Name.
 
 *So funktioniert es:*
-Unter dem Namen des Kontos steht sein Stand, damit Sie nicht das falsche wählen. Konten außerhalb des Budgets (Sparkonto, Festgeld) stehen in einem eigenen Abschnitt darunter. Wie eine Überweisung funktioniert — [unten](#entry-transfer).
+Unter dem Namen des Kontos steht sein Stand, damit Sie nicht das falsche wählen. Konten außerhalb des Budgets (Sparkonto, Festgeld, Kredit) stehen darunter, unter eigener Überschrift. Der Abschnitt klappt mit dem Pfeil rechts zu und bleibt zugeklappt, bis Sie ihn öffnen: Wer selten überweist, blättert nicht bei jedem Einkauf durch die Konten. Anfangs ist der Abschnitt offen, bei der Suche ist er immer offen. Darunter folgen die Empfänger: die mit den meisten Buchungen in 12 Monaten oben. Wie eine Überweisung funktioniert — [unten](#entry-transfer).
 
 (B)
 #### Neuer Empfänger
@@ -3872,7 +3888,7 @@ Oben die größten: an wen Sie am meisten zahlen und von wem Sie am meisten beko
 
 ### Die Seite eines Empfängers {#payees-tags-payee}
 
-Alles über einen Empfänger: wie viel, wofür und wann. „⋮“ benennt um, und das „+“ unten beginnt eine neue Buchung mit bereits eingetragenem Empfänger.
+Alles über einen Empfänger: wie viel, wofür und wann. „⋮“ hat „Umbenennen“ und „Löschen“, und das „+“ unten beginnt eine neue Buchung mit bereits eingetragenem Empfänger.
 
 [Seite des Empfängers Netflix: Zeitraum November 2026, Ausgabentrends, Nach Kategorien, Buchungen nach Tagen]
 
@@ -4222,7 +4238,7 @@ In der Zeile gibt es keine Tasten. Sie wischen die Zeile mit dem Finger zur Seit
 |---|---|
 | Auf die Zeile tippen | Das Formular „Geplante Zahlung“: Betrag, Datum, Häufigkeit ändern — alles. „Speichern“. |
 | Nach links wischen | „Erfassen“ — den nächsten Termin sofort erfassen: Miete im Voraus bezahlt, Geld früher gekommen. Ein Formular für eine neue Buchung öffnet sich mit den Feldern der Zahlung und dem heutigen Datum. Nach dem Speichern ist die Buchung erfasst, dieser Termin geschlossen, und der nächste folgt dem Plan. |
-| Nach rechts wischen | „Löschen“ — nach der Frage „Geplante Zahlung löschen?“. Aus dieser Zahlung schon erfasste Buchungen bleiben. |
+| Nach rechts wischen | „Löschen“ — nach der Frage „Geplante Zahlung löschen?“. Aus dieser Zahlung schon erfasste Buchungen bleiben. Dasselbe macht der Knopf „Geplante Zahlung löschen“ unten im Formular der Zahlung. |
 
 ### Erinnerungen {#scheduled-reminders}
 
@@ -4381,6 +4397,8 @@ Unsicher? Machen Sie zuerst eine Sicherung: „Sicherungen“ → „Jetzt Siche
 
 **„Konflikt“** — derselbe Eintrag wurde auf zwei Geräten geändert. Die Karte zeigt, worin sich die Fassungen unterscheiden: „Behalten“ behält die Fassung dieses Geräts, „Übernehmen“ nimmt die der Cloud.
 
+**„Nicht übernommene Zeilen aus der Cloud: N“** — die Synchronisierung lief durch, die übrigen Daten kamen an, aber einige Zeilen aus der Cloud ließen sich nicht übernehmen. In der App lässt sich das nicht beheben: Schicken Sie uns das Ereignisprotokoll — „Einstellungen → Über die App → Ereignisprotokoll“.
+
 ### Cloud-Verschlüsselung: das Passwort {#sync-password}
 
 Der Block „Cloud-Verschlüsselung“ steht als erster auf den Bildschirmen „Anmeldung“, „Synchronisierung“ und „Sicherungen“. Es ist ein und dasselbe Passwort.
@@ -4439,26 +4457,25 @@ Das Symbol Uhr mit Pfeil — **das Budget auf diese Sicherung zurücksetzen**. D
 
 1. Suchen Sie die Sicherung vom gewünschten Tag. Unsicher, welche? Nehmen Sie die letzte vor dem Moment, in dem es schiefging.
 2. Tippen Sie in ihrer Zeile auf das Symbol Uhr mit Pfeil.
-3. Das Fenster „Daten wiederherstellen?“: „Die Daten werden aus … wiederhergestellt. Die aktuellen Daten werden ersetzt.“ — tippen Sie auf „Wiederherstellen“.
+3. Das Fenster „Daten wiederherstellen?“: „Die Daten werden aus … wiederhergestellt. Die aktuellen Daten werden ersetzt.“ „Eine Kopie des jetzigen Stands wird auf dem Gerät gespeichert.“ — tippen Sie auf „Wiederherstellen“.
 4. Unten erscheint „Wiederhergestellt aus …“. Das Budget ist jetzt so, wie es zum Zeitpunkt der Sicherung war.
 
-**Ist eine Cloud verbunden, reicht ein Zurücksetzen nicht.**
+*Wozu die Kopie des jetzigen Stands:*
+Vor dem Wiederherstellen macht die App eine gewöhnliche manuelle Sicherung dessen, was jetzt da ist — sie erscheint in der Liste. Falsche Sicherung erwischt? Kehren Sie zu dieser zurück. Lässt sich die Kopie nicht anlegen (zum Beispiel ist der Speicher voll), beginnt die Wiederherstellung nicht, und der Bildschirm nennt den Grund.
 
-Eine Sicherung wird zurückgespielt, um jüngste Änderungen loszuwerden: das falsche Konto gelöscht, die falsche Datei importiert. Aber das Zurücksetzen ändert das Budget nur auf diesem Telefon. In der Cloud liegt weiter das Budget mit genau diesen Änderungen, und beim Synchronisieren führt die App Telefon und Cloud zusammen, wobei die jüngere Änderung gewinnt. Tippen Sie auf „Jetzt synchronisieren“ — und alles, was Sie loswerden wollten, kommt binnen einer halben Minute aus der Cloud zurück.
-
-Damit das Zurücksetzen hält, muss die Cloud durch das zurückgesetzte Budget ersetzt werden. Wie — unten.
+**„Das Budget lässt sich nicht öffnen“** — das zeigt die App statt ihrer Bildschirme, wenn die Budgetdatei auf dem Telefon beschädigt ist. „Aus Sicherung wiederherstellen“ holt das Budget aus einer Sicherung zurück, und bei verbundener Cloud steht daneben „Budget aus der Cloud laden“. Die beschädigte Datei löscht die App nicht, sondern legt sie beiseite: Die Sicherung tritt als eigene Datei an ihre Stelle.
 
 #### Auch die Cloud zurücksetzen {#sync-rollback}
 
-Das Budget ist auf einem Telefon — diese Schritte genügen. Die Reihenfolge ist wichtig.
+Eine Sicherung stellt man wieder her, um die letzten Änderungen loszuwerden: das falsche Konto gelöscht, die falsche Datei importiert. Aber das Wiederherstellen ändert das Budget nur auf diesem Telefon. In der Cloud bleibt das Budget mit genau diesen Änderungen, und die Synchronisierung führt Telefon und Cloud zusammen, wobei die neuere Änderung gewinnt: Alles, was Sie loswerden wollten, käme binnen einer halben Minute aus der Cloud zurück.
 
-1. **Spielen Sie die Sicherung zurück** — die Schritte oben. Tippen Sie danach **nicht auf „Jetzt synchronisieren“**.
-2. **Verlassen Sie die App** mit der Home-Taste. Solange die App minimiert ist, synchronisiert sie nicht.
-3. **Löschen Sie die Synchronisierungsdatei in der Cloud.** Öffnen Sie die Cloud im Browser: den Ordner „My budget“ → den Ordner mit dem Namen des Budgets → die Datei `ynab_budget_sync.json`. Löschen Sie nur sie — lassen Sie die Ordner mit Sicherungen und Fotos in Ruhe. In Dropbox liegt der Ordner „My budget“ in „Apps“ → „My Budget Envelopes“.
-4. **Gehen Sie zurück in die App.** Ein paar Sekunden später synchronisiert sie von selbst, findet in der Cloud keine Datei und legt das zurückgesetzte Budget dort ab. Der Bildschirm „Synchronisierung“ sollte „Synchronisiert“ zeigen.
+Deshalb fragt die App bei verbundener Cloud direkt nach dem Wiederherstellen „Cloud durch diese Sicherung ersetzen?“.
 
-*Warum zuerst zurücksetzen und danach die Datei löschen:*
-Bei jeder Rückkehr in die App synchronisiert sie ein paar Sekunden später. Löschen Sie zuerst die Datei, legt die App bei der Rückkehr aus dem Browser sofort das aktuelle Budget — noch mit diesen Änderungen — in die Cloud. Dann müssten Sie von vorn anfangen.
+- „Ersetzen“ — die Cloud bekommt das wiederhergestellte Budget. Die jetzige Cloud-Datei legt die App neben die Sicherungen: Überlegen Sie es sich anders, lässt sie sich wiederherstellen.
+- „Cloud behalten“ — die Cloud bleibt, wie sie ist, und die nächste Synchronisierung holt ihre Daten zurück. Passt, wenn Sie die Sicherung nur zum Nachsehen wiederhergestellt haben.
+
+*Wenn sich die Cloud nicht lesen ließ:*
+Dann schreibt die App: „Die Cloud ließ sich nicht lesen, daher gibt es nichts zu sichern. Die Cloud bleibt unverändert. Die Synchronisierung holt ihre Daten zurück.“ Prüfen Sie die Verbindung und stellen Sie die Sicherung noch einmal wieder her.
 
 #### Wenn mehrere Geräte das Budget führen {#sync-rollback-devices}
 
@@ -4491,6 +4508,10 @@ Die App macht eine Sicherung selbst, wenn sie fällig ist — beim Öffnen der A
 **Manuelle Sicherungen** — werden unbegrenzt behalten: Der Plan rührt sie nicht an. Der Plan gilt für dieses Gerät und wird nicht synchronisiert.
 
 **Die automatische Sicherung ist zweimal hintereinander gescheitert** — im „Überblick“ erscheint eine Warnung „Automatische Sicherung schlägt fehl“ mit dem Grund (zum Beispiel zu wenig Speicher) und einer Taste „Jetzt sichern“.
+
+Wurde die Sicherung auf dem Telefon gespeichert, aber keine verbundene Cloud hat sie angenommen, heißt die Warnung „Sicherungen erreichen die Cloud nicht“, und ihr Knopf führt zum Bildschirm „Synchronisierung“: Dort wird es behoben — meist will die Cloud eine neue Anmeldung.
+
+**Die Liste der Cloud-Sicherungen ließ sich nicht lesen** — statt einer leeren Liste steht eine Karte „Liste der Sicherungen nicht gelesen: …“ mit dem Namen der Cloud und dem Knopf „Erneut versuchen“. Die Sicherungen in der Cloud sind heil: Nur die Liste wurde nicht gelesen, meist wegen des Netzes.
 
 #### „Wohin soll die Sicherung?“ {#sync-where}
 
@@ -4614,6 +4635,8 @@ Alles, was sich wiederholt: regelmäßige Zahlungen und Erinnerungen.
 
 **Alle Erinnerungen** — „Erinnerungen zur genauen Zeit“. Ohne Berechtigung darf Android eine Erinnerung verspätet zustellen. Der Schalter öffnet die Einstellungen von Android, in denen diese Berechtigung erteilt wird.
 
+**Benachrichtigungen im Telefon aus** — sind die Benachrichtigungen der App in den Android-Einstellungen gesperrt, steht oben auf dem Bildschirm „Die Benachrichtigungen der App sind in den Telefoneinstellungen ausgeschaltet — Erinnerungen kommen nicht an.“ Der Knopf „Einstellungen öffnen“ führt direkt dorthin, wo man sie einschaltet.
+
 ### Daten {#settings-s-data}
 
 Die Listen des Budgets und der Datenaustausch mit anderen Programmen.
@@ -4684,6 +4707,13 @@ Ein Schloss an der App.
 
 *Mehr:*
 Ohne PIN-Code lässt sich die Biometrie nicht einschalten: Ohne ihn gibt es kein Schloss. Solange ein PIN-Code gesetzt ist, ist die Karte der App in der Liste offener Apps verdeckt, und neugierige Blicke sehen dort Ihre Stände nicht (auf Android 13 und neuer).
+
+Die PIN sperrt die App auf diesem Telefon, aber nicht die Daten in der Cloud: Die schützt nur das [Cloud-Passwort](#sync-password).
+
+*PIN vergessen:*
+Eine PIN lässt sich nicht wiederherstellen. Auf dem PIN-Bildschirm gibt es „PIN vergessen?“ — das setzt die App zurück: Die Daten auf dem Telefon und die PIN werden gelöscht. Zuerst bittet die App, das Zurücksetzen mit der Displaysperre des Telefons zu bestätigen, damit kein Fremder Ihr Budget löscht. Dann speichert sie eine Sicherung aller Budgets in jede verbundene Cloud; die Daten holen Sie zurück, indem Sie sich wieder bei der Cloud anmelden und [das Budget laden](#sync-restore).
+
+Ging die Sicherung auch nur eines Budgets nicht durch (kein Netz), hält die App an — „Die Kopie wurde nicht gespeichert“ — und nennt diese Budgets. „Ohne Kopie löschen“ ist endgültig; besser „Abbrechen“, Netz suchen und noch einmal. Ist keine Cloud verbunden, gibt es gar keine Sicherung, und die App fragt nach.
 
 ### Darstellung {#settings-s-look}
 
@@ -4792,7 +4822,7 @@ Eine Zeile, und dahinter ein Bildschirm mit Version, Dokumenten und Wartungspunk
 
 **App teilen** — einen Link zur App bei Google Play senden.
 
-**Datenschutzerklärung und Lizenz** — Dokumente. Kurz: Ihre Daten gehören Ihnen, und der Entwickler hat keinen Zugriff darauf.
+**Datenschutzerklärung und Lizenz** — Dokumente. Kurz: Ihre Daten gehören Ihnen, und der Entwickler hat keinen Zugriff darauf. **Bibliothekslizenzen** — die Bedingungen für Schriften, Symbole und Open-Source-Code, aus denen die App besteht.
 
 **Ereignisprotokoll** — Fehler der App und der Synchronisierung. Nützlich, wenn Sie über ein Problem schreiben.
 

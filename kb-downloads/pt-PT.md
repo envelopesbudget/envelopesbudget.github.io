@@ -1863,7 +1863,7 @@ Toque em qualquer captura para a abrir em ecrã inteiro.
 
    Se o envelope tem meta, a barra já não mostra as despesas, mas quanto da meta está cumprido. As barras podem desligar-se no menu «⋮».
 
-   No mês atual, a barra das despesas tem um traço vertical fino — hoje: quanto do mês já passou. Se o preenchimento passou o traço, está a gastar mais depressa do que o mês avança, e o envelope pode não durar até ao fim do mês. A barra de meta não tem esse traço.
+   No mês atual, a barra das despesas tem um traço vertical fino — hoje: quanto do mês já passou. Se o preenchimento passou o traço, está a gastar mais depressa do que o mês avança, e o envelope pode não durar até ao fim do mês. A barra de meta não tem esse traço. Mais [abaixo](#budget-today-line).
 
 10. **«… de … gastos»** — as despesas deste mês comparadas com o que pôs de lado este mês.
 
@@ -1880,6 +1880,22 @@ Toque em qualquer captura para a abrir em ecrã inteiro.
 12. **«Hoje»** — voltar ao mês atual. Aparece quando foi para outro.
 
 13. **Nova despesa** — os mesmos três botões das «Transações». [Mais no artigo «Transações»](#transactions)
+
+### O traço de hoje na barra {#budget-today-line}
+
+No mês atual, a barra das despesas tem um traço vertical fino — hoje. À esquerda fica a parte do mês que já passou, à direita a que falta.
+
+[Linha de uma categoria no mês atual: barra das despesas com o traço vertical de hoje]
+
+#### Barra das despesas — com traço
+
+O preenchimento não chegou ao traço — está a gastar mais devagar do que o mês avança. Passou o traço — está a gastar mais depressa: se continuar assim, o envelope não vai durar até ao fim do mês. A imagem foi tirada no dia 10: passou mais ou menos um terço do mês.
+
+[Linha de uma categoria com meta: barra da meta sem traço]
+
+#### Barra de meta — sem traço
+
+Se a categoria tem uma meta, a barra não mostra as despesas, mas quanto da meta está cumprido. Isso não tem a ver com os dias do mês, por isso essa barra não tem traço. E nos meses passados e futuros a barra das despesas também não tem: hoje só existe no mês atual.
 
 ### O menu «⋮» {#budget-menu}
 
@@ -3159,7 +3175,7 @@ A câmara por cima do «+» lê o código QR do recibo, o microfone, uma frase c
 
 [Nova transação: seletor Saídas e Entradas, valor 0,00, campos Beneficiário, Categoria, Conta, Data, teclado do valor]
 
-1. **Fechar** — a cruz. Se já escreveu alguma coisa, a aplicação pergunta «Sair sem guardar?» — «Ficar» ou «Não guardar».
+1. **Fechar** — a cruz. Se já escreveu alguma coisa, a aplicação pergunta «Sair sem guardar?» — «Ficar» ou «Não guardar». Um formulário preenchido pela voz, pelo leitor de talões ou por um ficheiro partilhado pergunta sempre: senão o que foi reconhecido desapareceria sem aviso.
 
 2. **«Saídas» / «Entradas»** — uma despesa ou uma receita. A escolha decide o sinal do valor e a cor do cabeçalho: avermelhado — despesa, verde — receita, cinzento — transferência.
 
@@ -3232,8 +3248,8 @@ Os dígitos debaixo do polegar.
 
 Os dois campos abrem uma lista a partir de baixo do ecrã. No topo — a pesquisa: escreva duas letras, e a lista estreita-se.
 
-[Lista de beneficiários: pesquisa, secção Transferências com contas e saldos, Fora do orçamento, beneficiários com uma letra à esquerda]
-**Beneficiário.** Primeiro as suas contas para transferências, depois os beneficiários.
+[Lista de beneficiários: pesquisa, secção Transferências com as contas no orçamento e fora do orçamento e os seus saldos, beneficiários com uma letra à esquerda]
+**Beneficiário.** Primeiro as suas contas para uma transferência, depois os beneficiários: os frequentes em cima.
 
 [Lista de categorias: pesquisa, Dividir o valor, Usados com frequência, grupos de categorias]
 **Categoria.** «Dividir o valor», as frequentes, depois todos os grupos.
@@ -3241,10 +3257,10 @@ Os dois campos abrem uma lista a partir de baixo do ecrã. No topo — a pesquis
 (A)
 #### Transferências — na lista de beneficiários
 
-O dinheiro foi para uma conta sua? Escolha-a na secção «Transferências»: «Transferência: Visa».
+O dinheiro foi para uma conta sua — escolha-a na secção «Transferências». Lá dentro, as contas estão separadas sob os títulos «No orçamento» e «Fora do orçamento». A linha mostra «Transferência:», o ícone da conta e o nome dela.
 
 *Como funciona:*
-Por baixo do nome da conta está o saldo dela, para não se enganar. As contas fora do orçamento (poupança, um depósito a prazo) estão numa secção própria mais abaixo. Como funciona uma transferência — [mais abaixo](#entry-transfer).
+Por baixo do nome da conta está o saldo, para não se enganar. As contas fora do orçamento (poupança, depósito, empréstimo) ficam mais abaixo, sob o seu próprio título. A secção fecha-se com a seta à direita e fica fechada até a voltar a abrir: quem transfere pouco não percorre as contas a cada compra. No início a secção está aberta, e durante a pesquisa está sempre aberta. Mais abaixo vêm os beneficiários: em cima os que têm mais transações em 12 meses. Como funciona uma transferência — [mais abaixo](#entry-transfer).
 
 (B)
 #### Beneficiário novo
@@ -3872,7 +3888,7 @@ Os maiores no topo: tanto a quem mais paga como de quem mais recebe. O sinal nã
 
 ### O ecrã do beneficiário {#payees-tags-payee}
 
-Tudo sobre um beneficiário: quanto, em quê e quando. O «⋮» muda o nome, e o «+» em baixo começa uma transação nova com este beneficiário já preenchido.
+Tudo sobre um beneficiário: quanto, em quê e quando. O «⋮» tem «Renomear» e «Eliminar», e o «+» em baixo começa uma transação nova com este beneficiário já preenchido.
 
 [Ecrã do beneficiário Netflix: período novembro de 2026, Tendências de gastos, Por categoria, transações por dia]
 
@@ -4222,7 +4238,7 @@ Não há botões na linha. Desliza a linha para o lado com o dedo — até um bo
 |---|---|
 | Toque na linha | O formulário «Pagamento programado»: mude o valor, a data, a frequência — o que quiser. «Guardar». |
 | Deslize para a esquerda | «Lançar» — registar já o vencimento mais próximo: pagou a renda adiantada, o dinheiro chegou antes. Abre um formulário de transação nova com os campos do pagamento e a data de hoje. Depois de guardar, a transação fica registada, este vencimento é fechado, e o seguinte segue o calendário. |
-| Deslize para a direita | «Eliminar» — depois da pergunta «Eliminar o pagamento programado?». As transações já registadas a partir deste pagamento ficam. |
+| Deslize para a direita | «Eliminar» — depois da pergunta «Eliminar o pagamento programado?». As transações já registadas a partir deste pagamento ficam. O mesmo faz o botão «Eliminar o pagamento programado» no fim do formulário do pagamento. |
 
 ### Lembretes {#scheduled-reminders}
 
@@ -4381,6 +4397,8 @@ As alterações de outro dispositivo que ainda não tinham chegado a este ficam 
 
 **«Conflito»** — o mesmo registo foi alterado em dois dispositivos. O cartão mostra em que diferem as versões: «Manter» fica com a versão deste dispositivo, «Usar» fica com a da nuvem.
 
+**«Linhas da nuvem não aceites: N»** — a sincronização passou e o resto dos dados chegou, mas algumas linhas da nuvem não puderam ser aplicadas. Isto não se corrige na aplicação: envie-nos o registo de eventos — «Definições → Sobre → Registo de eventos».
+
 ### Encriptação da nuvem: a palavra-passe {#sync-password}
 
 O bloco «Encriptação da nuvem» está em primeiro lugar nos ecrãs «Autorização», «Sincronização» e «Cópias de segurança». É uma única e mesma palavra-passe.
@@ -4439,26 +4457,25 @@ O ícone de relógio com seta — **repor o orçamento a partir desta cópia**. 
 
 1. Encontre a cópia do dia de que precisa. Na dúvida? Escolha a última antes de as coisas correrem mal.
 2. Toque no ícone de relógio com seta na linha dela.
-3. A janela «Restaurar os dados?»: «Os dados serão restaurados … Os dados atuais serão substituídos.» — toque em «Restaurar».
+3. A janela «Restaurar os dados?»: «Os dados serão restaurados … Os dados atuais serão substituídos. Uma cópia do estado atual será guardada no dispositivo.» — toque em «Restaurar».
 4. Em baixo aparece «Restaurado de …». O orçamento está agora como estava no momento da cópia.
 
-**Se há uma nuvem ligada, uma só restauração não chega.**
+*Para que serve a cópia do estado atual:*
+Antes de restaurar, a aplicação faz uma cópia de segurança manual normal do que tem agora — aparece na lista. Enganou-se na cópia? Volte a esta. Se não for possível fazer a cópia (por exemplo, acabou o espaço), a restauração não começa e o ecrã indica o motivo.
 
-Uma cópia restaura-se para se livrar de alterações recentes: eliminou a conta errada, importou o ficheiro errado. Mas a restauração muda o orçamento só neste telemóvel. A nuvem ainda tem o orçamento com essas mesmas alterações, e ao sincronizar a aplicação junta o telemóvel e a nuvem, e vence a alteração mais recente. Toque em «Sincronizar» — e tudo aquilo de que se estava a livrar volta da nuvem em meio minuto.
-
-Para a reposição pegar, a nuvem tem de ser substituída pelo orçamento restaurado. Como — abaixo.
+**«O orçamento não abre»** — a aplicação diz isto em vez dos ecrãs se o ficheiro do orçamento no telemóvel estiver danificado. «Restaurar de uma cópia» repõe o orçamento a partir de uma cópia de segurança e, com uma nuvem ligada, ao lado está «Carregar orçamento da nuvem». A aplicação não apaga o ficheiro estragado, põe-no de parte: a cópia fica no lugar dele como um ficheiro separado.
 
 #### Repor também a nuvem {#sync-rollback}
 
-O orçamento está num só telemóvel — estes passos chegam. A ordem importa.
+Uma cópia é restaurada para se livrar das últimas alterações: apagou a conta errada, importou o ficheiro errado. Mas a restauração muda o orçamento só neste telemóvel. Na nuvem continua o orçamento com essas mesmas alterações, e a sincronização junta telemóvel e nuvem, e vence a alteração mais recente: tudo aquilo de que se queria livrar voltaria da nuvem em meio minuto.
 
-1. **Restaure a cópia** — os passos acima. Depois disso, **não toque em «Sincronizar»**.
-2. **Saia da aplicação** com o botão Início. Enquanto a aplicação está minimizada, não sincroniza.
-3. **Elimine o ficheiro de sincronização na nuvem.** Abra a nuvem num navegador: a pasta «My budget» → a pasta com o nome do orçamento → o ficheiro `ynab_budget_sync.json`. Elimine só esse — deixe as pastas das cópias e das fotos em paz. No Dropbox, a pasta «My budget» está dentro de «Aplicações» → «My Budget Envelopes».
-4. **Volte à aplicação.** Uns segundos depois sincroniza sozinha, não encontra ficheiro na nuvem e põe lá o orçamento restaurado. O ecrã «Sincronização» deve dizer «Sincronizado».
+Por isso, se houver uma nuvem ligada, logo depois da restauração a aplicação pergunta «Substituir a nuvem por esta cópia?».
 
-*Porquê restaurar primeiro e eliminar o ficheiro depois:*
-Sempre que volta à aplicação, ela sincroniza uns segundos depois. Elimine primeiro o ficheiro, e ao voltar do navegador a aplicação põe logo na nuvem o orçamento atual — ainda com aquelas alterações. Aí teria de começar tudo de novo.
+- «Substituir» — a nuvem recebe o orçamento restaurado. A aplicação guarda o ficheiro atual da nuvem junto das cópias de segurança: se mudar de ideias, pode restaurá-lo.
+- «Manter a nuvem» — a nuvem fica como está, e a próxima sincronização traz os dados dela de volta. Serve se restaurou a cópia só para ver.
+
+*Se não foi possível ler a nuvem:*
+Então a aplicação escreve: «Não foi possível ler a nuvem, por isso não há de onde fazer cópia. A nuvem não foi alterada. A sincronização vai trazer os dados dela de volta.» Verifique a ligação e restaure a cópia de novo.
 
 #### Se vários dispositivos mantêm o orçamento {#sync-rollback-devices}
 
@@ -4491,6 +4508,10 @@ A aplicação faz uma cópia sozinha quando chega a altura — quando abre a apl
 **Cópias manuais** — guardam-se sem limite: o calendário não lhes toca. O calendário vale para este dispositivo e não sincroniza.
 
 **A cópia automática falhou duas vezes seguidas** — aparece no «Resumo» um aviso «A cópia de segurança automática falha» com o motivo (por exemplo, falta de espaço) e um botão «Fazer cópia».
+
+Se a cópia foi guardada no telemóvel mas nenhuma nuvem ligada a aceitou, o aviso chama-se «As cópias de segurança não chegam à nuvem», e o botão leva ao ecrã «Sincronização»: é aí que se resolve — quase sempre a nuvem pede para iniciar sessão de novo.
+
+**A lista de cópias de segurança da nuvem não foi lida** — em vez de uma lista vazia aparece um cartão «A lista de cópias de segurança não foi lida: …» com o nome da nuvem e um botão «Tentar novamente». As cópias na nuvem estão intactas: só a lista não foi lida, quase sempre por causa da rede.
 
 #### «Onde guardar a cópia?» {#sync-where}
 
@@ -4614,6 +4635,8 @@ Tudo o que se repete: pagamentos regulares e lembretes.
 
 **Todos os lembretes** — «Lembretes à hora exata». Sem autorização, o Android pode entregar um lembrete com atraso. O interruptor abre as definições do Android onde se dá essa autorização.
 
+**Notificações desativadas no telemóvel** — se as notificações da aplicação estiverem bloqueadas nas definições do Android, no topo do ecrã aparece «As notificações da aplicação estão desativadas nas definições do telemóvel — os lembretes não vão chegar.» O botão «Abrir definições» leva diretamente ao sítio onde se ativam.
+
 ### Dados {#settings-s-data}
 
 As listas do orçamento e a troca de dados com outros programas.
@@ -4684,6 +4707,13 @@ Um cadeado na aplicação.
 
 *Mais:*
 Sem PIN, a biometria não se pode ligar: sem ele não há cadeado. Enquanto há um PIN, o cartão da aplicação na lista de aplicações abertas fica tapado, e olhos curiosos não veem lá os seus saldos (no Android 13 e mais recentes).
+
+O PIN fecha a aplicação neste telemóvel, mas não os dados na nuvem: esses só a [palavra-passe da nuvem](#sync-password) protege.
+
+*Esqueceu o PIN:*
+O PIN não pode ser recuperado. No ecrã do PIN há «Esqueceu o PIN?» — é uma reposição da aplicação: os dados do telemóvel e o PIN são apagados. Primeiro a aplicação pede para confirmar com o bloqueio de ecrã do telemóvel, para que um estranho não apague o seu orçamento. Depois guarda uma cópia de segurança de todos os orçamentos em cada nuvem ligada; para recuperar os dados, inicie sessão na nuvem de novo e [carregue o orçamento](#sync-restore).
+
+Se a cópia de pelo menos um orçamento não foi enviada (sem rede), a aplicação para — «A cópia não foi guardada» — e diz quais são. «Apagar sem cópia» não tem volta; é melhor «Cancelar», apanhar rede e repetir. Sem nuvem ligada não haverá cópia nenhuma, e a aplicação volta a perguntar.
 
 ### Aparência {#settings-s-look}
 
@@ -4792,7 +4822,7 @@ Uma linha, e por trás dela um ecrã com a versão, os documentos e os itens de 
 
 **Partilhar a aplicação** — enviar uma ligação para a aplicação no Google Play.
 
-**Política de privacidade e Licença** — documentos. Em resumo: os seus dados são seus, e o programador não tem acesso a eles.
+**Política de privacidade e Licença** — documentos. Em resumo: os seus dados são seus, e o programador não tem acesso a eles. **Licenças de bibliotecas** — os termos dos tipos de letra, ícones e código aberto usados na aplicação.
 
 **Registo de eventos** — os erros da aplicação e da sincronização. Útil se for escrever sobre um problema.
 

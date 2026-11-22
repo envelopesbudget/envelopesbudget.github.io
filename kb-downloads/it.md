@@ -1863,7 +1863,7 @@ Tocca uno screenshot per aprirlo a schermo intero.
 
    Se la busta ha un obiettivo, la barra non mostra più la spesa ma quanto l'obiettivo è raggiunto. Le barre si spengono nel menu «⋮».
 
-   Nel mese in corso la barra della spesa ha una sottile linea verticale: oggi, cioè quanto del mese è passato. Se il riempimento ha superato la linea, spendi più in fretta di quanto passa il mese, e la busta potrebbe non arrivare a fine mese. La barra di un obiettivo non ha questa linea.
+   Nel mese in corso la barra della spesa ha una sottile linea verticale: oggi, cioè quanto del mese è passato. Se il riempimento ha superato la linea, spendi più in fretta di quanto passa il mese, e la busta potrebbe non arrivare a fine mese. La barra di un obiettivo non ha questa linea. Più [sotto](#budget-today-line).
 
 10. **«… di … spesi»**: la spesa di questo mese rispetto a quanto hai messo da parte questo mese.
 
@@ -1880,6 +1880,22 @@ Tocca uno screenshot per aprirlo a schermo intero.
 12. **«Oggi»**: torna al mese in corso. Compare quando ti sei spostato su un altro.
 
 13. **Nuova spesa**: gli stessi tre pulsanti di «Attività». [Approfondisci nell'articolo «Attività»](#transactions)
+
+### La linea di oggi sulla barra {#budget-today-line}
+
+Nel mese in corso la barra della spesa ha una sottile linea verticale: oggi. A sinistra c’è la parte del mese già passata, a destra quella che resta.
+
+[Riga di una categoria nel mese in corso: barra della spesa con la linea verticale di oggi]
+
+#### Barra della spesa: con la linea
+
+Il riempimento non è arrivato alla linea: spendi più piano di quanto passa il mese. L’ha superata: spendi più in fretta e, se continua così, la busta non arriverà a fine mese. L’immagine è stata presa il 10: è passato circa un terzo del mese.
+
+[Riga di una categoria con obiettivo: barra dell’obiettivo senza linea]
+
+#### Barra di un obiettivo: senza linea
+
+Se la categoria ha un obiettivo, la barra non mostra la spesa, ma quanto l’obiettivo è raggiunto. Questo non dipende dai giorni del mese, perciò quella barra non ha la linea. E nei mesi passati e futuri non ce l’ha nemmeno la barra della spesa: oggi esiste solo nel mese in corso.
 
 ### Il menu «⋮» {#budget-menu}
 
@@ -3159,7 +3175,7 @@ Ecco com'è il modulo subito dopo il tocco su «+». Il tastierino dell'importo 
 
 [Nuova transazione: selettore In uscita e In entrata, importo 0,00, campi Beneficiario, Categoria, Conto, Data, tastierino dell'importo]
 
-1. **Chiudi**: la crocetta. Se hai già scritto qualcosa, l'app chiede «Uscire senza salvare?»: «Resta» o «Non salvare».
+1. **Chiudi**: la crocetta. Se hai già scritto qualcosa, l'app chiede «Uscire senza salvare?»: «Resta» o «Non salvare». Un modulo compilato dalla voce, dallo scanner di scontrini o da un file condiviso chiede sempre conferma: altrimenti quanto riconosciuto andrebbe perso in silenzio.
 
 2. **«− In uscita» / «+ In entrata»**: una spesa o un'entrata. La scelta decide il segno dell'importo e il colore dell'intestazione: rossastro, una spesa; verde, un'entrata; grigio, un trasferimento.
 
@@ -3232,8 +3248,8 @@ Le cifre sotto il pollice.
 
 Tutti e due i campi aprono un elenco dal basso dello schermo. In alto, la ricerca: scrivi un paio di lettere, e l'elenco si restringe.
 
-[Elenco dei beneficiari: ricerca, una sezione Trasferimenti con conti e saldi, Fuori budget, beneficiari con una lettera a sinistra]
-**Beneficiario.** Prima i tuoi conti per i trasferimenti, poi i beneficiari.
+[Elenco dei beneficiari: ricerca, sezione Trasferimenti con i conti nel budget e fuori budget e i loro saldi, beneficiari con una lettera a sinistra]
+**Beneficiario.** Prima i tuoi conti per un trasferimento, poi i beneficiari: i più frequenti in alto.
 
 [Elenco delle categorie: ricerca, Dividi l'importo, Usati di frequente, gruppi di categorie]
 **Categoria.** «Dividi l'importo», le frequenti, poi tutti i gruppi.
@@ -3241,10 +3257,10 @@ Tutti e due i campi aprono un elenco dal basso dello schermo. In alto, la ricerc
 (A)
 #### I trasferimenti, nell'elenco dei beneficiari
 
-I soldi sono andati su un tuo conto? Sceglilo nella sezione «TRASFERIMENTI»: «Trasferimento: Visa».
+I soldi sono andati su un tuo conto: sceglilo nella sezione «Trasferimenti». Dentro, i conti sono divisi sotto le etichette «Nel budget» e «Fuori budget». La riga mostra «Trasferimento:», l’icona del conto e il suo nome.
 
 *Come funziona:*
-Sotto il nome del conto c'è il suo saldo, così non sbagli conto. I conti fuori budget (risparmi, un deposito) sono nella loro sezione più in basso. Come funziona un trasferimento è [più sotto](#entry-transfer).
+Sotto il nome del conto c’è il suo saldo, per non sbagliare. I conti fuori budget (risparmi, deposito, prestito) stanno più in basso, sotto la loro etichetta. La sezione si chiude con la freccia a destra e resta chiusa finché non la riapri: chi fa trasferimenti di rado non scorre i conti a ogni acquisto. All’inizio la sezione è aperta, e durante la ricerca lo è sempre. Più in basso ci sono i beneficiari: in alto quelli con più transazioni negli ultimi 12 mesi. Come funziona un trasferimento è [più sotto](#entry-transfer).
 
 (B)
 #### Beneficiario nuovo
@@ -3874,7 +3890,7 @@ I più grandi in alto: sia chi paghi di più sia da chi ricevi di più. Il segno
 
 ### La schermata del beneficiario {#payees-tags-payee}
 
-Tutto su un beneficiario: quanto, per che cosa e quando. «⋮» lo rinomina, e il «+» in basso avvia una transazione nuova con questo beneficiario già compilato.
+Tutto su un beneficiario: quanto, per che cosa e quando. «⋮» ha «Rinomina» ed «Elimina», e il «+» in basso avvia una transazione nuova con questo beneficiario già compilato.
 
 [Schermata del beneficiario Netflix: periodo novembre 2026, Andamento delle spese, Per categoria, transazioni per giorno]
 
@@ -4224,7 +4240,7 @@ Nella riga non ci sono pulsanti. Si fa scorrere la riga di lato con il dito, fin
 |---|---|
 | Tocca la riga | Il modulo «Pagamento pianificato»: cambia importo, data, frequenza, qualsiasi cosa. «Salva». |
 | Scorri a sinistra | «Registra»: registra adesso la scadenza più vicina, hai pagato l'affitto in anticipo, i soldi sono arrivati prima. Si apre un modulo di transazione nuova con i campi del pagamento e la data di oggi. Una volta salvata, la transazione è registrata, questa scadenza è chiusa, e la successiva segue il calendario. |
-| Scorri a destra | «Elimina», dopo la domanda «Eliminare il pagamento pianificato?». Le transazioni già registrate da questo pagamento restano. |
+| Scorri a destra | «Elimina», dopo la domanda «Eliminare il pagamento pianificato?». Le transazioni già registrate da questo pagamento restano. Lo stesso fa il pulsante «Elimina il pagamento pianificato» in fondo al modulo del pagamento. |
 
 ### Promemoria {#scheduled-reminders}
 
@@ -4383,6 +4399,8 @@ Le modifiche di un altro dispositivo che non erano ancora arrivate qui restano s
 
 **«Conflitto: …»**: lo stesso record è stato cambiato su due dispositivi. La scheda mostra in che cosa differiscono le versioni: «Mantieni» tiene la versione di questo dispositivo, «Prendi» prende quella del cloud.
 
+**«Righe dal cloud non accettate: N»**: la sincronizzazione è riuscita e il resto dei dati è arrivato, ma alcune righe dal cloud non sono state applicate. Dall’app non si può correggere: mandaci il registro eventi («Impostazioni → Informazioni → Registro eventi»).
+
 ### Cifratura del cloud: la password {#sync-password}
 
 Il blocco «Cifratura del cloud» viene per primo nelle schermate «Autorizzazione», «Sincronizzazione» e «Backup». È una sola e stessa password.
@@ -4441,26 +4459,25 @@ L'icona dell'orologio con la freccia: **riportare il budget a questo backup**. I
 
 1. Trova il backup del giorno che ti serve. Non sei sicuro quale? Prendi l'ultimo prima che le cose andassero storte.
 2. Tocca l'icona dell'orologio con la freccia nella sua riga.
-3. La finestra «Ripristinare i dati?»: «I dati verranno ripristinati da … I dati attuali verranno sostituiti.»; tocca «Ripristina».
+3. La finestra «Ripristinare i dati?»: «I dati verranno ripristinati da … I dati attuali verranno sostituiti. Una copia dello stato attuale verrà salvata sul dispositivo.»; tocca «Ripristina».
 4. In basso compare «Ripristinato da …». Il budget ora è com'era al momento del backup.
 
-**Se è collegato un cloud, un ripristino non basta.**
+*A che cosa serve la copia dello stato attuale:*
+Prima del ripristino l’app fa un normale backup manuale di ciò che hai adesso: compare nell’elenco. Hai sbagliato backup? Torna a questo. Se la copia non si può fare (per esempio è finito lo spazio), il ripristino non parte e lo schermo ne dice il motivo.
 
-Un backup si ripristina per liberarsi di modifiche recenti: hai eliminato il conto sbagliato, importato il file sbagliato. Ma un ripristino cambia il budget solo su questo telefono. Il cloud ha ancora il budget con quelle stesse modifiche, e durante la sincronizzazione l'app unisce telefono e cloud, e vince la modifica più recente. Tocca «Sincronizza», e tutto ciò di cui ti stavi liberando torna dal cloud in mezzo minuto.
-
-Perché il ritorno indietro tenga, il cloud va sostituito con il budget ripristinato. Come, è qui sotto.
+**«Il budget non si apre»**: l’app lo dice al posto delle sue schermate se il file del budget sul telefono è danneggiato. «Ripristina da backup» riporta il budget da un backup e, con un cloud collegato, accanto c’è «Carica il budget dal cloud». L’app non cancella il file rovinato, lo mette da parte: il backup prende il suo posto come file separato.
 
 #### Riportare indietro anche il cloud {#sync-rollback}
 
-Il budget è su un solo telefono: questi passi bastano. L'ordine conta.
+Un backup si ripristina per liberarsi delle ultime modifiche: cancellato il conto sbagliato, importato il file sbagliato. Ma il ripristino cambia il budget solo su questo telefono. Nel cloud resta il budget con quelle stesse modifiche, e la sincronizzazione mette insieme telefono e cloud, e vince la modifica più recente: tutto ciò di cui volevi liberarti tornerebbe dal cloud in mezzo minuto.
 
-1. **Ripristina il backup**: i passi qui sopra. Dopo, **non toccare «Sincronizza»**.
-2. **Esci dall'app** con il tasto Home. Finché l'app è ridotta a icona, non si sincronizza.
-3. **Elimina il file di sincronizzazione nel cloud.** Apri il cloud in un browser: la cartella «My budget» → la cartella con il nome del budget → il file `ynab_budget_sync.json`. Elimina solo quello: lascia stare le cartelle dei backup e delle foto. In Dropbox la cartella «My budget» è dentro «App» → «My Budget Envelopes».
-4. **Torna nell'app.** Qualche secondo dopo si sincronizza da sola, non trova il file nel cloud, e ci mette il budget ripristinato. La schermata «Sincronizzazione» deve dire «Sincronizzato».
+Perciò, se un cloud è collegato, subito dopo il ripristino l’app chiede «Sostituire il cloud con questo backup?».
 
-*Perché prima ripristinare e dopo eliminare il file:*
-Ogni volta che torni nell'app, qualche secondo dopo si sincronizza. Elimina prima il file, e tornando dal browser l'app mette subito nel cloud il budget attuale, ancora con quelle modifiche. Allora dovresti ricominciare da capo.
+- «Sostituisci»: il cloud riceve il budget ripristinato. L’app conserva il file attuale del cloud accanto ai backup: se cambi idea, si può ripristinare.
+- «Mantieni il cloud»: il cloud resta com’è e la sincronizzazione successiva riporta i suoi dati. Va bene se hai ripristinato il backup solo per dare un’occhiata.
+
+*Se non è stato possibile leggere il cloud:*
+Allora l’app scrive: «Impossibile leggere il cloud, quindi non c’è niente da copiare. Il cloud non è stato modificato. La sincronizzazione riporterà i suoi dati.» Controlla la connessione e ripristina di nuovo il backup.
 
 #### Se il budget lo tengono più dispositivi {#sync-rollback-devices}
 
@@ -4493,6 +4510,10 @@ L'app fa un backup da sola quando è il momento: quando apri l'app e quando pass
 **I backup manuali**: si tengono senza limite, il calendario non li tocca. Il calendario vale per questo dispositivo e non si sincronizza.
 
 **Il backup automatico è fallito due volte di fila**: in «Panoramica» compare un avviso «Il backup automatico non riesce» con il motivo (per esempio, poco spazio) e un pulsante «Fai il backup».
+
+Se il backup è stato salvato sul telefono ma nessun cloud collegato l’ha accettato, l’avviso si chiama «I backup non arrivano nel cloud» e il suo pulsante porta alla schermata «Sincronizzazione»: è lì che si sistema, di solito il cloud chiede di accedere di nuovo.
+
+**Non è stato possibile leggere l’elenco dei backup del cloud**: invece di un elenco vuoto c’è una scheda «Elenco dei backup non letto: …» con il nome del cloud e un pulsante «Riprova». I backup nel cloud sono integri: non è stato letto solo l’elenco, di solito per colpa della rete.
 
 #### «Dove salvare il backup?» {#sync-where}
 
@@ -4616,6 +4637,8 @@ Tutto ciò che si ripete: pagamenti regolari e promemoria.
 
 **Tutti i promemoria**: «Promemoria all'ora esatta». Senza permesso Android può consegnare un promemoria in ritardo. L'interruttore apre le impostazioni di Android dove si concede quel permesso.
 
+**Notifiche disattivate sul telefono**: se le notifiche dell’app sono bloccate nelle impostazioni di Android, in cima allo schermo c’è «Le notifiche dell'app sono disattivate nelle impostazioni del telefono: i promemoria non arriveranno.» Il pulsante «Apri impostazioni» porta dritto dove si attivano.
+
 ### Dati {#settings-s-data}
 
 Gli elenchi del budget e lo scambio di dati con altri programmi.
@@ -4686,6 +4709,13 @@ Un lucchetto sull'app.
 
 *Di più:*
 Senza PIN la biometria non si attiva: senza di lui non c'è lucchetto. Finché un PIN è impostato, la scheda dell'app nell'elenco delle app aperte è coperta, e occhi indiscreti non vedono lì i tuoi saldi (su Android 13 e successivi).
+
+Il PIN blocca l’app su questo telefono, ma non i dati nel cloud: quelli li protegge solo la [password del cloud](#sync-password).
+
+*PIN dimenticato:*
+Il PIN non si recupera. Nella schermata del PIN c’è «PIN dimenticato?»: è un azzeramento dell’app, e i dati sul telefono e il PIN vengono cancellati. Prima l’app ti chiede di confermare con il blocco schermo del telefono, così un estraneo non può cancellare il tuo budget. Poi salva un backup di tutti i budget in ogni cloud collegato; per riavere i dati, accedi di nuovo al cloud e [carica il budget](#sync-restore).
+
+Se il backup anche di un solo budget non è partito (niente rete), l’app si ferma («La copia non è stata salvata») e nomina quei budget. «Cancella senza copia» è irreversibile; meglio «Annulla», trovare la rete e riprovare. Senza cloud collegato non ci sarà nessun backup, e l’app lo chiede di nuovo.
 
 ### Aspetto {#settings-s-look}
 
@@ -4794,7 +4824,7 @@ Una riga, e dietro una schermata con la versione, i documenti e le voci di servi
 
 **Condividi l'app**: manda un link all'app su Google Play.
 
-**Informativa sulla privacy e Licenza**: i documenti. In breve: i dati sono tuoi, e lo sviluppatore non ha accesso.
+**Informativa sulla privacy e Licenza**: i documenti. In breve: i dati sono tuoi, e lo sviluppatore non ha accesso. **Licenze delle librerie**: le condizioni di caratteri, icone e codice open source usati nell'app.
 
 **Registro eventi**: errori dell'app e della sincronizzazione. Utile se scrivi di un problema.
 

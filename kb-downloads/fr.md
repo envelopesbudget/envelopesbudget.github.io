@@ -1863,7 +1863,7 @@ Touchez une capture — elle s'ouvre en plein écran.
 
    Si l'enveloppe a un objectif, la barre ne montre plus les dépenses mais l'avancement de l'objectif. Les barres se désactivent dans le menu « ⋮ ».
 
-   Pendant le mois en cours, la barre des dépenses a un fin trait vertical — aujourd'hui : la part du mois déjà écoulée. Si le remplissage a dépassé le trait, vous dépensez plus vite que le mois n'avance, et l'enveloppe risque de ne pas tenir jusqu'à la fin du mois. La barre d'un objectif n'a pas ce trait.
+   Pendant le mois en cours, la barre des dépenses a un fin trait vertical — aujourd'hui : la part du mois déjà écoulée. Si le remplissage a dépassé le trait, vous dépensez plus vite que le mois n'avance, et l'enveloppe risque de ne pas tenir jusqu'à la fin du mois. La barre d'un objectif n'a pas ce trait. Détails [plus bas](#budget-today-line).
 
 10. **« … dépensé sur … »** — les dépenses de ce mois face à ce que vous avez mis de côté ce mois-ci.
 
@@ -1880,6 +1880,22 @@ Touchez une capture — elle s'ouvre en plein écran.
 12. **« Aujourd'hui »** — revenir au mois en cours. Apparaît quand vous êtes passé à un autre.
 
 13. **Nouvelle dépense** — les trois mêmes boutons que sur « Activité ». [Plus de détails dans l'article « Activité »](#transactions)
+
+### Le trait du jour sur la barre {#budget-today-line}
+
+Pendant le mois en cours, la barre des dépenses a un fin trait vertical — aujourd’hui. À gauche, la partie du mois déjà écoulée ; à droite, celle qui reste.
+
+[Ligne d’une catégorie pendant le mois en cours : barre des dépenses avec le trait vertical du jour]
+
+#### Barre des dépenses — avec le trait
+
+Le remplissage n’a pas atteint le trait : vous dépensez moins vite que le mois n’avance. Il a dépassé le trait : vous dépensez plus vite, et si cela continue, l’enveloppe ne tiendra pas jusqu’à la fin du mois. L’image a été prise le 10 : environ un tiers du mois est passé.
+
+[Ligne d’une catégorie avec un objectif : barre de l’objectif sans trait]
+
+#### Barre d’un objectif — sans trait
+
+Si la catégorie a un objectif, la barre ne montre pas les dépenses, mais où en est l’objectif. Cela n’a rien à voir avec les jours du mois, donc cette barre n’a pas de trait. Et pendant les mois passés et futurs, la barre des dépenses n’en a pas non plus : aujourd’hui n’existe que dans le mois en cours.
 
 ### Le menu « ⋮ » {#budget-menu}
 
@@ -3159,7 +3175,7 @@ Voici le formulaire juste après avoir touché « + ». Le pavé du montant s'ou
 
 [Nouvelle opération : sélecteur Sortant et Entrant, montant 0,00, champs Bénéficiaire, Catégorie, Compte, Date, pavé du montant]
 
-1. **Fermer** — la croix. Si quelque chose est déjà saisi, l'application demande « Quitter sans enregistrer ? » — « Rester » ou « Ne pas enregistrer ».
+1. **Fermer** — la croix. Si quelque chose est déjà saisi, l'application demande « Quitter sans enregistrer ? » — « Rester » ou « Ne pas enregistrer ». Un formulaire rempli par la voix, le scanner de ticket ou un fichier partagé pose toujours la question : sinon ce qui a été reconnu disparaîtrait sans rien dire.
 
 2. **« Sortant » / « Entrant »** — une dépense ou un revenu. Le choix décide du signe du montant et de la couleur de l'en-tête : rougeâtre — une dépense, vert — un revenu, gris — un virement.
 
@@ -3232,8 +3248,8 @@ Les chiffres sous le pouce.
 
 Les deux champs ouvrent une liste en bas de l'écran. En haut — une recherche : tapez quelques lettres, et la liste se resserre.
 
-[Liste des bénéficiaires : recherche, section Virements avec les comptes et leurs soldes, Hors budget, bénéficiaires avec une lettre à gauche]
-**Bénéficiaire.** D'abord vos comptes pour un virement, ensuite les bénéficiaires.
+[Liste des bénéficiaires : recherche, section Virements avec les comptes dans le budget et hors budget et leurs soldes, bénéficiaires avec une lettre à gauche]
+**Bénéficiaire.** D’abord vos comptes pour un virement, ensuite les bénéficiaires : les plus fréquents en haut.
 
 [Liste des catégories : recherche, Ventiler le montant, Fréquemment utilisés, groupes de catégories]
 **Catégorie.** « Ventiler le montant », les fréquentes, puis tous les groupes.
@@ -3241,10 +3257,10 @@ Les deux champs ouvrent une liste en bas de l'écran. En haut — une recherche 
 (A)
 #### Les virements — dans la liste des bénéficiaires
 
-L'argent est parti vers votre propre compte ? Choisissez-le dans la section « Virements » : « Virement : Visa ».
+L’argent est allé sur votre propre compte — choisissez-le dans la section « Virements ». À l’intérieur, les comptes sont séparés sous les intitulés « Dans le budget » et « Hors budget ». La ligne montre « Virement : », l’icône du compte et son nom.
 
 *Comment ça marche:*
-Sous le nom du compte, son solde, pour ne pas se tromper. Les comptes hors budget (épargne, placement) ont leur propre section plus bas. Comment fonctionne un virement — [plus bas](#entry-transfer).
+Sous le nom du compte, son solde, pour ne pas vous tromper. Les comptes hors budget (épargne, dépôt, crédit) viennent plus bas, sous leur propre intitulé. La section se replie avec la flèche à droite et reste repliée jusqu’à ce que vous la rouvriez : si vous faites rarement des virements, vous ne faites pas défiler vos comptes à chaque achat. Au début, la section est ouverte, et pendant une recherche elle l’est toujours. Plus bas viennent les bénéficiaires : ceux qui ont le plus d’opérations sur 12 mois en haut. Comment fonctionne un virement — [plus bas](#entry-transfer).
 
 (B)
 #### Un nouveau bénéficiaire
@@ -3872,7 +3888,7 @@ En haut — les plus gros : ceux que vous payez le plus et ceux dont vous receve
 
 ### L'écran d'un bénéficiaire {#payees-tags-payee}
 
-Tout sur un bénéficiaire : combien, pour quoi et quand. « ⋮ » — renommer, le « + » en bas — une nouvelle opération avec ce bénéficiaire déjà rempli.
+Tout sur un bénéficiaire : combien, pour quoi et quand. « ⋮ » — « Renommer » et « Supprimer », le « + » en bas — une nouvelle opération avec ce bénéficiaire déjà rempli.
 
 [Écran du bénéficiaire Netflix : période Novembre 2026, Tendances des dépenses, Par catégorie, opérations par jour]
 
@@ -4222,7 +4238,7 @@ La ligne n'a pas de boutons. On la fait glisser du doigt sur le côté — jusqu
 |---|---|
 | Toucher la ligne | Le formulaire « Paiement planifié » : corriger le montant, la date, la fréquence — ce que vous voulez. « Enregistrer ». |
 | Faire glisser vers la gauche | « Saisir » — saisir tout de suite l'échéance la plus proche : loyer payé à l'avance, argent arrivé plus tôt. Un formulaire de nouvelle opération s'ouvre avec les champs du paiement et la date du jour. Une fois enregistré, l'opération est notée, cette échéance est close, la suivante suit le calendrier. |
-| Faire glisser vers la droite | « Supprimer » — après la question « Supprimer le paiement planifié ? ». Les opérations déjà saisies depuis ce paiement restent. |
+| Faire glisser vers la droite | « Supprimer » — après la question « Supprimer le paiement planifié ? ». Les opérations déjà saisies depuis ce paiement restent. Même chose avec le bouton « Supprimer le paiement planifié » en bas du formulaire du paiement. |
 
 ### Rappels {#scheduled-reminders}
 
@@ -4381,6 +4397,8 @@ Les modifications d'un autre appareil qui n'étaient pas encore arrivées ici ne
 
 **« Conflit »** — un même enregistrement a été modifié sur deux appareils. La carte montre en quoi les versions diffèrent : « Garder » conserve la version de cet appareil, « Prendre » prend celle du cloud.
 
+**« Lignes du cloud non reprises : N »** — la synchronisation est passée, le reste des données est arrivé, mais quelques lignes du cloud n’ont pas pu être appliquées. Cela ne se corrige pas depuis l’application : envoyez-nous le journal des événements — « Paramètres → À propos → Journal des événements ».
+
 ### Chiffrement du cloud : le mot de passe {#sync-password}
 
 Le bloc « Chiffrement du cloud » vient en premier sur les écrans « Autorisation », « Synchronisation » et « Sauvegardes ». C'est un seul et même mot de passe.
@@ -4439,26 +4457,25 @@ L'icône d'horloge avec une flèche — **ramener le budget à cette sauvegarde*
 
 1. Trouvez la sauvegarde du jour voulu. Vous hésitez ? Prenez la dernière avant que tout tourne mal.
 2. Touchez l'icône d'horloge avec une flèche sur sa ligne.
-3. La fenêtre « Restaurer les données ? » : « Les données seront restaurées depuis … Les données actuelles seront remplacées. » — touchez « Restaurer ».
+3. La fenêtre « Restaurer les données ? » : « Les données seront restaurées depuis … Les données actuelles seront remplacées. Une copie de l’état actuel sera enregistrée sur l’appareil. » — touchez « Restaurer ».
 4. En bas apparaît « Restauré depuis … ». Le budget est maintenant tel qu'il était au moment de la sauvegarde.
 
-**Si un cloud est connecté, une restauration ne suffit pas.**
+*Pourquoi une copie de l’état actuel:*
+Avant de restaurer, l’application fait une sauvegarde manuelle ordinaire de ce que vous avez maintenant — elle apparaît dans la liste. Mauvaise sauvegarde ? Revenez à celle-ci. Si la copie ne peut pas être faite (par exemple, plus de place), la restauration ne commence pas et l’écran en donne la raison.
 
-On restaure une sauvegarde pour se débarrasser de modifications récentes : supprimé le mauvais compte, importé le mauvais fichier. Mais la restauration ne change le budget que sur ce téléphone. Le cloud garde le budget avec ces mêmes modifications, et à la synchronisation, l'application réunit le téléphone et le cloud, et c'est la modification la plus récente qui gagne. Touchez « Synchroniser » — et tout ce dont vous vouliez vous débarrasser revient du cloud en une demi-minute.
-
-Pour que le retour en arrière tienne, il faut remplacer le cloud par le budget restauré. Comment — ci-dessous.
+**« Le budget ne s’ouvre pas »** — l’application l’affiche à la place de ses écrans si le fichier du budget sur le téléphone est endommagé. « Restaurer une sauvegarde » ramène le budget depuis une sauvegarde, et avec un cloud connecté, « Charger le budget depuis le cloud » est juste à côté. L’application ne supprime pas le fichier abîmé, elle le met de côté : la sauvegarde prend sa place dans un fichier séparé.
 
 #### Revenir en arrière dans le cloud aussi {#sync-rollback}
 
-Le budget est sur un seul téléphone — ces étapes suffisent. L'ordre compte.
+On restaure une sauvegarde pour se débarrasser des dernières modifications : le mauvais compte supprimé, le mauvais fichier importé. Mais la restauration ne change le budget que sur ce téléphone. Le cloud garde le budget avec ces mêmes modifications, et la synchronisation additionne le téléphone et le cloud, la modification la plus récente l’emportant : tout ce dont vous vouliez vous débarrasser reviendrait du cloud en une demi-minute.
 
-1. **Restaurez la sauvegarde** — les étapes ci-dessus. Ensuite, **ne touchez pas « Synchroniser »**.
-2. **Quittez l'application** avec le bouton d'accueil. Tant que l'application est réduite, elle ne synchronise pas.
-3. **Supprimez le fichier de synchronisation dans le cloud.** Ouvrez le cloud dans un navigateur : le dossier « My budget » → le dossier au nom du budget → le fichier `ynab_budget_sync.json`. Supprimez seulement lui — ne touchez pas aux dossiers de sauvegardes et de photos. Dans Dropbox, le dossier « My budget » se trouve dans « Applications » → « My Budget Envelopes ».
-4. **Revenez dans l'application.** Quelques secondes plus tard, elle synchronise d'elle-même, ne trouve pas de fichier dans le cloud et y dépose le budget restauré. L'écran « Synchronisation » doit afficher « Synchronisé ».
+C’est pourquoi, si un cloud est connecté, juste après la restauration l’application demande « Remplacer le cloud par cette sauvegarde ? ».
 
-*Pourquoi d'abord restaurer, puis supprimer le fichier:*
-À chaque retour dans l'application, elle synchronise quelques secondes plus tard. Supprimez d'abord le fichier, et en revenant du navigateur, l'application dépose aussitôt dans le cloud le budget actuel — avec ces mêmes modifications. Il faudrait alors tout recommencer.
+- « Remplacer » — le cloud reçoit le budget restauré. L’application garde le fichier actuel du cloud à côté des sauvegardes : si vous changez d’avis, il peut être restauré.
+- « Garder le cloud » — le cloud reste tel quel, et la prochaine synchronisation ramène ses données. Utile si vous n’avez restauré la sauvegarde que pour regarder.
+
+*Si le cloud n’a pas pu être lu:*
+L’application écrit alors : « Impossible de lire le cloud : il n’y a rien à copier. Le cloud n’est pas modifié. La synchronisation ramènera ses données. » Vérifiez la connexion et restaurez à nouveau la sauvegarde.
 
 #### Si plusieurs appareils tiennent le budget {#sync-rollback-devices}
 
@@ -4491,6 +4508,10 @@ L'application fait une sauvegarde d'elle-même quand c'est l'heure — à l'ouve
 **Les sauvegardes manuelles** — gardées sans limite : le calendrier n'y touche pas. Le calendrier s'applique à cet appareil et ne se synchronise pas.
 
 **La sauvegarde automatique a échoué deux fois de suite** — un avertissement « La sauvegarde automatique échoue » apparaît sur « Aperçu », avec la raison (par exemple, pas assez de place) et un bouton « Sauvegarder ».
+
+Si la sauvegarde a été enregistrée sur le téléphone mais qu’aucun cloud connecté ne l’a acceptée, l’avertissement s’appelle « Les sauvegardes n'arrivent pas dans le cloud » et son bouton mène à l’écran « Synchronisation » : c’est là qu’on corrige — le plus souvent, le cloud demande de se reconnecter.
+
+**La liste des sauvegardes du cloud n’a pas pu être lue** — au lieu d’une liste vide, une carte « Liste des sauvegardes non lue : … » avec le nom du cloud et un bouton « Réessayer ». Les sauvegardes dans le cloud sont intactes : seule la liste n’a pas été lue, le plus souvent à cause du réseau.
 
 #### « Où enregistrer la sauvegarde ? » {#sync-where}
 
@@ -4614,6 +4635,8 @@ Tout ce qui se répète : paiements réguliers et rappels.
 
 **Tous les rappels** — « Rappels à l'heure exacte ». Sans autorisation, Android peut envoyer un rappel en retard. L'interrupteur ouvre les paramètres d'Android où cette autorisation se donne.
 
+**Notifications désactivées sur le téléphone** — si les notifications de l’application sont bloquées dans les réglages d’Android, le haut de l’écran affiche « Les notifications de l'application sont désactivées dans les réglages du téléphone — les rappels n'arriveront pas. » Le bouton « Ouvrir les réglages » mène directement là où on les active.
+
 ### Données {#settings-s-data}
 
 Les listes du budget et l'échange de données avec d'autres programmes.
@@ -4684,6 +4707,13 @@ Un verrou sur l'application.
 
 *En détail:*
 Sans code PIN, la biométrie ne s'active pas : sans lui, il n'y a pas de verrou. Tant que le code PIN est défini, la vignette de l'application dans la liste des applications ouvertes est masquée, et un œil indiscret n'y verra pas vos soldes (sur Android 13 et plus récent).
+
+Le code PIN verrouille l’application sur ce téléphone, mais pas les données dans le cloud : seul le [mot de passe du cloud](#sync-password) les protège.
+
+*Code PIN oublié:*
+Un code PIN ne se récupère pas. L’écran du code PIN propose « Code PIN oublié ? » — c’est une réinitialisation de l’application : les données du téléphone et le code PIN sont effacés. D’abord, l’application vous demande de confirmer avec le verrouillage du téléphone, pour qu’un inconnu ne puisse pas effacer votre budget. Ensuite, elle enregistre une sauvegarde de tous les budgets dans chaque cloud connecté ; pour récupérer les données, reconnectez-vous au cloud et [chargez le budget](#sync-restore).
+
+Si la sauvegarde d’un seul budget n’est pas partie (pas de réseau), l’application s’arrête — « La copie n'a pas été enregistrée » — et nomme ces budgets. « Effacer sans copie » est irréversible ; mieux vaut « Annuler », trouver du réseau et recommencer. Sans cloud connecté, il n’y aura aucune sauvegarde, et l’application le redemande.
 
 ### Apparence {#settings-s-look}
 
@@ -4792,7 +4822,7 @@ Une ligne, et derrière elle un écran avec la version, les documents et la main
 
 **Partager l'application** — envoyer un lien vers l'application sur Google Play.
 
-**Politique de confidentialité et Licence** — les documents. En bref : vos données sont à vous, le développeur n'y a pas accès.
+**Politique de confidentialité et Licence** — les documents. En bref : vos données sont à vous, le développeur n'y a pas accès. **Licences des bibliothèques** — les conditions des polices, icônes et du code open source utilisés dans l'application.
 
 **Journal des événements** — les erreurs de l'application et de la synchronisation. Utile si vous signalez un problème.
 

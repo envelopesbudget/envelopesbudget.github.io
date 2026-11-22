@@ -1863,7 +1863,7 @@ Toca cualquier captura para abrirla a pantalla completa.
 
    Si el sobre tiene un objetivo, la barra ya no muestra el gasto, sino cuánto se ha cumplido el objetivo. Las barras se pueden desactivar en el menú «⋮».
 
-   En el mes actual, la barra de gasto tiene una línea vertical fina: hoy, cuánto del mes ha pasado. Si el relleno pasó la línea, gastas más deprisa de lo que avanza el mes, y puede que el sobre no llegue a fin de mes. La barra de un objetivo no tiene esa línea.
+   En el mes actual, la barra de gasto tiene una línea vertical fina: hoy, cuánto del mes ha pasado. Si el relleno pasó la línea, gastas más deprisa de lo que avanza el mes, y puede que el sobre no llegue a fin de mes. La barra de un objetivo no tiene esa línea. Más [abajo](#budget-today-line).
 
 10. **«… de … gastado»**: el gasto de este mes frente a lo apartado este mes.
 
@@ -1880,6 +1880,22 @@ Toca cualquier captura para abrirla a pantalla completa.
 12. **«Hoy»**: volver al mes actual. Aparece cuando te has movido a otro.
 
 13. **Gasto nuevo**: los mismos tres botones que en «Actividad». [Más en el artículo «Actividad»](#transactions)
+
+### La línea de hoy en la barra {#budget-today-line}
+
+En el mes actual, la barra de gasto tiene una línea vertical fina: hoy. A su izquierda está la parte del mes que ya pasó; a su derecha, la que queda.
+
+[Fila de una categoría en el mes actual: barra de gasto con la línea vertical de hoy]
+
+#### Barra de gasto: con línea
+
+El relleno no llegó a la línea: gastas más despacio de lo que avanza el mes. La pasó: gastas más deprisa y, si sigues así, el sobre no llegará a fin de mes. La imagen se tomó el día 10: ha pasado más o menos un tercio del mes.
+
+[Fila de una categoría con objetivo: barra del objetivo sin línea]
+
+#### Barra de un objetivo: sin línea
+
+Si la categoría tiene un objetivo, la barra no muestra el gasto, sino cuánto se ha cumplido el objetivo. Eso no tiene que ver con los días del mes, así que esa barra no tiene línea. Y en los meses pasados y futuros tampoco la tiene la barra de gasto: hoy solo existe en el mes actual.
 
 ### El menú «⋮» {#budget-menu}
 
@@ -3159,7 +3175,7 @@ Así se ve el formulario justo después de tocar «+». El teclado del importe s
 
 [Transacción nueva: selector Salida y Entrada, importe 0,00, campos Beneficiario, Categoría, Cuenta, Fecha, teclado del importe]
 
-1. **Cerrar**: la cruz. Si ya hay algo escrito, la app pregunta «¿Salir sin guardar?»: «Quedarse» o «No guardar».
+1. **Cerrar**: la cruz. Si ya hay algo escrito, la app pregunta «¿Salir sin guardar?»: «Quedarse» o «No guardar». Un formulario rellenado por la voz, el escáner de recibos o un archivo compartido siempre pregunta: si no, lo reconocido se perdería sin aviso.
 
 2. **«− Salida» / «+ Entrada»**: un gasto o un ingreso. La elección decide el signo del importe y el color de la cabecera: rojizo, un gasto; verde, un ingreso; gris, una transferencia.
 
@@ -3232,8 +3248,8 @@ Las cifras bajo tu pulgar.
 
 Los dos campos abren una lista desde abajo de la pantalla. Arriba, la búsqueda: escribe un par de letras, y la lista se estrecha.
 
-[Lista de beneficiarios: búsqueda, una sección Transferencias con cuentas y saldos, Fuera del presupuesto, beneficiarios con una letra a la izquierda]
-**Beneficiario.** Primero tus cuentas para las transferencias, luego los beneficiarios.
+[Lista de beneficiarios: búsqueda, sección Transferencias con las cuentas en el presupuesto y fuera del presupuesto y sus saldos, beneficiarios con una letra a la izquierda]
+**Beneficiario.** Primero tus cuentas para una transferencia, luego los beneficiarios: los frecuentes arriba.
 
 [Lista de categorías: búsqueda, Dividir el importe, Usados con frecuencia, grupos de categorías]
 **Categoría.** «Dividir el importe», las frecuentes, luego todos los grupos.
@@ -3241,10 +3257,10 @@ Los dos campos abren una lista desde abajo de la pantalla. Arriba, la búsqueda:
 (A)
 #### Transferencias, en la lista de beneficiarios
 
-¿El dinero fue a una cuenta tuya? Elígela en la sección «Transferencias»: «Transferencia: Visa».
+El dinero fue a tu propia cuenta: elígela en la sección «Transferencias». Dentro, las cuentas van separadas bajo los títulos «En el presupuesto» y «Fuera del presupuesto». La fila muestra «Transferencia:», el icono de la cuenta y su nombre.
 
 *Cómo funciona:*
-Bajo el nombre de la cuenta está su saldo, para que no te equivoques. Las cuentas fuera del presupuesto (ahorros, un depósito) están en su propia sección, más abajo. Cómo funciona una transferencia, [más abajo](#entry-transfer).
+Debajo del nombre de la cuenta está su saldo, para no equivocarte. Las cuentas fuera del presupuesto (ahorros, depósito, préstamo) van más abajo, bajo su propio título. La sección se pliega con la flecha de la derecha y sigue plegada hasta que la abras: si transfieres poco, no recorres tus cuentas en cada compra. Al principio la sección está abierta, y al buscar lo está siempre. Debajo van los beneficiarios: arriba los que tienen más transacciones en 12 meses. Cómo funciona una transferencia, [más abajo](#entry-transfer).
 
 (B)
 #### Beneficiario nuevo
@@ -3872,7 +3888,7 @@ Arriba, los más grandes: tanto a quien más pagas como de quien más recibes. E
 
 ### La pantalla del beneficiario {#payees-tags-payee}
 
-Todo sobre un beneficiario: cuánto, en qué y cuándo. «⋮» lo renombra, y el «+» de abajo empieza una transacción nueva con este beneficiario ya puesto.
+Todo sobre un beneficiario: cuánto, en qué y cuándo. «⋮» tiene «Renombrar» y «Eliminar», y el «+» de abajo empieza una transacción nueva con este beneficiario ya puesto.
 
 [Pantalla del beneficiario Netflix: periodo noviembre de 2026, Tendencias de gasto, Por categoría, transacciones por días]
 
@@ -4222,7 +4238,7 @@ En la fila no hay botones. Deslizas la fila de lado con el dedo, hacia un botón
 |---|---|
 | Tocar la fila | El formulario «Pago programado»: cambia el importe, la fecha, la frecuencia, lo que sea. «Guardar». |
 | Deslizar a la izquierda | «Registrar»: registrar ahora mismo el vencimiento más cercano: pagaste el alquiler por adelantado, el dinero llegó antes. Se abre un formulario de transacción nueva con los campos del pago y la fecha de hoy. Una vez guardado, la transacción queda apuntada, este vencimiento se cierra, y el siguiente sigue el calendario. |
-| Deslizar a la derecha | «Eliminar», tras la pregunta «¿Eliminar el pago programado?». Las transacciones ya apuntadas desde este pago se quedan. |
+| Deslizar a la derecha | «Eliminar», tras la pregunta «¿Eliminar el pago programado?». Las transacciones ya apuntadas desde este pago se quedan. Lo mismo hace el botón «Eliminar el pago programado» al final del formulario del pago. |
 
 ### Recordatorios {#scheduled-reminders}
 
@@ -4381,6 +4397,8 @@ Los cambios de otro dispositivo que todavía no habían llegado a este quedan so
 
 **«Conflicto»**: el mismo registro se cambió en dos dispositivos. La tarjeta muestra en qué se diferencian las versiones: «Conservar» se queda con la versión de este dispositivo; «Tomar», con la de la nube.
 
+**«Filas de la nube no aceptadas: N»**: la sincronización se hizo y el resto de los datos llegó, pero algunas filas de la nube no se pudieron aplicar. Esto no se arregla desde la app: envíanos el registro de eventos («Ajustes → Acerca de → Registro de eventos»).
+
 ### Cifrado de la nube: la contraseña {#sync-password}
 
 El bloque «Cifrado de la nube» va primero en las pantallas «Autorización», «Sincronización» y «Copias de seguridad». Es una sola y la misma contraseña.
@@ -4439,26 +4457,25 @@ El icono del reloj con flecha: **devolver el presupuesto a esta copia**. La pape
 
 1. Busca la copia del día que necesitas. ¿No sabes cuál? Coge la última antes de que algo saliera mal.
 2. Toca el icono del reloj con flecha en su fila.
-3. El diálogo «¿Restaurar los datos?»: «Los datos se restaurarán desde … Los datos actuales se reemplazarán.»: toca «Restaurar».
+3. El diálogo «¿Restaurar los datos?»: «Los datos se restaurarán desde … Los datos actuales se reemplazarán. Se guardará en el dispositivo una copia del estado actual.»: toca «Restaurar».
 4. Abajo aparece «Restaurado desde …». El presupuesto está ahora como en el momento de la copia.
 
-**Si hay una nube conectada, no basta con restaurar.**
+*Para qué la copia del estado actual:*
+Antes de restaurar, la app hace una copia manual normal de lo que tienes ahora; aparece en la lista. ¿Te equivocaste de copia? Vuelve a esta. Si no se puede hacer la copia (por ejemplo, no queda espacio), la restauración no empieza y la pantalla dice por qué.
 
-Una copia se restaura para librarse de cambios recientes: eliminaste la cuenta equivocada, importaste el archivo equivocado. Pero restaurar cambia el presupuesto solo en este teléfono. La nube sigue teniendo el presupuesto con esos mismos cambios, y al sincronizar la app junta el teléfono y la nube, y gana el cambio más reciente. Toca «Sincronizar», y todo aquello de lo que te estabas librando vuelve de la nube en medio minuto.
-
-Para que la vuelta atrás se mantenga, hay que sustituir la nube por el presupuesto restaurado. Cómo, más abajo.
+**«El presupuesto no se abre»**: la app lo dice en lugar de sus pantallas si el archivo del presupuesto en el teléfono está dañado. «Restaurar una copia» devuelve el presupuesto desde una copia y, con una nube conectada, al lado está «Cargar presupuesto desde la nube». La app no borra el archivo dañado, sino que lo aparta: la copia ocupa su lugar como un archivo aparte.
 
 #### Volver atrás también la nube {#sync-rollback}
 
-El presupuesto está en un solo teléfono: estos pasos bastan. El orden importa.
+Una copia se restaura para deshacerse de los últimos cambios: borraste la cuenta equivocada, importaste el archivo equivocado. Pero la restauración cambia el presupuesto solo en este teléfono. En la nube queda el presupuesto con esos mismos cambios, y la sincronización junta el teléfono y la nube, y gana el cambio más reciente: todo lo que querías quitar volvería de la nube en medio minuto.
 
-1. **Restaura la copia**: los pasos de arriba. Después, **no toques «Sincronizar»**.
-2. **Sal de la app** con el botón de inicio. Mientras la app está minimizada, no sincroniza.
-3. **Borra el archivo de sincronización de la nube.** Abre la nube en un navegador: la carpeta «My budget» → la carpeta con el nombre del presupuesto → el archivo `ynab_budget_sync.json`. Borra solo ese: deja las carpetas de las copias y de las fotos. En Dropbox, la carpeta «My budget» está dentro de «Aplicaciones» → «My Budget Envelopes».
-4. **Vuelve a la app.** Unos segundos después se sincroniza sola, no encuentra ningún archivo en la nube y pone allí el presupuesto restaurado. La pantalla «Sincronización» debería decir «Sincronizado».
+Por eso, si hay una nube conectada, justo después de restaurar la app pregunta «¿Reemplazar la nube con esta copia?».
 
-*Por qué primero restaurar y después borrar el archivo:*
-Cada vez que vuelves a la app, se sincroniza unos segundos después. Si borras primero el archivo, al volver del navegador la app pone enseguida en la nube el presupuesto actual, todavía con esos cambios. Entonces tendrías que empezar de nuevo.
+- «Reemplazar»: la nube recibe el presupuesto restaurado. La app guarda el archivo actual de la nube junto a las copias: si cambias de idea, se puede restaurar.
+- «Mantener la nube»: la nube queda como está y la próxima sincronización trae sus datos de vuelta. Sirve si restauraste la copia solo para mirar.
+
+*Si no se pudo leer la nube:*
+Entonces la app escribe: «No se pudo leer la nube, así que no hay nada que copiar. La nube no ha cambiado. La sincronización traerá sus datos de vuelta.» Revisa la conexión y restaura la copia otra vez.
 
 #### Si varios dispositivos llevan el presupuesto {#sync-rollback-devices}
 
@@ -4491,6 +4508,10 @@ La app hace una copia sola cuando toca: cuando abres la app y cuando pasas a otr
 **Copias manuales**: se guardan sin límite: la programación no las toca. La programación se aplica a este dispositivo y no se sincroniza.
 
 **La copia automática falló dos veces seguidas**: en «Resumen» aparece un aviso «La copia automática falla» con la causa (por ejemplo, falta espacio) y un botón «Hacer copia».
+
+Si la copia se guardó en el teléfono pero ninguna nube conectada la aceptó, el aviso se llama «Las copias no llegan a la nube» y su botón lleva a la pantalla «Sincronización»: ahí se arregla; casi siempre la nube pide volver a iniciar sesión.
+
+**No se pudo leer la lista de copias de la nube**: en lugar de una lista vacía aparece una tarjeta «No se pudo leer la lista de copias: …» con el nombre de la nube y un botón «Reintentar». Las copias en la nube están intactas: solo no se leyó la lista, casi siempre por la red.
 
 #### «¿Dónde guardar la copia?» {#sync-where}
 
@@ -4614,6 +4635,8 @@ Todo lo que se repite: los pagos periódicos y los recordatorios.
 
 **Todos los recordatorios**: «Recordatorios a la hora exacta». Sin permiso, Android puede entregar un recordatorio con retraso. El interruptor abre los ajustes de Android donde se da ese permiso.
 
+**Notificaciones desactivadas en el teléfono**: si las notificaciones de la app están bloqueadas en los ajustes de Android, arriba en la pantalla aparece «Las notificaciones de la app están desactivadas en los ajustes del teléfono: los recordatorios no llegarán.» El botón «Abrir ajustes» lleva directo adonde se activan.
+
 ### Datos {#settings-s-data}
 
 Las listas del presupuesto y el intercambio de datos con otros programas.
@@ -4684,6 +4707,13 @@ Un candado para la app.
 
 *Más:*
 Sin PIN, la biometría no se puede activar: sin él no hay candado. Mientras hay un PIN puesto, la tarjeta de la app en la lista de apps abiertas está tapada, y nadie verá ahí tus saldos (en Android 13 y posteriores).
+
+El PIN cierra la app en este teléfono, pero no los datos de la nube: esos solo los protege la [contraseña de la nube](#sync-password).
+
+*Si olvidaste el PIN:*
+El PIN no se puede recuperar. En la pantalla del PIN está «¿Olvidaste el PIN?»: es un restablecimiento de la app, y se borran los datos del teléfono y el PIN. Primero la app te pide confirmarlo con el bloqueo del teléfono, para que un desconocido no pueda borrar tu presupuesto. Después guarda una copia de todos los presupuestos en cada nube conectada; para recuperar los datos, vuelve a entrar en la nube y [carga el presupuesto](#sync-restore).
+
+Si la copia de aunque sea un presupuesto no se envió (sin red), la app se detiene («La copia no se guardó») y nombra esos presupuestos. «Borrar sin copia» es irreversible; mejor «Cancelar», buscar red y repetir. Sin nube conectada no habrá copia, y la app lo vuelve a preguntar.
 
 ### Apariencia {#settings-s-look}
 
@@ -4792,7 +4822,7 @@ Una fila, y detrás una pantalla con la versión, los documentos y los puntos de
 
 **Compartir la app**: enviar un enlace a la app en Google Play.
 
-**Política de privacidad y Licencia**: documentos. En breve: tus datos son tuyos, y el desarrollador no tiene acceso a ellos. La política de privacidad está en inglés.
+**Política de privacidad y Licencia**: documentos. En breve: tus datos son tuyos, y el desarrollador no tiene acceso a ellos. La política de privacidad está en inglés. **Licencias de bibliotecas**: las condiciones de las fuentes, los iconos y el código abierto que usa la aplicación.
 
 **Registro de eventos**: errores de la app y de la sincronización. Útil si escribes sobre un problema.
 
