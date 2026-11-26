@@ -1184,7 +1184,7 @@ Mehr im Artikel [„Konten“](#accounts-kinds).
 
 Urlaub, Laptop und Weihnachtsgeschenke — in diesem Monat reicht das Geld vielleicht nicht für alles.
 
-„Budget“ → „⋮“ → „Auf Ziele verteilen“. Die App verteilt „nicht verteilt“ auf einmal auf alle Ziele. Reicht es nicht für alles? Die Ziele bekommen Geld der Reihe nach, von oben nach unten, so wie die Kategorien im „Budget“ angeordnet sind. Halten Sie Wichtiges weiter oben: „⋮“ → „Reihenfolge ändern“. Mehr im Artikel [„Ziele“](#goals-allocate).
+„Budget“ → „⋮“ → „Auf Ziele verteilen“. Die App verteilt „nicht verteilt“ auf einmal auf alle Ziele. Reicht es nicht für alles? Die Ziele bekommen Geld der Reihe nach, von oben nach unten, so wie die Kategorien im „Budget“ angeordnet sind. Halten Sie Wichtiges weiter oben: „⋮“ → „Anordnen starten“. Mehr im Artikel [„Ziele“](#goals-allocate).
 
 ### Der Kauf {#scenario-saving-buy}
 
@@ -1901,7 +1901,7 @@ Hat die Kategorie ein Ziel, zeigt der Balken nicht die Ausgaben, sondern wie wei
 
 Ziele, Reihenfolge der Umschläge und was in den Zeilen gezeigt wird.
 
-[Geöffnetes Menü „⋮“ des Bildschirms „Budget“: Ziele, Auf Ziele verteilen, Reihenfolge ändern, Fortschrittsbalken, Prozent vom Einkommen, Ausgeblendete Kategorien, Hinweise, Hilfe-Center]
+[Geöffnetes Menü „⋮“ des Bildschirms „Budget“: Ziele, Auf Ziele verteilen, Anordnen starten, Fortschrittsbalken, Prozent vom Einkommen, Ausgeblendete Kategorien, Hinweise, Hilfe-Center]
 
 (A)
 #### Ziele
@@ -1922,12 +1922,12 @@ Die App nimmt Geld aus „nicht verteilt“ und gibt es den Umschlägen mit Ziel
 Sind alle Ziele des Monats schon erfüllt, zeigt sie, wie viel jedes hat — damit Sie sehen, warum es nichts zu verteilen gibt.
 
 (C)
-#### Reihenfolge ändern
+#### Anordnen starten
 
 Umschläge und Gruppen umordnen.
 
 *So funktioniert es:*
-An den Zeilen erscheinen Griffe — ziehen Sie daran. Es ist praktisch, die meistgenutzten Umschläge oben zu haben. Sind Sie fertig, heißt derselbe Menüpunkt „Sortieren beenden“.
+An den Zeilen erscheinen Griffe — ziehen Sie daran. Es ist praktisch, die meistgenutzten Umschläge oben zu haben. Sind Sie fertig, heißt derselbe Menüpunkt „Anordnen beenden“.
 
 (D)
 #### Fortschrittsbalken
@@ -2169,7 +2169,7 @@ Das Gehalt ist da — verteilen Sie es mit einer Taste auf alle Ziele. „Budget
 
 **Was es tut** — nimmt Geld aus „nicht verteilt“ und legt es in die Umschläge, deren Zielen diesen Monat etwas fehlt. Zuerst zeigt es den Plan — wie viel in welchen Umschlag geht; „Verteilen“ führt ihn aus, „Abbrechen“ ändert nichts.
 
-**Wenn es nicht für alles reicht** — die Ziele werden der Reihe nach gedeckt, von oben nach unten, so wie die Kategorien im „Budget“ angeordnet sind, und das letzte bekommt den Rest. Auf dem Bild reichten 230 € für „Geschenke & Feiertage“ und „Reisen & Urlaub“ vollständig, „Notgroschen“ bekam 25 € von 1.124,53 €. Halten Sie Wichtiges weiter oben — die Reihenfolge ändern Sie im „Budget“: „⋮“ → „Reihenfolge ändern“.
+**Wenn es nicht für alles reicht** — die Ziele werden der Reihe nach gedeckt, von oben nach unten, so wie die Kategorien im „Budget“ angeordnet sind, und das letzte bekommt den Rest. Auf dem Bild reichten 230 € für „Geschenke & Feiertage“ und „Reisen & Urlaub“ vollständig, „Notgroschen“ bekam 25 € von 1.124,53 €. Halten Sie Wichtiges weiter oben — die Anordnen starten Sie im „Budget“: „⋮“ → „Anordnen starten“.
 
 **Wenn es nichts zu verteilen gibt** — „nicht verteilt“ ist leer — die App sagt es. Keine Ziele — sie sagt, wo man sie festlegt. Alle Ziele schon erfüllt — sie zeigt für jedes, wie viel zurückgelegt ist und wie viel nötig ist.
 
@@ -3044,7 +3044,7 @@ Ein neues Konto landet von selbst in seinem Abschnitt, nach Art: „Bargeld“ u
 
 Ein neues Konto und wie die Liste angezeigt wird.
 
-[Menü „⋮“ des Bildschirms „Konten“: Konto hinzufügen, Kontostände, Ausgeblendete Konten, Hinweise, Hilfe-Center]
+[Menü „⋮“ des Bildschirms „Konten“: Konto hinzufügen, Kontostände, Anordnen starten, Ausgeblendete Konten, Hinweise, Hilfe-Center]
 
 (F)
 #### Konto hinzufügen
@@ -3067,6 +3067,14 @@ Den Stand nach jeder Buchung zeigen — für alle Konten auf einmal.
 Dasselbe wie „Kontostand“ im Menü eines einzelnen Kontos, nur für alle. **Direkt nach der Installation:** aus.
 
 (H)
+#### Anordnen starten
+
+Konten und Abschnitte umordnen.
+
+*So funktioniert es:*
+An den Zeilen erscheinen Griffe — ziehen Sie daran. Ein Konto lässt sich nur innerhalb seines Abschnitts verschieben, ein ganzer Abschnitt am Griff seiner Überschrift. Sind Sie fertig, heißt derselbe Menüpunkt „Anordnen beenden“.
+
+(I)
 #### Ausgeblendete Konten
 
 Ausgeblendete Konten unten in der Liste zeigen.
@@ -3074,12 +3082,12 @@ Ausgeblendete Konten unten in der Liste zeigen.
 *So funktioniert es:*
 Die Zahl in Klammern sagt, wie viele es sind. Solange es keine ausgeblendeten Konten gibt, ist der Punkt grau, wie auf dem Bild. Jedes ausgeblendete Konto in der Liste hat eine Taste „Zurückholen“.
 
-(I)
+(J)
 #### Hinweise
 
 Alle Hinweise dieses Bildschirms an einem Ort.
 
-(J)
+(K)
 #### Hilfe-Center
 
 Dieser Artikel auf der Website: Er öffnet sich im Browser, in der Sprache der App.
@@ -4633,9 +4641,9 @@ Alles, was sich wiederholt: regelmäßige Zahlungen und Erinnerungen.
 
 **Wochenüberblick** — „Überblick senden“ — am letzten Tag der Woche: wie viel und wofür am meisten ausgegeben wurde, welche Kategorien zur Neige gehen, welche geplanten Zahlungen anstehen. **Direkt nach der Installation:** aus.
 
-**Alle Erinnerungen** — „Erinnerungen zur genauen Zeit“. Ohne Berechtigung darf Android eine Erinnerung verspätet zustellen. Der Schalter öffnet die Einstellungen von Android, in denen diese Berechtigung erteilt wird.
+**Alle Erinnerungen** — „Genaue Zeit erlauben“. Die Zeile erscheint nur, solange Android der App keine genaue Zeit gewährt (meist ab Android 14): Ohne diese Berechtigung kann sich eine Erinnerung um Stunden verspäten. Ein Tippen öffnet die Einstellungen von Android, in denen die Berechtigung erteilt wird. Ist sie erteilt, verschwindet der Abschnitt: Erinnerungen kommen genau zur gewählten Zeit.
 
-**Benachrichtigungen im Telefon aus** — sind die Benachrichtigungen der App in den Android-Einstellungen gesperrt, steht oben auf dem Bildschirm „Die Benachrichtigungen der App sind in den Telefoneinstellungen ausgeschaltet — Erinnerungen kommen nicht an.“ Der Knopf „Einstellungen öffnen“ führt direkt dorthin, wo man sie einschaltet.
+**Benachrichtigungen im Telefon aus** — sind die Benachrichtigungen der App in den Android-Einstellungen gesperrt, steht oben auf dem Bildschirm „Benachrichtigungen sind aus“. Der Knopf „Einstellungen öffnen“ führt direkt dorthin, wo man sie einschaltet.
 
 ### Daten {#settings-s-data}
 
@@ -4746,6 +4754,8 @@ Zwei Bildschirme: Sprache mit Formaten, und das ganze Aussehen der App.
 **Design** — „System“, „Hell“ oder „Dunkel“. „System“ folgt dem Telefon.
 
 **Stil** — der farbliche Charakter der App: „Klassisch“, „Neon“, „Aurora“, „Acid“, „Bonbon“, „Marshmallow“, „Graphit“. Jeder hat eine helle und eine dunkle Fassung.
+
+**Karussell** — ein eigener Stil für jeden Wochentag: Wählen Sie für jeden Tag einen Stil, und die App wechselt ihn selbst.
 
 **Ecken** — „Kantig“, „Normal“ oder „Weich“ — die Ecken von Karten, Tasten und Chips. Unabhängig vom Stil.
 

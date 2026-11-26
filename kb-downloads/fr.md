@@ -1184,7 +1184,7 @@ En détail — l'article [« Comptes »](#accounts-kinds).
 
 Vacances, ordinateur et cadeaux de fin d'année — l'argent peut ne pas suffire à tout ce mois-ci.
 
-« Budget » → « ⋮ » → « Répartir sur les objectifs ». L'application répartit « non réparti » sur tous les objectifs à la fois. S'il n'y en a pas assez pour tout, les objectifs reçoivent l'argent dans l'ordre, de haut en bas, comme les catégories sur « Budget ». Gardez l'important en haut : « ⋮ » → « Changer l'ordre ». En détail — l'article [« Objectifs »](#goals-allocate).
+« Budget » → « ⋮ » → « Répartir sur les objectifs ». L'application répartit « non réparti » sur tous les objectifs à la fois. S'il n'y en a pas assez pour tout, les objectifs reçoivent l'argent dans l'ordre, de haut en bas, comme les catégories sur « Budget ». Gardez l'important en haut : « ⋮ » → « Commencer la réorganisation ». En détail — l'article [« Objectifs »](#goals-allocate).
 
 ### L'achat {#scenario-saving-buy}
 
@@ -1901,7 +1901,7 @@ Si la catégorie a un objectif, la barre ne montre pas les dépenses, mais où e
 
 Les objectifs, l'ordre des enveloppes et ce qu'affichent les lignes.
 
-[Le menu « ⋮ » ouvert de l'écran « Budget » : Objectifs, Répartir sur les objectifs, Changer l'ordre, Barres de progression, Pourcentage du revenu, Catégories masquées, Astuces, Centre d'aide]
+[Le menu « ⋮ » ouvert de l'écran « Budget » : Objectifs, Répartir sur les objectifs, Commencer la réorganisation, Barres de progression, Pourcentage du revenu, Catégories masquées, Astuces, Centre d'aide]
 
 (A)
 #### Objectifs
@@ -1922,12 +1922,12 @@ L'application prend l'argent dans « non réparti » et le distribue aux envelop
 Si tous les objectifs du mois sont déjà atteints, elle montre ce que contient chacun — pour qu'on voie pourquoi il n'y a rien à distribuer.
 
 (C)
-#### Changer l'ordre
+#### Commencer la réorganisation
 
 Réorganiser enveloppes et groupes.
 
 *Comment ça marche:*
-Des poignées apparaissent sur les lignes — tirez dessus. Il est pratique de garder les enveloppes les plus utilisées en haut. Fini ? Le même élément du menu s'appelle alors « Terminer le tri ».
+Des poignées apparaissent sur les lignes — tirez dessus. Il est pratique de garder les enveloppes les plus utilisées en haut. Fini ? Le même élément du menu s'appelle alors « Terminer la réorganisation ».
 
 (D)
 #### Barres de progression
@@ -2169,7 +2169,7 @@ Le salaire est arrivé — répartissez-le sur tous les objectifs d'un seul bout
 
 **Ce qu'elle fait** — elle prend l'argent dans « non réparti » et l'ajoute aux enveloppes dont l'objectif du mois manque de quelque chose. Elle montre d'abord le plan — combien pour quelle enveloppe ; « Répartir » — le faire, « Annuler » — ne rien changer.
 
-**S'il n'y a pas assez pour tout** — les objectifs sont couverts dans l'ordre, de haut en bas, comme les catégories sur « Budget », et le dernier reçoit le reste. Sur la capture, 230 € ont suffi pour « Cadeaux et fêtes » et « Voyages et vacances » en entier, et « Fonds d’urgence » a reçu 25 € sur 1 124,53 €. Gardez l'important en haut — l'ordre se change sur « Budget » : « ⋮ » → « Changer l'ordre ».
+**S'il n'y a pas assez pour tout** — les objectifs sont couverts dans l'ordre, de haut en bas, comme les catégories sur « Budget », et le dernier reçoit le reste. Sur la capture, 230 € ont suffi pour « Cadeaux et fêtes » et « Voyages et vacances » en entier, et « Fonds d’urgence » a reçu 25 € sur 1 124,53 €. Gardez l'important en haut — l'ordre se change sur « Budget » : « ⋮ » → « Commencer la réorganisation ».
 
 **S'il n'y a rien à répartir** — « non réparti » est vide — l'application le dit. Pas d'objectifs — elle indique où les définir. Tous les objectifs sont déjà atteints — elle montre pour chacun ce qui est mis de côté et ce qu'il faut.
 
@@ -3044,7 +3044,7 @@ Un nouveau compte va de lui-même dans sa section, selon son type : « Espèces 
 
 Un nouveau compte et l'affichage de la liste.
 
-[Le menu « ⋮ » de l'écran « Comptes » : Ajouter un compte, Soldes des comptes, Comptes masqués, Astuces, Centre d'aide]
+[Le menu « ⋮ » de l'écran « Comptes » : Ajouter un compte, Soldes des comptes, Commencer la réorganisation, Comptes masqués, Astuces, Centre d'aide]
 
 (F)
 #### Ajouter un compte
@@ -3067,6 +3067,14 @@ Afficher le solde après chaque opération — pour tous les comptes d'un coup.
 La même chose que « Solde du compte » dans le menu d'un compte, mais pour tous à la fois. **Juste après l'installation :** désactivé.
 
 (H)
+#### Commencer la réorganisation
+
+Réorganiser comptes et sections.
+
+*Comment ça marche:*
+Des poignées apparaissent sur les lignes — tirez dessus. Un compte se déplace seulement dans sa section ; une section entière se déplace par la poignée de son titre. Fini ? Le même élément du menu s'appelle alors « Terminer la réorganisation ».
+
+(I)
 #### Comptes masqués
 
 Afficher les comptes masqués en bas de la liste.
@@ -3074,12 +3082,12 @@ Afficher les comptes masqués en bas de la liste.
 *Comment ça marche:*
 Entre parenthèses — combien il y en a. Tant qu'il n'y a pas de compte masqué, l'élément est grisé, comme sur la capture. Chaque compte masqué de la liste a un bouton « Restaurer ».
 
-(I)
+(J)
 #### Astuces
 
 Toutes les astuces de cet écran au même endroit.
 
-(J)
+(K)
 #### Centre d'aide
 
 Cet article sur le site : il s'ouvre dans le navigateur, dans la langue de l'application.
@@ -4633,9 +4641,9 @@ Tout ce qui se répète : paiements réguliers et rappels.
 
 **Résumé de la semaine** — « Envoyer un résumé » — le dernier jour de la semaine : combien a été dépensé et pour quoi surtout, quelles catégories s'épuisent, quels paiements planifiés arrivent. **Juste après l'installation :** désactivé.
 
-**Tous les rappels** — « Rappels à l'heure exacte ». Sans autorisation, Android peut envoyer un rappel en retard. L'interrupteur ouvre les paramètres d'Android où cette autorisation se donne.
+**Tous les rappels** — « Autoriser l'heure exacte ». La ligne n'apparaît que tant qu'Android n'accorde pas l'heure exacte à l'application (en général à partir d'Android 14) : sans cette autorisation, un rappel peut arriver avec des heures de retard. Un appui ouvre les paramètres d'Android où l'autorisation se donne. Une fois accordée, la section disparaît : les rappels arrivent à l'heure choisie.
 
-**Notifications désactivées sur le téléphone** — si les notifications de l’application sont bloquées dans les réglages d’Android, le haut de l’écran affiche « Les notifications de l'application sont désactivées dans les réglages du téléphone — les rappels n'arriveront pas. » Le bouton « Ouvrir les réglages » mène directement là où on les active.
+**Notifications désactivées sur le téléphone** — si les notifications de l’application sont bloquées dans les réglages d’Android, le haut de l’écran affiche « Notifications désactivées ». Le bouton « Ouvrir les réglages » mène directement là où on les active.
 
 ### Données {#settings-s-data}
 
@@ -4746,6 +4754,8 @@ Deux écrans : la langue avec les formats, et toute l'apparence de l'application
 **Thème** — « Système », « Clair » ou « Sombre ». « Système » suit le téléphone.
 
 **Style** — le caractère coloré de l'application : « Classique », « Néon », « Aurora », « Acidulé », « Bonbon », « Guimauve », « Graphite ». Chacun en version claire et sombre.
+
+**Carrousel** — un style à soi pour chaque jour de la semaine : choisissez un style pour chaque jour, et l’app le changera d’elle-même.
 
 **Coins** — « Nets », « Standard » ou « Doux » — les angles des cartes, des boutons et des puces. Indépendants du style.
 

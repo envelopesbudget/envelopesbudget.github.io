@@ -1184,7 +1184,7 @@ Approfondisci nell'articolo [«Conti»](#accounts-kinds).
 
 Una vacanza, un portatile e i regali per le feste: questo mese i soldi potrebbero non bastare per tutto.
 
-«Budget» → «⋮» → «Assegna agli obiettivi». L'app distribuisce «non assegnato» su tutti gli obiettivi in una volta. Non basta per tutto? Gli obiettivi ricevono i soldi in ordine, dall'alto in basso, come sono disposte le categorie in «Budget». Tieni più in alto ciò che conta: «⋮» → «Cambia l'ordine». Approfondisci nell'articolo [«Obiettivi»](#goals-allocate).
+«Budget» → «⋮» → «Assegna agli obiettivi». L'app distribuisce «non assegnato» su tutti gli obiettivi in una volta. Non basta per tutto? Gli obiettivi ricevono i soldi in ordine, dall'alto in basso, come sono disposte le categorie in «Budget». Tieni più in alto ciò che conta: «⋮» → «Inizia a riordinare». Approfondisci nell'articolo [«Obiettivi»](#goals-allocate).
 
 ### L'acquisto {#scenario-saving-buy}
 
@@ -1901,7 +1901,7 @@ Se la categoria ha un obiettivo, la barra non mostra la spesa, ma quanto l’obi
 
 Obiettivi, ordine delle buste e che cosa mostrare nelle righe.
 
-[Il menu «⋮» aperto della schermata «Budget»: Obiettivi, Assegna agli obiettivi, Cambia l'ordine, Barre di avanzamento, Percentuale del reddito, Categorie nascoste, Suggerimenti, Centro assistenza]
+[Il menu «⋮» aperto della schermata «Budget»: Obiettivi, Assegna agli obiettivi, Inizia a riordinare, Barre di avanzamento, Percentuale del reddito, Categorie nascoste, Suggerimenti, Centro assistenza]
 
 (A)
 #### Obiettivi
@@ -1922,12 +1922,12 @@ L'app prende i soldi da «non assegnato» e li dà alle buste con un obiettivo, 
 Se tutti gli obiettivi del mese sono già raggiunti, mostra quanto contiene ciascuno, così vedi perché non c'è niente da distribuire.
 
 (C)
-#### Cambia l'ordine
+#### Inizia a riordinare
 
 Riordina buste e gruppi.
 
 *Come funziona:*
-Sulle righe compaiono delle maniglie: trascinale. È comodo tenere in alto le buste che usi di più. Quando hai finito, la stessa voce del menu si chiama «Termina l'ordinamento».
+Sulle righe compaiono delle maniglie: trascinale. È comodo tenere in alto le buste che usi di più. Quando hai finito, la stessa voce del menu si chiama «Finisci di riordinare».
 
 (D)
 #### Barre di avanzamento
@@ -2169,7 +2169,7 @@ Nello screenshot: mettendo 400 € al mese, i soldi per le vacanze sono pronti a
 
 **Che cosa fa**: prende i soldi da «non assegnato» e li mette nelle buste i cui obiettivi questo mese mancano di qualcosa. Prima mostra il piano, quanto va in quale busta; «Assegna» lo esegue, «Annulla» non cambia niente.
 
-**Se non basta per tutto**: gli obiettivi si coprono in ordine, dall'alto in basso, come sono disposte le categorie in «Budget», e l'ultimo prende quello che resta. Nello screenshot 230 € sono bastati per «Regali e feste» e «Viaggi e vacanze» per intero, mentre «Fondo di emergenza» ha avuto 25 € su 1.124,53. Tieni più in alto ciò che conta: l'ordine si cambia in «Budget», «⋮» → «Cambia l'ordine».
+**Se non basta per tutto**: gli obiettivi si coprono in ordine, dall'alto in basso, come sono disposte le categorie in «Budget», e l'ultimo prende quello che resta. Nello screenshot 230 € sono bastati per «Regali e feste» e «Viaggi e vacanze» per intero, mentre «Fondo di emergenza» ha avuto 25 € su 1.124,53. Tieni più in alto ciò che conta: l'ordine si cambia in «Budget», «⋮» → «Inizia a riordinare».
 
 **Se non c'è niente da assegnare**: «non assegnato» è vuoto, e l'app lo dice. Non ci sono obiettivi: ti dice dove impostarli. Tutti gli obiettivi sono già raggiunti: mostra per ciascuno quanto è messo da parte e quanto serve.
 
@@ -3044,7 +3044,7 @@ Un conto nuovo finisce da solo nella sua sezione, secondo il tipo: «Contanti» 
 
 Un conto nuovo e come mostrare l'elenco.
 
-[Il menu «⋮» della schermata «Conti»: Aggiungi un conto, Saldi progressivi, Conti nascosti, Suggerimenti, Centro assistenza]
+[Il menu «⋮» della schermata «Conti»: Aggiungi un conto, Saldi progressivi, Inizia a riordinare, Conti nascosti, Suggerimenti, Centro assistenza]
 
 (F)
 #### Aggiungi un conto
@@ -3067,6 +3067,14 @@ Mostra il saldo dopo ogni transazione, per tutti i conti in una volta.
 Come «Saldo progressivo» nel menu di un singolo conto, solo per tutti. **Subito dopo l'installazione:** disattivato.
 
 (H)
+#### Inizia a riordinare
+
+Riordina conti e sezioni.
+
+*Come funziona:*
+Sulle righe compaiono delle maniglie: trascinale. Un conto si sposta solo dentro la sua sezione; una sezione intera, con la maniglia della sua intestazione. Quando hai finito, la stessa voce del menu si chiama «Finisci di riordinare».
+
+(I)
 #### Conti nascosti
 
 Mostra i conti nascosti in fondo all'elenco.
@@ -3074,12 +3082,12 @@ Mostra i conti nascosti in fondo all'elenco.
 *Come funziona:*
 Il numero tra parentesi è quanti sono. Finché non ci sono conti nascosti, la voce è grigia, come nello screenshot. Ogni conto nascosto nell'elenco ha un pulsante «Ripristina».
 
-(I)
+(J)
 #### Suggerimenti
 
 Tutti i suggerimenti di questa schermata in un posto.
 
-(J)
+(K)
 #### Centro assistenza
 
 Questo articolo sul sito: si apre nel browser, nella lingua dell'app.
@@ -4635,9 +4643,9 @@ Tutto ciò che si ripete: pagamenti regolari e promemoria.
 
 **Riepilogo settimanale**: «Invia un riepilogo», l'ultimo giorno della settimana: quanto si è speso e dove di più, quali categorie stanno finendo, quali pagamenti pianificati arrivano. **Subito dopo l'installazione:** disattivato.
 
-**Tutti i promemoria**: «Promemoria all'ora esatta». Senza permesso Android può consegnare un promemoria in ritardo. L'interruttore apre le impostazioni di Android dove si concede quel permesso.
+**Tutti i promemoria**: «Consenti l'ora esatta». La riga compare solo finché Android non concede all'app l'ora esatta (di solito da Android 14 in poi): senza questo permesso un promemoria può arrivare con ore di ritardo. Toccandola si aprono le impostazioni di Android dove si concede il permesso. Una volta concesso, la sezione scompare: i promemoria arrivano all'ora scelta.
 
-**Notifiche disattivate sul telefono**: se le notifiche dell’app sono bloccate nelle impostazioni di Android, in cima allo schermo c’è «Le notifiche dell'app sono disattivate nelle impostazioni del telefono: i promemoria non arriveranno.» Il pulsante «Apri impostazioni» porta dritto dove si attivano.
+**Notifiche disattivate sul telefono**: se le notifiche dell’app sono bloccate nelle impostazioni di Android, in cima allo schermo c’è «Notifiche disattivate». Il pulsante «Apri impostazioni» porta dritto dove si attivano.
 
 ### Dati {#settings-s-data}
 
@@ -4748,6 +4756,8 @@ Due schermate: lingua con i formati, e tutto l'aspetto dell'app.
 **Tema**: «Sistema», «Chiaro» o «Scuro». «Sistema» segue il telefono.
 
 **Stile**: il carattere cromatico dell'app: «Classico», «Neon», «Aurora», «Acido», «Caramella», «Marshmallow», «Grafite». Ognuno ha una versione chiara e una scura.
+
+**Carosello**: uno stile diverso per ogni giorno della settimana. Scegli uno stile per ogni giorno e l’app lo cambierà da sola.
 
 **Angoli**: «Netti», «Normali» o «Morbidi», gli angoli di schede, pulsanti e chip. Indipendenti dallo stile.
 

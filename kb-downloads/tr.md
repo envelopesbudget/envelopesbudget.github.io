@@ -1184,7 +1184,7 @@ Ayrıntılar [“Hesaplar”](#accounts-kinds) makalesinde.
 
 Bir tatil, bir dizüstü bilgisayar ve bayram hediyeleri — bu ay hepsine para yetmeyebilir.
 
-“Bütçe” → “⋮” → “Hedeflere dağıt”. Uygulama “dağıtılmadı”yı aynı anda tüm hedeflere yayar. Hepsine yetmiyor mu? Hedefler parayı sırayla, yukarıdan aşağıya, kategorilerin “Bütçe” ekranında dizildiği gibi alır. Önemli olanı yukarıda tutun: “⋮” → “Sırayı değiştir”. Ayrıntılar [“Hedefler”](#goals-allocate) makalesinde.
+“Bütçe” → “⋮” → “Hedeflere dağıt”. Uygulama “dağıtılmadı”yı aynı anda tüm hedeflere yayar. Hepsine yetmiyor mu? Hedefler parayı sırayla, yukarıdan aşağıya, kategorilerin “Bütçe” ekranında dizildiği gibi alır. Önemli olanı yukarıda tutun: “⋮” → “Yeniden düzenlemeyi başlat”. Ayrıntılar [“Hedefler”](#goals-allocate) makalesinde.
 
 ### Alışveriş {#scenario-saving-buy}
 
@@ -1901,7 +1901,7 @@ Kategorinin bir hedefi varsa çubuk harcamayı değil, hedefin ne kadar tamamlan
 
 Hedefler, zarfların sırası ve satırlarda neyin gösterileceği.
 
-[“Bütçe” ekranının açık “⋮” menüsü: Hedefler, Hedeflere dağıt, Sırayı değiştir, İlerleme çubukları, Gelirden yüzde, Gizli kategoriler, İpuçları, Bilgi bankası]
+[“Bütçe” ekranının açık “⋮” menüsü: Hedefler, Hedeflere dağıt, Yeniden düzenlemeyi başlat, İlerleme çubukları, Gelirden yüzde, Gizli kategoriler, İpuçları, Bilgi bankası]
 
 (A)
 #### Hedefler
@@ -1922,12 +1922,12 @@ Uygulama “dağıtılmadı”dan para alır ve hedefli zarflara verir — her b
 Ayın tüm hedefleri zaten tutturulduysa her birinde ne kadar olduğunu gösterir — dağıtılacak bir şey olmadığını neden olduğunu görebilesiniz.
 
 (C)
-#### Sırayı değiştir
+#### Yeniden düzenlemeyi başlat
 
 Zarfları ve grupları yeniden düzenleyin.
 
 *Nasıl çalışır:*
-Satırlarda tutamaklar belirir — onları sürükleyin. En çok kullandığınız zarfları üstte tutmak kullanışlıdır. Bitirdiğinizde aynı menü maddesinin adı “Sıralamayı bitir” olur.
+Satırlarda tutamaklar belirir — onları sürükleyin. En çok kullandığınız zarfları üstte tutmak kullanışlıdır. Bitirdiğinizde aynı menü maddesinin adı “Yeniden düzenlemeyi bitir” olur.
 
 (D)
 #### İlerleme çubukları
@@ -2169,7 +2169,7 @@ Maaşınız geldi — onu tek bir düğmeyle tüm hedeflere paylaştırın. “B
 
 **Ne yapar** — “dağıtılmadı”dan para alır ve hedefleri bu ay bir eksiği olan zarflara koyar. Önce planı gösterir — hangi zarfa ne kadar gidiyor; “Dağıt” bunu yapar, “İptal” hiçbir şeyi değiştirmez.
 
-**Hepsine yetmiyorsa** — hedefler sırayla, kategorilerin “Bütçe” ekranında dizildiği gibi yukarıdan aşağıya karşılanır, sonuncu da kalanı alır. Ekran görüntüsünde ₺5.750, “Hediyeler ve bayramlar” ve “Seyahat ve tatil” için tamamen yetti, “Kara gün fonu” ise ₺28.114’ün ₺625’ini aldı. Önemli olanı yukarıda tutun — sıra “Bütçe” ekranında değiştirilir: “⋮” → “Sırayı değiştir”.
+**Hepsine yetmiyorsa** — hedefler sırayla, kategorilerin “Bütçe” ekranında dizildiği gibi yukarıdan aşağıya karşılanır, sonuncu da kalanı alır. Ekran görüntüsünde ₺5.750, “Hediyeler ve bayramlar” ve “Seyahat ve tatil” için tamamen yetti, “Kara gün fonu” ise ₺28.114’ün ₺625’ini aldı. Önemli olanı yukarıda tutun — sıra “Bütçe” ekranında değiştirilir: “⋮” → “Yeniden düzenlemeyi başlat”.
 
 **Dağıtılacak bir şey yoksa** — “dağıtılmadı” boş — uygulama bunu söyler. Hedef yok — nerede belirleneceğini söyler. Tüm hedefler zaten tutturuldu — her biri için ne kadar ayrıldığını ve ne kadar gerektiğini gösterir.
 
@@ -3044,7 +3044,7 @@ Yeni bir hesap türüne göre kendi bölümüne kendiliğinden düşer: “Nakit
 
 Yeni bir hesap ve listenin nasıl gösterileceği.
 
-[“Hesaplar” ekranının “⋮” menüsü: Hesap ekle, Yürüyen bakiyeler, Gizli hesaplar, İpuçları, Bilgi bankası]
+[“Hesaplar” ekranının “⋮” menüsü: Hesap ekle, Yürüyen bakiyeler, Yeniden düzenlemeyi başlat, Gizli hesaplar, İpuçları, Bilgi bankası]
 
 (F)
 #### Hesap ekle
@@ -3067,6 +3067,14 @@ Her işlemden sonraki bakiyeyi gösterin — tüm hesaplar için birden.
 Tek bir hesabın menüsündeki “Yürüyen bakiye”nin aynısı, yalnızca hepsi için. **Kurulumdan hemen sonra:** kapalı.
 
 (H)
+#### Yeniden düzenlemeyi başlat
+
+Hesapları ve bölümleri yeniden düzenleyin.
+
+*Nasıl çalışır:*
+Satırlarda tutamaklar belirir — onları sürükleyin. Bir hesap yalnızca kendi bölümü içinde yer değiştirir; bölümün tamamı başlığındaki tutamaktan taşınır. Bitirdiğinizde aynı menü maddesinin adı “Yeniden düzenlemeyi bitir” olur.
+
+(I)
 #### Gizli hesaplar
 
 Gizli hesapları listenin altında gösterin.
@@ -3074,12 +3082,12 @@ Gizli hesapları listenin altında gösterin.
 *Nasıl çalışır:*
 Parantez içindeki sayı kaç tane olduklarıdır. Gizli hesap olmadığı sürece madde, ekran görüntüsündeki gibi gridir. Listedeki her gizli hesabın bir “Geri getir” düğmesi vardır.
 
-(I)
+(J)
 #### İpuçları
 
 Bu ekranın tüm ipuçları tek bir yerde.
 
-(J)
+(K)
 #### Bilgi bankası
 
 Web sitesindeki bu makale: tarayıcıda, uygulamanın dilinde açılır.
@@ -4633,9 +4641,9 @@ Tekrarlanan her şey: düzenli ödemeler ve hatırlatmalar.
 
 **Haftalık özet** — “Özet gönder” — haftanın son günü: ne kadar ve en çok neye harcandığı, hangi kategorilerin tükendiği, hangi planlı ödemelerin yaklaştığı. **Kurulumdan hemen sonra:** kapalı.
 
-**Tüm hatırlatıcılar** — “Tam zamanında hatırlatıcılar”. İzin olmadan Android’in bir hatırlatmayı geç teslim etmesine izin verilir. Anahtar, bu iznin verildiği Android ayarlarını açar.
+**Tüm hatırlatıcılar** — “Tam zamana izin ver”. Bu satır yalnızca Android uygulamaya tam zaman izni vermediği sürece görünür (genellikle Android 14 ve sonrasında): bu izin olmadan bir hatırlatıcı saatlerce gecikebilir. Dokunmak, iznin verildiği Android ayarlarını açar. İzin verildiğinde bölüm kaybolur: hatırlatıcılar tam seçilen saatte gelir.
 
-**Telefonda bildirimler kapalı** — uygulamanın bildirimleri Android ayarlarında engellenmişse ekranın üstünde “Uygulamanın bildirimleri telefon ayarlarında kapalı — hatırlatmalar gelmeyecek.” yazar. “Ayarları aç” düğmesi doğrudan açıldıkları yere götürür.
+**Telefonda bildirimler kapalı** — uygulamanın bildirimleri Android ayarlarında engellenmişse ekranın üstünde “Bildirimler kapalı” yazar. “Ayarları aç” düğmesi doğrudan açıldıkları yere götürür.
 
 ### Veriler {#settings-s-data}
 
@@ -4746,6 +4754,8 @@ Tek bir bütçenin bile yedeği gitmediyse (ağ yok), uygulama durur — “Kopy
 **Tema** — “Sistem”, “Açık” ya da “Koyu”. “Sistem” telefonu izler.
 
 **Stil** — uygulamanın renk karakteri: “Klasik”, “Neon”, “Aurora”, “Asit”, “Şeker”, “Lokum”, “Grafit”. Her birinin açık ve koyu bir sürümü vardır.
+
+**Atlıkarınca** — haftanın her günü için ayrı bir stil: her gün için bir stil seçin, uygulama onu kendisi değiştirsin.
 
 **Köşeler** — “Keskin”, “Normal” ya da “Yumuşak” — kartların, düğmelerin ve çiplerin köşeleri. Stilden bağımsızdır.
 

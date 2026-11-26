@@ -1184,7 +1184,7 @@ More in the article [“Accounts”](#accounts-kinds).
 
 A vacation, a laptop and holiday gifts — there may not be enough money for everything this month.
 
-“Budget” → “⋮” → “Assign to goals”. The app spreads “unassigned” across all goals at once. Not enough for everything? Goals get money in order, top to bottom, as the categories are arranged on “Budget”. Keep what matters higher up: “⋮” → “Change the order”. More in the article [“Goals”](#goals-allocate).
+“Budget” → “⋮” → “Assign to goals”. The app spreads “unassigned” across all goals at once. Not enough for everything? Goals get money in order, top to bottom, as the categories are arranged on “Budget”. Keep what matters higher up: “⋮” → “Start rearranging”. More in the article [“Goals”](#goals-allocate).
 
 ### The purchase {#scenario-saving-buy}
 
@@ -1901,7 +1901,7 @@ If the category has a goal, the bar shows how far the goal is done, not the spen
 
 Goals, envelope order, and what to show in the rows.
 
-[The “Budget” screen's open “⋮” menu: Goals, Assign to goals, Change the order, Progress bars, Percent of income, Hidden categories, Hints, Help Center]
+[The “Budget” screen's open “⋮” menu: Goals, Assign to goals, Start rearranging, Progress bars, Percent of income, Hidden categories, Hints, Help Center]
 
 (A)
 #### Goals
@@ -1922,12 +1922,12 @@ The app takes money from “unassigned” and hands it to envelopes with goals �
 If all of the month's goals are already met, it shows how much each one holds — so you can see why there's nothing to hand out.
 
 (C)
-#### Change the order
+#### Start rearranging
 
 Rearrange envelopes and groups.
 
 *How it works:*
-Handles appear on the rows — drag them. It's handy to keep your most-used envelopes at the top. When you're done, the same menu item is called “Finish sorting”.
+Handles appear on the rows — drag them. It's handy to keep your most-used envelopes at the top. When you're done, the same menu item is called “Finish rearranging”.
 
 (D)
 #### Progress bars
@@ -2169,7 +2169,7 @@ Your paycheck arrived — divide it among all the goals with one button. “Budg
 
 **What it does** — takes money from “unassigned” and puts it into the envelopes whose goals are short of something this month. First it shows the plan — how much goes to which envelope; “Assign” does it, “Cancel” changes nothing.
 
-**If there isn't enough for everything** — goals are covered in order, top to bottom, as the categories are arranged on “Budget”, and the last one gets what's left. In the screenshot, $230 was enough for “Gifts & holidays” and “Travel & vacation” in full, while “Rainy day fund” got $25 of $1,124.53. Keep what matters higher up — the order is changed on “Budget”: “⋮” → “Change the order”.
+**If there isn't enough for everything** — goals are covered in order, top to bottom, as the categories are arranged on “Budget”, and the last one gets what's left. In the screenshot, $230 was enough for “Gifts & holidays” and “Travel & vacation” in full, while “Rainy day fund” got $25 of $1,124.53. Keep what matters higher up — the order is changed on “Budget”: “⋮” → “Start rearranging”.
 
 **If there's nothing to assign** — “unassigned” is empty — the app says so. No goals — it tells you where to set them. All goals are already met — it shows for each how much is set aside and how much is needed.
 
@@ -3044,7 +3044,7 @@ A new account lands in its section by itself, by type: “Cash” and “Bank ac
 
 A new account and how to show the list.
 
-[The “Accounts” screen's “⋮” menu: Add an account, Running balances, Hidden accounts, Hints, Help Center]
+[The “Accounts” screen's “⋮” menu: Add an account, Running balances, Start rearranging, Hidden accounts, Hints, Help Center]
 
 (F)
 #### Add an account
@@ -3067,6 +3067,14 @@ Show the balance after each transaction — for all accounts at once.
 The same as “Running balance” in a single account's menu, only for all of them. **Right after installing:** off.
 
 (H)
+#### Start rearranging
+
+Rearrange accounts and sections.
+
+*How it works:*
+Handles appear on the rows — drag them. An account moves only within its own section; a whole section moves by the handle on its heading. When you're done, the same menu item is called “Finish rearranging”.
+
+(I)
 #### Hidden accounts
 
 Show hidden accounts at the bottom of the list.
@@ -3074,12 +3082,12 @@ Show hidden accounts at the bottom of the list.
 *How it works:*
 The number in parentheses is how many there are. While there are no hidden accounts, the item is gray, as in the screenshot. Each hidden account in the list has a “Restore” button.
 
-(I)
+(J)
 #### Hints
 
 All of this screen's hints in one place.
 
-(J)
+(K)
 #### Help Center
 
 This article on the website: it opens in your browser, in the app's language.
@@ -4633,9 +4641,9 @@ Everything that repeats: regular payments and reminders.
 
 **Weekly summary** — “Send a summary” — on the last day of the week: how much was spent and on what the most, which categories are running out, which scheduled payments are coming. **Right after installing:** off.
 
-**All reminders** — “Reminders at the exact time”. Without permission, Android is allowed to deliver a reminder late. The switch opens the Android settings where that permission is granted.
+**All reminders** — “Allow exact time”. The row appears only while Android doesn't give the app exact timing (usually on Android 14 and newer): without this permission a reminder can be hours late. Tapping it opens the Android settings where the permission is granted. Once it is granted, the section disappears: reminders arrive exactly at the chosen time.
 
-**Notifications turned off on the phone** — if the app’s notifications are blocked in the Android settings, the top of the screen says “The app's notifications are turned off in the phone settings — reminders won't arrive.” The “Open settings” button goes straight to where they are turned on.
+**Notifications turned off on the phone** — if the app’s notifications are blocked in the Android settings, the top of the screen says “Notifications are off”. The “Open settings” button goes straight to where they are turned on.
 
 ### Data {#settings-s-data}
 
@@ -4746,6 +4754,8 @@ Two screens: language with formats, and the whole look of the app.
 **Theme** — “System”, “Light” or “Dark”. “System” follows the phone.
 
 **Style** — the app's color character: “Classic”, “Neon”, “Aurora”, “Acid”, “Candy”, “Marshmallow”, “Graphite”. Each has a light and a dark version.
+
+**Carousel** — a style of its own for every day of the week: pick a style for each day, and the app will switch it by itself.
 
 **Corners** — “Sharp”, “Standard” or “Soft” — the corners of cards, buttons and chips. Independent of the style.
 

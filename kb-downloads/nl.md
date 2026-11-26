@@ -1184,7 +1184,7 @@ Meer in het artikel [“Saldo's”](#accounts-kinds).
 
 Een vakantie, een laptop en cadeaus voor de feestdagen — misschien is er deze maand niet genoeg voor alles.
 
-“Budget” → “⋮” → “Toewijzen aan doelen”. De app verdeelt “niet toegewezen” in één keer over alle doelen. Niet genoeg voor alles? Doelen krijgen geld op volgorde, van boven naar beneden, zoals de categorieën op “Budget” staan. Zet wat belangrijk is hoger: “⋮” → “Volgorde wijzigen”. Meer in het artikel [“Doelen”](#goals-allocate).
+“Budget” → “⋮” → “Toewijzen aan doelen”. De app verdeelt “niet toegewezen” in één keer over alle doelen. Niet genoeg voor alles? Doelen krijgen geld op volgorde, van boven naar beneden, zoals de categorieën op “Budget” staan. Zet wat belangrijk is hoger: “⋮” → “Herschikken starten”. Meer in het artikel [“Doelen”](#goals-allocate).
 
 ### De aankoop {#scenario-saving-buy}
 
@@ -1901,7 +1901,7 @@ Heeft de categorie een doel, dan toont de balk niet de uitgaven, maar hoe ver he
 
 Doelen, de volgorde van enveloppen, en wat de regels tonen.
 
-[Het geopende menu “⋮” van het scherm “Budget”: Doelen, Toewijzen aan doelen, Volgorde wijzigen, Voortgangsbalken, Percentage van inkomen, Verborgen categorieën, Tips, Kennisbank]
+[Het geopende menu “⋮” van het scherm “Budget”: Doelen, Toewijzen aan doelen, Herschikken starten, Voortgangsbalken, Percentage van inkomen, Verborgen categorieën, Tips, Kennisbank]
 
 (A)
 #### Doelen
@@ -1922,12 +1922,12 @@ De app neemt geld uit “niet toegewezen” en geeft het aan enveloppen met doel
 Zijn alle doelen van de maand al gehaald, dan toont hij hoeveel er in elk zit — zodat je ziet waarom er niets te verdelen is.
 
 (C)
-#### Volgorde wijzigen
+#### Herschikken starten
 
 Enveloppen en groepen herschikken.
 
 *Hoe het werkt:*
-Op de regels verschijnen grepen — sleep eraan. Het is handig om je meest gebruikte enveloppen bovenaan te houden. Ben je klaar, dan heet hetzelfde menu-item “Sorteren afronden”.
+Op de regels verschijnen grepen — sleep eraan. Het is handig om je meest gebruikte enveloppen bovenaan te houden. Ben je klaar, dan heet hetzelfde menu-item “Herschikken beëindigen”.
 
 (D)
 #### Voortgangsbalken
@@ -2169,7 +2169,7 @@ Je salaris is binnen — verdeel het met één knop over alle doelen. “Budget�
 
 **Wat het doet** — neemt geld uit “niet toegewezen” en stopt het in de enveloppen waarvan het doel deze maand iets tekortkomt. Eerst toont het het plan — hoeveel naar welke envelop gaat; “Toewijzen” voert het uit, “Annuleren” verandert niets.
 
-**Als het niet voor alles genoeg is** — doelen worden op volgorde gedekt, van boven naar beneden, zoals de categorieën op “Budget” staan, en de laatste krijgt wat er over is. Op de schermafbeelding was € 230 genoeg voor “Cadeaus en feestdagen” en “Reizen en vakantie” in zijn geheel, terwijl “Noodpotje” € 25 van € 1.124,53 kreeg. Zet wat belangrijk is hoger — de volgorde wijzig je op “Budget”: “⋮” → “Volgorde wijzigen”.
+**Als het niet voor alles genoeg is** — doelen worden op volgorde gedekt, van boven naar beneden, zoals de categorieën op “Budget” staan, en de laatste krijgt wat er over is. Op de schermafbeelding was € 230 genoeg voor “Cadeaus en feestdagen” en “Reizen en vakantie” in zijn geheel, terwijl “Noodpotje” € 25 van € 1.124,53 kreeg. Zet wat belangrijk is hoger — de volgorde wijzig je op “Budget”: “⋮” → “Herschikken starten”.
 
 **Als er niets toe te wijzen is** — “niet toegewezen” is leeg — de app zegt het. Geen doelen — hij zegt waar je ze instelt. Alle doelen zijn al gehaald — hij toont voor elk hoeveel er opzij staat en hoeveel er nodig is.
 
@@ -3044,7 +3044,7 @@ Een nieuwe rekening komt vanzelf in haar onderdeel, naar type: “Contant” en 
 
 Een nieuwe rekening en hoe de lijst getoond wordt.
 
-[Het menu “⋮” van het scherm “Saldo's”: Rekening toevoegen, Lopende saldi, Verborgen rekeningen, Tips, Kennisbank]
+[Het menu “⋮” van het scherm “Saldo's”: Rekening toevoegen, Lopende saldi, Herschikken starten, Verborgen rekeningen, Tips, Kennisbank]
 
 (F)
 #### Rekening toevoegen
@@ -3067,6 +3067,14 @@ Toon het saldo na elke transactie — voor alle rekeningen tegelijk.
 Hetzelfde als “Lopend saldo” in het menu van één rekening, alleen voor allemaal. **Direct na het installeren:** uit.
 
 (H)
+#### Herschikken starten
+
+Rekeningen en onderdelen herschikken.
+
+*Hoe het werkt:*
+Op de regels verschijnen grepen — sleep eraan. Een rekening verschuift alleen binnen haar eigen onderdeel; een heel onderdeel versleep je aan de greep bij de kop. Ben je klaar, dan heet hetzelfde menu-item “Herschikken beëindigen”.
+
+(I)
 #### Verborgen rekeningen
 
 Toon verborgen rekeningen onderaan de lijst.
@@ -3074,12 +3082,12 @@ Toon verborgen rekeningen onderaan de lijst.
 *Hoe het werkt:*
 Het getal tussen haakjes is hoeveel het er zijn. Zolang er geen verborgen rekeningen zijn, is het item grijs, zoals op de schermafbeelding. Elke verborgen rekening in de lijst heeft een knop “Terugzetten”.
 
-(I)
+(J)
 #### Tips
 
 Alle tips van dit scherm op één plek.
 
-(J)
+(K)
 #### Kennisbank
 
 Dit artikel op de website: het opent in de browser, in de taal van de app.
@@ -4635,9 +4643,9 @@ Alles wat terugkomt: vaste betalingen en herinneringen.
 
 **Weekoverzicht** — “Overzicht sturen” — op de laatste dag van de week: hoeveel er werd uitgegeven en waaraan het meest, welke categorieën opraken, welke geplande betalingen eraan komen. **Direct na het installeren:** uit.
 
-**Alle herinneringen** — “Herinneringen op de exacte tijd”. Zonder toestemming mag Android een herinnering te laat bezorgen. De schakelaar opent de Android-instellingen waar die toestemming wordt gegeven.
+**Alle herinneringen** — “Exacte tijd toestaan”. De regel verschijnt alleen zolang Android de app geen exacte tijd geeft (meestal vanaf Android 14): zonder die toestemming kan een herinnering uren te laat komen. Tikken opent de Android-instellingen waar de toestemming wordt gegeven. Is die er, dan verdwijnt het onderdeel: herinneringen komen precies op de gekozen tijd.
 
-**Meldingen uit op de telefoon** — staan de meldingen van de app uit in de Android-instellingen, dan staat bovenaan het scherm “De meldingen van de app staan uit in de telefooninstellingen — herinneringen komen niet aan.” De knop “Instellingen openen” gaat direct naar de plek waar je ze aanzet.
+**Meldingen uit op de telefoon** — staan de meldingen van de app uit in de Android-instellingen, dan staat bovenaan het scherm “Meldingen staan uit”. De knop “Instellingen openen” gaat direct naar de plek waar je ze aanzet.
 
 ### Gegevens {#settings-s-data}
 
@@ -4748,6 +4756,8 @@ Twee schermen: taal met notaties, en het hele uiterlijk van de app.
 **Thema** — “Systeem”, “Licht” of “Donker”. “Systeem” volgt de telefoon.
 
 **Stijl** — het kleurkarakter van de app: “Klassiek”, “Neon”, “Aurora”, “Zuur”, “Snoep”, “Spekje”, “Grafiet”. Elke stijl heeft een lichte en een donkere versie.
+
+**Carrousel** — een eigen stijl voor elke dag van de week: kies een stijl voor elke dag, en de app wisselt die zelf.
 
 **Hoeken** — “Strak”, “Normaal” of “Zacht” — de hoeken van kaarten, knoppen en chips. Los van de stijl.
 

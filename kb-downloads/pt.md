@@ -1184,7 +1184,7 @@ Mais no artigo [“Contas”](#accounts-kinds).
 
 Férias, um notebook e os presentes de fim de ano — pode não haver dinheiro para tudo neste mês.
 
-“Plano” → “⋮” → “Alocar nas metas”. O app distribui o “não alocado” por todas as metas de uma vez. Não dá para tudo? As metas recebem dinheiro em ordem, de cima para baixo, como as categorias estão organizadas no “Plano”. Deixe o mais importante mais acima: “⋮” → “Mudar a ordem”. Mais no artigo [“Metas”](#goals-allocate).
+“Plano” → “⋮” → “Alocar nas metas”. O app distribui o “não alocado” por todas as metas de uma vez. Não dá para tudo? As metas recebem dinheiro em ordem, de cima para baixo, como as categorias estão organizadas no “Plano”. Deixe o mais importante mais acima: “⋮” → “Começar a reorganizar”. Mais no artigo [“Metas”](#goals-allocate).
 
 ### A compra {#scenario-saving-buy}
 
@@ -1901,7 +1901,7 @@ Se a categoria tem uma meta, a barra não mostra os gastos, e sim quanto da meta
 
 Metas, a ordem dos envelopes e o que mostrar nas linhas.
 
-[O menu “⋮” aberto da tela “Plano”: Metas, Alocar nas metas, Mudar a ordem, Barras de progresso, Porcentagem da renda, Categorias ocultas, Dicas, Central de ajuda]
+[O menu “⋮” aberto da tela “Plano”: Metas, Alocar nas metas, Começar a reorganizar, Barras de progresso, Porcentagem da renda, Categorias ocultas, Dicas, Central de ajuda]
 
 (A)
 #### Metas
@@ -1922,12 +1922,12 @@ O app tira dinheiro do “não alocado” e entrega aos envelopes com meta — a
 Se todas as metas do mês já estão cumpridas, ele mostra quanto cada uma tem — para você ver por que não há nada a distribuir.
 
 (C)
-#### Mudar a ordem
+#### Começar a reorganizar
 
 Reorganizar os envelopes e os grupos.
 
 *Como funciona:*
-Aparecem alças nas linhas — arraste por elas. É prático manter os envelopes mais usados no alto. Quando terminar, o mesmo item do menu se chama “Concluir a ordenação”.
+Aparecem alças nas linhas — arraste por elas. É prático manter os envelopes mais usados no alto. Quando terminar, o mesmo item do menu se chama “Terminar de reorganizar”.
 
 (D)
 #### Barras de progresso
@@ -2169,7 +2169,7 @@ O salário chegou — divida-o entre todas as metas com um botão só. “Plano�
 
 **O que faz** — tira dinheiro do “não alocado” e coloca nos envelopes cujas metas estão faltando algo neste mês. Primeiro mostra o plano — quanto vai para qual envelope; “Alocar” faz, “Cancelar” não muda nada.
 
-**Se não der para tudo** — as metas são cobertas em ordem, de cima para baixo, como as categorias estão organizadas no “Plano”, e a última recebe o que sobrar. Na captura, R$ 690 bastaram para “Presentes e festas” e “Viagens e férias” por completo, enquanto a “Reserva de emergência” recebeu R$ 80 de R$ 3.375. Deixe o mais importante mais acima — a ordem é mudada no “Plano”: “⋮” → “Mudar a ordem”.
+**Se não der para tudo** — as metas são cobertas em ordem, de cima para baixo, como as categorias estão organizadas no “Plano”, e a última recebe o que sobrar. Na captura, R$ 690 bastaram para “Presentes e festas” e “Viagens e férias” por completo, enquanto a “Reserva de emergência” recebeu R$ 80 de R$ 3.375. Deixe o mais importante mais acima — a ordem é mudada no “Plano”: “⋮” → “Começar a reorganizar”.
 
 **Se não há nada para alocar** — o “não alocado” está vazio — o app avisa. Não há metas — ele diz onde defini-las. Todas as metas já estão cumpridas — ele mostra para cada uma quanto está separado e quanto é preciso.
 
@@ -3044,7 +3044,7 @@ Uma conta nova cai na sua seção sozinha, pelo tipo: “Dinheiro” e “Conta 
 
 Uma conta nova e como mostrar a lista.
 
-[Menu “⋮” da tela “Contas”: Adicionar conta, Saldos correntes, Contas ocultas, Dicas, Central de ajuda]
+[Menu “⋮” da tela “Contas”: Adicionar conta, Saldos correntes, Começar a reorganizar, Contas ocultas, Dicas, Central de ajuda]
 
 (F)
 #### Adicionar conta
@@ -3067,6 +3067,14 @@ Mostrar o saldo depois de cada transação — para todas as contas de uma vez.
 O mesmo que “Saldo corrente” no menu de uma conta, só que para todas. **Logo depois da instalação:** desligado.
 
 (H)
+#### Começar a reorganizar
+
+Reorganizar as contas e as seções.
+
+*Como funciona:*
+Aparecem alças nas linhas — arraste por elas. Uma conta só muda de lugar dentro da sua seção; uma seção inteira muda pela alça do seu título. Quando terminar, o mesmo item do menu se chama “Terminar de reorganizar”.
+
+(I)
 #### Contas ocultas
 
 Mostrar as contas ocultas no fim da lista.
@@ -3074,12 +3082,12 @@ Mostrar as contas ocultas no fim da lista.
 *Como funciona:*
 O número entre parênteses é quantas são. Enquanto não há contas ocultas, o item fica cinza, como na captura. Cada conta oculta na lista tem um botão “Restaurar”.
 
-(I)
+(J)
 #### Dicas
 
 Todas as dicas desta tela num lugar só.
 
-(J)
+(K)
 #### Central de ajuda
 
 Este artigo no site: abre no navegador, no idioma do app.
@@ -4633,9 +4641,9 @@ Tudo o que se repete: pagamentos regulares e lembretes.
 
 **Resumo semanal** — “Enviar resumo” — no último dia da semana: quanto foi gasto e com o que mais, quais categorias estão acabando, quais pagamentos programados vêm aí. **Logo depois da instalação:** desligado.
 
-**Todos os lembretes** — “Lembretes no horário exato”. Sem permissão, o Android pode entregar um lembrete com atraso. O seletor abre as configurações do Android onde essa permissão é dada.
+**Todos os lembretes** — “Permitir horário exato”. A linha só aparece enquanto o Android não dá ao app o horário exato (geralmente no Android 14 e mais recentes): sem essa permissão, um lembrete pode atrasar horas. Tocar nela abre as configurações do Android onde a permissão é dada. Com a permissão dada, a seção some: os lembretes chegam exatamente no horário escolhido.
 
-**Notificações desativadas no celular** — se as notificações do app estiverem bloqueadas nas configurações do Android, no alto da tela aparece “As notificações do app estão desativadas nas configurações do celular — os lembretes não vão chegar.” O botão “Abrir configurações” leva direto para onde elas são ativadas.
+**Notificações desativadas no celular** — se as notificações do app estiverem bloqueadas nas configurações do Android, no alto da tela aparece “Notificações desativadas”. O botão “Abrir configurações” leva direto para onde elas são ativadas.
 
 ### Dados {#settings-s-data}
 
@@ -4746,6 +4754,8 @@ Duas telas: o idioma com os formatos, e toda a aparência do app.
 **Tema** — “Sistema”, “Claro” ou “Escuro”. “Sistema” segue o celular.
 
 **Estilo** — o caráter de cores do app: “Clássico”, “Neon”, “Aurora”, “Ácido”, “Doce”, “Marshmallow”, “Grafite”. Cada um tem uma versão clara e uma escura.
+
+**Carrossel** — um estilo próprio para cada dia da semana: escolha um estilo para cada dia, e o app vai trocá-lo sozinho.
 
 **Cantos** — “Retos”, “Normais” ou “Suaves” — os cantos dos cartões, botões e chips. Independente do estilo.
 

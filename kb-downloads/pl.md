@@ -1184,7 +1184,7 @@ Więcej w artykule [„Konta”](#accounts-kinds).
 
 Urlop, laptop i prezenty na święta — w tym miesiącu może nie starczyć na wszystko.
 
-„Budżet” → „⋮” → „Rozdysponuj na cele”. Aplikacja rozłoży „nierozdysponowane” na wszystkie cele naraz. Nie starcza na wszystkie? Cele dostają pieniądze po kolei, z góry na dół, tak jak ułożone są kategorie na ekranie „Budżet”. Ważniejsze trzymaj wyżej: „⋮” → „Zmień kolejność”. Więcej w artykule [„Cele”](#goals-allocate).
+„Budżet” → „⋮” → „Rozdysponuj na cele”. Aplikacja rozłoży „nierozdysponowane” na wszystkie cele naraz. Nie starcza na wszystkie? Cele dostają pieniądze po kolei, z góry na dół, tak jak ułożone są kategorie na ekranie „Budżet”. Ważniejsze trzymaj wyżej: „⋮” → „Zacznij przestawianie”. Więcej w artykule [„Cele”](#goals-allocate).
 
 ### Zakup {#scenario-saving-buy}
 
@@ -1901,7 +1901,7 @@ Jeśli kategoria ma cel, pasek pokazuje nie wydatki, ale to, na ile cel jest wyk
 
 Cele, kolejność kopert i co pokazywać w wierszach.
 
-[Otwarte menu „⋮” ekranu „Budżet”: Cele, Rozdysponuj na cele, Zmień kolejność, Paski postępu, Procent dochodu, Ukryte kategorie, Wskazówki, Baza wiedzy]
+[Otwarte menu „⋮” ekranu „Budżet”: Cele, Rozdysponuj na cele, Zacznij przestawianie, Paski postępu, Procent dochodu, Ukryte kategorie, Wskazówki, Baza wiedzy]
 
 (A)
 #### Cele
@@ -1922,12 +1922,12 @@ Aplikacja bierze pieniądze z „nierozdysponowane” i rozdaje je kopertom z ce
 Jeśli wszystkie cele miesiąca są już wykonane, pokazuje, ile każdy z nich ma — żeby było widać, dlaczego nie ma czego rozdawać.
 
 (C)
-#### Zmień kolejność
+#### Zacznij przestawianie
 
 Przestaw koperty i grupy.
 
 *Jak to działa:*
-Na wierszach pojawią się uchwyty — przeciągaj je. Najczęściej używane koperty wygodnie trzymać na górze. Gdy skończysz, ten sam punkt menu nazywa się „Zakończ sortowanie”.
+Na wierszach pojawią się uchwyty — przeciągaj je. Najczęściej używane koperty wygodnie trzymać na górze. Gdy skończysz, ten sam punkt menu nazywa się „Zakończ przestawianie”.
 
 (D)
 #### Paski postępu
@@ -2169,7 +2169,7 @@ Przyszła wypłata — podziel ją na wszystkie cele jednym przyciskiem. „Bud�
 
 **Co robi** — bierze pieniądze z „nierozdysponowane” i wkłada do kopert, których celom w tym miesiącu czegoś brakuje. Najpierw pokazuje plan — ile do której koperty; „Rozdysponuj” to wykonuje, „Anuluj” niczego nie zmienia.
 
-**Jeśli nie starcza na wszystko** — cele są pokrywane po kolei, z góry na dół, tak jak ułożone są kategorie na ekranie „Budżet”, a ostatni dostaje to, co zostało. Na zrzucie 690 zł wystarczyło na „Prezenty i święta” i „Podróże i urlop” w całości, a „Na czarną godzinę” dostała 80 zł z 3375 zł. Ważniejsze trzymaj wyżej — kolejność zmienia się na ekranie „Budżet”: „⋮” → „Zmień kolejność”.
+**Jeśli nie starcza na wszystko** — cele są pokrywane po kolei, z góry na dół, tak jak ułożone są kategorie na ekranie „Budżet”, a ostatni dostaje to, co zostało. Na zrzucie 690 zł wystarczyło na „Prezenty i święta” i „Podróże i urlop” w całości, a „Na czarną godzinę” dostała 80 zł z 3375 zł. Ważniejsze trzymaj wyżej — kolejność zmienia się na ekranie „Budżet”: „⋮” → „Zacznij przestawianie”.
 
 **Jeśli nie ma czego rozdysponować** — „nierozdysponowane” jest puste — aplikacja to powie. Nie ma celów — podpowie, gdzie je ustawić. Wszystkie cele już wykonane — pokaże dla każdego, ile odłożono i ile trzeba.
 
@@ -3044,7 +3044,7 @@ Nowe konto samo trafia do swojej sekcji, według typu: „Gotówka” i „Konto
 
 Nowe konto i sposób pokazywania listy.
 
-[Menu „⋮” ekranu „Konta”: Dodaj konto, Salda bieżące, Ukryte konta, Wskazówki, Baza wiedzy]
+[Menu „⋮” ekranu „Konta”: Dodaj konto, Salda bieżące, Zacznij przestawianie, Ukryte konta, Wskazówki, Baza wiedzy]
 
 (F)
 #### Dodaj konto
@@ -3067,6 +3067,14 @@ Pokazuj saldo po każdej transakcji — dla wszystkich kont naraz.
 To samo co „Saldo bieżące” w menu pojedynczego konta, tylko dla wszystkich. **Zaraz po instalacji:** wyłączone.
 
 (H)
+#### Zacznij przestawianie
+
+Przestaw konta i sekcje.
+
+*Jak to działa:*
+Na wierszach pojawią się uchwyty — przeciągaj je. Konto przesuwa się tylko w obrębie swojej sekcji, a całą sekcję — za uchwyt przy jej nagłówku. Gdy skończysz, ten sam punkt menu nazywa się „Zakończ przestawianie”.
+
+(I)
 #### Ukryte konta
 
 Pokazuj ukryte konta na dole listy.
@@ -3074,12 +3082,12 @@ Pokazuj ukryte konta na dole listy.
 *Jak to działa:*
 Liczba w nawiasie to ile ich jest. Dopóki ukrytych kont nie ma, punkt jest szary, jak na zrzucie. Każde ukryte konto na liście ma przycisk „Przywróć”.
 
-(I)
+(J)
 #### Wskazówki
 
 Wszystkie wskazówki tego ekranu w jednym miejscu.
 
-(J)
+(K)
 #### Baza wiedzy
 
 Ten artykuł na stronie: otworzy się w przeglądarce, w języku aplikacji.
@@ -4633,9 +4641,9 @@ Wszystko, co się powtarza: regularne płatności i przypomnienia.
 
 **Podsumowanie tygodnia** — „Wysyłaj podsumowanie” — w ostatni dzień tygodnia: ile wydano i na co najwięcej, które kategorie się kończą, jakie płatności zaplanowane się zbliżają. **Zaraz po instalacji:** wyłączone.
 
-**Wszystkie przypomnienia** — „Przypomnienia o dokładnej godzinie”. Bez zgody Android może dostarczyć przypomnienie z opóźnieniem. Przełącznik otwiera ustawienia Androida, w których tej zgody się udziela.
+**Wszystkie przypomnienia** — „Zezwól na dokładną godzinę”. Wiersz widać tylko wtedy, gdy Android nie daje aplikacji dokładnej godziny (zwykle od Androida 14): bez tej zgody przypomnienie może się spóźnić o kilka godzin. Dotknięcie otwiera ustawienia Androida, w których tej zgody się udziela. Gdy zgoda jest, sekcji nie ma: przypomnienia przychodzą dokładnie o wybranej godzinie.
 
-**Powiadomienia wyłączone w telefonie** — jeśli powiadomienia aplikacji są zablokowane w ustawieniach Androida, na górze ekranu będzie „Powiadomienia aplikacji są wyłączone w ustawieniach telefonu — przypomnienia nie dotrą.” Przycisk „Otwórz ustawienia” prowadzi prosto tam, gdzie się je włącza.
+**Powiadomienia wyłączone w telefonie** — jeśli powiadomienia aplikacji są zablokowane w ustawieniach Androida, na górze ekranu będzie „Powiadomienia wyłączone”. Przycisk „Otwórz ustawienia” prowadzi prosto tam, gdzie się je włącza.
 
 ### Dane {#settings-s-data}
 
@@ -4746,6 +4754,8 @@ Dwa ekrany: język z formatami i cały wygląd aplikacji.
 **Motyw** — „Systemowy”, „Jasny” albo „Ciemny”. „Systemowy” idzie za telefonem.
 
 **Styl** — charakter kolorystyczny aplikacji: „Klasyczny”, „Neonowy”, „Aurora”, „Kwasowy”, „Cukierkowy”, „Piankowy”, „Grafit”. Każdy ma wersję jasną i ciemną.
+
+**Karuzela** — własny styl na każdy dzień tygodnia: wybierz styl dla każdego dnia, a aplikacja sama będzie go zmieniać.
 
 **Zaokrąglenia** — „Ostre”, „Zwykłe” albo „Miękkie” — rogi kart, przycisków i chipów. Niezależne od stylu.
 

@@ -1184,7 +1184,7 @@ Más en el artículo [«Cuentas»](#accounts-kinds).
 
 Unas vacaciones, un portátil y los regalos de las fiestas: puede que este mes no haya dinero para todo.
 
-«Plan» → «⋮» → «Asignar a los objetivos». La app reparte «sin asignar» entre todos los objetivos a la vez. ¿No alcanza para todo? Los objetivos reciben dinero por orden, de arriba abajo, según están colocadas las categorías en «Plan». Pon más arriba lo importante: «⋮» → «Cambiar el orden». Más en el artículo [«Objetivos»](#goals-allocate).
+«Plan» → «⋮» → «Asignar a los objetivos». La app reparte «sin asignar» entre todos los objetivos a la vez. ¿No alcanza para todo? Los objetivos reciben dinero por orden, de arriba abajo, según están colocadas las categorías en «Plan». Pon más arriba lo importante: «⋮» → «Empezar a reordenar». Más en el artículo [«Objetivos»](#goals-allocate).
 
 ### La compra {#scenario-saving-buy}
 
@@ -1901,7 +1901,7 @@ Si la categoría tiene un objetivo, la barra no muestra el gasto, sino cuánto s
 
 Objetivos, orden de los sobres y qué mostrar en las filas.
 
-[El menú «⋮» abierto de la pantalla «Plan»: Objetivos, Asignar a los objetivos, Cambiar el orden, Barras de progreso, Porcentaje del ingreso, Categorías ocultas, Consejos, Centro de ayuda]
+[El menú «⋮» abierto de la pantalla «Plan»: Objetivos, Asignar a los objetivos, Empezar a reordenar, Barras de progreso, Porcentaje del ingreso, Categorías ocultas, Consejos, Centro de ayuda]
 
 (A)
 #### Objetivos
@@ -1922,12 +1922,12 @@ La app toma dinero de «sin asignar» y lo da a los sobres con objetivo, a cada 
 Si todos los objetivos del mes ya están cumplidos, muestra cuánto tiene cada uno, para que veas por qué no hay nada que repartir.
 
 (C)
-#### Cambiar el orden
+#### Empezar a reordenar
 
 Reordenar sobres y grupos.
 
 *Cómo funciona:*
-En las filas aparecen asas: arrástralas. Conviene tener arriba los sobres que más usas. Cuando terminas, el mismo punto del menú se llama «Terminar la ordenación».
+En las filas aparecen asas: arrástralas. Conviene tener arriba los sobres que más usas. Cuando terminas, el mismo punto del menú se llama «Terminar de reordenar».
 
 (D)
 #### Barras de progreso
@@ -2169,7 +2169,7 @@ Llegó la nómina: repártela entre todos los objetivos con un botón. «Plan» 
 
 **Qué hace**: toma dinero de «sin asignar» y lo pone en los sobres cuyos objetivos tienen algo pendiente este mes. Primero muestra el plan, cuánto va a cada sobre; «Asignar» lo hace, «Cancelar» no cambia nada.
 
-**Si no alcanza para todo**: los objetivos se cubren por orden, de arriba abajo, según están colocadas las categorías en «Plan», y el último recibe lo que queda. En la captura, 230 € alcanzaron para «Regalos y fiestas» y «Viajes y vacaciones» enteros, mientras que «Fondo de emergencia» recibió 25 € de 1.124,53 €. Pon más arriba lo importante: el orden se cambia en «Plan»: «⋮» → «Cambiar el orden».
+**Si no alcanza para todo**: los objetivos se cubren por orden, de arriba abajo, según están colocadas las categorías en «Plan», y el último recibe lo que queda. En la captura, 230 € alcanzaron para «Regalos y fiestas» y «Viajes y vacaciones» enteros, mientras que «Fondo de emergencia» recibió 25 € de 1.124,53 €. Pon más arriba lo importante: el orden se cambia en «Plan»: «⋮» → «Empezar a reordenar».
 
 **Si no hay nada que asignar**: «sin asignar» está vacío, y la app lo dice. No hay objetivos: te dice dónde fijarlos. Todos los objetivos ya se cumplen: muestra para cada uno cuánto hay apartado y cuánto hace falta.
 
@@ -3044,7 +3044,7 @@ Una cuenta nueva va sola a su sección, según el tipo: «Efectivo» y «Cuenta 
 
 Una cuenta nueva y cómo mostrar la lista.
 
-[Menú «⋮» de la pantalla «Cuentas»: Añadir una cuenta, Saldos acumulados, Cuentas ocultas, Consejos, Centro de ayuda]
+[Menú «⋮» de la pantalla «Cuentas»: Añadir una cuenta, Saldos acumulados, Empezar a reordenar, Cuentas ocultas, Consejos, Centro de ayuda]
 
 (F)
 #### Añadir una cuenta
@@ -3067,6 +3067,14 @@ Mostrar el saldo después de cada transacción, en todas las cuentas a la vez.
 Lo mismo que «Saldo acumulado» en el menú de una cuenta, solo que para todas. **Recién instalada la app:** desactivado.
 
 (H)
+#### Empezar a reordenar
+
+Reordenar cuentas y secciones.
+
+*Cómo funciona:*
+En las filas aparecen asas: arrástralas. Una cuenta se mueve solo dentro de su sección; una sección entera, por el asa de su encabezado. Cuando terminas, el mismo punto del menú se llama «Terminar de reordenar».
+
+(I)
 #### Cuentas ocultas
 
 Mostrar las cuentas ocultas al final de la lista.
@@ -3074,12 +3082,12 @@ Mostrar las cuentas ocultas al final de la lista.
 *Cómo funciona:*
 El número entre paréntesis es cuántas hay. Mientras no hay cuentas ocultas, el punto está en gris, como en la captura. Cada cuenta oculta de la lista tiene un botón «Restaurar».
 
-(I)
+(J)
 #### Consejos
 
 Todos los consejos de esta pantalla en un solo sitio.
 
-(J)
+(K)
 #### Centro de ayuda
 
 Este artículo en la web: se abre en el navegador, en el idioma de la app.
@@ -4633,9 +4641,9 @@ Todo lo que se repite: los pagos periódicos y los recordatorios.
 
 **Resumen semanal**: «Enviar un resumen»: el último día de la semana: cuánto se gastó y en qué más, qué categorías se están acabando, qué pagos programados vienen. **Recién instalada la app:** desactivado.
 
-**Todos los recordatorios**: «Recordatorios a la hora exacta». Sin permiso, Android puede entregar un recordatorio con retraso. El interruptor abre los ajustes de Android donde se da ese permiso.
+**Todos los recordatorios**: «Permitir la hora exacta». La fila solo aparece mientras Android no da a la app la hora exacta (normalmente en Android 14 y posteriores): sin ese permiso, un recordatorio puede llegar con horas de retraso. Al tocarla se abren los ajustes de Android donde se da el permiso. Cuando ya está dado, la sección desaparece: los recordatorios llegan a la hora elegida.
 
-**Notificaciones desactivadas en el teléfono**: si las notificaciones de la app están bloqueadas en los ajustes de Android, arriba en la pantalla aparece «Las notificaciones de la app están desactivadas en los ajustes del teléfono: los recordatorios no llegarán.» El botón «Abrir ajustes» lleva directo adonde se activan.
+**Notificaciones desactivadas en el teléfono**: si las notificaciones de la app están bloqueadas en los ajustes de Android, arriba en la pantalla aparece «Notificaciones desactivadas». El botón «Abrir ajustes» lleva directo adonde se activan.
 
 ### Datos {#settings-s-data}
 
@@ -4746,6 +4754,8 @@ Dos pantallas: el idioma con los formatos, y todo el aspecto de la app.
 **Tema**: «Sistema», «Claro» u «Oscuro». «Sistema» sigue al teléfono.
 
 **Estilo**: el carácter de color de la app: «Clásico», «Neón», «Aurora», «Ácido», «Caramelo», «Malvavisco», «Grafito». Cada uno tiene una versión clara y una oscura.
+
+**Carrusel**: un estilo propio para cada día de la semana. Elige un estilo para cada día y la app lo cambiará sola.
 
 **Esquinas**: «Rectas», «Normales» o «Suaves»: las esquinas de las tarjetas, los botones y los chips. No dependen del estilo.
 
