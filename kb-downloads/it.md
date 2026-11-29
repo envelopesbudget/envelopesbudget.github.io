@@ -1721,6 +1721,8 @@ Quali blocchi mostrare in «Panoramica» e in che ordine.
 *Come funziona:*
 Una spunta: il blocco si vede; vuoto, nascosto. Per spostare un blocco più su o più giù, trascinalo dalla maniglia a destra. L'impostazione vive su questo dispositivo: su un tablet la «Panoramica» può avere un aspetto diverso che sul telefono.
 
+Quando «Panoramica» ha due o tre colonne (telefono in orizzontale, pieghevole, tablet), le colonne hanno un ordine proprio: nel foglio i blocchi stanno sotto «Colonna sinistra» e «Colonna destra», e puoi trascinare un blocco nell’altra. Le spunte sono comuni. Ruoti lo schermo: ogni vista torna come l’hai impostata.
+
 (C)
 #### Nascondi gli importi
 
@@ -2207,7 +2209,7 @@ Tutte le transazioni di questa categoria nel mese, per giorno. Toccane una per a
 
 ### Come aprirla {#category-open}
 
-- **«Budget»**: tocca la riga di una categoria. La schermata si apre sul mese scelto in «Budget». Questo con il telefono in verticale: in orizzontale il tocco su una riga della tabella apre la calcolatrice dell'importo, e su un tablet apre un pannello a destra ([più sotto](#category-tablet)).
+- **«Budget»**: tocca la riga di una categoria. La schermata si apre sul mese scelto in «Budget». Questo con il telefono in verticale: in orizzontale lo schermo si divide a metà: la tabella a sinistra, la scheda della categoria a destra ([più sotto](#category-tablet)).
 - **«Panoramica»**: tocca una riga nel blocco «Sforamento» o «Sta finendo».
 - **«Report»**: tocca una riga dell'elenco in «Dove sono finiti i soldi» o un riquadro in «Scostamento». La schermata si apre sul mese del report.
 
@@ -2225,7 +2227,7 @@ La schermata scorre: in alto il riepilogo, poi le schede «Obiettivo», «Nota»
 
 4. **«Da …»**: quanto era rimasto nella busta dal mese prima.
 
-5. **«Pianificato per …»**: quanto hai messo da parte in questa busta questo mese. In piccolo sotto l'importo, quale percentuale delle entrate del mese è.
+5. **«Pianificato per …»**: quanto hai messo da parte in questa busta questo mese. In piccolo sotto l'importo, quale percentuale delle entrate del mese è. Tocca l’importo per aprire la calcolatrice, la stessa della riga in «Budget».
 
 6. **«Speso a …»**: quanto è uscito dalla busta questo mese, al netto dei rimborsi.
 
@@ -2373,6 +2375,8 @@ Lo stesso si può fare direttamente in «Budget»: scorri a sinistra la riga del
 ### Su un tablet {#category-tablet}
 
 Su un tablet in orizzontale il tocco su una riga di «Budget» non ti porta via dalla tabella: a destra compaiono riepilogo, obiettivo, nota, andamento e transazioni della categoria. Il mese lì è lo stesso della tabella; frecce sue non ne ha.
+
+Sul telefono in orizzontale lo schermo si divide a metà: il nome della categoria e «Disponibile» a sinistra, la scheda a destra. Tocca di nuovo la riga e torna la tabella intera. Di più nell’articolo [«Schermi e dispositivi»](#devices-phone).
 
 Il pannello non ha il menu «⋮». Per nascondere, rinominare o eliminare una categoria usa la sua schermata: metti il tablet in verticale e tocca la riga, oppure apri la categoria dalla «Panoramica» o dai «Report».
 
@@ -2714,6 +2718,8 @@ Un report alla volta sullo schermo. In alto quale report e per quale periodo, so
 4. **Vista**: alcuni report hanno più viste, anello, bolle, riquadri, tabella o grafico. La scelta viene ricordata per ogni report.
 
 5. **Elenco**: gli stessi numeri come righe, colore, nome, importo, percentuale. Tocca una riga per aprire la schermata della categoria o del beneficiario.
+
+Il menu «⋮» nell’intestazione: «Suggerimenti» della scheda e «Centro assistenza», che apre sul sito l’articolo del report sullo schermo.
 
 [Foglio di scelta del report: sezioni Spese, Movimenti di denaro, Patrimonio]
 **Scegliere un report.** Tre sezioni, secondo la domanda a cui il report risponde.
@@ -3850,11 +3856,11 @@ Tutti quelli che hai pagato o da cui hai ricevuto soldi. Tocca uno screenshot pe
 
 [Scheda Beneficiari: ricerca, Totale dell'anno in corso, Esselunga −1.111,89, Netflix, Datore di lavoro +16.800, pulsante Nuovo beneficiario]
 
-1. **Schede**: «Beneficiari» e «Tag».
+1. **Schede**: «Beneficiari» e «Tag». Stanno nell’intestazione della schermata.
 
-2. **Il menu «⋮»**: l'ordine dell'elenco dei beneficiari e il periodo del totale. È spiegato a destra del secondo screenshot.
+2. **Il menu «⋮»**: l'ordine dell'elenco dei beneficiari e il periodo del totale. È spiegato a destra del secondo screenshot. Lì anche «Suggerimenti» e «Centro assistenza».
 
-3. **Ricerca**: scrivi un paio di lettere del nome.
+3. **Ricerca**: la lente nell’intestazione. Il campo prende il posto delle schede: scrivi un paio di lettere del nome. La croce chiude la ricerca.
 
 4. **Beneficiario**: una lettera, il nome, a destra il totale del periodo, sotto il nome quante transazioni ci sono state nello stesso periodo e quando è stata l'ultima.
 
@@ -3945,6 +3951,8 @@ Etichette sopra le categorie: «#casa in campagna», «#vacanze», «#a metà».
    Tocca: la schermata del tag ([più sotto](#payees-tags-tag)). Tieni premuto: un menu, «Rinomina», «Conguaglio», «Nascondi dalla scelta». Scorri a sinistra per rinominare, a destra per eliminare.
 
 8. **«+ Nuovo tag»**: aggiungere un tag a mano. Di solito i tag si creano direttamente nel modulo della transazione.
+
+La lente e «⋮» nell’intestazione ci sono anche in questa scheda: ricerca di un tag per nome, «Suggerimenti» sui tag e «Centro assistenza».
 
 ### La schermata del tag {#payees-tags-tag}
 
@@ -4263,6 +4271,93 @@ L'app ti ricorda una scadenza con una notifica: «Oggi: …», «Domani: …» o
 **«Obiettivi»**: se una categoria ha un pagamento pianificato, la scheda dell'obiettivo propone «Dal pagamento pianificato: …». Approfondisci nell'articolo [«Obiettivi»](#goals-new).
 
 **Riepilogo settimanale**: se è attivo, comprende i pagamenti pianificati in arrivo. Approfondisci in [«Impostazioni» → «Promemoria»](#settings-reminders).
+
+## Schermi e dispositivi {#devices}
+
+L'app si adatta allo schermo: telefono in mano o in orizzontale, pieghevole aperto, tablet, schermo diviso e Chromebook con mouse e tastiera.
+
+*da sola, in base alla dimensione della finestra*
+
+### Come si sceglie la vista {#devices-how}
+
+La vista non dipende dal modello del dispositivo, ma dalla dimensione della finestra dell'app. Ruoti il telefono, apri il pieghevole, ridimensioni la finestra su un Chromebook: la vista cambia subito. La schermata aperta e quanto hai scritto nel modulo restano.
+
+| Finestra | Vista |
+|---|---|
+| Più alta che larga | La vista solita del telefono: schede in una barra in basso. |
+| Più larga che alta, e abbastanza larga | La vista orizzontale: schede in una colonna a destra, tabelle e schede affiancate. |
+| Stretta e bassa: metà di uno schermo diviso | La vista solita del telefono, solo più bassa. |
+
+### Telefono in orizzontale {#devices-phone}
+
+Ruota il telefono: «Budget» diventa una tabella e le schede passano in una colonna a destra. Tocca un'immagine per aprirla a schermo intero.
+
+[Telefono in orizzontale: Budget diviso a metà, categorie e Disponibile a sinistra, scheda della categoria a destra; colonna delle schede a destra]
+
+1. **Schede**: in una colonna a destra, con «+» sotto. Scanner e voce sono nel modulo della transazione: su uno schermo basso non c'è posto.
+
+2. **Tocco su una categoria**: lo schermo si divide a metà, il nome e «Disponibile» a sinistra, la scheda della categoria a destra. Tocca di nuovo la stessa riga o il tasto indietro del telefono e torna la tabella intera.
+
+   *Come funziona:*
+   Il numero nella colonna «Pianificato» apre subito la calcolatrice, senza la scheda. «Obiettivi» dal menu «⋮» si aprono allo stesso modo: a metà, con la stessa categoria.
+
+3. **Scheda della categoria**: la stessa della [schermata della categoria](#category): riepilogo, obiettivo, nota, tendenze e operazioni. Tocca l'importo «Pianificato» per aprire la calcolatrice.
+
+##### Modulo della transazione in orizzontale
+
+Campi a sinistra, calcolatrice dell'importo a destra, come nel modulo «Nuovo conto». Con la calcolatrice chiusa, in basso compare «Salva».
+
+### Pieghevole e tablet {#devices-fold}
+
+Un pieghevole aperto e un tablet in orizzontale mostrano la tabella intera e la scheda accanto.
+
+[Pieghevole 4:3: tabella del Budget con le colonne Pianificato, Speso, Disponibile, scheda della categoria a destra, colonna delle schede con scanner, voce e +]
+
+1. **Schede e pulsanti di inserimento**: in una colonna a destra, in alto le schede, sotto scanner, voce e «+».
+
+2. **La tabella intera**: «Pianificato», «Speso», «Disponibile». La riga scelta è evidenziata.
+
+3. **Scheda della categoria**: a destra, la tabella resta. La scheda mostra lo stesso mese della tabella.
+
+### Schermo quadrato {#devices-square}
+
+Lo schermo interno di alcuni pieghevoli è quasi quadrato. La finestra non è più larga che alta: le schede restano in basso, come sul telefono, e «Panoramica» passa a due colonne.
+
+[Schermo quadrato: Panoramica in due colonne, barra delle schede in basso]
+
+1. **Schede**: in una barra in basso, come sul telefono.
+
+##### Ordine dei blocchi nelle colonne
+
+Quando «Panoramica» ha due o tre colonne, ha un ordine proprio, separato dalla vista solita. In «⋮» → «Widget» i blocchi stanno sotto «Colonna sinistra» e «Colonna destra», e puoi trascinare un blocco nell'altra. Ruoti lo schermo: ogni vista torna come l'hai impostata. Di più nell'articolo [«Panoramica»](#overview-widgets).
+
+### Schermo diviso {#devices-split}
+
+L'app funziona in metà schermo accanto a un'altra: per esempio l'app della banca, mentre controlli le spese.
+
+[Schermo diviso: Attività in metà schermo, chip dei filtri, data di oggi, operazioni, pulsante + e barra delle schede]
+
+1. **La vista solita del telefono**, solo più bassa. I pulsanti di scanner e voce si chiudono in «+» quando scorri la lista verso il basso.
+
+##### PIN nello schermo diviso
+
+Mentre tocchi nell'altra finestra, l'app resta visibile. La tendina del PIN la copre solo quando esci del tutto dall'app.
+
+### Chromebook, mouse e tastiera {#devices-chromebook}
+
+Su un Chromebook l'app si installa da Google Play, come su un telefono. I Chromebook con processore Intel e AMD hanno una versione propria: Play la sceglie da solo.
+
+##### Finestra
+
+Allarga, restringi o massimizza la finestra: la vista la segue, come quando ruoti un telefono.
+
+##### Mouse
+
+La rotellina scorre le liste, e le file di chip e riquadri di lato.
+
+##### Tastiera
+
+L'importo nella calcolatrice si scrive da tastiera: cifre, più, meno, per e diviso; Invio — «Fatto», Backspace — cancella.
 
 ## Cloud e backup {#sync}
 

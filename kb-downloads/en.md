@@ -1721,6 +1721,8 @@ Which blocks to show on “Overview” and in what order.
 *How it works:*
 A check mark — the block is shown, empty — hidden. To move a block higher or lower, drag it by the handle on the right. The setting lives on this device: on a tablet, “Overview” can look different than on the phone.
 
+When “Overview” has two or three columns (phone on its side, foldable, tablet), the columns keep their own order: in the sheet the blocks stand under “Left column” and “Right column”, and you can drag a block to the other one. Check marks are shared. Turn the screen — each layout comes back the way you set it.
+
 (C)
 #### Hide amounts
 
@@ -2207,7 +2209,7 @@ All of this category's transactions for the month, by day. Tap any one to open i
 
 ### How to open it {#category-open}
 
-- **“Budget”** — tap a category row. The screen opens on the month selected on “Budget”. That's with the phone upright: in landscape, tapping a table row opens the amount calculator, and on a tablet it opens a panel on the right ([below](#category-tablet)).
+- **“Budget”** — tap a category row. The screen opens on the month selected on “Budget”. That's with the phone upright: in landscape the screen splits in half — the table on the left, the category card on the right ([below](#category-tablet)).
 - **“Overview”** — tap a row in the “Overspent” or “Running out” block.
 - **“Reports”** — tap a list row in “Where the money went” or a tile in “Deviation”. The screen opens on the report's month.
 
@@ -2225,7 +2227,7 @@ The screen scrolls: the summary at the top, then the “Goal”, “Note” and 
 
 4. **“From …”** — how much was left in the envelope from last month.
 
-5. **“Planned for …”** — how much you set aside in this envelope this month. In small print under the amount — what percent of the month's income that is.
+5. **“Planned for …”** — how much you set aside in this envelope this month. In small print under the amount — what percent of the month's income that is. Tap the amount to open the calculator — the same one as for a row on “Budget”.
 
 6. **“Spent in …”** — how much left the envelope this month, after refunds.
 
@@ -2373,6 +2375,8 @@ You can do the same right on “Budget”: swipe the category row left → “Ed
 ### On a tablet {#category-tablet}
 
 On a tablet in landscape, tapping a “Budget” row doesn't take you away from the table: the category's summary, goal, note, trends and transactions appear on the right. The month there is the same as the table's; it has no arrows of its own.
+
+On a phone on its side the screen splits in half: the category name and “Available” on the left, the card on the right. Tap the row again — the full table returns. More in the [“Screens and devices”](#devices-phone) article.
 
 The panel has no “⋮” menu. To hide, rename or delete a category, use its screen: turn the tablet upright and tap the row, or open the category from “Overview” or from “Reports”.
 
@@ -2714,6 +2718,8 @@ One report on screen at a time. At the top is which report and for what period, 
 4. **View** — some reports have several views: donut, bubbles, tiles, table or chart. The choice is remembered for each report.
 
 5. **List** — the same numbers as rows: color, name, amount, percent. Tap a row to open the category or payee screen.
+
+The “⋮” menu in the header: the tab’s “Hints” and “Help Center” — it opens the site article about the report on the screen.
 
 [Report picker sheet: sections Spending, Money flow, Net worth]
 **Choosing a report.** Three sections — by the question the report answers.
@@ -3848,11 +3854,11 @@ Everyone you've paid or received money from. Tap any screenshot to open it full 
 
 [Payees tab: search, Total, this year, Whole Foods −1,111.89, Netflix, Employer +16,800, New payee button]
 
-1. **Tabs** — “Payees” and “Tags”.
+1. **Tabs** — “Payees” and “Tags”. They sit in the screen header.
 
-2. **The “⋮” menu** — the order of the payee list and the period of the total. Explained to the right of the second screenshot.
+2. **The “⋮” menu** — the order of the payee list and the period of the total. Explained to the right of the second screenshot. Also “Hints” and “Help Center”.
 
-3. **Search** — type a couple of letters of the name.
+3. **Search** — the magnifier in the header. The field takes the place of the tabs: type a couple of letters of the name. The cross closes the search.
 
 4. **Payee** — a letter, the name, on the right the total for the period, under the name how many transactions there were in the same period and when the last one was.
 
@@ -3943,6 +3949,8 @@ Labels on top of categories: “#cottage”, “#vacation”, “#split”. How 
    Tap — the tag screen ([below](#payees-tags-tag)). Press and hold — a menu: “Rename”, “Settle up”, “Hide from picker”. Swipe left to rename, right to delete.
 
 8. **“+ New tag”** — add a tag by hand. Usually tags are created right in the transaction form.
+
+The magnifier and “⋮” in the header are on this tab too: search a tag by name, “Hints” about tags and “Help Center”.
 
 ### The tag screen {#payees-tags-tag}
 
@@ -4261,6 +4269,93 @@ The app reminds you of a due date with a notification: “Today: …”, “Tomo
 **“Goals”** — if a category has a scheduled payment, the goal card suggests “From the scheduled payment: …”. More in the article [“Goals”](#goals-new).
 
 **Weekly summary** — if it's on, it includes upcoming scheduled payments. More in [“Settings” → “Reminders”](#settings-reminders).
+
+## Screens and devices {#devices}
+
+The app adapts to the screen: a phone in your hand or on its side, an unfolded foldable, a tablet, split screen, and a Chromebook with a mouse and keyboard.
+
+*automatic, by window size*
+
+### How the layout is chosen {#devices-how}
+
+The layout depends on the size of the app window, not on the device model. Turn the phone, unfold the foldable, resize the window on a Chromebook — the layout changes right away. The open screen and whatever you typed in the form stay.
+
+| Window | Layout |
+|---|---|
+| Taller than wide | The usual phone layout: tabs in a bar at the bottom. |
+| Wider than tall, and wide enough | The landscape layout: tabs in a column on the right, tables and cards side by side. |
+| Narrow and short — half of a split screen | The usual phone layout, just shorter. |
+
+### Phone on its side {#devices-phone}
+
+Turn the phone — “Budget” becomes a table, and the tabs move to a column on the right. Tap a screenshot to open it full screen.
+
+[Phone on its side: Budget split in half — categories and Available on the left, the category card on the right; tab column on the right]
+
+1. **Tabs** — in a column on the right, with “+” below them. The scanner and voice input are in the transaction form: a short screen has no room for them.
+
+2. **Tapping a category** — the screen splits in half: the name and “Available” on the left, the category card on the right. Tap the same row again or the phone's back button — the full table returns.
+
+   *How it works:*
+   The number in the “Planned” column of the table opens the calculator directly, without the card. “Goals” from the “⋮” menu open the same way — split in half, with the same category.
+
+3. **Category card** — the same as on the [category screen](#category): summary, goal, note, trends and transactions. Tap the “Planned” amount to open the calculator.
+
+##### Transaction form on its side
+
+Fields on the left, the amount calculator on the right — like the “New account” form. Collapse the calculator and the “Save” button appears at the bottom.
+
+### Foldable and tablet {#devices-fold}
+
+An unfolded foldable and a tablet in landscape show the full table with the card next to it.
+
+[Foldable 4:3: Budget table with Planned, Spent and Available columns, the category card on the right, tab column with scanner, voice and + buttons]
+
+1. **Tabs and entry buttons** — in a column on the right: tabs at the top, the scanner, voice and “+” below.
+
+2. **The full table** — “Planned”, “Spent”, “Available”. The selected row is highlighted.
+
+3. **Category card** — on the right; the table stays. The card shows the same month as the table.
+
+### Square screen {#devices-square}
+
+The inner screen of some foldables is almost square. The window is no wider than it is tall, so the tabs stay at the bottom, as on a phone, and “Overview” shows two columns.
+
+[Square screen: Overview in two columns, tab bar at the bottom]
+
+1. **Tabs** — in a bar at the bottom, as on a phone.
+
+##### Block order in columns
+
+When “Overview” has two or three columns, it keeps its own block order, separate from the usual layout. In “⋮” → “Widgets” the blocks stand under “Left column” and “Right column”, and you can drag a block to the other one. Turn the screen — each layout comes back the way you set it. More in the [“Overview”](#overview-widgets) article.
+
+### Split screen {#devices-split}
+
+The app works in half of the screen next to another app — for example, your bank app while you check your spending.
+
+[Split screen: Activity in half the screen, filter chips, today's date, transactions, the + button and the tab bar]
+
+1. **The usual phone layout** — just shorter. The scanner and voice buttons fold into “+” when you scroll the list down.
+
+##### PIN in split screen
+
+While you tap in the other window, the app stays visible. The PIN cover hides it only when you leave the app completely.
+
+### Chromebook, mouse and keyboard {#devices-chromebook}
+
+On a Chromebook, install the app from Google Play, as on a phone. Chromebooks with Intel and AMD processors get their own build — Play picks it by itself.
+
+##### Window
+
+Stretch, shrink or maximize the window: the layout follows, as when you turn a phone.
+
+##### Mouse
+
+The wheel scrolls lists, and rows of chips and tiles sideways.
+
+##### Keyboard
+
+Type the amount in the calculator from the keyboard: digits, plus, minus, multiply and divide; Enter — “Done”, Backspace — erase.
 
 ## Cloud and backups {#sync}
 

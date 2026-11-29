@@ -1721,6 +1721,8 @@ Quels blocs afficher sur « Aperçu » et dans quel ordre.
 *Comment ça marche:*
 Une coche — le bloc est visible, vide — caché. Pour monter ou descendre un bloc, tirez-le par la poignée à droite. Le réglage vit sur cet appareil : sur une tablette, « Aperçu » peut être différent de celui du téléphone.
 
+Quand « Aperçu » a deux ou trois colonnes (téléphone en paysage, pliable, tablette), les colonnes ont leur propre ordre : dans la feuille, les blocs sont rangés sous « Colonne de gauche » et « Colonne de droite », et un bloc se glisse dans l’autre. Les coches sont communes. Tournez l’écran — chaque affichage revient tel que vous l’avez réglé.
+
 (C)
 #### Masquer les montants
 
@@ -2207,7 +2209,7 @@ Toutes les opérations de cette catégorie sur le mois, par jour. Touchez-en une
 
 ### Comment l'ouvrir {#category-open}
 
-- **« Budget »** — touchez la ligne d'une catégorie. L'écran s'ouvre sur le mois choisi sur « Budget ». Cela vaut pour le téléphone en position verticale : en paysage, toucher une ligne du tableau ouvre la calculatrice du montant, et sur tablette — un panneau à droite ([plus bas](#category-tablet)).
+- **« Budget »** — touchez la ligne d'une catégorie. L'écran s'ouvre sur le mois choisi sur « Budget ». Cela vaut pour le téléphone en position verticale : en paysage, l’écran se coupe en deux — le tableau à gauche, la carte de la catégorie à droite ([plus bas](#category-tablet)).
 - **« Aperçu »** — touchez une ligne du bloc « Dépassement » ou « Bientôt épuisé ».
 - **« Rapports »** — touchez une ligne de la liste dans « Où est parti l'argent » ou une tuile dans « Écart ». L'écran s'ouvre sur le mois du rapport.
 
@@ -2225,7 +2227,7 @@ L'écran défile : en haut le résumé, puis les cartes « Objectif », « Note 
 
 4. **« Depuis … »** — ce qui restait dans l'enveloppe le mois précédent.
 
-5. **« Prévu pour … »** — ce que vous avez mis dans cette enveloppe ce mois-ci. En petit sous le montant — quel pourcentage du revenu du mois cela représente.
+5. **« Prévu pour … »** — ce que vous avez mis dans cette enveloppe ce mois-ci. En petit sous le montant — quel pourcentage du revenu du mois cela représente. Touchez le montant pour ouvrir la calculatrice — la même que pour une ligne de « Budget ».
 
 6. **« Dépensé en … »** — ce qui est sorti de l'enveloppe ce mois-ci, après remboursements.
 
@@ -2373,6 +2375,8 @@ On peut faire la même chose directement sur « Budget » : faites glisser la li
 ### Sur une tablette {#category-tablet}
 
 Sur une tablette en paysage, toucher une ligne de « Budget » ne quitte pas le tableau : à droite apparaissent le résumé, l'objectif, la note, les tendances et les opérations de cette catégorie. Le mois y est le même que celui du tableau, sans flèches propres.
+
+Sur un téléphone en paysage, l’écran se coupe en deux : le nom de la catégorie et « Disponible » à gauche, la carte à droite. Touchez à nouveau la ligne — le tableau entier revient. Plus de détails dans l’article [« Écrans et appareils »](#devices-phone).
 
 Le panneau n'a pas de menu « ⋮ ». Pour masquer, renommer ou supprimer une catégorie, passez par son écran : remettez la tablette à la verticale et touchez la ligne, ou ouvrez la catégorie depuis « Aperçu » ou « Rapports ».
 
@@ -2714,6 +2718,8 @@ Un seul rapport à l'écran à la fois. En haut — quel rapport et sur quelle p
 4. **Affichage** — certains rapports ont plusieurs affichages : anneau, bulles, tuiles, tableau ou graphique. Le choix est mémorisé pour chaque rapport.
 
 5. **Liste** — les mêmes chiffres en lignes : couleur, nom, montant, pourcentage. Touchez une ligne pour ouvrir l'écran de la catégorie ou du bénéficiaire.
+
+Le menu « ⋮ » de l’en-tête : « Astuces » de l’onglet et « Centre d'aide » — il ouvre sur le site l’article du rapport affiché.
 
 [Fiche de choix du rapport : sections Dépenses, Mouvements d'argent, Patrimoine]
 **Choix du rapport.** Trois sections — selon la question à laquelle répond le rapport.
@@ -3848,11 +3854,11 @@ Tous ceux que vous avez payés et dont vous avez reçu de l'argent. Touchez une 
 
 [Onglet Bénéficiaires : recherche, Total de l'année en cours, Carrefour −1 111,89, Netflix, Employeur +16 800, bouton Nouveau bénéficiaire]
 
-1. **Onglets** — « Bénéficiaires » et « Tags ».
+1. **Onglets** — « Bénéficiaires » et « Tags ». Ils sont dans l’en-tête de l’écran.
 
-2. **Le menu « ⋮ »** — l'ordre de la liste des bénéficiaires et la période du total. Expliqué à droite de la deuxième capture.
+2. **Le menu « ⋮ »** — l'ordre de la liste des bénéficiaires et la période du total. Expliqué à droite de la deuxième capture. On y trouve aussi « Astuces » et « Centre d'aide ».
 
-3. **Recherche** — tapez quelques lettres du nom.
+3. **Recherche** — la loupe dans l’en-tête. Le champ prend la place des onglets : tapez quelques lettres du nom. La croix ferme la recherche.
 
 4. **Bénéficiaire** — une lettre, le nom, à droite le total sur la période, sous le nom le nombre d'opérations sur la même période et la date de la dernière.
 
@@ -3943,6 +3949,8 @@ Des étiquettes par-dessus les catégories : « #campagne », « #vacances », �
    Touchez — l'écran du tag ([plus bas](#payees-tags-tag)). Appui long — un menu : « Renommer », « Règlement », « Masquer du choix ». Faites glisser vers la gauche — renommer, vers la droite — supprimer.
 
 8. **« + Nouveau tag »** — créer un tag à la main. En général, on le crée directement dans le formulaire d'opération.
+
+La loupe et « ⋮ » de l’en-tête sont aussi sur cet onglet : recherche d’un tag par son nom, « Astuces » sur les tags et « Centre d'aide ».
 
 ### L'écran d'un tag {#payees-tags-tag}
 
@@ -4261,6 +4269,93 @@ L'application rappelle l'échéance par une notification : « Aujourd'hui : … 
 **« Objectifs »** — si une catégorie a un paiement planifié, la carte de l'objectif suggère « Depuis le paiement planifié : … ». En détail — l'article [« Objectifs »](#goals-new).
 
 **Résumé de la semaine** — s'il est activé, il contient les paiements planifiés à venir. En détail — dans [« Paramètres » → « Rappels »](#settings-reminders).
+
+## Écrans et appareils {#devices}
+
+L'application s'adapte à l'écran : téléphone en main ou en paysage, pliable ouvert, tablette, écran partagé et Chromebook avec souris et clavier.
+
+*automatique, selon la taille de la fenêtre*
+
+### Comment l'affichage est choisi {#devices-how}
+
+L'affichage ne dépend pas du modèle de l'appareil, mais de la taille de la fenêtre de l'application. Tournez le téléphone, ouvrez le pliable, redimensionnez la fenêtre sur un Chromebook — l'affichage change aussitôt. L'écran ouvert et ce que vous avez saisi dans le formulaire restent.
+
+| Fenêtre | Affichage |
+|---|---|
+| Plus haute que large | L'affichage habituel du téléphone : onglets en barre en bas. |
+| Plus large que haute, et assez large | L'affichage paysage : onglets en colonne à droite, tableaux et cartes côte à côte. |
+| Étroite et basse — moitié d'un écran partagé | L'affichage habituel du téléphone, juste plus bas. |
+
+### Téléphone en paysage {#devices-phone}
+
+Tournez le téléphone — « Budget » devient un tableau, et les onglets passent dans une colonne à droite. Touchez une capture pour l'ouvrir en plein écran.
+
+[Téléphone en paysage : Budget coupé en deux — catégories et Disponible à gauche, carte de la catégorie à droite ; colonne d'onglets à droite]
+
+1. **Onglets** — en colonne à droite, avec « + » en dessous. Le scanner et la saisie vocale sont dans le formulaire de transaction : un écran bas n'a pas de place pour eux.
+
+2. **Toucher une catégorie** — l'écran se coupe en deux : le nom et « Disponible » à gauche, la carte de la catégorie à droite. Touchez à nouveau la même ligne ou le bouton retour du téléphone — le tableau entier revient.
+
+   *Comment ça marche:*
+   Le nombre de la colonne « Prévu » ouvre directement la calculatrice, sans la carte. « Objectifs » du menu « ⋮ » s'ouvrent de la même façon — en deux, avec la même catégorie.
+
+3. **Carte de la catégorie** — la même que sur [l'écran de la catégorie](#category) : résumé, objectif, note, tendances et opérations. Touchez le montant « Prévu » pour ouvrir la calculatrice.
+
+##### Formulaire de transaction en paysage
+
+Champs à gauche, calculatrice du montant à droite — comme dans le formulaire « Nouveau compte ». Calculatrice repliée — le bouton « Enregistrer » apparaît en bas.
+
+### Pliable et tablette {#devices-fold}
+
+Un pliable ouvert et une tablette en paysage montrent le tableau entier et la carte à côté.
+
+[Pliable 4:3 : tableau Budget avec les colonnes Prévu, Dépensé, Disponible, carte de la catégorie à droite, colonne d'onglets avec scanner, voix et +]
+
+1. **Onglets et boutons de saisie** — en colonne à droite : onglets en haut, scanner, voix et « + » en dessous.
+
+2. **Le tableau entier** — « Prévu », « Dépensé », « Disponible ». La ligne choisie est surlignée.
+
+3. **Carte de la catégorie** — à droite, le tableau reste. La carte montre le même mois que le tableau.
+
+### Écran carré {#devices-square}
+
+L'écran intérieur de certains pliables est presque carré. La fenêtre n'est pas plus large que haute — les onglets restent en bas, comme sur un téléphone, et « Aperçu » passe en deux colonnes.
+
+[Écran carré : Aperçu en deux colonnes, barre d'onglets en bas]
+
+1. **Onglets** — en barre en bas, comme sur un téléphone.
+
+##### Ordre des blocs en colonnes
+
+Quand « Aperçu » a deux ou trois colonnes, il garde son propre ordre, distinct de l'affichage habituel. Dans « ⋮ » → « Widgets », les blocs sont rangés sous « Colonne de gauche » et « Colonne de droite », et un bloc se glisse dans l'autre colonne. Tournez l'écran — chaque affichage revient tel que vous l'avez réglé. Plus de détails dans l'article [« Aperçu »](#overview-widgets).
+
+### Écran partagé {#devices-split}
+
+L'application fonctionne dans une moitié de l'écran à côté d'une autre — par exemple l'application de votre banque, quand vous vérifiez vos dépenses.
+
+[Écran partagé : Activité dans une moitié de l'écran, puces de filtre, date du jour, opérations, bouton + et barre d'onglets]
+
+1. **L'affichage habituel du téléphone** — juste plus bas. Les boutons du scanner et de la voix se replient dans « + » quand vous faites défiler la liste vers le bas.
+
+##### Code PIN en écran partagé
+
+Pendant que vous touchez l'autre fenêtre, l'application reste visible. Le volet du code PIN ne la cache que quand vous quittez complètement l'application.
+
+### Chromebook, souris et clavier {#devices-chromebook}
+
+Sur un Chromebook, l'application s'installe depuis Google Play, comme sur un téléphone. Les Chromebook à processeur Intel et AMD ont leur propre version — Play la choisit tout seul.
+
+##### Fenêtre
+
+Étirez, réduisez ou agrandissez la fenêtre : l'affichage suit, comme quand on tourne un téléphone.
+
+##### Souris
+
+La molette fait défiler les listes, et les rangées de puces et de tuiles sur le côté.
+
+##### Clavier
+
+Le montant dans la calculatrice se tape au clavier : chiffres, plus, moins, multiplier et diviser ; Entrée — « Valider », Retour arrière — effacer.
 
 ## Cloud et sauvegardes {#sync}
 

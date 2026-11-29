@@ -1721,6 +1721,8 @@ Qué bloques mostrar en «Resumen» y en qué orden.
 *Cómo funciona:*
 Una marca: el bloque se muestra; vacío: oculto. Para subir o bajar un bloque, arrástralo por el asa de la derecha. El ajuste vive en este dispositivo: en una tableta, «Resumen» puede verse distinto que en el teléfono.
 
+Cuando «Resumen» tiene dos o tres columnas (teléfono en horizontal, plegable, tableta), las columnas tienen su propio orden: en la hoja los bloques están bajo «Columna izquierda» y «Columna derecha», y puedes arrastrar un bloque a la otra. Las marcas son comunes. Gira la pantalla: cada vista vuelve tal como la dejaste.
+
 (C)
 #### Ocultar importes
 
@@ -2207,7 +2209,7 @@ Todas las transacciones del mes de esta categoría, por días. Toca cualquiera p
 
 ### Cómo abrirla {#category-open}
 
-- **«Plan»**: toca la fila de una categoría. La pantalla se abre en el mes elegido en «Plan». Eso es con el teléfono en vertical: en horizontal, tocar una fila de la tabla abre la calculadora del importe, y en una tableta abre un panel a la derecha ([más abajo](#category-tablet)).
+- **«Plan»**: toca la fila de una categoría. La pantalla se abre en el mes elegido en «Plan». Eso es con el teléfono en vertical: en horizontal la pantalla se divide en dos: la tabla a la izquierda y la tarjeta de la categoría a la derecha ([más abajo](#category-tablet)).
 - **«Resumen»**: toca una fila del bloque «Sobregasto» o «Se está acabando».
 - **«Informes»**: toca una fila de la lista en «Adónde fue el dinero» o un mosaico en «Desviación». La pantalla se abre en el mes del informe.
 
@@ -2225,7 +2227,7 @@ La pantalla se desplaza: arriba el resumen, luego las tarjetas «Objetivo», «N
 
 4. **«Desde …»**: cuánto quedaba en el sobre del mes anterior.
 
-5. **«Planificado para …»**: cuánto apartaste en este sobre este mes. En letra pequeña bajo el importe, qué porcentaje de los ingresos del mes es.
+5. **«Planificado para …»**: cuánto apartaste en este sobre este mes. En letra pequeña bajo el importe, qué porcentaje de los ingresos del mes es. Toca el importe para abrir la calculadora, la misma que en una fila de «Plan».
 
 6. **«Gastado en …»**: cuánto salió del sobre este mes, después de los reembolsos.
 
@@ -2373,6 +2375,8 @@ Lo mismo se puede hacer directamente en «Plan»: desliza la fila de la categor�
 ### En una tableta {#category-tablet}
 
 En una tableta en horizontal, tocar una fila de «Plan» no te saca de la tabla: a la derecha aparecen el resumen, el objetivo, la nota, las tendencias y las transacciones de la categoría. El mes ahí es el mismo que el de la tabla; no tiene flechas propias.
+
+En un teléfono en horizontal la pantalla se divide en dos: el nombre de la categoría y «Disponible» a la izquierda, la tarjeta a la derecha. Toca otra vez la fila y vuelve la tabla entera. Más en el artículo [«Pantallas y dispositivos»](#devices-phone).
 
 El panel no tiene menú «⋮». Para ocultar, renombrar o eliminar una categoría, usa su pantalla: pon la tableta en vertical y toca la fila, o abre la categoría desde «Resumen» o desde «Informes».
 
@@ -2714,6 +2718,8 @@ Un informe en pantalla cada vez. Arriba, qué informe y de qué periodo; debajo,
 4. **Vista**: algunos informes tienen varias vistas: anillo, burbujas, mosaicos, tabla o gráfico. La elección se recuerda para cada informe.
 
 5. **Lista**: los mismos números como filas: color, nombre, importe, porcentaje. Toca una fila para abrir la pantalla de la categoría o del beneficiario.
+
+El menú «⋮» de la cabecera: «Consejos» de la pestaña y «Centro de ayuda», que abre en el sitio el artículo del informe que está en pantalla.
 
 [Hoja de elección de informe: secciones Gastos, Movimiento de dinero, Patrimonio]
 **Elegir un informe.** Tres secciones, según la pregunta que responde el informe.
@@ -3848,11 +3854,11 @@ Todos a los que pagaste o de los que recibiste dinero. Toca cualquier captura pa
 
 [Pestaña Beneficiarios: búsqueda, Total del año actual, Mercadona −1.111,89, Netflix, Empresa +16.800, botón Nuevo beneficiario]
 
-1. **Pestañas**: «Beneficiarios» y «Etiquetas».
+1. **Pestañas**: «Beneficiarios» y «Etiquetas». Están en la cabecera de la pantalla.
 
-2. **El menú «⋮»**: el orden de la lista de beneficiarios y el periodo del total. Se explica a la derecha de la segunda captura.
+2. **El menú «⋮»**: el orden de la lista de beneficiarios y el periodo del total. Se explica a la derecha de la segunda captura. Ahí también están «Consejos» y «Centro de ayuda».
 
-3. **Búsqueda**: escribe un par de letras del nombre.
+3. **Búsqueda**: la lupa de la cabecera. El campo ocupa el lugar de las pestañas: escribe un par de letras del nombre. La cruz cierra la búsqueda.
 
 4. **Beneficiario**: una letra, el nombre, a la derecha el total del periodo, y bajo el nombre cuántas transacciones hubo en ese mismo periodo y cuándo fue la última.
 
@@ -3943,6 +3949,8 @@ Marcas por encima de las categorías: «#casa de campo», «#vacaciones», «#a 
    Toca: la pantalla de la etiqueta ([más abajo](#payees-tags-tag)). Mantén pulsado: un menú: «Renombrar», «Liquidación», «Ocultar de la selección». Desliza a la izquierda para renombrar y a la derecha para eliminar.
 
 8. **«+ Nueva etiqueta»**: añadir una etiqueta a mano. Normalmente las etiquetas se crean directamente en el formulario de la transacción.
+
+La lupa y «⋮» de la cabecera también están en esta pestaña: buscar una etiqueta por su nombre, «Consejos» sobre etiquetas y «Centro de ayuda».
 
 ### La pantalla de la etiqueta {#payees-tags-tag}
 
@@ -4261,6 +4269,93 @@ La app te recuerda un vencimiento con una notificación: «Hoy: …», «Mañana
 **«Objetivos»**: si una categoría tiene un pago programado, la tarjeta del objetivo sugiere «Del pago programado: …». Más en el artículo [«Objetivos»](#goals-new).
 
 **Resumen semanal**: si está activado, incluye los próximos pagos programados. Más en [«Ajustes» → «Recordatorios»](#settings-reminders).
+
+## Pantallas y dispositivos {#devices}
+
+La aplicación se adapta a la pantalla: el teléfono en la mano o en horizontal, un plegable abierto, una tableta, la pantalla dividida y un Chromebook con ratón y teclado.
+
+*sola, según el tamaño de la ventana*
+
+### Cómo se elige la vista {#devices-how}
+
+La vista no depende del modelo del dispositivo, sino del tamaño de la ventana de la aplicación. Gira el teléfono, abre el plegable, cambia el tamaño de la ventana en un Chromebook: la vista cambia al momento. La pantalla abierta y lo que escribiste en el formulario se quedan.
+
+| Ventana | Vista |
+|---|---|
+| Más alta que ancha | La vista habitual del teléfono: pestañas en una barra abajo. |
+| Más ancha que alta, y bastante ancha | La vista horizontal: pestañas en una columna a la derecha, tablas y tarjetas lado a lado. |
+| Estrecha y baja: la mitad de una pantalla dividida | La vista habitual del teléfono, solo que más baja. |
+
+### Teléfono en horizontal {#devices-phone}
+
+Gira el teléfono: «Plan» se convierte en una tabla y las pestañas pasan a una columna a la derecha. Toca una captura para abrirla a pantalla completa.
+
+[Teléfono en horizontal: Plan dividido — categorías y Disponible a la izquierda, tarjeta de la categoría a la derecha; columna de pestañas a la derecha]
+
+1. **Pestañas**: en una columna a la derecha, con «+» debajo. El escáner y la voz están en el formulario de transacción: en una pantalla baja no caben.
+
+2. **Tocar una categoría**: la pantalla se divide en dos: el nombre y «Disponible» a la izquierda, la tarjeta de la categoría a la derecha. Toca otra vez la misma fila o el botón atrás del teléfono y vuelve la tabla entera.
+
+   *Cómo funciona:*
+   El número de la columna «Planificado» abre la calculadora directamente, sin la tarjeta. «Objetivos» del menú «⋮» se abren igual: en dos mitades, con la misma categoría.
+
+3. **Tarjeta de la categoría**: la misma que en la [pantalla de la categoría](#category): resumen, objetivo, nota, tendencias y operaciones. Toca el importe «Planificado» para abrir la calculadora.
+
+##### Formulario de transacción en horizontal
+
+Campos a la izquierda y la calculadora del importe a la derecha, como en el formulario «Cuenta nueva». Con la calculadora plegada, abajo aparece el botón «Guardar».
+
+### Plegable y tableta {#devices-fold}
+
+Un plegable abierto y una tableta en horizontal muestran la tabla entera y la tarjeta al lado.
+
+[Plegable 4:3: tabla de Plan con las columnas Planificado, Gastado, Disponible, tarjeta de la categoría a la derecha, columna de pestañas con escáner, voz y +]
+
+1. **Pestañas y botones de entrada**: en una columna a la derecha: arriba las pestañas, debajo el escáner, la voz y «+».
+
+2. **La tabla entera**: «Planificado», «Gastado», «Disponible». La fila elegida se resalta.
+
+3. **Tarjeta de la categoría**: a la derecha, la tabla se queda. La tarjeta muestra el mismo mes que la tabla.
+
+### Pantalla cuadrada {#devices-square}
+
+La pantalla interior de algunos plegables es casi cuadrada. La ventana no es más ancha que alta: las pestañas siguen abajo, como en el teléfono, y «Resumen» pasa a dos columnas.
+
+[Pantalla cuadrada: Resumen en dos columnas, barra de pestañas abajo]
+
+1. **Pestañas**: en una barra abajo, como en el teléfono.
+
+##### Orden de los bloques en columnas
+
+Cuando «Resumen» tiene dos o tres columnas, guarda su propio orden, aparte de la vista habitual. En «⋮» → «Widgets» los bloques están bajo «Columna izquierda» y «Columna derecha», y puedes arrastrar un bloque a la otra. Gira la pantalla: cada vista vuelve tal como la dejaste. Más en el artículo [«Resumen»](#overview-widgets).
+
+### Pantalla dividida {#devices-split}
+
+La aplicación funciona en media pantalla junto a otra: por ejemplo, la de tu banco mientras compruebas los gastos.
+
+[Pantalla dividida: Actividad en media pantalla, chips de filtro, la fecha de hoy, operaciones, el botón + y la barra de pestañas]
+
+1. **La vista habitual del teléfono**, solo que más baja. Los botones del escáner y de la voz se pliegan en «+» cuando desplazas la lista hacia abajo.
+
+##### PIN en pantalla dividida
+
+Mientras tocas en la otra ventana, la aplicación sigue visible. La cortina del PIN solo la tapa cuando sales de la aplicación del todo.
+
+### Chromebook, ratón y teclado {#devices-chromebook}
+
+En un Chromebook la aplicación se instala desde Google Play, como en un teléfono. Los Chromebook con procesador Intel y AMD tienen su propia versión: Play la elige solo.
+
+##### Ventana
+
+Estira, encoge o maximiza la ventana: la vista la sigue, como al girar un teléfono.
+
+##### Ratón
+
+La rueda desplaza las listas, y las filas de chips y mosaicos hacia los lados.
+
+##### Teclado
+
+El importe en la calculadora se puede escribir con el teclado: cifras, más, menos, multiplicar y dividir; Intro — «Listo», Retroceso — borrar.
 
 ## Nube y copias de seguridad {#sync}
 

@@ -1721,6 +1721,8 @@ Bütçelerle ilgili her şey tek bir sayfada.
 *Nasıl çalışır:*
 Onay işareti — blok gösterilir, boş — gizlidir. Bir bloğu yukarı ya da aşağı taşımak için sağdaki tutamaktan sürükleyin. Ayar bu cihazda yaşar: tablette “Özet” telefondakinden farklı görünebilir.
 
+“Özet” iki ya da üç sütunlu olduğunda (yatay telefon, katlanabilir, tablet) sütunların kendi sırası vardır: sayfada bloklar “Sol sütun” ve “Sağ sütun” altında durur, bir bloğu öbürüne sürükleyebilirsiniz. İşaretler ortaktır. Ekranı çevirin — her görünüm ayarladığınız gibi geri gelir.
+
 (C)
 #### Tutarları gizle
 
@@ -2207,7 +2209,7 @@ Bu kategorinin ay içindeki tüm işlemleri, günlere göre. Kartını açmak i�
 
 ### Nasıl açılır {#category-open}
 
-- **“Bütçe”** — bir kategori satırına dokunun. Ekran “Bütçe”de seçili ayla açılır. Bu, telefon dikken geçerlidir: yatayda bir tablo satırına dokunmak tutar hesap makinesini açar, tablette ise sağda bir panel açar ([aşağıda](#category-tablet)).
+- **“Bütçe”** — bir kategori satırına dokunun. Ekran “Bütçe”de seçili ayla açılır. Bu, telefon dikken geçerlidir: yatayda ekran ikiye bölünür — solda tablo, sağda kategori kartı ([aşağıda](#category-tablet)).
 - **“Özet”** — “Aşım” ya da “Tükeniyor” bloğundaki bir satıra dokunun.
 - **“Raporlar”** — “Para nereye gitti”deki bir liste satırına ya da “Sapma”daki bir kutucuğa dokunun. Ekran raporun ayıyla açılır.
 
@@ -2225,7 +2227,7 @@ Ekran kaydırılır: üstte özet, sonra “Hedef”, “Not” ve “Harcama e�
 
 4. **“… ayından itibaren”** — zarfta geçen aydan ne kadar kaldığı.
 
-5. **“… için planlanan”** — bu ay bu zarfa ne kadar ayırdığınız. Tutarın altında küçük harflerle — bunun ayın gelirinin yüzde kaçı olduğu.
+5. **“… için planlanan”** — bu ay bu zarfa ne kadar ayırdığınız. Tutarın altında küçük harflerle — bunun ayın gelirinin yüzde kaçı olduğu. Tutara dokunun — hesap makinesi açılır, “Bütçe” satırındakiyle aynı.
 
 6. **“… ayında harcanan”** — iadelerden sonra bu ay zarftan ne kadar çıktığı.
 
@@ -2373,6 +2375,8 @@ Aynısını doğrudan “Bütçe” ekranında da yapabilirsiniz: kategori satı
 ### Tablette {#category-tablet}
 
 Yatay tutulan tablette bir “Bütçe” satırına dokunmak sizi tablodan uzaklaştırmaz: kategorinin özeti, hedefi, notu, eğilimleri ve işlemleri sağda belirir. Oradaki ay tablonunkiyle aynıdır; kendi okları yoktur.
+
+Yatay telefonda ekran ikiye bölünür: solda kategori adı ve “Kullanılabilir”, sağda kart. Satıra yeniden dokunun — tablonun tamamı geri gelir. Ayrıntılar: [“Ekranlar ve cihazlar”](#devices-phone) makalesi.
 
 Panelde “⋮” menüsü yoktur. Bir kategoriyi gizlemek, yeniden adlandırmak ya da silmek için ekranını kullanın: tableti dik çevirin ve satıra dokunun ya da kategoriyi “Özet”ten veya “Raporlar”dan açın.
 
@@ -2714,6 +2718,8 @@ Ekranda her seferinde bir rapor. Üstte hangi rapor ve hangi dönem, altında ra
 4. **Görünüm** — bazı raporların birkaç görünümü vardır: halka, baloncuklar, kutucuklar, tablo ya da grafik. Seçim her rapor için hatırlanır.
 
 5. **Liste** — aynı sayılar satır olarak: renk, ad, tutar, yüzde. Kategori ya da alıcı ekranını açmak için bir satıra dokunun.
+
+Başlıktaki “⋮” menüsü: sekmenin “İpuçları” ve “Bilgi bankası” — sitede ekrandaki raporun makalesini açar.
 
 [Rapor seçme sayfası: Harcamalar, Para hareketi, Varlık bölümleri]
 **Rapor seçimi.** Üç bölüm — raporun yanıtladığı soruya göre.
@@ -3848,11 +3854,11 @@ Alıcılar ve etiketler, onları işlem formuna ilk kez yazdığınızda kendili
 
 [Alıcılar sekmesi: arama, Bu yılın toplamı, Migros −27.801, İşveren +420.000, Netflix, Yeni alıcı düğmesi]
 
-1. **Sekmeler** — “Alıcılar” ve “Etiketler”.
+1. **Sekmeler** — “Alıcılar” ve “Etiketler”. Ekranın başlığında dururlar.
 
-2. **“⋮” menüsü** — alıcı listesinin sırası ve toplamın dönemi. İkinci ekran görüntüsünün sağında anlatılıyor.
+2. **“⋮” menüsü** — alıcı listesinin sırası ve toplamın dönemi. İkinci ekran görüntüsünün sağında anlatılıyor. Orada “İpuçları” ve “Bilgi bankası” da var.
 
-3. **Arama** — adın birkaç harfini yazın.
+3. **Arama** — başlıktaki büyüteç. Alan sekmelerin yerine geçer: adın birkaç harfini yazın. Çarpı aramayı kapatır.
 
 4. **Alıcı** — bir harf, ad, sağda dönemin toplamı, adın altında aynı dönemde kaç işlem olduğu ve sonuncusunun ne zaman olduğu.
 
@@ -3943,6 +3949,8 @@ Kategorilerin üstündeki işaretler: “#yazlık”, “#tatil”, “#yarı ya
    Dokunun — etiket ekranı ([aşağıda](#payees-tags-tag)). Basılı tutun — bir menü: “Yeniden adlandır”, “Hesaplaşma”, “Seçimden gizle”. Yeniden adlandırmak için sola, silmek için sağa kaydırın.
 
 8. **“+ Yeni etiket”** — elle bir etiket ekleyin. Genellikle etiketler doğrudan işlem formunda oluşturulur.
+
+Başlıktaki büyüteç ve “⋮” bu sekmede de var: etiketi adına göre arama, etiketlerle ilgili “İpuçları” ve “Bilgi bankası”.
 
 ### Etiket ekranı {#payees-tags-tag}
 
@@ -4261,6 +4269,93 @@ Uygulama bir vadeyi bir bildirimle hatırlatır: “Bugün: …”, “Yarın: �
 **“Hedefler”** — bir kategorinin planlı ödemesi varsa hedef kartı “Planlı ödemeden: …” önerir. Ayrıntılar [“Hedefler”](#goals-new) makalesinde.
 
 **Haftalık özet** — açıksa yaklaşan planlı ödemeleri içerir. Ayrıntılar [“Ayarlar” → “Hatırlatıcılar”](#settings-reminders) içinde.
+
+## Ekranlar ve cihazlar {#devices}
+
+Uygulama ekrana uyum sağlar: elde ve yatay telefon, açılmış katlanabilir cihaz, tablet, bölünmüş ekran ve fare ile klavyeli Chromebook.
+
+*kendiliğinden, pencere boyutuna göre*
+
+### Görünüm nasıl seçilir {#devices-how}
+
+Görünümü cihazın modeli değil, uygulama penceresinin boyutu belirler. Telefonu çevirin, katlanabilir cihazı açın, Chromebook'ta pencereyi büyütün — görünüm hemen değişir. Açık ekran ve formda yazdıklarınız yerinde kalır.
+
+| Pencere | Görünüm |
+|---|---|
+| Eninden uzun | Telefonun olağan görünümü: sekmeler altta şerit halinde. |
+| Boyundan geniş ve yeterince geniş | Yatay görünüm: sekmeler sağda sütun halinde, tablolar ve kartlar yan yana. |
+| Dar ve alçak — bölünmüş ekranın yarısı | Telefonun olağan görünümü, yalnızca daha alçak. |
+
+### Yatay telefon {#devices-phone}
+
+Telefonu çevirin: “Bütçe” tabloya dönüşür, sekmeler sağdaki sütuna geçer. Tam ekran açmak için bir görsele dokunun.
+
+[Yatay telefon: Bütçe ikiye bölünmüş — solda kategoriler ve Kullanılabilir, sağda kategori kartı; sağda sekme sütunu]
+
+1. **Sekmeler** — sağda sütun halinde, altında “+”. Tarayıcı ve sesli giriş işlem formunda: alçak ekranda onlara yer yok.
+
+2. **Kategoriye dokunmak** — ekran ikiye bölünür: solda ad ve “Kullanılabilir”, sağda kategori kartı. Aynı satıra yeniden ya da telefonun geri tuşuna dokunun — tablonun tamamı geri gelir.
+
+   *Nasıl çalışır:*
+   Tablodaki “Planlanan” sütunundaki sayı hesap makinesini doğrudan, kart olmadan açar. “⋮” menüsündeki “Hedefler” de aynı biçimde açılır — ikiye bölünmüş, aynı kategoriyle.
+
+3. **Kategori kartı** — [kategori ekranındakiyle](#category) aynı: özet, hedef, not, eğilimler ve işlemler. Hesap makinesini açmak için “Planlanan” tutarına dokunun.
+
+##### Yatay işlem formu
+
+Alanlar solda, tutar hesap makinesi sağda — “Yeni hesap” formundaki gibi. Hesap makinesi kapatılınca altta “Kaydet” düğmesi çıkar.
+
+### Katlanabilir ve tablet {#devices-fold}
+
+Açılmış katlanabilir cihaz ve yatay tablet tablonun tamamını ve yanında kartı gösterir.
+
+[Katlanabilir 4:3: Planlanan, Harcanan, Kullanılabilir sütunlu Bütçe tablosu, sağda kategori kartı, tarayıcı, ses ve + düğmeli sekme sütunu]
+
+1. **Sekmeler ve giriş düğmeleri** — sağda sütun halinde: üstte sekmeler, altta tarayıcı, ses ve “+”.
+
+2. **Tablonun tamamı** — “Planlanan”, “Harcanan”, “Kullanılabilir”. Seçili satır vurgulanır.
+
+3. **Kategori kartı** — sağda, tablo yerinde kalır. Kart tabloyla aynı ayı gösterir.
+
+### Kare ekran {#devices-square}
+
+Bazı katlanabilir cihazların iç ekranı neredeyse karedir. Pencere boyundan geniş değil — sekmeler telefondaki gibi altta kalır, “Özet” ise iki sütuna geçer.
+
+[Kare ekran: iki sütunlu Özet, altta sekme şeridi]
+
+1. **Sekmeler** — altta şerit halinde, telefondaki gibi.
+
+##### Sütunlarda blok sırası
+
+“Özet” iki ya da üç sütunlu olduğunda kendi sırasını tutar, olağan görünümden ayrı. “⋮” → “Widget’lar” içinde bloklar “Sol sütun” ve “Sağ sütun” altında durur, bir bloğu öbür sütuna sürükleyebilirsiniz. Ekranı çevirin — her görünüm ayarladığınız gibi geri gelir. Ayrıntılar: [“Özet”](#overview-widgets) makalesi.
+
+### Bölünmüş ekran {#devices-split}
+
+Uygulama ekranın yarısında başka bir uygulamanın yanında çalışır — örneğin harcamaları kontrol ederken bankanızın uygulamasıyla.
+
+[Bölünmüş ekran: ekranın yarısında İşlemler, filtre çipleri, bugünün tarihi, işlemler, + düğmesi ve sekme şeridi]
+
+1. **Telefonun olağan görünümü** — yalnızca daha alçak. Listeyi aşağı kaydırdığınızda tarayıcı ve ses düğmeleri “+” içine katlanır.
+
+##### Bölünmüş ekranda PIN
+
+Öbür pencereye dokunurken uygulama görünür kalır. PIN perdesi onu ancak uygulamadan tamamen çıktığınızda kapatır.
+
+### Chromebook, fare ve klavye {#devices-chromebook}
+
+Chromebook'ta uygulama telefondaki gibi Google Play'den kurulur. Intel ve AMD işlemcili Chromebook'lar için ayrı bir sürüm var — Play onu kendisi seçer.
+
+##### Pencere
+
+Pencereyi genişletin, daraltın ya da ekranı kaplatın: görünüm telefonu çevirdiğinizdeki gibi ona uyar.
+
+##### Fare
+
+Tekerlek listeleri kaydırır; çip ve kutu sıralarını da yana.
+
+##### Klavye
+
+Hesap makinesindeki tutarı klavyeden yazabilirsiniz: rakamlar, artı, eksi, çarpı ve bölü; Enter — “Tamamla”, Backspace — sil.
 
 ## Bulut ve yedekler {#sync}
 

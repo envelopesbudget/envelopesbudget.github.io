@@ -1721,6 +1721,8 @@ Quais blocos mostrar no “Resumo” e em que ordem.
 *Como funciona:*
 Visto — o bloco aparece, vazio — está oculto. Para subir ou descer um bloco, arraste-o pela alça à direita. A configuração fica neste aparelho: num tablet, o “Resumo” pode ser diferente do celular.
 
+Quando o “Resumo” tem duas ou três colunas (celular na horizontal, dobrável, tablet), as colunas têm ordem própria: na folha os blocos ficam sob “Coluna esquerda” e “Coluna direita”, e dá para arrastar um bloco para a outra. As marcações são as mesmas. Girou a tela — cada visualização volta do jeito que você deixou.
+
 (C)
 #### Ocultar valores
 
@@ -2207,7 +2209,7 @@ As “Tendências de gastos” mostram quanto costuma sair por mês. Se você se
 
 ### Como abrir {#category-open}
 
-- **“Plano”** — toque na linha de uma categoria. A tela abre no mês escolhido no “Plano”. Isso com o celular em pé: na horizontal, tocar numa linha da tabela abre a calculadora do valor, e num tablet abre um painel à direita ([abaixo](#category-tablet)).
+- **“Plano”** — toque na linha de uma categoria. A tela abre no mês escolhido no “Plano”. Isso com o celular em pé: na horizontal a tela se divide ao meio — a tabela à esquerda, o cartão da categoria à direita ([abaixo](#category-tablet)).
 - **“Resumo”** — toque numa linha do bloco “Gasto excedido” ou “Acabando”.
 - **“Relatórios”** — toque numa linha da lista em “Para onde foi o dinheiro” ou num bloco em “Desvio”. A tela abre no mês do relatório.
 
@@ -2225,7 +2227,7 @@ A tela rola: o resumo no alto, depois os cartões “Meta”, “Nota” e “Te
 
 4. **“De …”** — quanto sobrou no envelope do mês passado.
 
-5. **“Planejado para …”** — quanto você separou neste envelope neste mês. Em letra pequena embaixo do valor — qual porcentagem da renda do mês isso representa.
+5. **“Planejado para …”** — quanto você separou neste envelope neste mês. Em letra pequena embaixo do valor — qual porcentagem da renda do mês isso representa. Toque no valor para abrir a calculadora — a mesma da linha no “Plano”.
 
 6. **“Gasto em …”** — quanto saiu do envelope neste mês, descontados os reembolsos.
 
@@ -2373,6 +2375,8 @@ Dá para fazer o mesmo direto no “Plano”: deslize a linha da categoria para 
 ### No tablet {#category-tablet}
 
 Num tablet na horizontal, tocar numa linha do “Plano” não tira você da tabela: o resumo, a meta, a nota, as tendências e as transações da categoria aparecem à direita. O mês ali é o mesmo da tabela; ele não tem setas próprias.
+
+No celular na horizontal a tela se divide ao meio: o nome da categoria e “Disponível” à esquerda, o cartão à direita. Toque de novo na linha — a tabela inteira volta. Mais no artigo [“Telas e dispositivos”](#devices-phone).
 
 O painel não tem menu “⋮”. Para ocultar, renomear ou excluir uma categoria, use a tela dela: coloque o tablet em pé e toque na linha, ou abra a categoria pelo “Resumo” ou pelos “Relatórios”.
 
@@ -2714,6 +2718,8 @@ Um relatório por vez na tela. No alto fica qual relatório e de qual período, 
 4. **Visualização** — alguns relatórios têm vários jeitos de ver: rosca, bolhas, blocos, tabela ou gráfico. A escolha fica guardada para cada relatório.
 
 5. **Lista** — os mesmos números em linhas: cor, nome, valor, porcentagem. Toque numa linha para abrir a tela da categoria ou do beneficiário.
+
+O menu “⋮” no cabeçalho: “Dicas” da aba e “Central de ajuda” — abre no site o artigo do relatório que está na tela.
 
 [Folha de escolha do relatório: seções Gastos, Movimentação de dinheiro, Patrimônio]
 **Escolher um relatório.** Três seções — pela pergunta que o relatório responde.
@@ -3848,11 +3854,11 @@ Todos a quem você pagou ou de quem recebeu dinheiro. Toque em qualquer captura 
 
 [Aba Beneficiários: busca, Total do ano atual, Carrefour −3.336,00, Netflix, Empregador +50.400, botão Novo beneficiário]
 
-1. **Abas** — “Beneficiários” e “Tags”.
+1. **Abas** — “Beneficiários” e “Tags”. Elas ficam no cabeçalho da tela.
 
-2. **O menu “⋮”** — a ordem da lista de beneficiários e o período do total. Explicado à direita da segunda captura.
+2. **O menu “⋮”** — a ordem da lista de beneficiários e o período do total. Explicado à direita da segunda captura. Lá também ficam “Dicas” e “Central de ajuda”.
 
-3. **Busca** — digite duas letras do nome.
+3. **Busca** — a lupa no cabeçalho. O campo ocupa o lugar das abas: digite duas letras do nome. O X fecha a busca.
 
 4. **Beneficiário** — uma letra, o nome, à direita o total do período, embaixo do nome quantas transações houve no mesmo período e quando foi a última.
 
@@ -3943,6 +3949,8 @@ Rótulos por cima das categorias: “#sítio”, “#férias”, “#meio a meio
    Toque — a tela da tag ([abaixo](#payees-tags-tag)). Segure o dedo — um menu: “Renomear”, “Acerto de contas”, “Ocultar da seleção”. Deslize para a esquerda para renomear, para a direita para excluir.
 
 8. **“+ Nova tag”** — adicionar uma tag à mão. Normalmente as tags são criadas direto no formulário de transação.
+
+A lupa e o “⋮” do cabeçalho também estão nesta aba: busca de tag pelo nome, “Dicas” sobre tags e “Central de ajuda”.
 
 ### A tela da tag {#payees-tags-tag}
 
@@ -4261,6 +4269,93 @@ O app lembra o vencimento com uma notificação: “Hoje: …”, “Amanhã: �
 **“Metas”** — se uma categoria tem um pagamento programado, o cartão da meta sugere “Do pagamento programado: …”. Mais no artigo [“Metas”](#goals-new).
 
 **Resumo da semana** — se estiver ligado, inclui os próximos pagamentos programados. Mais em [“Configurações” → “Lembretes”](#settings-reminders).
+
+## Telas e dispositivos {#devices}
+
+O aplicativo se ajusta à tela: celular na mão ou na horizontal, dobrável aberto, tablet, tela dividida e Chromebook com mouse e teclado.
+
+*sozinho, pelo tamanho da janela*
+
+### Como a visualização é escolhida {#devices-how}
+
+A visualização não depende do modelo do aparelho, mas do tamanho da janela do aplicativo. Girou o celular, abriu o dobrável, mudou o tamanho da janela no Chromebook — a visualização muda na hora. A tela aberta e o que você digitou no formulário continuam lá.
+
+| Janela | Visualização |
+|---|---|
+| Mais alta que larga | A visualização normal do celular: abas numa barra embaixo. |
+| Mais larga que alta, e larga o bastante | A visualização na horizontal: abas numa coluna à direita, tabelas e cartões lado a lado. |
+| Estreita e baixa — metade de uma tela dividida | A visualização normal do celular, só que mais baixa. |
+
+### Celular na horizontal {#devices-phone}
+
+Gire o celular — o “Plano” vira uma tabela, e as abas vão para uma coluna à direita. Toque numa imagem para abri-la em tela cheia.
+
+[Celular na horizontal: Plano dividido ao meio — categorias e Disponível à esquerda, cartão da categoria à direita; coluna de abas à direita]
+
+1. **Abas** — numa coluna à direita, com “+” embaixo. O leitor e a voz ficam no formulário da transação: numa tela baixa não cabem.
+
+2. **Toque numa categoria** — a tela se divide ao meio: o nome e “Disponível” à esquerda, o cartão da categoria à direita. Toque de novo na mesma linha ou no botão voltar do celular — a tabela inteira volta.
+
+   *Como funciona:*
+   O número da coluna “Planejado” abre a calculadora direto, sem o cartão. “Metas” do menu “⋮” abrem do mesmo jeito — ao meio, com a mesma categoria.
+
+3. **Cartão da categoria** — o mesmo da [tela da categoria](#category): resumo, meta, nota, tendências e operações. Toque no valor “Planejado” para abrir a calculadora.
+
+##### Formulário da transação na horizontal
+
+Campos à esquerda, calculadora do valor à direita — como no formulário “Nova conta”. Com a calculadora recolhida, embaixo aparece “Salvar”.
+
+### Dobrável e tablet {#devices-fold}
+
+Um dobrável aberto e um tablet na horizontal mostram a tabela inteira e o cartão ao lado.
+
+[Dobrável 4:3: tabela do Plano com as colunas Planejado, Gasto, Disponível, cartão da categoria à direita, coluna de abas com leitor, voz e +]
+
+1. **Abas e botões de entrada** — numa coluna à direita: abas em cima, leitor, voz e “+” embaixo.
+
+2. **A tabela inteira** — “Planejado”, “Gasto”, “Disponível”. A linha escolhida fica destacada.
+
+3. **Cartão da categoria** — à direita, a tabela fica. O cartão mostra o mesmo mês da tabela.
+
+### Tela quadrada {#devices-square}
+
+A tela interna de alguns dobráveis é quase quadrada. A janela não é mais larga que alta — as abas ficam embaixo, como no celular, e o “Resumo” passa a duas colunas.
+
+[Tela quadrada: Resumo em duas colunas, barra de abas embaixo]
+
+1. **Abas** — numa barra embaixo, como no celular.
+
+##### Ordem dos blocos nas colunas
+
+Quando o “Resumo” tem duas ou três colunas, ele tem uma ordem própria, separada da visualização normal. Em “⋮” → “Widgets” os blocos ficam sob “Coluna esquerda” e “Coluna direita”, e dá para arrastar um bloco para a outra. Girou a tela — cada visualização volta do jeito que você deixou. Mais no artigo [“Resumo”](#overview-widgets).
+
+### Tela dividida {#devices-split}
+
+O aplicativo funciona em metade da tela ao lado de outro — por exemplo, o do seu banco, enquanto você confere os gastos.
+
+[Tela dividida: Transações em metade da tela, chips de filtro, data de hoje, operações, botão + e barra de abas]
+
+1. **A visualização normal do celular** — só que mais baixa. Os botões do leitor e da voz se recolhem no “+” quando você rola a lista para baixo.
+
+##### PIN na tela dividida
+
+Enquanto você toca na outra janela, o aplicativo continua visível. A cortina do PIN só o cobre quando você sai do aplicativo de vez.
+
+### Chromebook, mouse e teclado {#devices-chromebook}
+
+No Chromebook o aplicativo é instalado pelo Google Play, como no celular. Chromebooks com processador Intel e AMD têm uma versão própria — o Play escolhe sozinho.
+
+##### Janela
+
+Estique, encolha ou maximize a janela: a visualização acompanha, como ao girar o celular.
+
+##### Mouse
+
+A rodinha rola as listas, e as fileiras de chips e blocos para o lado.
+
+##### Teclado
+
+O valor na calculadora pode ser digitado no teclado: números, mais, menos, multiplicar e dividir; Enter — “Concluir”, Backspace — apagar.
 
 ## Nuvem e backups {#sync}
 

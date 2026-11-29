@@ -1721,6 +1721,8 @@ Które bloki pokazywać na ekranie „Przegląd” i w jakiej kolejności.
 *Jak to działa:*
 Ptaszek — blok widoczny, pusto — ukryty. Żeby przesunąć blok wyżej albo niżej, przeciągnij go za uchwyt po prawej. Ustawienie mieszka na tym urządzeniu: na tablecie „Przegląd” może wyglądać inaczej niż na telefonie.
 
+Gdy „Przegląd” ma dwie lub trzy kolumny (telefon w poziomie, składany, tablet), kolumny mają własną kolejność: w arkuszu bloki stoją pod „Lewa kolumna” i „Prawa kolumna”, a blok można przeciągnąć do sąsiedniej. Znaczniki są wspólne. Obrócisz ekran — każdy widok wraca taki, jak go ustawiono.
+
 (C)
 #### Ukryj kwoty
 
@@ -2207,7 +2209,7 @@ Wszystkie transakcje tej kategorii za miesiąc, według dni. Dotknij dowolnej, b
 
 ### Jak otworzyć {#category-open}
 
-- **„Budżet”** — dotknij wiersza kategorii. Ekran otworzy się na miesiącu wybranym na ekranie „Budżet”. To przy telefonie w pionie: w poziomie dotknięcie wiersza tabeli otwiera kalkulator kwoty, a na tablecie — panel po prawej ([niżej](#category-tablet)).
+- **„Budżet”** — dotknij wiersza kategorii. Ekran otworzy się na miesiącu wybranym na ekranie „Budżet”. To przy telefonie w pionie: w poziomie ekran dzieli się na pół — po lewej tabela, po prawej karta kategorii ([niżej](#category-tablet)).
 - **„Przegląd”** — dotknij wiersza w bloku „Przekroczenie” albo „Kończy się”.
 - **„Raporty”** — dotknij wiersza listy w „Gdzie poszły pieniądze” albo kafelka w „Odchylenie”. Ekran otworzy się na miesiącu raportu.
 
@@ -2225,7 +2227,7 @@ Ekran się przewija: na górze podsumowanie, potem karty „Cel”, „Notatka�
 
 4. **„Od …”** — ile zostało w kopercie z poprzedniego miesiąca.
 
-5. **„Zaplanowano na …”** — ile odłożyłeś w tej kopercie w tym miesiącu. Drobnym drukiem pod kwotą — jaki to procent dochodu miesiąca.
+5. **„Zaplanowano na …”** — ile odłożyłeś w tej kopercie w tym miesiącu. Drobnym drukiem pod kwotą — jaki to procent dochodu miesiąca. Dotknij kwoty, aby otworzyć kalkulator — ten sam co przy wierszu w „Budżet”.
 
 6. **„Wydano …”** — ile wyszło z koperty w tym miesiącu, po odjęciu zwrotów.
 
@@ -2373,6 +2375,8 @@ To samo można zrobić od razu na ekranie „Budżet”: przesuń wiersz kategor
 ### Na tablecie {#category-tablet}
 
 Na tablecie w poziomie dotknięcie wiersza na ekranie „Budżet” nie zabiera Cię z tabeli: podsumowanie kategorii, cel, notatka, trendy i transakcje pojawiają się po prawej. Miesiąc jest tam ten sam co w tabeli; własnych strzałek nie ma.
+
+Na telefonie w poziomie ekran dzieli się na pół: po lewej nazwa kategorii i „Dostępne”, po prawej karta. Dotknij wiersza jeszcze raz — wraca cała tabela. Więcej w artykule [„Ekrany i urządzenia”](#devices-phone).
 
 Panel nie ma menu „⋮”. Żeby ukryć, zmienić nazwę albo usunąć kategorię, użyj jej ekranu: obróć tablet pionowo i dotknij wiersza albo otwórz kategorię z ekranu „Przegląd” lub z ekranu „Raporty”.
 
@@ -2714,6 +2718,8 @@ Na ekranie jeden raport naraz. Na górze — który raport i za jaki okres, pod 
 4. **Widok** — niektóre raporty mają kilka widoków: pierścień, bąbelki, kafelki, tabela albo wykres. Wybór jest zapamiętywany dla każdego raportu.
 
 5. **Lista** — te same liczby jako wiersze: kolor, nazwa, kwota, procent. Dotknij wiersza, by otworzyć ekran kategorii albo odbiorcy.
+
+Menu „⋮” w nagłówku: „Wskazówki” zakładki i „Baza wiedzy” — otworzy na stronie artykuł o raporcie, który jest na ekranie.
 
 [Arkusz wyboru raportu: sekcje Wydatki, Przepływy pieniędzy, Majątek]
 **Wybór raportu.** Trzy sekcje — według pytania, na które odpowiada raport.
@@ -3848,11 +3854,11 @@ Wszyscy, którym płaciłeś albo od których dostawałeś pieniądze. Dotknij d
 
 [Zakładka Odbiorcy: wyszukiwanie, Suma z bieżącego roku, Biedronka −3336, Netflix, Pracodawca +50 400, przycisk Nowy odbiorca]
 
-1. **Zakładki** — „Odbiorcy” i „Tagi”.
+1. **Zakładki** — „Odbiorcy” i „Tagi”. Są w nagłówku ekranu.
 
-2. **Menu „⋮”** — kolejność listy odbiorców i okres sumy. Opisane po prawej od drugiego zrzutu.
+2. **Menu „⋮”** — kolejność listy odbiorców i okres sumy. Opisane po prawej od drugiego zrzutu. Tam też „Wskazówki” i „Baza wiedzy”.
 
-3. **Wyszukiwanie** — wpisz kilka liter nazwy.
+3. **Wyszukiwanie** — lupa w nagłówku. Pole staje w miejscu zakładek: wpisz kilka liter nazwy. Krzyżyk zamyka wyszukiwanie.
 
 4. **Odbiorca** — litera, nazwa, po prawej suma za okres, pod nazwą — ile było transakcji w tym samym okresie i kiedy ostatnia.
 
@@ -3943,6 +3949,8 @@ Etykiety ponad kategoriami: „#działka”, „#urlop”, „#na pół”. Jak 
    Dotknij — ekran tagu ([niżej](#payees-tags-tag)). Przytrzymaj — menu: „Zmień nazwę”, „Rozliczenie”, „Ukryj z wyboru”. Przesuń w lewo, by zmienić nazwę, w prawo, by usunąć.
 
 8. **„+ Nowy tag”** — dodaj tag ręcznie. Zwykle tagi tworzy się od razu w formularzu transakcji.
+
+Lupa i „⋮” w nagłówku są też na tej zakładce: szukanie tagu po nazwie, „Wskazówki” o tagach i „Baza wiedzy”.
 
 ### Ekran tagu {#payees-tags-tag}
 
@@ -4261,6 +4269,93 @@ Aplikacja przypomina o terminie powiadomieniem: „Dziś: …”, „Jutro: …�
 **„Cele”** — jeśli kategoria ma płatność zaplanowaną, karta celu podpowiada „Z płatności zaplanowanej: …”. Więcej w artykule [„Cele”](#goals-new).
 
 **Podsumowanie tygodnia** — jeśli jest włączone, zawiera nadchodzące płatności zaplanowane. Więcej w [„Ustawienia” → „Przypomnienia”](#settings-reminders).
+
+## Ekrany i urządzenia {#devices}
+
+Aplikacja dopasowuje się do ekranu: telefon w dłoni i w poziomie, rozłożony składany, tablet, podzielony ekran i Chromebook z myszą i klawiaturą.
+
+*sama, według rozmiaru okna*
+
+### Jak wybierany jest widok {#devices-how}
+
+Widok zależy nie od modelu urządzenia, ale od rozmiaru okna aplikacji. Obrócisz telefon, rozłożysz składany, zmienisz rozmiar okna na Chromebooku — widok zmienia się od razu. Otwarty ekran i to, co wpisano w formularzu, zostają.
+
+| Okno | Widok |
+|---|---|
+| Wyższe niż szersze | Zwykły widok telefonu: karty paskiem na dole. |
+| Szersze niż wyższe i dość szerokie | Widok poziomy: karty kolumną po prawej, tabele i karty obok siebie. |
+| Wąskie i niskie — połowa podzielonego ekranu | Zwykły widok telefonu, tylko niższy. |
+
+### Telefon w poziomie {#devices-phone}
+
+Obróć telefon — „Budżet” stanie się tabelą, a karty przejdą do kolumny po prawej. Dotknij kadru, aby otworzyć go na cały ekran.
+
+[Telefon w poziomie: Budżet na pół — po lewej kategorie i Dostępne, po prawej karta kategorii; kolumna kart po prawej]
+
+1. **Karty** — kolumną po prawej, pod nimi „+”. Skaner i głos są w formularzu transakcji: na niskim ekranie nie ma na nie miejsca.
+
+2. **Dotknięcie kategorii** — ekran dzieli się na pół: po lewej nazwa i „Dostępne”, po prawej karta kategorii. Dotknij tego samego wiersza jeszcze raz albo przycisku wstecz telefonu — wraca cała tabela.
+
+   *Jak to działa:*
+   Liczba w kolumnie „Zaplanowano” od razu otwiera kalkulator, bez karty. „Cele” z menu „⋮” otwierają się tak samo — na pół, z tą samą kategorią.
+
+3. **Karta kategorii** — ta sama co na [ekranie kategorii](#category): podsumowanie, cel, notatka, trendy i operacje. Dotknij kwoty „Zaplanowano”, aby otworzyć kalkulator.
+
+##### Formularz transakcji w poziomie
+
+Pola po lewej, kalkulator kwoty po prawej — jak w formularzu „Nowe konto”. Po zwinięciu kalkulatora na dole pojawia się „Zapisz”.
+
+### Składany i tablet {#devices-fold}
+
+Rozłożony składany i tablet w poziomie pokazują całą tabelę i kartę obok.
+
+[Składany 4:3: tabela Budżetu z kolumnami Zaplanowano, Wydano, Dostępne, po prawej karta kategorii, kolumna kart ze skanerem, głosem i +]
+
+1. **Karty i przyciski wprowadzania** — kolumną po prawej: u góry karty, niżej skaner, głos i „+”.
+
+2. **Cała tabela** — „Zaplanowano”, „Wydano”, „Dostępne”. Wybrany wiersz jest podświetlony.
+
+3. **Karta kategorii** — po prawej, tabela zostaje. Karta pokazuje ten sam miesiąc co tabela.
+
+### Kwadratowy ekran {#devices-square}
+
+Wewnętrzny ekran niektórych składanych jest prawie kwadratowy. Okno nie jest szersze niż wyższe — karty zostają na dole jak w telefonie, a „Przegląd” układa się w dwie kolumny.
+
+[Kwadratowy ekran: Przegląd w dwóch kolumnach, pasek kart na dole]
+
+1. **Karty** — paskiem na dole, jak w telefonie.
+
+##### Kolejność bloków w kolumnach
+
+Gdy „Przegląd” ma dwie lub trzy kolumny, ma własną kolejność, osobno od zwykłego widoku. W „⋮” → „Widżety” bloki stoją pod „Lewa kolumna” i „Prawa kolumna”, a blok można przeciągnąć do sąsiedniej. Obrócisz ekran — każdy widok wraca taki, jak go ustawiono. Więcej w artykule [„Przegląd”](#overview-widgets).
+
+### Podzielony ekran {#devices-split}
+
+Aplikacja działa w połowie ekranu obok innej — na przykład obok aplikacji banku, gdy sprawdzasz wydatki.
+
+[Podzielony ekran: Transakcje w połowie ekranu, chipy filtra, dzisiejsza data, operacje, przycisk + i pasek kart]
+
+1. **Zwykły widok telefonu** — tylko niższy. Przyciski skanera i głosu zwijają się do „+”, gdy przewijasz listę w dół.
+
+##### PIN na podzielonym ekranie
+
+Gdy dotykasz drugiego okna, aplikacja pozostaje widoczna. Zasłona PIN-u zakrywa ją dopiero, gdy całkiem wychodzisz z aplikacji.
+
+### Chromebook, mysz i klawiatura {#devices-chromebook}
+
+Na Chromebooku aplikację instaluje się z Google Play, jak na telefonie. Chromebooki z procesorami Intel i AMD mają własną wersję — Play wybierze ją sam.
+
+##### Okno
+
+Okno można rozciągnąć, zwęzić i zmaksymalizować: widok podąża za nim jak przy obrocie telefonu.
+
+##### Mysz
+
+Kółko przewija listy, a rzędy chipów i kafelków — w bok.
+
+##### Klawiatura
+
+Kwotę w kalkulatorze można wpisać z klawiatury: cyfry, plus, minus, mnożenie i dzielenie; Enter — „Zatwierdź”, Backspace — skasuj.
 
 ## Chmura i kopie zapasowe {#sync}
 

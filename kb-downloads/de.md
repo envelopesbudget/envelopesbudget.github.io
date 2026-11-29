@@ -1721,6 +1721,8 @@ Welche Blöcke im „Überblick“ gezeigt werden und in welcher Reihenfolge.
 *So funktioniert es:*
 Ein Häkchen — der Block wird gezeigt, leer — verborgen. Um einen Block höher oder tiefer zu schieben, ziehen Sie ihn am Griff rechts. Die Einstellung gilt für dieses Gerät: Auf einem Tablet kann der „Überblick“ anders aussehen als auf dem Telefon.
 
+Hat der „Überblick“ zwei oder drei Spalten (Telefon quer, Faltgerät, Tablet), gilt für die Spalten eine eigene Reihenfolge: Im Blatt stehen die Blöcke unter „Linke Spalte“ und „Rechte Spalte“, und ein Block lässt sich in die andere ziehen. Die Häkchen gelten für alle Ansichten. Bildschirm drehen — jede Ansicht kommt so zurück, wie Sie sie eingerichtet haben.
+
 (C)
 #### Beträge ausblenden
 
@@ -2207,7 +2209,7 @@ Alle Buchungen dieser Kategorie im Monat, nach Tagen. Tippen Sie auf eine, um ih
 
 ### Wie man sie öffnet {#category-open}
 
-- **„Budget“** — auf die Zeile einer Kategorie tippen. Die Seite öffnet sich im Monat, der im „Budget“ gewählt ist. Das gilt bei aufrechtem Telefon: Im Querformat öffnet Tippen auf eine Tabellenzeile den Betragsrechner, und auf dem Tablet eine Leiste rechts ([unten](#category-tablet)).
+- **„Budget“** — auf die Zeile einer Kategorie tippen. Die Seite öffnet sich im Monat, der im „Budget“ gewählt ist. Das gilt bei aufrechtem Telefon: Im Querformat teilt sich der Bildschirm — links die Tabelle, rechts die Karte der Kategorie ([unten](#category-tablet)).
 - **„Überblick“** — auf eine Zeile im Block „Überzogen“ oder „Geht zur Neige“ tippen.
 - **„Berichte“** — auf eine Listenzeile in „Wohin das Geld ging“ oder eine Kachel in „Abweichung“ tippen. Die Seite öffnet sich im Monat des Berichts.
 
@@ -2225,7 +2227,7 @@ Die Seite lässt sich scrollen: oben die Übersicht, dann die Karten „Ziel“,
 
 4. **„Aus …“** — wie viel aus dem Vormonat im Umschlag übrig war.
 
-5. **„Geplant für …“** — wie viel Sie diesen Monat in diesen Umschlag gelegt haben. Klein unter dem Betrag — wie viel Prozent des Monatseinkommens das ist.
+5. **„Geplant für …“** — wie viel Sie diesen Monat in diesen Umschlag gelegt haben. Klein unter dem Betrag — wie viel Prozent des Monatseinkommens das ist. Tippen auf den Betrag öffnet den Rechner — denselben wie bei einer Zeile im „Budget“.
 
 6. **„Ausgegeben im …“** — wie viel diesen Monat den Umschlag verlassen hat, nach Erstattungen.
 
@@ -2373,6 +2375,8 @@ Dasselbe geht direkt im „Budget“: die Zeile der Kategorie nach links wischen
 ### Auf dem Tablet {#category-tablet}
 
 Auf dem Tablet im Querformat führt Tippen auf eine Zeile des „Budgets“ nicht von der Tabelle weg: Übersicht, Ziel, Notiz, Trends und Buchungen der Kategorie erscheinen rechts. Der Monat dort ist derselbe wie in der Tabelle; eigene Pfeile hat er nicht.
+
+Auf dem Telefon quer teilt sich der Bildschirm: links Name der Kategorie und „Verfügbar“, rechts die Karte. Tippen Sie erneut auf die Zeile — die ganze Tabelle ist wieder da. Mehr im Artikel [„Bildschirme und Geräte“](#devices-phone).
 
 Die Leiste hat kein Menü „⋮“. Um eine Kategorie auszublenden, umzubenennen oder zu löschen, nutzen Sie ihre Seite: Tablet hochkant drehen und auf die Zeile tippen, oder die Kategorie aus „Überblick“ oder „Berichte“ öffnen.
 
@@ -2714,6 +2718,8 @@ Ein Bericht auf einmal auf dem Bildschirm. Oben steht, welcher Bericht für welc
 4. **Ansicht** — manche Berichte haben mehrere Ansichten: Ring, Blasen, Kacheln, Tabelle oder Diagramm. Die Wahl wird für jeden Bericht gespeichert.
 
 5. **Liste** — dieselben Zahlen als Zeilen: Farbe, Name, Betrag, Prozent. Tippen auf eine Zeile öffnet die Seite der Kategorie oder des Empfängers.
+
+Das Menü „⋮“ im Kopf: „Hinweise“ des Reiters und „Hilfe-Center“ — es öffnet auf der Website den Artikel zum Bericht, der gerade zu sehen ist.
 
 [Blatt zur Berichtsauswahl: Abschnitte Ausgaben, Geldbewegungen, Vermögen]
 **Einen Bericht wählen.** Drei Abschnitte — nach der Frage, die der Bericht beantwortet.
@@ -3848,11 +3854,11 @@ Alle, an die Sie gezahlt oder von denen Sie Geld bekommen haben. Tippen Sie auf 
 
 [Reiter Empfänger: Suche, Summe, dieses Jahr, REWE −1.111,89, Netflix, Arbeitgeber +16.800, Taste Neuer Empfänger]
 
-1. **Reiter** — „Empfänger“ und „Tags“.
+1. **Reiter** — „Empfänger“ und „Tags“. Sie stehen im Kopf des Bildschirms.
 
-2. **Das Menü „⋮“** — die Reihenfolge der Empfängerliste und der Zeitraum der Summe. Erklärt rechts neben dem zweiten Bild.
+2. **Das Menü „⋮“** — die Reihenfolge der Empfängerliste und der Zeitraum der Summe. Erklärt rechts neben dem zweiten Bild. Dort auch „Hinweise“ und „Hilfe-Center“.
 
-3. **Suche** — tippen Sie ein paar Buchstaben des Namens.
+3. **Suche** — die Lupe im Kopf. Das Feld tritt an die Stelle der Reiter: Tippen Sie ein paar Buchstaben des Namens. Das Kreuz schließt die Suche.
 
 4. **Empfänger** — ein Buchstabe, der Name, rechts die Summe für den Zeitraum, unter dem Namen, wie viele Buchungen es im selben Zeitraum gab und wann die letzte war.
 
@@ -3943,6 +3949,8 @@ Markierungen über den Kategorien: „#Datsche“, „#Urlaub“, „#halbe-halb
    Tippen — die Seite des Tags ([unten](#payees-tags-tag)). Lange drücken — ein Menü: „Umbenennen“, „Abrechnung“, „Aus der Auswahl ausblenden“. Nach links wischen zum Umbenennen, nach rechts zum Löschen.
 
 8. **„+ Neuer Tag“** — einen Tag von Hand anlegen. Meist entstehen Tags direkt im Buchungsformular.
+
+Lupe und „⋮“ im Kopf gibt es auch auf diesem Reiter: Tag-Suche nach Namen, „Hinweise“ zu Tags und „Hilfe-Center“.
 
 ### Die Seite eines Tags {#payees-tags-tag}
 
@@ -4261,6 +4269,93 @@ Die App erinnert mit einer Benachrichtigung an einen Termin: „Heute: …“, �
 **„Ziele“** — hat eine Kategorie eine geplante Zahlung, schlägt die Zielkarte „Aus der geplanten Zahlung: …“ vor. Mehr im Artikel [„Ziele“](#goals-new).
 
 **Wochenübersicht** — ist sie an, enthält sie die kommenden geplanten Zahlungen. Mehr in [„Einstellungen“ → „Erinnerungen“](#settings-reminders).
+
+## Bildschirme und Geräte {#devices}
+
+Die App passt sich dem Bildschirm an: Telefon in der Hand und quer, aufgeklapptes Faltgerät, Tablet, geteilter Bildschirm und Chromebook mit Maus und Tastatur.
+
+*von selbst, nach Fenstergröße*
+
+### Wie die Ansicht gewählt wird {#devices-how}
+
+Die Ansicht hängt nicht vom Gerätemodell ab, sondern von der Größe des App-Fensters. Telefon drehen, Faltgerät aufklappen, Fenster auf dem Chromebook ziehen — die Ansicht wechselt sofort. Die offene Seite und Eingaben im Formular bleiben erhalten.
+
+| Fenster | Ansicht |
+|---|---|
+| Höher als breit | Die übliche Telefonansicht: Reiter als Leiste unten. |
+| Breiter als hoch und breit genug | Die Queransicht: Reiter als Spalte rechts, Tabellen und Karten nebeneinander. |
+| Schmal und niedrig — Hälfte eines geteilten Bildschirms | Die übliche Telefonansicht, nur niedriger. |
+
+### Telefon quer {#devices-phone}
+
+Drehen Sie das Telefon — das „Budget“ wird zur Tabelle, und die Reiter wandern in eine Spalte rechts. Tippen Sie auf ein Bild, um es im Vollbild zu öffnen.
+
+[Telefon quer: Budget geteilt — links Kategorien und Verfügbar, rechts die Karte der Kategorie; Reiterspalte rechts]
+
+1. **Reiter** — als Spalte rechts, darunter „+“. Scanner und Spracheingabe gibt es im Buchungsformular: Auf einem niedrigen Bildschirm ist für sie kein Platz.
+
+2. **Tippen auf eine Kategorie** — der Bildschirm teilt sich: links Name und „Verfügbar“, rechts die Karte der Kategorie. Tippen Sie erneut auf dieselbe Zeile oder auf die Zurück-Taste des Telefons — die ganze Tabelle ist wieder da.
+
+   *So funktioniert es:*
+   Die Zahl in der Spalte „Geplant“ öffnet den Rechner direkt, ohne Karte. „Ziele“ aus dem Menü „⋮“ öffnen sich genauso — geteilt, mit derselben Kategorie.
+
+3. **Karte der Kategorie** — dieselbe wie auf der [Seite der Kategorie](#category): Übersicht, Ziel, Notiz, Trends und Buchungen. Tippen Sie auf den Betrag „Geplant“, um den Rechner zu öffnen.
+
+##### Buchungsformular quer
+
+Felder links, Betragsrechner rechts — wie im Formular „Neues Konto“. Rechner eingeklappt — unten erscheint „Speichern“.
+
+### Faltgerät und Tablet {#devices-fold}
+
+Ein aufgeklapptes Faltgerät und ein Tablet im Querformat zeigen die ganze Tabelle und die Karte daneben.
+
+[Faltgerät 4:3: Budget-Tabelle mit den Spalten Geplant, Ausgegeben, Verfügbar, rechts die Karte der Kategorie, Reiterspalte mit Scanner, Sprache und +]
+
+1. **Reiter und Eingabetasten** — als Spalte rechts: oben die Reiter, darunter Scanner, Sprache und „+“.
+
+2. **Die ganze Tabelle** — „Geplant“, „Ausgegeben“, „Verfügbar“. Die gewählte Zeile ist hervorgehoben.
+
+3. **Karte der Kategorie** — rechts, die Tabelle bleibt. Die Karte zeigt denselben Monat wie die Tabelle.
+
+### Quadratischer Bildschirm {#devices-square}
+
+Der innere Bildschirm mancher Faltgeräte ist fast quadratisch. Das Fenster ist nicht breiter als hoch — die Reiter bleiben unten wie beim Telefon, und der „Überblick“ zeigt zwei Spalten.
+
+[Quadratischer Bildschirm: Überblick in zwei Spalten, Reiterleiste unten]
+
+1. **Reiter** — als Leiste unten, wie beim Telefon.
+
+##### Reihenfolge der Blöcke in Spalten
+
+Hat der „Überblick“ zwei oder drei Spalten, gilt eine eigene Reihenfolge, getrennt von der üblichen Ansicht. Unter „⋮“ → „Widgets“ stehen die Blöcke unter „Linke Spalte“ und „Rechte Spalte“, und ein Block lässt sich in die andere ziehen. Bildschirm drehen — jede Ansicht kommt so zurück, wie Sie sie eingerichtet haben. Mehr im Artikel [„Überblick“](#overview-widgets).
+
+### Geteilter Bildschirm {#devices-split}
+
+Die App läuft in einer Hälfte des Bildschirms neben einer anderen — etwa neben der Banking-App, wenn Sie Ausgaben abgleichen.
+
+[Geteilter Bildschirm: Umsätze in einer Hälfte, Filterchips, heutiges Datum, Buchungen, Taste + und Reiterleiste]
+
+1. **Die übliche Telefonansicht** — nur niedriger. Scanner- und Sprachtaste klappen in „+“ ein, wenn Sie die Liste nach unten scrollen.
+
+##### PIN im geteilten Bildschirm
+
+Während Sie im anderen Fenster tippen, bleibt die App sichtbar. Der PIN-Vorhang verdeckt sie erst, wenn Sie die App ganz verlassen.
+
+### Chromebook, Maus und Tastatur {#devices-chromebook}
+
+Auf dem Chromebook installieren Sie die App aus Google Play wie auf dem Telefon. Für Chromebooks mit Intel- und AMD-Prozessoren gibt es einen eigenen Build — Play wählt ihn selbst.
+
+##### Fenster
+
+Fenster aufziehen, verkleinern oder maximieren: Die Ansicht folgt wie beim Drehen des Telefons.
+
+##### Maus
+
+Das Mausrad scrollt Listen, und Reihen von Chips und Kacheln seitwärts.
+
+##### Tastatur
+
+Den Betrag im Rechner können Sie über die Tastatur eingeben: Ziffern, Plus, Minus, Mal und Geteilt; Enter — „Fertig“, Rücktaste — löschen.
 
 ## Cloud und Sicherungen {#sync}
 

@@ -1721,6 +1721,8 @@ Welke blokken op “Overzicht” staan en in welke volgorde.
 *Hoe het werkt:*
 Een vinkje — het blok wordt getoond, leeg — verborgen. Om een blok hoger of lager te zetten, sleep je het aan de greep rechts. De instelling geldt voor dit apparaat: op een tablet kan “Overzicht” er anders uitzien dan op de telefoon.
 
+Heeft het “Overzicht” twee of drie kolommen (liggende telefoon, vouwtoestel, tablet), dan hebben de kolommen een eigen volgorde: in het blad staan de blokken onder “Linkerkolom” en “Rechterkolom”, en je kunt een blok naar de andere slepen. De vinkjes gelden overal. Draai het scherm — elke weergave komt terug zoals je hem instelde.
+
 (C)
 #### Bedragen verbergen
 
@@ -2207,7 +2209,7 @@ Alle transacties van deze categorie in de maand, per dag. Tik op een ervan om de
 
 ### Hoe je het opent {#category-open}
 
-- **“Budget”** — tik op de regel van een categorie. Het scherm opent op de maand die op “Budget” gekozen is. Dat is met de telefoon rechtop: liggend opent tikken op een tabelregel de rekenmachine voor het bedrag, en op een tablet een paneel rechts ([hieronder](#category-tablet)).
+- **“Budget”** — tik op de regel van een categorie. Het scherm opent op de maand die op “Budget” gekozen is. Dat is met de telefoon rechtop: liggend splitst het scherm in tweeën — links de tabel, rechts de kaart van de categorie ([hieronder](#category-tablet)).
 - **“Overzicht”** — tik op een regel in het blok “Overschrijding” of “Raakt op”.
 - **“Rapporten”** — tik op een regel van de lijst in “Waar het geld heen ging” of op een tegel in “Afwijking”. Het scherm opent op de maand van het rapport.
 
@@ -2225,7 +2227,7 @@ Het scherm scrolt: bovenaan het overzicht, dan de kaarten “Doel”, “Notitie
 
 4. **“Vanaf …”** — hoeveel er van vorige maand in de envelop over was.
 
-5. **“Gepland voor …”** — hoeveel je deze maand in deze envelop opzijzette. In kleine letters onder het bedrag — welk percentage van het maandinkomen dat is.
+5. **“Gepland voor …”** — hoeveel je deze maand in deze envelop opzijzette. In kleine letters onder het bedrag — welk percentage van het maandinkomen dat is. Tik op het bedrag om de rekenmachine te openen — dezelfde als bij een regel op “Budget”.
 
 6. **“Uitgegeven in …”** — hoeveel er deze maand uit de envelop ging, na terugbetalingen.
 
@@ -2373,6 +2375,8 @@ Hetzelfde kan meteen op “Budget”: veeg de regel van de categorie naar links 
 ### Op een tablet {#category-tablet}
 
 Op een tablet in liggende stand brengt tikken op een regel van “Budget” je niet weg van de tabel: het overzicht, het doel, de notitie, de trends en de transacties van de categorie verschijnen rechts. De maand daar is dezelfde als die van de tabel; eigen pijlen heeft hij niet.
+
+Op een liggende telefoon splitst het scherm in tweeën: links de naam van de categorie en “Beschikbaar”, rechts de kaart. Tik nog eens op de regel — de hele tabel komt terug. Meer in het artikel [“Schermen en apparaten”](#devices-phone).
 
 Het paneel heeft geen menu “⋮”. Om een categorie te verbergen, hernoemen of verwijderen, gebruik je haar scherm: zet de tablet rechtop en tik op de regel, of open de categorie vanuit “Overzicht” of vanuit “Rapporten”.
 
@@ -2714,6 +2718,8 @@ Eén rapport tegelijk op het scherm. Bovenaan staat welk rapport en voor welke p
 4. **Weergave** — sommige rapporten hebben meerdere weergaven: ring, bellen, tegels, tabel of grafiek. De keuze wordt per rapport onthouden.
 
 5. **Lijst** — dezelfde getallen als regels: kleur, naam, bedrag, percentage. Tik op een regel om het scherm van de categorie of begunstigde te openen.
+
+Het menu “⋮” in de kop: “Tips” van het tabblad en “Kennisbank” — opent op de site het artikel over het rapport dat op het scherm staat.
 
 [Blad voor het kiezen van een rapport: onderdelen Uitgaven, Geldverkeer, Vermogen]
 **Een rapport kiezen.** Drie onderdelen — naar de vraag die het rapport beantwoordt.
@@ -3850,11 +3856,11 @@ Iedereen aan wie je betaalde of van wie je geld kreeg. Tik op een schermafbeeldi
 
 [Tabblad Begunstigden: zoeken, Totaal, dit jaar, Albert Heijn −1.111,89, Netflix, Werkgever +16.800, knop Nieuwe begunstigde]
 
-1. **Tabbladen** — “Begunstigden” en “Tags”.
+1. **Tabbladen** — “Begunstigden” en “Tags”. Ze staan in de kop van het scherm.
 
-2. **Het menu “⋮”** — de volgorde van de lijst met begunstigden en de periode van het totaal. Uitgelegd rechts van de tweede schermafbeelding.
+2. **Het menu “⋮”** — de volgorde van de lijst met begunstigden en de periode van het totaal. Uitgelegd rechts van de tweede schermafbeelding. Daar ook “Tips” en “Kennisbank”.
 
-3. **Zoeken** — typ een paar letters van de naam.
+3. **Zoeken** — het vergrootglas in de kop. Het veld neemt de plaats van de tabbladen in: typ een paar letters van de naam. Het kruisje sluit het zoeken.
 
 4. **Begunstigde** — een letter, de naam, rechts het totaal over de periode, onder de naam hoeveel transacties er in dezelfde periode waren en wanneer de laatste was.
 
@@ -3945,6 +3951,8 @@ Labels bovenop categorieën: “#huisje”, “#vakantie”, “#samsam”. Hoe 
    Tik — het tagscherm ([hieronder](#payees-tags-tag)). Houd ingedrukt — een menu: “Naam wijzigen”, “Verrekening”, “Verbergen uit keuze”. Veeg naar links om te hernoemen, naar rechts om te verwijderen.
 
 8. **“+ Nieuwe tag”** — een tag met de hand toevoegen. Meestal worden tags meteen in het transactieformulier gemaakt.
+
+Het vergrootglas en “⋮” in de kop staan ook op dit tabblad: een tag zoeken op naam, “Tips” over tags en “Kennisbank”.
 
 ### Het tagscherm {#payees-tags-tag}
 
@@ -4263,6 +4271,93 @@ De app herinnert je met een melding aan een vervaldatum: “Vandaag: …”, “
 **“Doelen”** — heeft een categorie een geplande betaling, dan stelt de doelkaart “Uit de geplande betaling: …” voor. Meer in het artikel [“Doelen”](#goals-new).
 
 **Weekoverzicht** — staat het aan, dan bevat het de komende geplande betalingen. Meer in [“Instellingen” → “Herinneringen”](#settings-reminders).
+
+## Schermen en apparaten {#devices}
+
+De app past zich aan het scherm aan: telefoon in de hand of liggend, opengevouwen vouwtoestel, tablet, gesplitst scherm en Chromebook met muis en toetsenbord.
+
+*vanzelf, naar de grootte van het venster*
+
+### Hoe de weergave gekozen wordt {#devices-how}
+
+De weergave hangt niet af van het model van het apparaat, maar van de grootte van het app-venster. Telefoon draaien, vouwtoestel openen, venster op een Chromebook groter maken — de weergave wisselt meteen. Het open scherm en wat je in het formulier typte, blijven staan.
+
+| Venster | Weergave |
+|---|---|
+| Hoger dan breed | De gewone telefoonweergave: tabbladen als balk onderaan. |
+| Breder dan hoog, en breed genoeg | De liggende weergave: tabbladen als kolom rechts, tabellen en kaarten naast elkaar. |
+| Smal en laag — de helft van een gesplitst scherm | De gewone telefoonweergave, alleen lager. |
+
+### Telefoon liggend {#devices-phone}
+
+Draai de telefoon — “Budget” wordt een tabel, en de tabbladen gaan naar een kolom rechts. Tik op een afbeelding om die schermvullend te openen.
+
+[Telefoon liggend: Budget in tweeën — links categorieën en Beschikbaar, rechts de kaart van de categorie; tabbladkolom rechts]
+
+1. **Tabbladen** — als kolom rechts, met “+” eronder. Scanner en spraak zitten in het boekingsformulier: op een laag scherm is er geen plek voor.
+
+2. **Tikken op een categorie** — het scherm splitst in tweeën: links de naam en “Beschikbaar”, rechts de kaart van de categorie. Tik nog eens op dezelfde regel of op de terugknop van de telefoon — de hele tabel komt terug.
+
+   *Hoe het werkt:*
+   Het getal in de kolom “Gepland” opent de rekenmachine meteen, zonder kaart. “Doelen” uit het menu “⋮” openen net zo — in tweeën, met dezelfde categorie.
+
+3. **Kaart van de categorie** — dezelfde als op het [scherm van de categorie](#category): overzicht, doel, notitie, trends en boekingen. Tik op het bedrag “Gepland” om de rekenmachine te openen.
+
+##### Boekingsformulier liggend
+
+Velden links, rekenmachine voor het bedrag rechts — zoals in het formulier “Nieuwe rekening”. Rekenmachine ingeklapt — onderaan verschijnt “Opslaan”.
+
+### Vouwtoestel en tablet {#devices-fold}
+
+Een opengevouwen vouwtoestel en een tablet in liggende stand tonen de hele tabel met de kaart ernaast.
+
+[Vouwtoestel 4:3: Budget-tabel met de kolommen Gepland, Uitgegeven, Beschikbaar, rechts de kaart van de categorie, tabbladkolom met scanner, spraak en +]
+
+1. **Tabbladen en invoerknoppen** — als kolom rechts: bovenaan de tabbladen, daaronder scanner, spraak en “+”.
+
+2. **De hele tabel** — “Gepland”, “Uitgegeven”, “Beschikbaar”. De gekozen regel is gemarkeerd.
+
+3. **Kaart van de categorie** — rechts, de tabel blijft. De kaart toont dezelfde maand als de tabel.
+
+### Vierkant scherm {#devices-square}
+
+Het binnenscherm van sommige vouwtoestellen is bijna vierkant. Het venster is niet breder dan hoog — de tabbladen blijven onderaan, zoals op een telefoon, en het “Overzicht” toont twee kolommen.
+
+[Vierkant scherm: Overzicht in twee kolommen, tabbladbalk onderaan]
+
+1. **Tabbladen** — als balk onderaan, zoals op een telefoon.
+
+##### Volgorde van blokken in kolommen
+
+Heeft het “Overzicht” twee of drie kolommen, dan heeft het een eigen volgorde, los van de gewone weergave. In “⋮” → “Widgets” staan de blokken onder “Linkerkolom” en “Rechterkolom”, en je kunt een blok naar de andere slepen. Draai het scherm — elke weergave komt terug zoals je hem instelde. Meer in het artikel [“Overzicht”](#overview-widgets).
+
+### Gesplitst scherm {#devices-split}
+
+De app werkt in de helft van het scherm naast een andere — bijvoorbeeld de app van je bank, terwijl je uitgaven controleert.
+
+[Gesplitst scherm: Boekingen in de helft van het scherm, filterchips, datum van vandaag, boekingen, knop + en tabbladbalk]
+
+1. **De gewone telefoonweergave** — alleen lager. De knoppen voor scanner en spraak klappen in tot “+” als je de lijst omlaag scrolt.
+
+##### Pincode in gesplitst scherm
+
+Terwijl je in het andere venster tikt, blijft de app zichtbaar. Het pincodescherm dekt hem pas af als je de app helemaal verlaat.
+
+### Chromebook, muis en toetsenbord {#devices-chromebook}
+
+Op een Chromebook installeer je de app uit Google Play, net als op een telefoon. Chromebooks met Intel- en AMD-processors krijgen een eigen versie — Play kiest die zelf.
+
+##### Venster
+
+Rek het venster uit, maak het smaller of maximaliseer het: de weergave volgt, zoals bij het draaien van een telefoon.
+
+##### Muis
+
+Het scrollwiel scrolt lijsten, en rijen chips en tegels opzij.
+
+##### Toetsenbord
+
+Het bedrag in de rekenmachine typ je met het toetsenbord: cijfers, plus, min, keer en gedeeld door; Enter — “Uitvoeren”, Backspace — wissen.
 
 ## Cloud en back-ups {#sync}
 
