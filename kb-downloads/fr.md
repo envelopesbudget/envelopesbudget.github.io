@@ -139,7 +139,7 @@ Milieu du mois, 1 400 € sur le compte. Vous avez envie d'un casque à 280 €.
 *Comment ça marche:*
 **Le suivi des dépenses** voit 1 400 € et dit : « vas-y ». Mais le loyer tombe dans une semaine — 800 €, plus les charges et les courses jusqu'à la paie. Le casque est acheté, il manque pour le loyer.
 
-**Les enveloppes** voient les mêmes 1 400 €, mais répartis : « Loyer » — 800 €, « Charges » — 170 €, « Courses » — 260 €, « Loisirs et hobbies » — 170 €. Pour le casque, 170 € sont libres. Vous voulez l'acheter maintenant ? Décidez dans quelle enveloppe prendre les 110 € qui manquent. C'est vous qui décidez, et avant l'achat, pas après.
+**Les enveloppes** voient les mêmes 1 400 €, mais répartis : « Loyer » — 800 €, « Charges » — 170 €, « Courses » — 260 €, « Loisirs » — 170 €. Pour le casque, 170 € sont libres. Vous voulez l'acheter maintenant ? Décidez dans quelle enveloppe prendre les 110 € qui manquent. C'est vous qui décidez, et avant l'achat, pas après.
 
 (?)
 #### Et le suivi des dépenses, il existe ici ?
@@ -164,14 +164,14 @@ Tournez le téléphone sur le côté — l'écran « Budget » devient un tablea
 [Budget en mode paysage : colonnes Catégorie, Prévu, Dépensé, Disponible ; Charges 100, −92,74, 29,44]
 Téléphone sur le côté : le même « Budget » en tableau. En vue normale, « Disponible » est le montant à droite de la catégorie, et « dépensé … sur … » la ligne sous la barre.
 
-1. **« Prévu »** — combien vous avez mis dans l'enveloppe ce mois-ci. C'est une décision : « 100 € pour les charges en novembre ».
+1. **« Prévu »** — combien vous avez mis dans l'enveloppe ce mois-ci. C'est une décision : « 100 € pour les charges en décembre ».
 
 2. **« Dépensé »** — ce qui est déjà sorti de l'enveloppe : toutes les dépenses de cette catégorie sur le mois, avec un signe moins. Un remboursement d'article réduit ce chiffre.
 
 3. **« Disponible »** — ce que vous pouvez encore dépenser : report du mois précédent + prévu − dépensé.
 
    *Comment ça marche:*
-   Sur la capture, « Charges » : prévu 100, dépensé 92,74 — on croirait qu'il reste 7,26. Mais 29,44 sont disponibles : 22,18 € n'avaient pas été dépensés en octobre et sont passés en novembre. C'est ainsi qu'une enveloppe s'accumule.
+   Sur la capture, « Charges » : prévu 100, dépensé 92,74 — on croirait qu'il reste 7,26. Mais 29,44 sont disponibles : 22,18 € n'avaient pas été dépensés en novembre et sont passés en décembre. C'est ainsi qu'une enveloppe s'accumule.
 
    Une pastille verte — il y a de l'argent dans l'enveloppe, un zéro gris — elle est vide, une rouge — c'est un moins : vous avez dépensé plus qu'il n'y avait.
 
@@ -185,7 +185,7 @@ Téléphone sur le côté : le même « Budget » en tableau. En vue normale, «
 Le salaire n'arrive pas tout seul dans une enveloppe : il va dans « non réparti », et c'est vous qui le répartissez.
 
 *Comment ça marche:*
-Dans le formulaire d'opération, un revenu est enregistré par défaut dans « Revenu pour novembre » — c'est-à-dire dans le « non réparti » de ce mois. Vous pouvez aussi choisir « Revenu pour décembre » — voir la section [« L'âge de l'argent en détail »](#overview) de l'article « Aperçu ».
+Dans le formulaire d'opération, un revenu est enregistré par défaut dans « Revenu pour décembre » — c'est-à-dire dans le « non réparti » de ce mois. Vous pouvez aussi choisir « Revenu pour janvier » — voir la section [« L'âge de l'argent en détail »](#overview) de l'article « Aperçu ».
 
 (↺)
 #### Un remboursement retourne dans l'enveloppe
@@ -245,7 +245,7 @@ Vous avez payé des courses à la carte de crédit pour 35 € — l'enveloppe �
 (2)
 #### L'argent du remboursement se met de côté tout seul
 
-L'application place ces 35 € dans le groupe « Paiements de cartes », dans la catégorie de votre carte de crédit.
+L'application place ces 35 € dans le groupe « Remboursement des cartes de crédit », dans la catégorie de votre carte de crédit.
 
 *Comment ça marche:*
 Ainsi, à l'échéance, l'argent du remboursement est déjà à part, impossible à dépenser par mégarde. Rien à mettre de côté vous-même.
@@ -398,10 +398,10 @@ Trouvez votre propre nom : « Famille », « Perso ». Si vous laissez le champ 
 (•)
 #### Étape 3. Où se trouve votre argent
 
-Ajoutez tous les endroits où vous avez de l'argent, avec le solde du jour : portefeuille, cartes de toutes vos banques, carte de crédit, épargne.
+Ajoutez tous les endroits où vous avez de l'argent, avec le solde du jour : portefeuille, comptes de toutes vos banques, carte de crédit, épargne.
 
 *Comment ça marche:*
-Oubliez une seule carte, et le budget ne correspondra pas à ce que vous avez réellement. Touchez « + » à côté du modèle qui convient — la fiche du nouveau compte s'ouvre avec le type déjà choisi. Le solde du compte arrive aussitôt dans « non réparti » — sur la capture, deux comptes ont apporté 1 900 €. Plus sur les comptes — dans l'article [« Comptes »](#accounts).
+Oubliez un seul compte, et le budget ne correspondra pas à ce que vous avez réellement. Touchez « + » à côté du modèle qui convient — la fiche du nouveau compte s'ouvre avec le type déjà choisi. Le solde du compte arrive aussitôt dans « non réparti » — sur la capture, deux comptes ont apporté 1 900 €. Plus sur les comptes — dans l'article [« Comptes »](#accounts).
 
 [Étape 4. Vos catégories]
 
@@ -445,7 +445,7 @@ En haut d'« Aperçu » apparaît une carte-liste. C'est ce sans quoi le budget 
 [Aperçu avec la carte Premiers pas : 3 sur 6, Argent réparti ouvert, 1 900 non réparti, bouton Voir le budget]
 
 1. **Espèces dans le portefeuille** — Le portefeuille, un compte à part. Les espèces filent en premier : sans compte, le budget s'écarte de l'argent que vous avez en main dès le premier achat. Pas d'espèces ? — « Pas d'espèces ».
-2. **Les cartes de toutes vos banques** — Toutes les cartes et tous les comptes sont ajoutés. Si vous les avez ajoutés dans l'assistant, l'élément est déjà coché.
+2. **Vos comptes bancaires** — Chaque compte bancaire est ajouté une seule fois. Plusieurs cartes rattachées au même compte partagent son solde. Si vous les avez ajoutés dans l'assistant, l'élément est déjà coché.
 3. **Des catégories à votre mesure** — La liste des catégories est ajustée. Étape des catégories passée — coché. Le bouton ouvre le même écran que dans l'assistant. Une catégorie qui a déjà des opérations n'est pas supprimée par la croix mais masquée : les opérations restent à leur place.
 4. **Argent réparti** — « Non réparti » est arrivé à zéro. Sinon, l'élément montre ce qui reste et mène à « Budget ».
 5. **Première opération** — Vous avez noté la première dépense — le budget prend vie. Le bouton ouvre le formulaire.
@@ -464,7 +464,7 @@ Le premier non terminé — ou celui que vous avez touché. Il dit quoi faire et
 (3)
 #### Le bouton principal est une porte
 
-Il mène droit là où l'élément se règle : la fiche du compte, « Budget », le formulaire d'opération, la connexion au cloud. Il y en a parfois un second — votre réponse : « Pas d'espèces », « Toutes ajoutées », « Garder tel quel ».
+Il mène droit là où l'élément se règle : la fiche du compte, « Budget », le formulaire d'opération, la connexion au cloud. Il y en a parfois un second — votre réponse : « Pas d'espèces », « Tous les comptes sont ajoutés », « Garder tel quel ».
 
 (⋮)
 #### Masquer la liste
@@ -483,6 +483,129 @@ Pour ceux qui viennent de YNAB, la liste est différente : rapprochement des sol
 3. **Une enveloppe a rougi — déplacez** de l'argent depuis une autre. C'est normal : le premier mois montre toujours ce que vous avez sous-estimé.
 4. **Une fois par semaine, rapprochez vos comptes** avec la banque — menu du compte, « Rapprochement du solde » (article [« Comptes »](#accounts)).
 5. **En fin de mois, regardez « Aperçu »** : « Où est parti l'argent », « Dépenses du mois ». Le mois suivant, vous répartirez avec l'expérience.
+
+## Venir d’une autre application {#migrate}
+
+Emporter votre historique : comptes, catégories, virements et toutes les opérations — depuis Wallet, Family 13, Quicken, GnuCash et YNAB. Comment préparer le budget, le transférer pas à pas, et que faire si votre application n’est pas dans la liste.
+
+*« Paramètres » → « Données » → « Import et export »*
+
+### Ce qui peut être repris {#migrate-formats}
+
+| Depuis | Quel fichier |
+|---|---|
+| Wallet (BudgetBakers) | Export CSV. Cochez « Include account transfers » à l’export — sinon les virements entre comptes ne suivront pas. Ce fichier ne contient pas les soldes des comptes : vous les saisirez vous-même. |
+| Family 13 | Sauvegarde, fichier `.fbf`. Les comptes masqués restent masqués. Les sauvegardes de Family 12 et plus anciennes ne se lisent pas. |
+| Quicken, GnuCash, Moneydance et d’autres | Fichier QIF. QIF n’a pas de devise — les comptes prennent la devise du budget. |
+| YNAB 4 et YNAB web | Son propre élément — [plus bas](#migrate-ynab). |
+| Cette application | Le fichier « Export CSV » : tout comme avant, avec virements, ventilations et tags. |
+
+Un relevé bancaire, c’est autre chose : il complète l’historique d’un compte au lieu de transférer un budget. Voir [Import de relevé](#statement).
+
+### Une catégorie est une enveloppe {#migrate-envelopes}
+
+La plupart des applications de suivi comptent où l’argent **est parti**. Elles ont parfois une centaine de catégories, et ce n’est pas gênant : elles servent au rapport. Ici une catégorie est une enveloppe : on y met de l’argent de côté **à l’avance** pour les dépenses. Chaque mois, vous répartissez vos revenus entre les enveloppes. Cent enveloppes, ce sont cent décisions chaque mois.
+
+Préparez donc le budget avant le transfert :
+
+- **15 à 25 enveloppes suffisent en général.** Pensez à ce pour quoi vous mettez de l’argent de côté, pas à la façon de voir les dépenses dans un rapport.
+- **Plusieurs catégories du fichier peuvent aller dans une enveloppe.** *Café*, *Restaurant* et *Café à emporter* forment très probablement une seule enveloppe, *Sorties*. On les réunit à l’étape « Catégories » — [plus bas](#migrate-how).
+- **Gardez l’ancienne application un mois ou deux.** Comparez-y les soldes et cherchez-y les anciennes opérations si quelque chose ne colle pas.
+
+Si le transfert est devenu confus, repartez de zéro : un nouveau budget, les soldes actuels des comptes — et seulement les nouvelles opérations. L’historique reste dans l’ancienne application.
+
+### Pas à pas {#migrate-how}
+
+#### 1. « Import et export »
+
+« Paramètres » → section « Données » → « Import et export ».
+
+[Écran Import et export : Export CSV, Import depuis CSV, QIF et une sauvegarde Family 13, Import depuis YNAB, Centre d'aide]
+
+(1)
+**« Import depuis CSV, QIF et une sauvegarde Family 13 »** — Wallet, Family 13, QIF et le fichier de cette application. Touchez et choisissez le fichier. L’application reconnaît seule le type de fichier.
+
+(2)
+**« Import depuis YNAB »** — YNAB 4 et YNAB web, [plus bas](#migrate-ynab).
+
+(3)
+**« Centre d'aide »** — cet article.
+
+#### 2. « Ce que contient le fichier »
+
+L’application lit le fichier et montre ce qu’il contient. Rien n’est encore enregistré.
+
+[Feuille Ce que contient le fichier : comptes, opérations, mois de budget, note sur les enveloppes avec lien Centre d'aide, comptes avec leur type]
+
+(1)
+**Résumé** — combien de comptes et d’opérations, et sur quelles dates.
+
+(2)
+**« Centre d'aide »** — justement la section [« Une catégorie est une enveloppe »](#migrate-envelopes). Le lien apparaît pour les fichiers d’autres applications.
+
+(3)
+**Comptes** — chacun avec le type proposé par l’application. Ce n’est pas le bon — choisissez-en un autre : « Espèces », « Compte bancaire », « Carte de crédit », etc. Un fichier Wallet n’a pas de soldes : touchez un compte et saisissez son solde actuel. Un solde que vous n’indiquez pas sera égal à la somme des opérations du fichier.
+
+En dessous : ce que le fichier ne contient pas. Touchez « Suivant ». Si le budget ouvert n’est pas vide, l’application propose d’en créer un nouveau : un transfert ne va que dans un nouveau budget.
+
+#### 3. « Vos catégories »
+
+Composez les groupes et catégories du nouveau budget — les enveloppes elles-mêmes.
+
+[Écran Vos catégories : groupes de dépenses, catégories avec des croix, Ajouter une catégorie, bouton Suivant]
+
+L’application propose sa liste par défaut. Touchez une catégorie pour la renommer, retirez celle en trop avec la croix — ou un groupe entier. « Ajouter une catégorie » est dans chaque groupe, un nouveau groupe tout en bas. Puis touchez « Suivant ».
+
+#### 4. « Catégories » : où iront les opérations
+
+Ici, chaque catégorie du fichier reçoit son enveloppe.
+
+[Feuille Catégories : catégories du fichier, sous chacune la catégorie du budget, Modifier groupes et catégories, bouton Importer]
+
+(1)
+**Catégorie du fichier** — à gauche le nom du fichier, dessous où iront ses opérations. À droite, le total et le nombre d’opérations. « Cadeaux · nouvelle » : vous n’avez pas cette catégorie, l’application la créera. Touchez la ligne pour choisir une autre catégorie.
+
+(2)
+**« Modifier groupes et catégories »** — retour à l’étape « Vos catégories ».
+
+(3)
+**« Importer »** — quand toutes les lignes sont réparties. Pour les mois passés, « Prévu » sera égal au dépensé ; le mois en cours, vous le répartissez vous-même.
+
+Pour mettre plusieurs catégories du fichier dans une enveloppe, choisissez pour elles la même catégorie.
+
+#### 5. Choisir une catégorie
+
+Toucher une ligne ouvre le choix de catégorie. La recherche contient déjà le nom du fichier.
+
+[Choix de catégorie : recherche remplie avec le nom du fichier, catégories proches trouvées, en dessous Créer dans le groupe et la liste des groupes]
+
+(1)
+**Recherche** — le nom de la catégorie du fichier. Les catégories proches du budget sont dans la liste. Effacez ou complétez pour en trouver une autre.
+
+(2)
+**« Créer « Cadeaux » dans le groupe »** — si cette catégorie n’existe pas, créez-la directement dans le bon groupe.
+
+Si le fichier a plus de deux niveaux (Family, QIF), les niveaux en trop entrent dans le nom de la catégorie, séparés par `·`. Mieux vaut les ramener tout de suite à vos catégories : plus tard, il faudrait les déplacer via un filtre.
+
+### Depuis YNAB {#migrate-ynab}
+
+« Import depuis YNAB » transfère un budget de YNAB 4 (fichier `.y4backup`) ou de YNAB web (export `.zip`) : comptes, catégories, le plan par mois et tout l’historique. Les catégories YNAB sont déjà des enveloppes, rien à répartir. Après l’import, l’application affiche un lexique : comment chaque mot de YNAB s’appelle ici.
+
+On peut aussi partir de YNAB dans l’assistant de premier lancement — la porte « Je viens de YNAB », détails dans [« Premiers pas »](#first-steps).
+
+### Ce qui ne suivra pas {#migrate-missing}
+
+Ces fichiers ne contiennent ni objectifs, ni paiements planifiés, ni photos de tickets. Les comptes d’investissement QIF sont ignorés. Une sauvegarde Family n’apporte ni plan de budget, ni objectifs, ni paiements planifiés. Des frais retenus lors d’un virement dans Family deviennent une opération séparée sans catégorie, et une modification de solde un ajustement de rapprochement.
+
+### Votre application manque ? {#migrate-send}
+
+Vous voulez venir d’une application dont le format manque ? Envoyez-nous un export d’essai. Ce qu’il faut :
+
+- le fichier tel que votre application le donne, et le nom de l’application ;
+- plutôt un budget d’essai que le vrai : quelques comptes, un revenu, un virement entre vos comptes, un achat réparti et, si vous en avez, un compte dans une autre devise ;
+- quelques lignes sur où se trouve quoi dans votre application.
+
+Écrivez à support@envelopesbudget.org ou dans le groupe t.me/Envelopes_My_Budget. Et soyez prêt à jouer un peu les testeurs : nous enverrons une version qui lit déjà votre format et vous demanderons de la vérifier sur de vraies données.
 
 ## Un budget sur plusieurs appareils {#scenario-devices}
 
@@ -710,7 +833,7 @@ Chacun a son budget sur son téléphone : son propre cloud, ou pas de cloud du t
 
 ##### Comment régler — chacun chez soi
 
-1. Créez une catégorie pour votre part des dépenses communes — par exemple « Famille » dans le groupe « Dépenses fixes ». Mettez-y chaque mois ce que vous avez convenu de verser au commun.
+1. Créez une catégorie pour votre part des dépenses communes — par exemple « Famille » dans le groupe « Factures ». Mettez-y chaque mois ce que vous avez convenu de verser au commun.
 2. Vous avez payé quelque chose de commun — courses pour la maison, charges ? Notez la dépense dans cette catégorie.
 3. Dans le champ « Tags », créez le tag « commun » et mettez-le sur chacune de ces dépenses.
 4. Sur « Aperçu », dans le bloc « Mes tags » → « ⋮ » → « Choisir les tags… », cochez « commun », et pour la période — « Total de ce mois ».
@@ -756,7 +879,7 @@ Chaque téléphone a deux budgets : le sien et le commun « Notre foyer ». Chac
 
 L'échange va dans les deux sens : Pierre reçoit les modifications de Sophie, et les siennes partent chez Sophie — opérations comme photos des tickets. Peu importe qui envoie et qui reçoit.
 
-**« On dirait un autre budget » — touchez « Annuler ».** Si l'un de vous a son budget personnel ouvert au lieu de « Notre foyer », les deux budgets n'ont aucun compte ni aucune opération en commun, et l'application demande avant de fusionner. « Continuer quand même » verserait les dépenses personnelles dans le budget commun, et il serait impossible de les séparer ensuite.
+**« On dirait un autre budget » — touchez « Annuler ».** Si l'un de vous a son budget personnel ouvert au lieu de « Notre foyer », les deux budgets n'ont aucun compte ni aucune opération en commun, et l'application demande avant de fusionner. « Fusionner avec le budget ouvert » verserait les dépenses personnelles dans le budget commun, et il serait impossible de les séparer ensuite.
 
 *Et si les budgets ont quand même fusionné ?:*
 On ne peut pas les séparer à la main, mais on peut ramener les deux à une sauvegarde automatique — l'application en fait elle-même, tous les 5 jours par défaut. L'échange va dans les deux sens, donc deux budgets sont abîmés : chez Pierre, son budget personnel (« Notre foyer » y est arrivé), chez Sophie, « Notre foyer » (les dépenses personnelles de Pierre y sont arrivées). Chacun répare le sien chez lui.
@@ -820,13 +943,13 @@ Enregistrez chaque paiement non pas pour ce mois, mais pour le **suivant**. Ains
 
 1. « + Opération » → « + Entrant », bénéficiaire — le client, le montant.
 2. Touchez le champ « Catégorie » — « Où placer le revenu » s'ouvre.
-3. Choisissez « Revenu pour décembre » au lieu de « Revenu pour novembre ». Enregistrez.
+3. Choisissez « Revenu pour janvier » au lieu de « Revenu pour décembre ». Enregistrez.
 
 La date de l'opération reste la vraie. Seul change le mois du budget où l'argent apparaîtra.
 
 ##### Par où commencer
 
-Le premier mois, il faudra à la fois dépenser ce qu'il y a et épargner pour le suivant. Commencez par un paiement pas encore réparti. Tant que vous n'avez pas un mois d'avance, mettez au moins une partie dans le mois suivant : l'application montre combien il y a déjà dans « Budget du mois » sur « Aperçu » — la ligne « Budget pour décembre ».
+Le premier mois, il faudra à la fois dépenser ce qu'il y a et épargner pour le suivant. Commencez par un paiement pas encore réparti. Tant que vous n'avez pas un mois d'avance, mettez au moins une partie dans le mois suivant : l'application montre combien il y a déjà dans « Budget du mois » sur « Aperçu » — la ligne « Budget pour janvier ».
 
 Le but — un « Âge de l'argent » de 30 jours ou plus : vous dépensez alors l'argent du mois précédent. En détail — l'article [« Aperçu »](#overview-age-month).
 
@@ -901,7 +1024,7 @@ Tant que le paiement n'est pas confirmé, il n'est pas dans le budget : les enve
 
 | Où | Ce qu'on y voit |
 |---|---|
-| « Aperçu » → « Budget du mois » | « Revenu moyen par mois » sur 12 mois et « Budget pour décembre » — ce qu'il y a déjà pour le mois prochain. |
+| « Aperçu » → « Budget du mois » | « Revenu moyen par mois » sur 12 mois et « Budget pour janvier » — ce qu'il y a déjà pour le mois prochain. |
 | « Aperçu » → « Âge de l'argent » | 30 jours et plus — vous vivez avec l'argent du mois précédent. |
 | « Aperçu » → « Dépenses du mois » | Dépensez-vous en ce moment plus que d'habitude. |
 | « Rapports » → « Revenus et dépenses » | Un tableau mois par mois : revenus par source — chaque client a sa ligne —, dépenses par groupe et « Taux d’épargne ». On voit la saisonnalité et qui paie combien. |
@@ -1021,15 +1144,15 @@ L'assurance, les cadeaux, le cordonnier ne cassent plus le mois si l'on met de c
 (3)
 ##### L'argent d'un mois d'avance
 
-Chaque mois, gardez un peu en plus. Quand un mois entier est réuni, enregistrez le salaire pour le mois suivant : « Catégorie » → « Revenu pour décembre ». Ensuite, chaque mois est payé d'avance, et la date de la paie ne compte plus.
+Chaque mois, gardez un peu en plus. Quand un mois entier est réuni, enregistrez le salaire pour le mois suivant : « Catégorie » → « Revenu pour janvier ». Ensuite, chaque mois est payé d'avance, et la date de la paie ne compte plus.
 
-Ce qui est déjà là pour le mois prochain — « Budget du mois » sur « Aperçu », la ligne « Budget pour décembre ». Où vous en êtes — « Âge de l'argent » : 30 jours et plus, vous êtes sorti de la course. En détail — l'article [« Aperçu »](#overview-age-month) et l'article [« Comment fonctionne le budget »](#start-ladder).
+Ce qui est déjà là pour le mois prochain — « Budget du mois » sur « Aperçu », la ligne « Budget pour janvier ». Où vous en êtes — « Âge de l'argent » : 30 jours et plus, vous êtes sorti de la course. En détail — l'article [« Aperçu »](#overview-age-month) et l'article [« Comment fonctionne le budget »](#start-ladder).
 
 ## Cartes de crédit et dettes {#scenario-credit}
 
 Une carte de crédit, un crédit auto, une dette qui existait avant l'application. Comment les créer, comment payer pour que le budget ne mente pas, et comment voir la dette fondre.
 
-*« Comptes », « Budget » → « Paiements de cartes », « Rapports » → « Dette des cartes » et « Patrimoine »*
+*« Comptes », « Budget » → « Remboursement des cartes de crédit », « Rapports » → « Dette des cartes » et « Patrimoine »*
 
 ### Carte de crédit {#scenario-credit-card}
 
@@ -1040,7 +1163,7 @@ Une seule règle : un achat à la carte de crédit dépense l'argent de l'envelo
 1. « Comptes » → « ⋮ » → « Ajouter un compte ».
 2. Type — « Carte de crédit ». Nom — comme vous appelez la carte.
 3. Montant — ce que vous devez à la banque maintenant. Tapez-le et touchez « ± » pour le rendre négatif.
-4. Enregistrez. La carte va dans la section « Cartes de crédit », et sur « Budget », dans le groupe « Paiements de cartes », apparaît une catégorie du même nom.
+4. Enregistrez. La carte va dans la section « Cartes de crédit », et sur « Budget », dans le groupe « Remboursement des cartes de crédit », apparaît une catégorie du même nom.
 
 N'y touchez pas : c'est par elle que l'application compte la dette de cette carte précise. En détail — l'article [« Comptes »](#accounts-screen).
 
@@ -1101,7 +1224,7 @@ Crédit auto, prêt immobilier, paiement en plusieurs fois — de l'argent déj�
 
 ##### Une enveloppe pour la mensualité
 
-Créez une catégorie pour la mensualité — par exemple « Crédits » dans le groupe « Dépenses fixes » — et un objectif « Par mois » du montant de la mensualité. Chaque mois, l'objectif rappelle de mettre de côté. En détail — l'article [« Objectifs »](#goals-monthly).
+Créez une catégorie pour la mensualité — par exemple « Crédits » dans le groupe « Factures » — et un objectif « Par mois » du montant de la mensualité. Chaque mois, l'objectif rappelle de mettre de côté. En détail — l'article [« Objectifs »](#goals-monthly).
 
 ### Payer un crédit {#scenario-credit-loan-payment}
 
@@ -1120,7 +1243,7 @@ Créez un paiement planifié sous forme de virement : « Paramètres » → « P
 | Où | Ce qu'on y voit |
 |---|---|
 | « Comptes » | Les sections « Cartes de crédit » et « Dettes » — ce que vous devez maintenant. |
-| « Budget » → « Paiements de cartes » | Ce qui est mis de côté pour rembourser chaque carte. |
+| « Budget » → « Remboursement des cartes de crédit » | Ce qui est mis de côté pour rembourser chaque carte. |
 | « Rapports » → « Dette des cartes » | La dette de toutes les cartes de crédit mois après mois : fond-elle ou grossit-elle. Présent si une carte de crédit existe. |
 | « Rapports » → « Patrimoine » | Tout ce que vous avez moins toutes les dettes. Chaque mensualité de crédit fait monter la courbe. |
 
@@ -1136,7 +1259,7 @@ Un ordinateur, des travaux, une voiture, un apport pour un appartement. Comment 
 
 L'argent de l'ordinateur, mélangé à l'argent du quotidien, part en premier. Une enveloppe à part le protège : tant qu'il est dans « Ordinateur », on ne le voit pas dans « Courses ».
 
-1. Sur « Budget », trouvez le groupe où se trouvent « Gros achats » et « Voyages et vacances ».
+1. Sur « Budget », trouvez le groupe où se trouvent « Gros achats » et « Vacances ».
 2. Touchez « ⊕ » à côté de son nom — une nouvelle catégorie. Donnez-lui le nom de l'achat : « Ordinateur ».
 3. Ou épargnez dans « Gros achats », déjà prête, s'il n'y a qu'un achat.
 
@@ -1208,11 +1331,11 @@ Vous avez payé le logement pour quatre, un ami le dîner, l'essence est partag�
 
 ### Avant le voyage {#scenario-trip-before}
 
-Épargnez dans « Voyages et vacances » avec un objectif « Pour une date » : le montant — ce que vous pensez dépenser, le mois — celui du départ. L'application calcule le versement mensuel. En détail — le scénario [« Épargner pour un gros achat »](#scenario-saving-goal).
+Épargnez dans « Vacances » avec un objectif « Pour une date » : le montant — ce que vous pensez dépenser, le mois — celui du départ. L'application calcule le versement mensuel. En détail — le scénario [« Épargner pour un gros achat »](#scenario-saving-goal).
 
 ### Le tag du voyage {#scenario-trip-tag}
 
-Les dépenses du voyage se répartissent dans différentes catégories — « Courses », « Transports », « Voyages et vacances ». Un tag les rassemble.
+Les dépenses du voyage se répartissent dans différentes catégories — « Courses », « Transports », « Vacances ». Un tag les rassemble.
 
 1. Dès la première dépense du voyage, ouvrez « Supplémentaire » → « Tags » → tapez un nom, par exemple « Londres », → « Créer le tag « … » ».
 2. Mettez ce tag sur chaque dépense du voyage.
@@ -1228,8 +1351,8 @@ Vous avez payé le logement pour quatre : 800 €. Votre part est de 200 €, le
 
 1. Notez la dépense de 800 €, compte — votre carte, tag — « Londres ».
 2. « Catégorie » → « Ventiler le montant ».
-3. La première partie — « Voyages et vacances », 200 € : c'est votre part.
-4. La seconde — aussi « Voyages et vacances », 600 €, et dessus « + tag » → un nouveau tag « Londres : dettes des amis ».
+3. La première partie — « Vacances », 200 € : c'est votre part.
+4. La seconde — aussi « Vacances », 600 €, et dessus « + tag » → un nouveau tag « Londres : dettes des amis ».
 5. Ouvrez l'écran du tag « Londres : dettes des amis » → « ⋮ » → « Règlement ».
 
 Désormais l'écran de ce tag affiche « à récupérer 600 € » : c'est ce qu'on vous doit. Plus sur le montant ventilé — l'article [« Formulaire d'opération »](#entry-split).
@@ -1240,7 +1363,7 @@ Désormais l'écran de ce tag affiche « à récupérer 600 € » : c'est ce qu
 ### Un ami vous a remboursé {#scenario-trip-paid-back}
 
 1. « + Opération » → « Entrant ». Bénéficiaire — l'ami, montant — ce qu'il a rendu, compte — où l'argent est arrivé.
-2. « Catégorie » → « Vers une catégorie de dépenses… » → « Voyages et vacances ». Ce n'est pas un revenu : c'est votre argent qui revient dans l'enveloppe.
+2. « Catégorie » → « Vers une catégorie de dépenses… » → « Vacances ». Ce n'est pas un revenu : c'est votre argent qui revient dans l'enveloppe.
 3. Tags — « Londres » et « Londres : dettes des amis ».
 
 Quand les trois ont remboursé, l'écran du tag « Londres : dettes des amis » affiche « Réglé » en vert. Et pour « Londres », « Net » sera inférieur de 600 € à « Dépensé » — pour le logement, il reste exactement votre part. En détail — l'article [« Formulaire d'opération »](#entry-refund).
@@ -1249,7 +1372,7 @@ Quand les trois ont remboursé, l'écran du tag « Londres : dettes des amis » 
 
 Un ami a payé le dîner, votre part est de 50 €. Aucun argent n'est encore sorti de votre carte — rien à noter.
 
-Quand vous lui rendrez, notez-le à ce moment-là : une dépense, bénéficiaire — l'ami, catégorie — « Voyages et vacances », tag — « Londres ». Tant que vous n'avez pas rendu, gardez la dette en tête ou dans une note — l'application ne tient pas les portefeuilles des autres.
+Quand vous lui rendrez, notez-le à ce moment-là : une dépense, bénéficiaire — l'ami, catégorie — « Vacances », tag — « Londres ». Tant que vous n'avez pas rendu, gardez la dette en tête ou dans une note — l'application ne tient pas les portefeuilles des autres.
 
 ### À l'étranger {#scenario-trip-abroad}
 
@@ -1264,9 +1387,9 @@ Créez un compte « Espèces £ » : « Comptes » → « ⋮ » → « Ajouter 
 ##### Change et dépenses en espèces
 
 1. Vous avez changé de l'argent — notez un virement de la carte vers « Espèces £ ». Sous le bénéficiaire apparaissent « Crédité » et « Taux » : combien de livres vous avez reçues.
-2. Le compte est hors budget, l'application demande donc une catégorie : « Voyages et vacances ». L'argent a quitté l'enveloppe dès le change.
+2. Le compte est hors budget, l'application demande donc une catégorie : « Vacances ». L'argent a quitté l'enveloppe dès le change.
 3. Notez les dépenses en livres sur le compte « Espèces £ » — pas besoin de catégorie, l'enveloppe a déjà payé. Mettez le tag « Londres » comme d'habitude.
-4. Il reste des livres, rechangées ? Un virement d'« Espèces £ » vers la carte, « Catégorie » → « Vers une catégorie de dépenses… » → « Voyages et vacances ». L'argent revient dans l'enveloppe.
+4. Il reste des livres, rechangées ? Un virement d'« Espèces £ » vers la carte, « Catégorie » → « Vers une catégorie de dépenses… » → « Vacances ». L'argent revient dans l'enveloppe.
 
 Plus sur les devises — le scénario [« Plusieurs devises et cas particuliers »](#scenario-currencies).
 
@@ -1274,7 +1397,7 @@ Plus sur les devises — le scénario [« Plusieurs devises et cas particuliers 
 
 - L'écran du tag « Londres » : « Net » — ce que le voyage vous a coûté après tous les remboursements, « Par catégorie » — où est parti l'argent. Utile pour épargner pour le prochain. Les dépenses en livres y sont sur une ligne à part : pas de conversion au taux, et le change lui-même est un virement, il n'entre pas dans « Dépensé ».
 - Le tag ne doit plus apparaître dans le choix ? « ⋮ » du tag → « Masquer du choix ». Il reste sur les opérations.
-- Il reste de l'argent dans « Voyages et vacances » ? Laissez-le jusqu'aux prochaines vacances : le plus passe d'un mois à l'autre.
+- Il reste de l'argent dans « Vacances » ? Laissez-le jusqu'aux prochaines vacances : le plus passe d'un mois à l'autre.
 
 ## Plusieurs devises et cas particuliers {#scenario-currencies}
 
@@ -1337,7 +1460,7 @@ Le nombre de décimales se choisit une fois : dès que le compte a des opératio
 
 ### Devises sans centimes {#scenario-currencies-no-cents}
 
-Le yen, le won, le dong n'ont pas de centimes, mais l'application affiche quand même « ,00 ». Ce n'est que l'affichage : tapez des nombres entiers comme d'habitude. Avec la saisie « Avec virgule », 1500 donne 1 500, pas 15,00. Comment se tape un montant — « Paramètres » → « Langue et formats » → « Saisie du montant ».
+Le yen, le won, le dong n'ont pas de centimes, mais l'application affiche quand même « ,00 ». Ce n'est que l'affichage : tapez des nombres entiers comme d'habitude. Avec la saisie « Avec séparateur décimal », 1500 donne 1 500, pas 15,00. Comment se tape un montant — « Paramètres » → « Langue et formats » → « Saisie du montant ».
 
 ### L'écriture des montants {#scenario-currencies-format}
 
@@ -1400,7 +1523,7 @@ Touchez une capture — elle s'ouvre en plein écran.
    *Comment ça marche:*
    L'intitulé change avec le chiffre :
 
-   - **« Non réparti »** — il y a de quoi distribuer. Sur la capture, 300 € : le salaire est arrivé, et les enveloppes de novembre sont déjà remplies.
+   - **« Non réparti »** — il y a de quoi distribuer. Sur la capture, 300 € : le salaire est arrivé, et les enveloppes de décembre sont déjà remplies.
    - **« Tout est réparti »**, en vert — chaque euro a un rôle. C'est justement le but.
    - **« Trop réparti »**, en rouge — on a mis dans les enveloppes plus qu'il n'y a sur les comptes. Retirez l'excédent d'une catégorie sur l'écran « Budget ».
 
@@ -1447,7 +1570,7 @@ Les enveloppes qui demandent de l'attention maintenant. Touchez une ligne pour o
 
 *Comment ça marche:*
 - **« Dépassement »**, en rouge — la catégorie est dans le rouge : on a dépensé plus que prévu. L'icône de portefeuille — un moins sur votre propre argent, il prendra sur le « non réparti » du mois suivant. L'icône de carte et le jaune — un moins sur la carte de crédit : il est devenu une dette de la carte au lieu de manger de l'argent. Pour effacer un moins — l'écran [« Budget »](#budget).
-- **« Bientôt épuisé »**, en jaune — l'enveloppe a encore assez, mais vous dépensez plus vite que le mois n'avance. L'application divise le plan du mois également entre les jours et laisse une marge de 15 %. Sur la capture, nous sommes le 10 novembre, et on a dépensé plus en « Courses » qu'il n'était prévu à cette date, même avec la marge.
+- **« Bientôt épuisé »**, en jaune — l'enveloppe a encore assez, mais vous dépensez plus vite que le mois n'avance. L'application divise le plan du mois également entre les jours et laisse une marge de 15 %. Sur la capture, nous sommes le 10 décembre, et on a dépensé plus en « Courses » qu'il n'était prévu à cette date, même avec la marge.
 - **« Tout est sous contrôle »** — ni rouge ni alerte. Le bloc l'affiche au lieu d'être vide.
 
 Les catégories qui ont exactement zéro n'y figurent pas : le plan est tenu au centime près.
@@ -1459,7 +1582,7 @@ Les catégories qui ont exactement zéro n'y figurent pas : le plan est tenu au 
 Les cinq catégories les plus coûteuses du mois : montant, pourcentage de toutes les dépenses et une barre de même longueur.
 
 *Comment ça marche:*
-Sur la capture, « Loyer » représente 76 % des dépenses du mois de novembre : le loyer se paie le 1er et d'un seul coup, tandis que les autres dépenses s'accumulent jour après jour. En fin de mois, les pourcentages s'équilibrent.
+Sur la capture, « Loyer » représente 76 % des dépenses du mois de décembre : le loyer se paie le 1er et d'un seul coup, tandis que les autres dépenses s'accumulent jour après jour. En fin de mois, les pourcentages s'équilibrent.
 
 Faites glisser la carte vers la droite — elle montre le mois précédent, vers la gauche — le suivant. Pour revenir au mois en cours — la puce « Aujourd'hui », qui apparaît dans l'en-tête de la carte quand vous êtes sur un autre mois.
 
@@ -1470,7 +1593,7 @@ Faites glisser la carte vers la droite — elle montre le mois précédent, vers
 Les prochains paiements planifiés et les objectifs qui manquent d'argent — jusqu'à six lignes, par date.
 
 *Comment ça marche:*
-Un paiement planifié porte une icône de calendrier, un objectif un drapeau. Deux objectifs sur la capture : il manque 1 124,53 € à « Fonds d’urgence » d'ici la fin du mois de novembre, 100 € à « Voyages et vacances ». Le montant en jaune — ce qu'il reste à mettre.
+Un paiement planifié porte une icône de calendrier, un objectif un drapeau. Deux objectifs sur la capture : il manque 1 124,53 € à « Fonds d’urgence » d'ici la fin du mois de décembre, 100 € à « Vacances ». Le montant en jaune — ce qu'il reste à mettre.
 
 Les lignes ne se touchent pas : mettre de l'argent dans une catégorie — l'écran [« Budget »](#budget), les paiements planifiés — « Paramètres → Planification ».
 
@@ -1483,14 +1606,14 @@ D'où vient le chiffre « Non réparti » : une échelle du reste du mois préc�
 *Comment ça marche:*
 Il se lit de haut en bas, comme un ticket :
 
-- **Report du mois de octobre** — ce qui n'a pas été réparti le mois précédent.
-- **Budget pour novembre** — le revenu de ce mois : sur la capture, deux salaires de 1 400 €.
-- **Réparti en novembre** — ce qui est déjà réparti entre les enveloppes.
+- **Report du mois de novembre** — ce qui n'a pas été réparti le mois précédent.
+- **Budget pour décembre** — le revenu de ce mois : sur la capture, deux salaires de 1 400 €.
+- **Réparti en décembre** — ce qui est déjà réparti entre les enveloppes.
 - **Non réparti** — le total, le même chiffre que sur la pastille en haut de l'écran.
 
-Sous le trait — le « Plan » : ce qu'il y a déjà pour décembre, le revenu moyen par mois et ce que demandent vos objectifs par mois, avec le pourcentage du revenu. Parfois d'autres lignes apparaissent — le dépassement du mois précédent, l'argent venu de l'épargne, ce qui est mis de côté à l'avance ; le bloc cache les lignes vides.
+Sous le trait — le « Plan » : ce qu'il y a déjà pour janvier, le revenu moyen par mois et ce que demandent vos objectifs par mois, avec le pourcentage du revenu. Parfois d'autres lignes apparaissent — le dépassement du mois précédent, l'argent venu de l'épargne, ce qui est mis de côté à l'avance ; le bloc cache les lignes vides.
 
-La carte défile du doigt dans les deux sens, en avant aussi : l'argent de décembre se répartit dès novembre.
+La carte défile du doigt dans les deux sens, en avant aussi : l'argent de janvier se répartit dès décembre.
 
 [Le bloc « Patrimoine » sur la capture d'« Aperçu »]
 
@@ -1523,7 +1646,7 @@ Quel pourcentage du revenu vous mettez de côté pour votre futur vous — sur u
 *Comment ça marche:*
 La règle est ancienne et simple : de chaque salaire, payez-vous d'abord, et ensuite seulement tous les autres. La norme est de 10 % du revenu.
 
-Sur la capture, 11,2 % sont mis de côté en novembre — 34,00 € au-dessus de la norme. En dessous de la norme, le pourcentage est suivi de « il manque » et d'un montant.
+Sur la capture, 11,2 % sont mis de côté en décembre — 34,00 € au-dessus de la norme. En dessous de la norme, le pourcentage est suivi de « il manque » et d'un montant.
 
 C'est vous qui choisissez quelles catégories comptent comme « mis de côté » : « Paramètres → Budget → Payez-vous d'abord ». En général l'épargne : « Fonds d’urgence », « Investissements ». Aucune choisie — pas de bloc.
 
@@ -1551,7 +1674,7 @@ Une explication détaillée, avec les modes et le menu — [plus bas](#overview-
 
 #### Mes tags
 
-Jusqu'à quatre tags : combien a été dépensé sous chacun, sur quelle durée, et combien d'opérations.
+Jusqu'à quatre tags : le solde net de chacun — dépenses en moins, rentrées en plus —, sur quelle durée, et combien d'opérations.
 
 *Comment ça marche:*
 Un tag avec « Règlement » affiche à droite combien récupérer ou rendre pour revenir à zéro : sur la capture, « #moitié » indique « à récupérer 43,00 € » : un achat chez « Auchan » a été partagé avec un ami, qui a déjà rendu la moitié. Touchez un tag pour ouvrir son écran. « Tous les tags › » en bas du bloc — toute la liste.
@@ -1575,7 +1698,7 @@ En grand — les dépenses depuis le 1er : 1 620,99 €. À droite — l'écart 
 
 Le bloc le plus « vivant » d'« Aperçu » : tout le mois sur une carte. Un coup d'œil — et l'on voit quels jours ont coûté cher et lesquels sont passés sans aucune dépense.
 
-[Le bloc « Calendrier » : puces Dépenses, Revenus, Planifiés, grille de novembre, aujourd'hui — le 10, « 3 jours sans dépense »]
+[Le bloc « Calendrier » : puces Dépenses, Revenus, Planifiés, grille de décembre, aujourd'hui — le 10, « 3 jours sans dépense »]
 
 (E)
 #### Modes
@@ -1626,7 +1749,7 @@ Une case vide dans le passé — un jour sans dépense. Si ce jour-là il n'y a 
 
 Une fiche monte du bas : la date et le total du jour en haut, et en dessous chaque opération. Un montant ventilé est montré par parties : sur la capture, « Auchan » — 61 € de courses et 25 € de produits ménagers.
 
-[Fiche du jour 10 novembre : total −43,00 €, deux parties de l'achat chez « Auchan », le remboursement d'André]
+[Fiche du jour 10 décembre : total −43,00 €, deux parties de l'achat chez « Auchan », le remboursement d'André]
 
 Comment l'ouvrir : sur « Aperçu », trouvez le « Calendrier » et touchez le numéro du jour voulu — sur la capture ci-dessus, c'est le 10, entouré comme « aujourd'hui » (G). La fiche montre ce que colore le calendrier : en mode « Dépenses » — les dépenses du jour, en « Revenus » — les rentrées. Pour voir les deux à la fois, activez « Journée entière dans la fiche du jour » dans le menu du calendrier (F). Pour fermer la fiche — faites-la glisser vers le bas ou touchez à côté.
 
@@ -1682,7 +1805,7 @@ Puisque les dépenses sont déjà payées par le salaire précédent, ce mois n'
 
 1. Notez le salaire comme d'habitude : « + Opération » → « Entrant », bénéficiaire, montant.
 2. Touchez le champ « Catégorie ». La fiche « Où placer le revenu » s'ouvre.
-3. Choisissez « Revenu pour décembre » — le mois suivant — au lieu de « Revenu pour novembre ». Enregistrez.
+3. Choisissez « Revenu pour janvier » — le mois suivant — au lieu de « Revenu pour décembre ». Enregistrez.
 
 La date de l'opération reste la vraie — le jour où l'argent est arrivé. Seul change le mois du budget où il apparaît. Un salaire déjà noté se déplace de la même façon : ouvrez-le et changez la catégorie.
 
@@ -1693,7 +1816,7 @@ Par celui que vous n'avez pas encore réparti entre les enveloppes. Le déplacem
 ##### Ce qui change dans le budget
 
 - **Ce mois-ci** vit de ce qui est arrivé avant. Le nouveau salaire n'arrive plus dans son « non réparti ».
-- **Le mois suivant** reçoit son argent à l'avance. Sur l'écran « Budget », avancez avec la flèche « › » — le salaire est déjà dans son « non réparti », et l'on peut remplir les enveloppes avant le 1er. Sur « Aperçu », dans « Budget du mois », sous le trait — la ligne « Budget pour décembre ».
+- **Le mois suivant** reçoit son argent à l'avance. Sur l'écran « Budget », avancez avec la flèche « › » — le salaire est déjà dans son « non réparti », et l'on peut remplir les enveloppes avant le 1er. Sur « Aperçu », dans « Budget du mois », sous le trait — la ligne « Budget pour janvier ».
 - **Le 1er**, tout le mois est déjà payé. L'argent se répartit une fois, en début de mois, et non par morceaux après chaque versement. « Répartition du mois dernier », dans la répartition automatique, le fait d'une touche.
 - **Les objectifs « % revenu »** calculés sur le revenu du mois sont connus dès le premier jour : le revenu du mois est arrivé le mois précédent.
 - **Les rapports** (« Revenus et dépenses », « Payez-vous d'abord ») comptent ce salaire dans le mois auquel il est destiné.
@@ -1778,7 +1901,7 @@ L'argent est arrivé — « non réparti » est apparu en haut. Distribuez-le en
 
 ##### Vérifier avant d'acheter
 
-« Ai-je de quoi m'offrir de nouvelles baskets ? » — regardez le montant de « Vêtements et chaussures ».
+« Ai-je de quoi m'offrir de nouvelles baskets ? » — regardez le montant de « Vêtements ».
 
 ##### Effacer le rouge
 
@@ -1818,9 +1941,9 @@ Touchez une capture — elle s'ouvre en plein écran.
 5. **Groupe** — une étagère d'enveloppes similaires.
 
    *Comment ça marche:*
-   « Dépenses fixes », « Dépenses quotidiennes »… À droite — ce que contiennent toutes les enveloppes du groupe. Touchez le nom pour replier le groupe. Appuyez longuement pour un menu : renommer, ajouter une catégorie ou un nouveau groupe, supprimer.
+   « Factures », « Quotidien »… À droite — ce que contiennent toutes les enveloppes du groupe. Touchez le nom pour replier le groupe. Appuyez longuement pour un menu : renommer, ajouter une catégorie ou un nouveau groupe, supprimer.
 
-   Activez « Pourcentage du revenu » dans le menu « ⋮ » — et sous le montant du groupe apparaît quel pourcentage du revenu du mois vous avez mis dans toutes ses enveloppes à la fois. On voit tout de suite que les « Dépenses fixes » prennent, disons, la moitié du salaire et que les « Dépenses quotidiennes » en reçoivent un tiers. Le pourcentage compte toutes les enveloppes du groupe, même si le groupe est replié ou si une partie est masquée par un filtre.
+   Activez « Pourcentage du revenu » dans le menu « ⋮ » — et sous le montant du groupe apparaît quel pourcentage du revenu du mois vous avez mis dans toutes ses enveloppes à la fois. On voit tout de suite que les « Factures » prennent, disons, la moitié du salaire et que le « Quotidien » en reçoit un tiers. Le pourcentage compte toutes les enveloppes du groupe, même si le groupe est replié ou si une partie est masquée par un filtre.
 
 6. **⊕ à côté d'un groupe** — une nouvelle enveloppe dans ce groupe.
 
@@ -1844,7 +1967,7 @@ Touchez une capture — elle s'ouvre en plein écran.
    1. Touchez le montant à droite.
    2. Une fenêtre avec un pavé s'ouvre. Elle montre non pas le solde, mais ce que vous avez déjà mis dans cette enveloppe ce mois-ci.
    3. Tapez le nouveau montant — le premier chiffre remplace l'ancien. Vous voulez ajouter au précédent ? Touchez « + », tapez 35 et « = ».
-   4. L'enveloppe a un objectif ? Touchez « Vers l'objectif : … » — le montant nécessaire se remplit tout seul.
+   4. L'enveloppe a un objectif ? Touchez « Fixer le montant à … » — le montant nécessaire se remplit tout seul.
    5. Touchez « Valider ».
 
    L'argent est pris dans « non réparti » en haut — qui diminue exactement d'autant.
@@ -1854,7 +1977,7 @@ Touchez une capture — elle s'ouvre en plein écran.
    1. Touchez le montant rouge.
    2. La fiche « Dépassement : Courses » s'ouvre avec deux éléments. « Modifier le budget » — ouvrir le pavé du montant de cette enveloppe et la compléter depuis « non réparti ». « Couvrir depuis une autre catégorie » — déplacer de l'argent depuis d'autres enveloppes ; la suite le décrit.
    3. Touchez « Couvrir depuis une autre catégorie ». En haut — « À couvrir : 35 € », en dessous — « Où prendre l'argent » : en premier « Non réparti », puis toutes les enveloppes qui ont de l'argent, avec le solde de chacune.
-   4. Chaque ligne a un bouton « Prendre … » : l'application a déjà calculé combien on peut y prendre. Touchez-le à côté d'une enveloppe dont vous pouvez vous passer. Par exemple, « Loisirs et hobbies ».
+   4. Chaque ligne a un bouton « Prendre … » : l'application a déjà calculé combien on peut y prendre. Touchez-le à côté d'une enveloppe dont vous pouvez vous passer. Par exemple, « Loisirs ».
    5. Un pavé s'ouvre avec ce montant. D'accord — touchez « Prendre … ». Vous voulez prendre moins ? Tapez votre montant.
    6. Une enveloppe n'a pas suffi ? Prenez le reste dans la suivante. Quand le moins est comblé, la fiche dit « Dépassement couvert ! ».
 
@@ -1949,7 +2072,7 @@ Quel pourcentage du revenu du mois vous avez mis dans chaque enveloppe.
 *Comment ça marche:*
 Une étiquette comme « 12 % » apparaît à côté du montant : le loyer prend 40 % du revenu, les courses 15 %. Chaque groupe affiche sous son montant son propre pourcentage total, sur toutes ses enveloppes. Les dépenses ne changent pas le pourcentage — seulement ce que vous mettez de côté et le revenu du mois lui-même.
 
-**Sur quoi le pourcentage est calculé.** Pas sur tout l'argent que vous répartissez, mais sur la ligne « Budget pour novembre » de la carte « Budget du mois » sur « Aperçu » : le revenu rattaché à ce mois. « Report de octobre » n'en fait pas partie. Si vous répartissez aussi le reste du mois précédent, les pourcentages sortent plus élevés qu'en réalité, et leur somme peut dépasser 100 %. Quelle part de ce qui est réparti vient du revenu du mois et quelle part du reste — la même carte le montre ([« Aperçu »](#overview-blocks)).
+**Sur quoi le pourcentage est calculé.** Pas sur tout l'argent que vous répartissez, mais sur la ligne « Budget pour décembre » de la carte « Budget du mois » sur « Aperçu » : le revenu rattaché à ce mois. « Report de novembre » n'en fait pas partie. Si vous répartissez aussi le reste du mois précédent, les pourcentages sortent plus élevés qu'en réalité, et leur somme peut dépasser 100 %. Quelle part de ce qui est réparti vient du revenu du mois et quelle part du reste — la même carte le montre ([« Aperçu »](#overview-blocks)).
 
 **Juste après l'installation :** désactivé. **Voir aussi :** la répartition automatique « Par pourcentage » — touchez « non réparti ».
 
@@ -1983,7 +2106,7 @@ Pas de boutons « modifier » ni « supprimer » sur la ligne. À la place, on f
 | Faire glisser vers la droite | Un bouton rouge « Supprimer » apparaît à gauche. Une enveloppe vide, sans aucune dépense, est supprimée après la question « Supprimer la catégorie ? ». S'il y a eu des dépenses, l'application dit « Suppression impossible — il y a des opérations » et propose « Masquer » : l'enveloppe disparaît de la liste, l'historique reste. Pour faire revenir une enveloppe masquée — le menu « ⋮ » → « Catégories masquées ». |
 | Appuyer longuement sur un groupe | Le menu du groupe : renommer, ajouter une catégorie ou un nouveau groupe, supprimer le groupe. |
 
-Les enveloppes du groupe « Paiements de cartes » ne se font pas glisser : c'est la carte de crédit elle-même qui les gère, et l'argent y est mis de côté automatiquement.
+Les enveloppes du groupe « Remboursement des cartes de crédit » ne se font pas glisser : c'est la carte de crédit elle-même qui les gère, et l'argent y est mis de côté automatiquement.
 
 ## Objectifs {#goals}
 
@@ -1997,7 +2120,7 @@ L'enveloppe répond à « combien il y a dedans ». L'objectif répond à « com
 
 **« La nourriture coûte 400 € par mois »** — un objectif « Par mois » sur « Courses ». Chaque mois, l'application rappelle de mettre ces 400 € de côté.
 
-**« En mars, les vacances, il faut 2 000 € »** — un objectif « Pour une date ». L'application répartit elle-même le montant sur les mois : tant en novembre, tant en décembre.
+**« En avril, les vacances, il faut 2 000 € »** — un objectif « Pour une date ». L'application répartit elle-même le montant sur les mois : tant en décembre, tant en janvier.
 
 **« Le fonds d'urgence doit contenir 4 000 € »** — un objectif « Solde ». Vous en dépensez une partie — l'application demande de la remettre.
 
@@ -2005,9 +2128,9 @@ L'objectif lui-même ne déplace pas d'argent : il ne fait que compter. C'est vo
 
 ### Ce qu'il y a où à l'écran {#goals-screen}
 
-L'écran « Objectifs » s'ouvre depuis « Budget » : « ⋮ » → « Objectifs ». Il présente toutes les catégories avec leurs objectifs pour le mois choisi. La capture montre novembre dans le budget de démonstration : cinq objectifs de cinq types.
+L'écran « Objectifs » s'ouvre depuis « Budget » : « ⋮ » → « Objectifs ». Il présente toutes les catégories avec leurs objectifs pour le mois choisi. La capture montre décembre dans le budget de démonstration : cinq objectifs de cinq types.
 
-[Écran Objectifs : mois Novembre 2026, résumé Total 5 objectifs, Coût mensuel 2 543,53, Il manque 1 609,53 ; groupes de catégories ; Courses — par mois 400, Atteint ; Cadeaux — liste 175 ; Voyages — pour une date 2 000 ; Fonds d'urgence — solde 4 000 ; Investissements — % revenu 280]
+[Écran Objectifs : mois Novembre 2026, résumé Total 5 objectifs, Objectifs du mois 2 543,53, Il manque 1 609,53 ; groupes de catégories ; Courses — par mois 400, Atteint ; Cadeaux — liste 175 ; Voyages — pour une date 2 000 ; Fonds d'urgence — solde 4 000 ; Investissements — % revenu 280]
 
 (1)
 **Mois** — les flèches « ‹ › » font défiler les mois, toucher le nom ouvre le choix du mois. Les objectifs sont calculés pour ce mois. Vous quittez le mois en cours — un bouton « Aujourd'hui » apparaît en bas.
@@ -2016,7 +2139,7 @@ L'écran « Objectifs » s'ouvre depuis « Budget » : « ⋮ » → « Objectif
 **Le menu « ⋮ »** — quelles catégories afficher, barres de progression, astuces — [plus bas](#goals-menu).
 
 (3)
-**Résumé** — « Total » — combien d'objectifs. « Coût mensuel » — de combien tous les objectifs ont besoin ce mois-ci. « Il manque » — ce qui n'a pas encore été ajouté.
+**Résumé** — « Total » — combien d'objectifs. « Objectifs du mois » — de combien tous les objectifs ont besoin ce mois-ci. « Il manque » — ce qui n'a pas encore été ajouté.
 
 (4)
 **Groupe** — les mêmes groupes que sur « Budget ». Sous le nom — combien d'objectifs compte le groupe et combien il leur manque, ou « tout est couvert ». Toucher replie le groupe.
@@ -2030,7 +2153,7 @@ L'écran « Objectifs » s'ouvre depuis « Budget » : « ⋮ » → « Objectif
 *Comment ça marche:*
 La première ligne : le nom de la catégorie, le type d'objectif (« par mois », « pour une date », « solde », « % revenu », « liste ») et le montant de l'objectif. La deuxième : une barre — ce qui est déjà fait — et l'état : un drapeau vert et « Atteint », ou un drapeau et « reste … » — combien ajouter. La troisième : la condition de l'objectif en mots et le pourcentage atteint.
 
-Sur la capture, « Courses » est atteint : 400 € sont déjà mis de côté pour novembre. Et il manque 100 € à « Voyages et vacances » ce mois-ci — c'est ce qu'il faut mettre chaque mois pour réunir 2 000 € d'ici mars.
+Sur la capture, « Courses » est atteint : 400 € sont déjà mis de côté pour décembre. Et il manque 100 € à « Vacances » ce mois-ci — c'est ce qu'il faut mettre chaque mois pour réunir 2 000 € d'ici avril.
 
 #### Le menu « ⋮ » {#goals-menu}
 
@@ -2083,7 +2206,7 @@ Le type d'objectif est la règle par laquelle l'application calcule « combien i
 **Comment c'est calculé** — chaque mois, il faut mettre de côté la même somme. L'objectif regarde ce que vous avez mis dans l'enveloppe **ce mois-ci**, pas ce qui y reste.
 
 *Comment ça marche:*
-« Courses », 400 € par mois. Vous avez mis 400 € pour novembre — l'objectif est « Atteint », même si la moitié est déjà dépensée. Être dépensé, c'est justement le travail de cet argent. Vous avez mis 270 € — « reste 130 € ».
+« Courses », 400 € par mois. Vous avez mis 400 € pour décembre — l'objectif est « Atteint », même si la moitié est déjà dépensée. Être dépensé, c'est justement le travail de cet argent. Vous avez mis 270 € — « reste 130 € ».
 
 Pour les courses, internet, les transports, les abonnements.
 
@@ -2094,7 +2217,7 @@ Pour les courses, internet, les transports, les abonnements.
 **Comment c'est calculé** — ce qui manque encore sur toute la somme est divisé par les mois restants, celui-ci compris. On obtient le versement du mois.
 
 *Comment ça marche:*
-« Voyages et vacances », 2 000 € d'ici mars. Au début du mois de novembre, l'enveloppe contient 750 €, il manque 1 250 €. Jusqu'à mars, en comptant novembre, il y a cinq mois — 250 € par mois. Pour novembre, 150 € sont déjà mis de côté — l'objectif dit « reste 100 € ».
+« Vacances », 2 000 € d'ici avril. Au début du mois de décembre, l'enveloppe contient 750 €, il manque 1 250 €. Jusqu'à avril, en comptant décembre, il y a cinq mois — 250 € par mois. Pour décembre, 150 € sont déjà mis de côté — l'objectif dit « reste 100 € ».
 
 Un mois sauté, et le manque se répartit sur les mois restants : le versement augmente tout seul. Vous mettez plus — les versements suivants baissent.
 
@@ -2113,9 +2236,9 @@ Pour un coussin de sécurité, une pharmacie, une réserve pour réparer la voit
 
 #### « % revenu » — mettre de côté un pourcentage du revenu {#goals-percent}
 
-[Fiche Modifier l'objectif : Type d'objectif % revenu, Pourcentage du revenu 10 %, Sur le revenu de ce mois choisi, Sur le revenu moyen ; Revenu pour novembre 2 800, Objectif du mois 280]
+[Fiche Modifier l'objectif : Type d'objectif % revenu, Pourcentage du revenu 10 %, Sur le revenu de ce mois choisi, Sur le revenu moyen ; Revenu pour décembre 2 800, Objectif du mois 280]
 
-**Comment c'est calculé** — l'objectif du mois est votre pourcentage du revenu. L'application affiche le montant directement dans la fiche : « Revenu pour novembre : 2 800,00 € · Objectif du mois : 280,00 € ».
+**Comment c'est calculé** — l'objectif du mois est votre pourcentage du revenu. L'application affiche le montant directement dans la fiche : « Revenu pour décembre : 2 800,00 € · Objectif du mois : 280,00 € ».
 
 **« Sur le revenu de ce mois »** — calculé sur l'argent **déjà arrivé**. La première partie du salaire est arrivée — un objectif, la seconde — l'objectif a grandi. Tant qu'il n'y a pas de revenu dans le mois, l'objectif vaut zéro et compte comme atteint. **D'emblée :** c'est ce choix.
 
@@ -2127,13 +2250,13 @@ Pour un coussin de sécurité, une pharmacie, une réserve pour réparer la voit
 
 Un objectif fait de lignes : écrivez à quoi ira l'argent de la catégorie ce mois-ci — le montant de l'objectif s'additionne tout seul. Chaque mois a sa propre liste.
 
-[Fiche Modifier l'objectif : Type d'objectif Liste, Liste de novembre : Anniversaire de maman 100, Gâteau 40 — enregistré 43, Collègue 35 — enregistré 24 · 2 opérations ; Ajouter une ligne ; Objectif de novembre 175]
+[Fiche Modifier l'objectif : Type d'objectif Liste, Liste de décembre : Anniversaire de maman 100, Gâteau 40 — enregistré 43, Collègue 35 — enregistré 24 · 2 opérations ; Ajouter une ligne ; Objectif de décembre 175]
 
-[Écran de la catégorie Cadeaux et fêtes : carte Objectif — 175 par mois, selon la liste ; Répartir encore 105 ; lignes de la liste]
+[Écran de la catégorie Cadeaux : carte Objectif — 175 par mois, selon la liste ; Répartir encore 105 ; lignes de la liste]
 
 [Fiche Ligne de liste: Collègue, Montant prévu 35; Enregistré 24 sur 35, Réduire à 24; deux opérations — 20 et 4; Enregistrer l’opération; Supprimer, Enregistrer]
 
-**Les lignes** — choisissez « Liste » dans « Type d’objectif » : les lignes du mois apparaissent directement dans la fiche. « ⊕ Ajouter une ligne » — un nom et un montant. En bas — « Objectif de novembre » : la somme de toutes les lignes. Tant qu'il n'y a pas de lignes, « Enregistrer » est grisé.
+**Les lignes** — choisissez « Liste » dans « Type d’objectif » : les lignes du mois apparaissent directement dans la fiche. « ⊕ Ajouter une ligne » — un nom et un montant. En bas — « Objectif de décembre » : la somme de toutes les lignes. Tant qu'il n'y a pas de lignes, « Enregistrer » est grisé.
 
 **Sur l'écran de la catégorie** — les lignes vivent dans la carte « Objectif », sous la barre. C'est là qu'on travaille avec : toucher une ligne — la modifier, la faire glisser vers la gauche — « Saisir », vers la droite — « Supprimer » (avec « Annuler » dans le message en bas).
 
@@ -2142,15 +2265,15 @@ Un objectif fait de lignes : écrivez à quoi ira l'argent de la catégorie ce m
 *Comment ça marche:*
 Une ligne peut être enregistrée une nouvelle fois : un achat se paie parfois en plusieurs fois — les pneus, puis le montage. Le formulaire propose le reste du prévu, et la ligne affiche le total des enregistrements et leur nombre. Sa fiche a un lien vers chaque opération et « Enregistrer l’opération » ; le bouton « Réduire à … » aligne le prévu sur le montant enregistré. Une ligne enregistrée ne se reporte pas à un autre mois.
 
-**Reporter à un autre mois** — appuyez longuement sur une ligne pour activer la sélection. Cochez celles qu'il faut ; en bas — leur somme et « ⋮ » : « Reporter en décembre », « Reporter à un autre mois… », « Supprimer ».
+**Reporter à un autre mois** — appuyez longuement sur une ligne pour activer la sélection. Cochez celles qu'il faut ; en bas — leur somme et « ⋮ » : « Reporter en janvier », « Reporter à un autre mois… », « Supprimer ».
 
-**Un nouveau mois** — la liste est vide : « La liste de décembre est vide » et un bouton « Reprendre les lignes de novembre · montant » : les lignes du mois précédent sont copiées (sans les marques « enregistré »), le mois précédent ne change pas.
+**Un nouveau mois** — la liste est vide : « La liste de janvier est vide » et un bouton « Reprendre les lignes de décembre · montant » : les lignes du mois précédent sont copiées (sans les marques « enregistré »), le mois précédent ne change pas.
 
 ### La carte « Objectif » sur l'écran de la catégorie {#goals-card}
 
 Touchez une catégorie sur « Budget » — [son écran](#category) s'ouvre. Sa carte « Objectif » montre l'objectif pour le mois de l'écran et dit combien ajouter.
 
-[Écran de la catégorie Voyages et vacances : résumé, carte Objectif — Épargner 2 000 d'ici mars, Répartir encore 100 ce mois-ci, sélecteur Par montant / Par échéance, Mettre de côté par mois 400, curseur, Épargner pour le mois Février 2027, 1 mois avant l'échéance, En faire l'échéance]
+[Écran de la catégorie Vacances : résumé, carte Objectif — Épargner 2 000 d'ici avril, Répartir encore 100 ce mois-ci, sélecteur Par montant / Par échéance, Mettre de côté par mois 400, curseur, Épargner pour le mois Mars 2027, 1 mois avant l'échéance, En faire l'échéance]
 
 **En-tête** — la description de l'objectif et un crayon pour le modifier. En dessous, une barre et « Répartir encore … ce mois-ci » ou « L'objectif du mois est atteint ».
 
@@ -2159,7 +2282,7 @@ Touchez une catégorie sur « Budget » — [son écran](#category) s'ouvre. Sa 
 *Comment ça marche:*
 L'estimation n'enregistre rien : vous quittez l'écran — tout est comme avant. La nouvelle date vous plaît ? Touchez « En faire l'échéance : … », et l'objectif la prend.
 
-Sur la capture : en mettant 400 € par mois, les vacances sont réunies en février — un mois avant l'échéance.
+Sur la capture : en mettant 400 € par mois, les vacances sont réunies en mars — un mois avant l'échéance.
 
 **Sans objectif** — la carte n'a qu'un bouton, « Ajouter un objectif ». S'il y a un paiement planifié, une suggestion « Depuis le paiement planifié : … » apparaît à côté.
 
@@ -2167,15 +2290,15 @@ Sur la capture : en mettant 400 € par mois, les vacances sont réunies en fév
 
 Le salaire est arrivé — répartissez-le sur tous les objectifs d'un seul bouton. « Budget » → « ⋮ » → « Répartir sur les objectifs ».
 
-[Fenêtre Répartir sur les objectifs : 230 sur 3 catégories — Cadeaux et fêtes +105, Voyages et vacances +100, Fonds d'urgence +25 ; Restera non réparti 0,00 ; Annuler, Répartir]
+[Fenêtre Répartir sur les objectifs : 230 sur 3 catégories — Cadeaux +105, Vacances +100, Fonds d'urgence +25 ; Restera non réparti 0,00 ; Annuler, Répartir]
 
 **Ce qu'elle fait** — elle prend l'argent dans « non réparti » et l'ajoute aux enveloppes dont l'objectif du mois manque de quelque chose. Elle montre d'abord le plan — combien pour quelle enveloppe ; « Répartir » — le faire, « Annuler » — ne rien changer.
 
-**S'il n'y a pas assez pour tout** — les objectifs sont couverts dans l'ordre, de haut en bas, comme les catégories sur « Budget », et le dernier reçoit le reste. Sur la capture, 230 € ont suffi pour « Cadeaux et fêtes » et « Voyages et vacances » en entier, et « Fonds d’urgence » a reçu 25 € sur 1 124,53 €. Gardez l'important en haut — l'ordre se change sur « Budget » : « ⋮ » → « Commencer la réorganisation ».
+**S'il n'y a pas assez pour tout** — les objectifs sont couverts dans l'ordre, de haut en bas, comme les catégories sur « Budget », et le dernier reçoit le reste. Sur la capture, 230 € ont suffi pour « Cadeaux » et « Vacances » en entier, et « Fonds d’urgence » a reçu 25 € sur 1 124,53 €. Gardez l'important en haut — l'ordre se change sur « Budget » : « ⋮ » → « Commencer la réorganisation ».
 
 **S'il n'y a rien à répartir** — « non réparti » est vide — l'application le dit. Pas d'objectifs — elle indique où les définir. Tous les objectifs sont déjà atteints — elle montre pour chacun ce qui est mis de côté et ce qu'il faut.
 
-**La même chose dans la répartition automatique** — touchez « non réparti » en haut de « Budget » — le mode « Sous-financé » fait la même chose. Et la calculatrice du montant d'une catégorie sur « Budget » a un bouton « Vers l'objectif : … » — il inscrit exactement ce qui manque.
+**La même chose dans la répartition automatique** — touchez « non réparti » en haut de « Budget » — le mode « Sous-financé » fait la même chose. Et la calculatrice du montant d'une catégorie sur « Budget » a un bouton « Fixer le montant à … » — il inscrit exactement ce qui manque.
 
 ### Où voit-on encore les objectifs {#goals-elsewhere}
 
@@ -2225,7 +2348,7 @@ L'écran défile : en haut le résumé, puis les cartes « Objectif », « Note 
 
 3. **Mois** — « ‹ › » font défiler les mois : passés et à venir, sans limite. En détail — [plus bas](#category-months).
 
-4. **« Depuis … »** — ce qui restait dans l'enveloppe le mois précédent.
+4. **« Report du mois de … »** — ce qui restait dans l'enveloppe le mois précédent.
 
 5. **« Prévu pour … »** — ce que vous avez mis dans cette enveloppe ce mois-ci. En petit sous le montant — quel pourcentage du revenu du mois cela représente. Touchez le montant pour ouvrir la calculatrice — la même que pour une ligne de « Budget ».
 
@@ -2251,11 +2374,11 @@ L'écran défile : en haut le résumé, puis les cartes « Objectif », « Note 
 
 Les quatre lignes du résumé forment une seule formule :
 
-**« Depuis … »** + **« Prévu »** − **« Dépensé »** = **« Disponible »**
+**« Report du mois de … »** + **« Prévu »** − **« Dépensé »** = **« Disponible »**
 
 ##### Le plus passe au mois suivant, le moins non
 
-Vous n'avez pas tout dépensé ? Le reste reste dans l'enveloppe et figurera le mois suivant sur la ligne « Depuis … ». Vous avez dépensé plus qu'il n'y avait ? Ce mois-ci « Disponible » est rouge. Au changement de mois, le moins est remis à zéro : le mois suivant, « Depuis … » vaudra 0.
+Vous n'avez pas tout dépensé ? Le reste reste dans l'enveloppe et figurera le mois suivant sur la ligne « Report du mois de … ». Vous avez dépensé plus qu'il n'y avait ? Ce mois-ci « Disponible » est rouge. Au changement de mois, le moins est remis à zéro : le mois suivant, « Report du mois de … » vaudra 0.
 
 *Comment ça marche:*
 Où va le moins remis à zéro dépend de la façon dont vous avez payé. En espèces ou par carte de débit — il réduira le « non réparti » du mois suivant. Par carte de crédit — il est devenu une dette de la carte. En détail — l'article [« Budget »](#budget).
@@ -2276,9 +2399,9 @@ Sous « Prévu » — quel pourcentage du revenu du mois vous avez mis dans cett
 
 Ce qui part d'habitude de cette catégorie. Le calcul porte sur les 12 mois complets précédents, le mois en cours n'y entre pas : il n'est pas terminé. Les dépenses sont comptées après remboursements.
 
-[Carte Tendances des dépenses de la catégorie Gros achats : Moyenne sur un mois actif 480, Dépenses mensuelles moyennes 96, Dépensé le mois précédent 0]
+[Carte Tendances des dépenses de la catégorie Gros achats : Moyenne sur un mois actif 480, Moyenne mensuelle 96, Dépensé le mois précédent 0]
 
-**« Dépenses mensuelles moyennes »** — ce qui part en moyenne par mois, mois sans dépenses compris. C'est ce qu'il vaut la peine de mettre de côté chaque mois pour que l'enveloppe ne passe pas dans le rouge.
+**« Moyenne mensuelle »** — ce qui part en moyenne par mois, mois sans dépenses compris. C'est ce qu'il vaut la peine de mettre de côté chaque mois pour que l'enveloppe ne passe pas dans le rouge.
 
 **« Moyenne sur un mois actif »** — la moyenne sur les seuls mois avec des dépenses. Elle apparaît quand il n'y a pas eu de dépenses tous les mois : sur la capture, « Gros achats » — 480 € pour un mois avec un achat, et 96 € en moyenne sur chaque mois.
 
@@ -2293,7 +2416,7 @@ Toutes les opérations de cette catégorie pour le mois de l'écran, par jour : 
 | Faire | Résultat |
 |---|---|
 | Toucher une ligne | La fiche de l'opération — la même que dans « Activité ». En détail — l'article [« Activité »](#transactions-detail). |
-| Toucher le rond à droite | La marque « Débité », comme dans « Activité ». |
+| Toucher le rond à droite | La marque « Pointé », comme dans « Activité ». |
 | Faire glisser vers la gauche | « Modifier » — le formulaire de l'opération. |
 | Faire glisser vers la droite | « Supprimer » — après confirmation. « Annuler » apparaît en bas. |
 
@@ -2341,9 +2464,9 @@ S'il y a des opérations, l'application dit « Suppression impossible — il y a
 
 #### Renommer et changer de groupe {#category-edit}
 
-[Fiche Modifier la catégorie : Nom Courses, Groupe Dépenses quotidiennes, boutons Supprimer et Enregistrer]
+[Fiche Modifier la catégorie : Nom Courses, Groupe Quotidien, boutons Supprimer et Enregistrer]
 
-[Fiche Groupe : Dépenses fixes, Dépenses quotidiennes, Dépenses occasionnelles, Épargne]
+[Fiche Groupe : Factures, Quotidien, Dépenses rares, Épargne]
 
 (E)
 ##### « Nom »
@@ -2356,7 +2479,7 @@ Le nouveau nom de la catégorie. Les opérations, l'objectif et l'argent restent
 Touchez-le pour ouvrir la liste des groupes. Choisissez-en un autre et touchez « Enregistrer » : la catégorie passe à la fin de ce groupe avec son argent et son historique.
 
 *Comment ça marche:*
-Les catégories du groupe « Paiements de cartes » n'ont pas ce champ : c'est l'application qui gère leur groupe.
+Les catégories du groupe « Remboursement des cartes de crédit » n'ont pas ce champ : c'est l'application qui gère leur groupe.
 
 (G)
 ##### « Supprimer »
@@ -2371,6 +2494,17 @@ La même chose que « Supprimer la catégorie » dans le menu.
 4. « Enregistrer ».
 
 On peut faire la même chose directement sur « Budget » : faites glisser la ligne de la catégorie vers la gauche → « Modifier ».
+
+#### Fusionner deux catégories {#category-merge}
+
+Pas de commande dédiée : on déplace les opérations, puis on supprime la catégorie vidée.
+
+1. « Activité » → « ⋮ » → « Filtre » → « Catégorie » — choisissez la catégorie d’origine. « Appliquer ».
+2. « ⋮ » → « Sélectionner des opérations », puis « Toutes ».
+3. « ⋮ » à côté du total en bas → « Catégorie » — choisissez la destination.
+4. Ouvrez l’ancienne catégorie : « ⋮ » → « Supprimer la catégorie ».
+
+**Si les catégories viennent d’un import**, elles ont « Prévu » dans les mois passés. Il reste à l’ancienne catégorie : une fois supprimée, cet argent revient dans « non réparti », et la nouvelle affiche un dépassement ces mois-là. Mieux vaut donc fusionner pendant l’import — sur la feuille « Catégories », choisissez la même catégorie pour les deux catégories du fichier.
 
 ### Sur une tablette {#category-tablet}
 
@@ -2464,7 +2598,7 @@ Touchez une capture — elle s'ouvre en plein écran.
    *Comment ça marche:*
    Compte courant, espèces, carte de crédit — chaque compte a son icône et sa couleur, pour les reconnaître sans lire. Un virement a deux lignes, une par compte : sur l'une l'argent est sorti, sur l'autre il est arrivé. C'est pourquoi le titre d'un virement montre non pas un magasin mais l'autre compte : « Visa » sur le compte courant, « Compte courant » sur la Visa.
 
-9. **Débité** — correspond-il au relevé. Facultatif.
+9. **Pointé** — correspond-il au relevé. Facultatif.
 
    *Comment ça marche:*
    Vous avez noté l'achat à la caisse, et la banque l'a passé un ou deux jours plus tard. Le rond évite la confusion : vide — la banque n'a pas encore cette opération, coché — elle l'a. Vous voyez l'achat dans l'appli bancaire ? Touchez le rond.
@@ -2552,9 +2686,9 @@ Une seule photo de ticket de 300 Ko peut donc occuper près de 6 Mo dans les sau
 Un achat — plusieurs catégories. Dans le formulaire, c'est « Ventiler le montant » dans la liste des catégories ; dans la fiche de l'opération, les parties sont sous le titre « Ventilation ».
 
 *Comment ça marche:*
-Chez « Auchan », sur la capture, vous avez payé 86 € en un seul paiement, mais acheté à la fois de la nourriture et des produits ménagers. Si tout allait dans « Courses », l'enveloppe des courses maigrirait de 25 € de trop, et « Produits ménagers » resterait intacte — le budget se mettrait à mentir.
+Chez « Auchan », sur la capture, vous avez payé 86 € en un seul paiement, mais acheté à la fois de la nourriture et des produits ménagers. Si tout allait dans « Courses », l'enveloppe des courses maigrirait de 25 € de trop, et « Maison » resterait intacte — le budget se mettrait à mentir.
 
-On ventile donc le montant : 61 € dans « Courses », 25 € dans « Produits ménagers ». Dans le fil, une telle opération a une puce par partie, et sa fiche a une section « Ventilation ». On ventile le montant dans le formulaire d'opération, au moment de choisir la catégorie.
+On ventile donc le montant : 61 € dans « Courses », 25 € dans « Maison ». Dans le fil, une telle opération a une puce par partie, et sa fiche a une section « Ventilation ». On ventile le montant dans le formulaire d'opération, au moment de choisir la catégorie.
 
 ##### Le retrait d'espèces à la caisse est aussi une ventilation
 
@@ -2604,7 +2738,7 @@ Tout ici concerne l'affichage du fil. Aucun élément ne modifie ni ne supprime 
 Une action sur une dizaine de lignes à la fois.
 
 *Comment ça marche:*
-Vous voulez mettre un drapeau rouge sur une dizaine d'achats pour les vérifier sur le relevé ? Inutile d'ouvrir chacun. Activez la sélection et cochez les lignes — leur total apparaît en bas (pratique aussi pour additionner des tickets). Touchez le « ⋮ » à côté du total : à toutes à la fois, on peut mettre une catégorie, un drapeau, la marque « débité », les répéter à la date du jour, les déplacer sur un autre compte ou les supprimer. Le dernier élément — « Annuler la sélection » : quitter la sélection sans rien changer.
+Vous voulez mettre un drapeau rouge sur une dizaine d'achats pour les vérifier sur le relevé ? Inutile d'ouvrir chacun. Activez la sélection et cochez les lignes — leur total apparaît en bas (pratique aussi pour additionner des tickets). Touchez le « ⋮ » à côté du total : à toutes à la fois, on peut mettre une catégorie, un drapeau, la marque « pointé », les répéter à la date du jour, les déplacer sur un autre compte ou les supprimer. Le dernier élément — « Annuler la sélection » : quitter la sélection sans rien changer.
 
 Le raccourci — appuyer longuement sur n'importe quelle ligne.
 
@@ -2673,7 +2807,7 @@ La fiche de l'opération monte du bas de l'écran : tout ce que vous en avez not
 [Fiche de l'opération « Carrefour » : montant, bénéficiaire, catégorie, compte, date, reçu électronique, note, tag « campagne », photo du ticket, boutons « Répéter », « Modifier », « Créer un paiement planifié »]
 **Un achat avec ticket et photo.**
 
-[Fiche du montant ventilé « Auchan » : ventilation — Courses 61 € et Produits ménagers 25 €]
+[Fiche du montant ventilé « Auchan » : ventilation — Courses 61 € et Maison 25 €]
 **Un montant ventilé.** En bas — la ventilation.
 
 - **En gros en haut** — le montant signé : moins — une dépense, plus — un revenu.
@@ -2701,7 +2835,7 @@ Dix rapports : où part l'argent, comment évoluent les dépenses, d'où vient l
 
 Un seul rapport à l'écran à la fois. En haut — quel rapport et sur quelle période, en dessous — le rapport lui-même. L'application se souvient du rapport et de la période : vous avez ouvert « Tendance des dépenses » sur six mois — la prochaine fois, c'est lui qui s'ouvrira.
 
-[Rapport Où est parti l'argent pour septembre — novembre : anneau, total 5 893, liste des catégories]
+[Rapport Où est parti l'argent pour octobre — décembre : anneau, total 5 893, liste des catégories]
 
 1. **Nom du rapport** — touchez-le pour ouvrir la liste de tous les rapports (capture plus bas).
 
@@ -2710,7 +2844,7 @@ Un seul rapport à l'écran à la fois. En haut — quel rapport et sur quelle p
    *Comment ça marche:*
    Désactivez la catégorie « Loyer » — elle disparaît des rapports de dépenses, et le tableau des dépenses courantes devient plus lisible. Les filtres sont mémorisés pour chaque budget.
 
-3. **Période** — les flèches « ‹ › » décalent la fenêtre d'un mois en arrière ou en avant, toucher l'intitulé ouvre le choix de la période : un mois, 3, 6, 12 mois, depuis le début de l'année ou votre propre intervalle.
+3. **Période** — les flèches « ‹ › » décalent la fenêtre d'un mois en arrière ou en avant, toucher l'intitulé ouvre le choix de la période : un mois, 3, 6, 12 mois, depuis le début de l'année ou votre propre intervalle. La puce fixe la durée, le bouton du mois fixe la position : un mois et le cumul de l’année ont un seul bouton ; pour 3, 6 et 12 mois, choisir une borne ajuste l’autre ; deux dates libres seulement avec une plage personnalisée.
 
    *Comment ça marche:*
    Vous vous êtes éloigné du mois en cours ? « Aujourd'hui » apparaît à côté, pour y revenir. Chaque rapport a sa propre période : les dépenses se regardent bien au mois, et la tendance à l'année.
@@ -2763,7 +2897,7 @@ Vous voulez voir les dépenses courantes sans le loyer ni les charges ? Retirez-
 
 Vos dépenses augmentent-elles ou diminuent-elles — mois par mois, avec la moyenne et une droite de tendance.
 
-[Tendance des dépenses juin — novembre : barres par mois, courbes d'évolution, de tendance et de moyenne, Total sur la période 11 590,28]
+[Tendance des dépenses juillet — décembre : barres par mois, courbes d'évolution, de tendance et de moyenne, Total sur la période 11 590,28]
 
 (•)
 #### En haut
@@ -2802,7 +2936,7 @@ Le rapport ne parle plus que des charges : 97,27 € par mois en moyenne, les fa
 
 #### Principaux bénéficiaires {#reports-r-payees}
 
-Comme « Où est parti l'argent », mais par bénéficiaire : à qui vous payez le plus.
+Comme « Où est parti l'argent », mais par bénéficiaire : à qui vous payez le plus — ou de qui vient l'argent.
 
 [Principaux bénéficiaires : anneau, Propriétaire 3 600, Carrefour, IKEA, Monoprix]
 
@@ -2812,15 +2946,25 @@ Comme « Où est parti l'argent », mais par bénéficiaire : à qui vous payez 
 Anneau, bulles ou tuiles — ce rapport garde son propre choix.
 
 (•)
+#### Dépenses et revenus
+
+Les puces « Dépenses » et « Revenus » sont à gauche des icônes d'affichage. « Revenus » : qui vous a payé et combien sur la période. Seul l'argent enregistré comme revenu compte : un remboursement n'est pas un revenu. Un bénéficiaire qui a les deux figure dans les deux listes. Le rapport garde votre choix.
+
+(•)
+#### Total sur la période
+
+Bulles et tuiles : le total en première ligne de la liste ; anneau : au centre.
+
+(•)
 #### Toucher
 
-Une ligne ou une part — l'écran du bénéficiaire : toutes les dépenses chez lui, par catégorie et par mois (article [« Bénéficiaires et tags »](#payees-tags)).
+Une ligne ou une part — l'écran du bénéficiaire : toutes les dépenses chez lui ou tout l'argent reçu de lui, par catégorie et par mois (article [« Bénéficiaires et tags »](#payees-tags)).
 
 #### Écart {#reports-r-deviation}
 
 Où vous dépensez plus ou moins que d'habitude ce mois-ci — d'un seul coup d'œil. La comparaison se fait avec vos 12 mois précédant la période : le mois en cours est comparé aux mêmes jours des mois passés, du 1er à la date du jour, et une période de plusieurs mois à un mois habituel multiplié par leur nombre.
 
-[Écart de novembre : tuiles par catégorie, la couleur indique plus ou moins que d'habitude]
+[Écart de décembre : tuiles par catégorie, la couleur indique plus ou moins que d'habitude]
 
 (•)
 #### Les tuiles
@@ -2830,7 +2974,7 @@ La taille d'une tuile — combien a été dépensé, la couleur — combien de p
 (•)
 #### « D'habitude »
 
-Le milieu de vos mois précédents sur un an : un seul mois exceptionnellement cher ne le déplace pas. Pour le mois en cours — « d'habitude à cette date » : le 10 novembre est comparé aux mêmes jours des mois précédents.
+Le milieu de vos mois précédents sur un an : un seul mois exceptionnellement cher ne le déplace pas. Pour le mois en cours — « d'habitude à cette date » : le 10 décembre est comparé aux mêmes jours des mois précédents.
 
 (•)
 #### La conclusion en mots
@@ -2959,6 +3103,8 @@ Combien vous devez sur les cartes de crédit — et si la dette grossit.
 
 La dette de toutes les cartes de crédit à la fin de la période et de combien elle a augmenté ou diminué sur la période.
 
+Un trop-perçu sur une carte ne réduit pas la dette d’une autre : l’argent sur la carte est à vous, et vous devez toujours à la banque. Le trop-perçu apparaît dans le rapport [Patrimoine](#reports-r-networth), parmi les actifs.
+
 (•)
 #### Quand il apparaît
 
@@ -3020,11 +3166,11 @@ Touchez une capture — elle s'ouvre en plein écran.
 6. **« Cartes de crédit »** — une section à part pour les cartes de crédit. Le total rouge — ce que vous devez à la banque. Pour chaque carte de crédit, l'application crée elle-même une catégorie spéciale sur l'écran « Budget » — n'y touchez pas.
 
    *Comment ça marche:*
-   Les dépenses à la carte de crédit réduisent les enveloppes comme celles à la carte de débit. Mais l'application met de côté elle-même l'argent du remboursement — dans le groupe « Paiements de cartes » de l'écran « Budget ». Payer la carte de crédit, c'est un virement du compte courant vers la carte.
+   Les dépenses à la carte de crédit réduisent les enveloppes comme celles à la carte de débit. Mais l'application met de côté elle-même l'argent du remboursement — dans le groupe « Remboursement des cartes de crédit » de l'écran « Budget ». Payer la carte de crédit, c'est un virement du compte courant vers la carte.
 
-   **La catégorie spéciale.** Quand vous créez un compte de type « Carte de crédit », l'application crée sur l'écran « Budget », dans le groupe « Paiements de cartes », une catégorie du même nom que la carte. Sous son nom figure « Dette de carte … ». L'application y met de côté l'argent du remboursement : 35 € dépensés à la carte de crédit — 35 € y sont passés depuis l'enveloppe de l'achat.
+   **La catégorie spéciale.** Quand vous créez un compte de type « Carte de crédit », l'application crée sur l'écran « Budget », dans le groupe « Remboursement des cartes de crédit », une catégorie du même nom que la carte. Sous son nom figure « Dette de carte … ». L'application y met de côté l'argent du remboursement : 35 € dépensés à la carte de crédit — 35 € y sont passés depuis l'enveloppe de l'achat.
 
-   **N'y touchez pas**, et l'application ne vous laissera pas faire : elle ne se renomme pas, ne se supprime pas, ne change pas de groupe, et on ne peut pas ajouter sa propre catégorie au groupe « Paiements de cartes ». C'est par elle que l'application compte la dette de cette carte précise. Vous renommez la carte sur l'écran « Comptes » — la catégorie se renomme toute seule. Vous changez le type de la carte — la catégorie disparaît, et son argent revient dans « non réparti ».
+   **N'y touchez pas**, et l'application ne vous laissera pas faire : elle ne se renomme pas, ne se supprime pas, ne change pas de groupe, et on ne peut pas ajouter sa propre catégorie au groupe « Remboursement des cartes de crédit ». C'est par elle que l'application compte la dette de cette carte précise. Vous renommez la carte sur l'écran « Comptes » — la catégorie se renomme toute seule. Vous changez le type de la carte — la catégorie disparaît, et son argent revient dans « non réparti ».
 
    Une seule action reste à vous : **la dette qui était sur la carte avant le début du suivi**. L'application ne la met pas de côté elle-même — pour la rembourser, mettez de l'argent dans cette catégorie, comme dans n'importe quelle enveloppe, petit à petit ou d'un coup.
 
@@ -3050,7 +3196,7 @@ Un nouveau compte va de lui-même dans sa section, selon son type : « Espèces 
 
 Un nouveau compte et l'affichage de la liste.
 
-[Le menu « ⋮ » de l'écran « Comptes » : Ajouter un compte, Soldes des comptes, Commencer la réorganisation, Comptes masqués, Astuces, Centre d'aide]
+[Le menu « ⋮ » de l'écran « Comptes » : Ajouter un compte, Solde après les opérations, Commencer la réorganisation, Comptes masqués, Astuces, Centre d'aide]
 
 (F)
 #### Ajouter un compte
@@ -3065,12 +3211,12 @@ Une nouvelle carte, un portefeuille ou un placement.
 5. Enregistrez. Le montant devient le solde initial. Pour les espèces et un compte bancaire, il arrive aussitôt dans « non réparti » sur l'écran « Budget » — distribuez-le entre les enveloppes.
 
 (G)
-#### Soldes des comptes
+#### Solde après les opérations
 
 Afficher le solde après chaque opération — pour tous les comptes d'un coup.
 
 *Comment ça marche:*
-La même chose que « Solde du compte » dans le menu d'un compte, mais pour tous à la fois. **Juste après l'installation :** désactivé.
+La même chose que « Solde après chaque opération » dans le menu d'un compte, mais pour tous à la fois. **Juste après l'installation :** désactivé.
 
 (H)
 #### Commencer la réorganisation
@@ -3113,7 +3259,7 @@ La ligne d'un compte n'a pas de boutons. Touchez-la, appuyez longuement ou faite
 
 La ligne d'un compte n'a pas son propre « ⋮ », pour ne pas prendre de place au nom. Le menu s'ouvre par un appui long, là où est le doigt. Les mêmes éléments sont dans le « ⋮ » de l'écran du compte lui-même.
 
-[Menu du compte par appui long : Rapprochement du solde, Solde du compte, Masquer le compte, Modifier le compte, Supprimer le compte]
+[Menu du compte par appui long : Rapprochement du solde, Solde après chaque opération, Masquer le compte, Modifier le compte, Supprimer le compte]
 
 (A)
 #### Rapprochement du solde
@@ -3130,12 +3276,12 @@ Vérifier que l'application et la banque affichent la même chose.
 Les opérations avec un cadenas sont considérées comme vérifiées : les modifier demande une confirmation, pour que ce qui est rapproché ne se décale pas par mégarde.
 
 (B)
-#### Solde du compte
+#### Solde après chaque opération
 
 Afficher sous chaque opération de ce compte ce qu'il contenait après elle.
 
 *Comment ça marche:*
-Pratique pour trouver où le solde s'est écarté du relevé bancaire : on parcourt les opérations et on compare les soldes ligne par ligne. S'active pour ce seul compte ; pour tous à la fois — « Soldes des comptes » dans le menu « ⋮ ».
+Pratique pour trouver où le solde s'est écarté du relevé bancaire : on parcourt les opérations et on compare les soldes ligne par ligne. S'active pour ce seul compte ; pour tous à la fois — « Solde après les opérations » dans le menu « ⋮ ».
 
 (C)
 #### Masquer le compte
@@ -3181,7 +3327,7 @@ Montant, catégorie et compte. Le bénéficiaire, la note et le reste — si vou
 
 ##### Pas seulement à la main
 
-La caméra au-dessus du « + » lit le QR code du ticket, le micro une phrase comme « café 6 Loisirs et hobbies ». Les deux boutons ouvrent ce même formulaire, déjà rempli.
+La caméra au-dessus du « + » lit le QR code du ticket, le micro une phrase comme « café 6 Loisirs ». Les deux boutons ouvrent ce même formulaire, déjà rempli.
 
 ### Ce qu'il y a où à l'écran {#entry-screen}
 
@@ -3234,7 +3380,7 @@ Tapez 120, touchez « + », tapez 35 et touchez « = » — le montant devient 1
 La façon de taper les décimales, c'est à vous de choisir.
 
 *Comment ça marche:*
-**Avec virgule** — comme sur une calculatrice : 12, virgule, 50 — c'est 12,50. Pendant que vous tapez les centimes, la touche virgule est en surbrillance.
+**Avec séparateur décimal** — comme sur une calculatrice : 12, virgule, 50 — c'est 12,50. Pendant que vous tapez les centimes, la touche virgule est en surbrillance.
 
 **Depuis les centimes** — comme sur un terminal de paiement : 1250 — c'est 12,50. À la place de la virgule, le pavé a une touche « 00 » : « 3 », « 00 », « 00 » — c'est 300,00.
 
@@ -3301,7 +3447,7 @@ Un achat — plusieurs catégories. Expliqué [plus bas](#entry-split).
 
 L'achat chez « Carrefour » de l'article « Activité » : avec un tag, un reçu électronique et une photo. Le pavé est caché, « Supplémentaire » est déplié — tous les champs du formulaire sont visibles.
 
-[Modification de l'opération Carrefour 47,55 : champs, Supplémentaire avec le tag campagne, reçu, photo, Débité, Drapeau, Supprimer l'opération, Enregistrer]
+[Modification de l'opération Carrefour 47,55 : champs, Supplémentaire avec le tag campagne, reçu, photo, Pointé, Drapeau, Supprimer l'opération, Enregistrer]
 
 9. **Note** — ce que vous avez acheté ou pourquoi : « Lait, œufs, pain ». Elle apparaît en italique dans le fil et se retrouve par la recherche.
 
@@ -3313,7 +3459,7 @@ L'achat chez « Carrefour » de l'article « Activité » : avec un tag, un reç
 10. **« Supplémentaire »** — les champs rares dans une seule carte. Touchez l'en-tête — la carte se replie ou se déplie.
 
     *Comment ça marche:*
-    Une carte repliée tient sur une ligne, avec à droite les icônes des champs cachés : tag, reçu, photo, « Débité », drapeau. Un champ rempli reste toujours visible, même dans une carte repliée. L'application se souvient de votre choix. **Juste après l'installation :** repliée.
+    Une carte repliée tient sur une ligne, avec à droite les icônes des champs cachés : tag, reçu, photo, « Pointé », drapeau. Un champ rempli reste toujours visible, même dans une carte repliée. L'application se souvient de votre choix. **Juste après l'installation :** repliée.
 
 11. **Tags** — des étiquettes par-dessus la catégorie : « #campagne », « #vacances ». La fiche de choix — [plus bas](#entry-tags).
 
@@ -3327,7 +3473,7 @@ L'achat chez « Carrefour » de l'article « Activité » : avec un tag, un reç
     *Comment ça marche:*
     N'en abusez pas : chaque photo entre dans toutes les sauvegardes et, si c'est activé, dans le cloud. En détail — l'article [« Activité »](#transactions).
 
-14. **« Débité »** — cochez quand l'opération apparaît sur le relevé bancaire. Le rond sur la ligne du fil fait pareil.
+14. **« Pointé »** — cochez quand l'opération apparaît sur le relevé bancaire. Le rond sur la ligne du fil fait pareil.
 
     *Comment ça marche:*
     La marque est facultative : elle n'influe pas sur le budget, elle aide seulement à rapprocher le compte avec la banque. Si vous ne l'avez jamais utilisée — passez simplement, des ronds vides, c'est normal.
@@ -3342,19 +3488,21 @@ L'achat chez « Carrefour » de l'article « Activité » : avec un tag, un reç
 
 Retrait d'espèces, remboursement de la carte de crédit, mise sur un placement — ce n'est pas une dépense, c'est de l'argent qui change de place. Notez ces opérations comme des virements, sinon le budget les comptera comme des dépenses.
 
-[Virement de 300 noté comme sortie du Compte courant : Sortant, Virement : Visa, compte Compte courant, lueur rouge]
+[Virement de 300 noté comme sortie du Compte courant : Sortant, Vers : Visa, compte Compte courant, lueur rouge]
 **Façon 1.** Sortie du Compte courant : « Sortant ».
 
-[Le même virement de 300 noté comme arrivée sur la Visa : Entrant, Virement : Compte courant, compte Visa, lueur verte]
+[Le même virement de 300 noté comme arrivée sur la Visa : Entrant, Depuis : Compte courant, compte Visa, lueur verte]
 **Façon 2.** Arrivée sur la Visa : « Entrant ».
 
 (E)
-#### Vers où — dans le champ « Bénéficiaire »
+#### L'autre compte — dans le champ « Bénéficiaire »
 
-Choisissez un compte dans la section « Virements ». L'en-tête du formulaire devient gris.
+Touchez « Bénéficiaire » et choisissez un compte dans la section « Virements ». Le champ devient « Vers » ou « Depuis », selon le sélecteur du haut, et l'en-tête du formulaire devient gris.
 
 *Comment ça marche:*
 La capture montre un paiement de carte de crédit : 300 € du « Compte courant » vers la « Visa ». Deux lignes apparaissent dans le fil : un moins sur le compte courant et un plus sur la carte de crédit.
+
+Vous changez d'avis ? Le ✕ du champ retire le virement : le champ et la catégorie se vident, et l'opération devient une dépense ou un revenu selon ce qui est choisi en haut : « Sortant » ou « Entrant ».
 
 (F)
 #### « Aucune catégorie nécessaire »
@@ -3370,7 +3518,7 @@ L'exception — un virement entre un compte du budget et un compte hors budget (
 Le sens se lit du point de vue du compte du champ « Compte ».
 
 *Comment ça marche:*
-**« Sortant »** — l'argent quitte ce compte vers le compte du champ « Bénéficiaire ». Derrière le montant luit doucement un cercle rouge. **« Entrant »** — l'argent arrive sur ce compte depuis celui du « Bénéficiaire ». Le cercle est vert. L'en-tête d'un virement est gris dans les deux cas.
+**« Sortant »** — l'argent quitte ce compte vers le compte du champ « Vers ». Derrière le montant luit doucement un cercle rouge. **« Entrant »** — l'argent arrive sur ce compte depuis le compte du champ « Depuis ». Le cercle est vert. L'en-tête d'un virement est gris dans les deux cas.
 
 (!)
 #### Un virement — deux façons de le noter
@@ -3378,8 +3526,8 @@ Le sens se lit du point de vue du compte du champ « Compte ».
 Un paiement de 300 € du « Compte courant » vers la « Visa » peut se noter de n'importe quel côté. Le résultat est le même.
 
 *Comment ça marche:*
-1. **Sortie du compte courant** (capture de gauche) : « Compte » — Compte courant, « Bénéficiaire » — « Virement : Visa », « Sortant », lueur rouge.
-2. **Arrivée sur la carte de crédit** (capture de droite) : « Compte » — Visa, « Bénéficiaire » — « Virement : Compte courant », « Entrant », lueur verte.
+1. **Sortie du compte courant** (capture de gauche) : « Compte » — Compte courant, « Vers » — Visa, « Sortant », lueur rouge.
+2. **Arrivée sur la carte de crédit** (capture de droite) : « Compte » — Visa, « Depuis » — Compte courant, « Entrant », lueur verte.
 
 Dans les deux cas, les deux mêmes lignes apparaissent dans le fil : −300 sur le Compte courant et +300 sur la Visa, toutes deux avec l'icône de virement. Choisissez ce qui vous arrange : vous pointez le relevé du compte courant — notez la sortie ; l'appli bancaire indique « paiement de la carte reçu » — notez l'arrivée sur la carte. Depuis l'écran d'un compte, le formulaire s'ouvre de lui-même avec ce compte.
 
@@ -3395,9 +3543,9 @@ Sous le bénéficiaire apparaissent les champs « Crédité » — ce qui arrive
 
 ### Un montant ventilé {#entry-split}
 
-Un achat — plusieurs enveloppes : chez « Auchan », vous avez pris de la nourriture pour 61 € et des produits ménagers pour 25 €. Notez-le en une seule opération, mais dans deux catégories — alors les deux enveloppes diminuent honnêtement.
+Chez Auchan, vous achetez pour 61 € de produits alimentaires et 25 € de produits d’entretien. Enregistrez un seul achat et répartissez-le entre les deux catégories. L’enveloppe alimentation diminue de 61 € et celle des produits d’entretien de 25 €.
 
-[Montant ventilé Auchan 86 : Ventilation, Total, Courses 61, Produits ménagers 25, Ajouter une partie]
+[Montant ventilé Auchan 86 : Ventilation, Total, Courses 61, Maison 25, Ajouter une partie]
 
 (I)
 #### « Ventilation »
@@ -3488,7 +3636,7 @@ L'enveloppe « Courses » est renflouée, « non réparti » non.
 - « Non réparti » ne change pas : vous n'avez rien gagné, on vous a rendu votre argent.
 - Sur les écrans de la catégorie et du magasin, les dépenses sont comptées après remboursements.
 - Dans le calendrier d'« Aperçu », un jour avec seulement des remboursements est marqué d'un anneau vide.
-- Remboursé sur une carte de crédit ? La dette de la carte diminue, et avec elle la somme mise de côté pour la rembourser dans « Paiements de cartes ».
+- Remboursé sur une carte de crédit ? La dette de la carte diminue, et avec elle la somme mise de côté pour la rembourser dans « Remboursement des cartes de crédit ».
 
 (R)
 #### Et si on le notait comme un revenu
@@ -3559,7 +3707,7 @@ Le bouton avec le micro est vert, au-dessus de « + Opération » sur « Aperçu
 
 ### La première fois {#voice-first}
 
-[Fiche de saisie vocale : micro, Dites le montant et vos propres noms : catégorie, magasin, compte ; Par exemple : « 70 Courses » ; Ce qui est reconnu ira dans le formulaire — vous pourrez vérifier et corriger ; boutons Annuler et Parler]
+[Fiche de saisie vocale : micro, Dictez le montant et les noms de la catégorie, du magasin et du compte utilisés dans votre budget ; Par exemple : « 70 Courses » ; Ce qui est reconnu ira dans le formulaire — vous pourrez vérifier et corriger ; boutons Annuler et Parler]
 
 1. **Que dire** — le montant et vos propres noms : catégorie, magasin, compte.
 
@@ -3637,7 +3785,7 @@ Un virement entre comptes et un montant ventilé : il leur faut les deux comptes
 | Sur la fiche | Ce qui s'est passé |
 |---|---|
 | « Rien entendu — réessayez » | Le téléphone n'a reconnu aucun mot. Parlez plus près du micro et touchez « Réessayer ». |
-| « Ni montant ni aucun de vos noms reconnu » | La phrase est reconnue, mais elle ne contient ni nombre ni nom connu. Le formulaire ne s'ouvre pas — regardez l'exemple et touchez « Réessayer ». |
+| « Aucun montant ni nom de catégorie, de magasin ou de compte reconnu » | La phrase est reconnue, mais elle ne contient ni nombre ni nom connu. Le formulaire ne s'ouvre pas — regardez l'exemple et touchez « Réessayer ». |
 | « Pas d'accès au micro, ou la reconnaissance est indisponible… » | L'application n'a pas eu le micro, ou le téléphone n'a pas de reconnaissance vocale. Vérifiez les autorisations de l'application dans les paramètres du téléphone. |
 
 Rien n'a été reconnu ? L'exemple de la fiche redescend d'une marche. Un nom reconnu mais pas le montant ? L'exemple reste le même : la phrase a sans doute été coupée.
@@ -3715,7 +3863,7 @@ Pour le premier ticket d'un nouveau magasin, l'application ne remplit que le mon
 
 [Fiche Bénéficiaire par-dessus le formulaire : recherche, virements, bénéficiaires]
 
-[Le formulaire après le choix : 713,00, Bénéficiaire Carrefour, Catégorie Courses, Compte vide, Date 9 novembre, Reçu électronique avec le lien vers le ticket]
+[Le formulaire après le choix : 713,00, Bénéficiaire Carrefour, Catégorie Courses, Compte vide, Date 9 décembre, Reçu électronique avec le lien vers le ticket]
 
 1. Trouvez le magasin dans la liste ou tapez un nouveau nom.
 2. La catégorie se met toute seule si vous avez déjà acheté chez ce bénéficiaire.
@@ -3766,6 +3914,93 @@ Il nous faut seulement le QR code, le montant et la date. Les derniers chiffres 
 
 *Quand ça ne marchera pas:*
 Si le QR code du ticket ne contient qu'un lien vers un site — sans montant ni date —, les données sont sur ce site. L'application n'y va pas : elle promet de fonctionner sans serveur et sans inscription. Ces tickets resteront sans scanner, mais leur code peut toujours être gardé dans le champ « Reçu électronique ».
+
+## Importer un relevé {#statement}
+
+Un relevé bancaire en fichier — CSV, XLSX ou OFX — complète le budget avec ce que vous avez oublié de saisir et marque ce qui est déjà saisi. Les nouvelles opérations arrivent dans « À trier » et attendent d’être triées.
+
+*écran du compte → « ⋮ » → « Import et export » → « Importer un relevé » ou « Paramètres » → « Import et export » → « Importer un relevé »*
+
+### Pourquoi {#statement-why}
+
+Le plus simple est de saisir une opération tout de suite, à la caisse. Mais certaines échappent : un abonnement, des frais, un café payé par carte. Une fois par semaine ou par mois, le relevé de la banque retrouve l’oubli et montre où votre montant et celui de la banque divergent.
+
+L’application ne saisit rien dans votre dos. Les nouvelles opérations arrivent dans « À trier » sans catégorie, et vous les triez avec un seul formulaire.
+
+### Par où commencer {#statement-where}
+
+- Sur l’écran d’un compte : « ⋮ » → « Import et export » → « Importer un relevé », juste sous « Rapprochement du solde ». Le relevé va dans ce compte.
+- « Paramètres » → section « Données » → « Import et export » → « Importer un relevé ». L’application demande d’abord le « Compte du relevé ».
+
+Le relevé a besoin de « À trier » : c’est là qu’arrivent les nouvelles opérations. S’il est désactivé, l’application demande « Activer « À trier » ? ». Sans lui, le relevé ne peut pas être importé. Plus sur « À trier » — dans l’article [« Formulaire d'opération »](#entry-inbox).
+
+### Quels fichiers {#statement-files}
+
+| Fichier | Ce qu’il faut |
+|---|---|
+| CSV | Indiquer les colonnes une fois — [plus bas](#statement-columns). |
+| XLSX | Comme pour CSV. |
+| OFX, QFX | Rien : tout est déjà étiqueté dans le fichier. |
+
+Presque toutes les banques fournissent le relevé en fichier : sur le site ou dans l’application de la banque, cherchez *Relevé*, *Export* ou *Télécharger*, au format CSV ou Excel.
+
+*Pourquoi pas PDF:*
+Un PDF est l’image d’une page pour un humain : il n’a pas de colonnes, et chaque banque le met en page à sa façon. On ne peut pas le lire de façon fiable, et un montant faux est pire que pas d’import du tout. Si votre banque ne donne que du PDF, cherchez sur son site un export CSV ou Excel — il existe souvent, juste plus loin dans le menu.
+
+### Colonnes {#statement-columns}
+
+CSV et XLSX sont de simples tableaux, et chaque banque nomme ses colonnes à sa manière. Pour chaque compte, l’application demande donc une fois ce qui est où, sur l’écran « Colonnes du relevé ».
+
+1. En haut — une opération du fichier, telle que l’application la verra. Les flèches « ‹ › » font défiler les opérations : vérifiez-en deux ou trois.
+2. En dessous — les champs : date, montant, description. Chacun a une colonne du fichier choisie, par exemple « Colonne 3 », avec sa valeur dans cette opération à côté.
+3. Ce n’est pas la bonne — touchez le champ et choisissez une autre colonne. Pour une colonne que le fichier n’a pas — « Vide — ne pas prendre du fichier ».
+4. « Les colonnes seront mémorisées pour ce compte » : la prochaine fois, cet écran n’apparaîtra pas.
+
+Les banques écrivent le montant de trois façons — choisissez la vôtre :
+
+| Façon | À quoi ça ressemble dans le fichier |
+|---|---|
+| « Une colonne avec signe » | −250,00 est un débit, 1 000,00 un crédit. |
+| « Crédit et débit — deux colonnes » | Les crédits dans une colonne, les débits dans une autre. |
+| « Sans signe — débit ou crédit selon un mot » | Le montant n’a pas de moins, et à côté il y a un mot : *débit* et *crédit*, *prélèvement* et *virement reçu*. Dans « Le crédit, c’est », cochez les mots des crédits — tout le reste est un débit. |
+
+L’application reconnaît la date toute seule. Si le jour et le mois sont inversés, corrigez l’ordre dans « Format ». Des symboles étranges au lieu du texte — changez l’« Encodage ».
+
+### Ce que montre l’application {#statement-result}
+
+Avant l’import, l’écran « Relevé » range le fichier en parties. Rien n’est encore enregistré.
+
+| Partie | Ce que c’est |
+|---|---|
+| « Nouvelles — dans « À trier » » | Ces opérations ne sont pas dans le budget. Elles iront dans « À trier ». |
+| « Déjà saisies » | Votre opération avec le même montant et une date proche a été trouvée. L’application la marque comme confirmée par la banque. Aucune nouvelle n’est ajoutée. |
+| « Montant différent » | L’opération a été trouvée, mais le montant diffère. Les montants ne changent jamais tout seuls. « Corriger en … » met le montant de la banque. « Garder mon montant » garde le vôtre et pose le cadenas : ensuite, les relevés ne touchent plus à cette opération. Un relevé ne modifie jamais une opération rapprochée. |
+| « Déjà importées » | Ces lignes du relevé ont déjà été importées. Elles sont ignorées. |
+
+En bas — « Importer ».
+
+*Correspondance de date:*
+La banque passe une opération un ou deux jours après votre saisie. La même opération, c’est donc le même compte, le même montant et une date proche. À quel point proche — se choisit dans « Correspondance de date » : « le même jour », ±1, ±3 (par défaut) ou ±5 jours. L’application écrit la règle en mots juste au-dessus de la liste « Déjà saisies ».
+
+### Tri {#statement-sort}
+
+Les nouvelles opérations attendent dans « À trier » avec la mention « Trier ». Le tri se fait dans le même formulaire que la saisie : vérifiez la catégorie, le bénéficiaire et le compte, touchez « Enregistrer » — la suivante s’ouvre.
+
+- **Le texte de la banque** (*PAIEMENT CARTE… MAGASIN 1234*) va dans la « Note » : il contient souvent un numéro de magasin ou de terminal, il ne doit pas devenir le bénéficiaire.
+- **Bénéficiaire.** Si vous avez déjà trié le même texte de banque, l’application remet le même bénéficiaire. Sinon — choisissez-le pendant le tri, et la prochaine fois il viendra tout seul.
+- **La catégorie** vient du bénéficiaire — celle qu’il a le plus souvent.
+
+### Importer à nouveau {#statement-again}
+
+Importez des relevés qui se chevauchent sans craindre les doublons : chaque ligne du relevé est mémorisée, et le second import l’ignore. Vos autres appareils le savent aussi — le numéro de ligne voyage avec la synchronisation.
+
+Après l’import, c’est le bon moment pour un [rapprochement du solde](#accounts-reconcile) : le solde dans l’application et à la banque doit concorder.
+
+### Votre banque a-t-elle une API ? {#statement-api}
+
+Certaines banques fournissent le relevé non pas en fichier, mais directement — via une API ouverte avec un jeton personnel. Les opérations s’importent alors sans fichier, d’un seul geste.
+
+Si votre banque le permet, envoyez-nous son nom et un lien vers la documentation de l’API : à support@envelopesbudget.org ou dans la « Discussion Telegram » (« Paramètres », section « Aide et contact »). Plus il y a de demandes pour une banque, plus vite elle arrivera.
 
 ## Widgets et raccourcis {#widgets}
 
@@ -3928,7 +4163,7 @@ Les dépenses sont comptées après remboursements. Si le bénéficiaire vous pa
 À quoi est allé l'argent versé à ce bénéficiaire. Apparaît à partir de deux catégories.
 
 *Comment ça marche:*
-Sur la capture, Netflix a deux catégories : l'internet à la maison dans « Téléphone et internet » et l'abonnement dans « Abonnements ».
+Sur la capture, Netflix a deux catégories : l'internet à la maison dans « Téléphonie » et l'abonnement dans « Abonnements ».
 
 (I)
 #### Opérations
@@ -3941,7 +4176,7 @@ Des étiquettes par-dessus les catégories : « #campagne », « #vacances », �
 
 [Onglet Tags : moitié — à récupérer 43, collecté 43 sur 86 ; campagne — 118,26, deux opérations]
 
-7. **Tag** — le nom, le montant sur toute la durée du tag, la durée elle-même et le nombre d'opérations. Pour un tag avec « Règlement », à droite — combien récupérer ou rendre.
+7. **Tag** — le nom, le solde net sur toute la durée du tag (dépenses en moins, rentrées en plus), la durée elle-même et le nombre d'opérations. Pour un tag avec « Règlement », à droite — combien récupérer ou rendre.
 
    *Comment ça marche:*
    L'ordre est le suivant : d'abord les tags avec un règlement en cours, puis par fraîcheur de la dernière opération, à la fin les tags sans opérations. Les tags masqués sont réunis dans un bloc à part « Tags masqués » en bas.
@@ -3956,7 +4191,7 @@ La loupe et « ⋮ » de l’en-tête sont aussi sur cet onglet : recherche d’
 
 Tout ce qui est passé sous un même tag — combien, pour quoi et quand. C'est aussi ici que se règle le « Règlement ».
 
-[Écran du tag moitié : 10 novembre, 2 opérations, À récupérer 43, 50 % réglé, Dépensé 86, Reçu 43, Par catégorie, opérations]
+[Écran du tag moitié : 10 décembre, 2 opérations, À récupérer 43, 50 % réglé, Dépensé 86, Reçu 43, Par catégorie, opérations]
 
 (J)
 #### Durée et opérations
@@ -4004,7 +4239,7 @@ Le nouveau nom apparaît sur toutes les opérations avec ce tag. L'application r
 (P)
 #### Afficher dans « Mes tags »
 
-Ajouter le tag au bloc « Mes tags » sur « Aperçu ». Il y a quatre places ; quand elles sont prises, l'élément est grisé et dit pourquoi : « Mes tags en a déjà 4 ».
+Ajouter le tag au bloc « Mes tags » sur « Aperçu ». Il y a quatre places ; quand elles sont prises, l'élément est grisé et dit pourquoi : « Vous avez déjà 4 tags dans « Mes tags » ».
 
 (Q)
 #### Règlement
@@ -4118,7 +4353,7 @@ Le formulaire est le même que pour une opération ordinaire, avec en plus un ch
 
 11. **Tags** — les mêmes étiquettes que sur les opérations. Sur la capture, le loyer porte le tag « appartement ».
 
-12. **« Supplémentaire »** — reçu électronique, photos et PDF, « Débité » et drapeau. Sur la capture, le PDF du bail est joint au loyer.
+12. **« Supplémentaire »** — reçu électronique, photos et PDF, « Pointé » et drapeau. Sur la capture, le PDF du bail est joint au loyer.
 
     *Comment ça marche:*
     Tout ce que vous remplissez ici, tags compris, est transmis à chaque opération saisie depuis ce paiement. Les tags y ont leur place : chaque loyer arrive tout seul sous le tag « appartement ». Une pièce jointe, en revanche, ne sert en général qu'une fois : il suffit de joindre le bail à une seule opération — lors de la saisie du premier paiement, touchez « Modifier » et ajoutez le PDF dans le formulaire. Joint ici, il apparaîtrait en icône à côté de chaque loyer pendant des années. Ne remplissez ici reçu, photos et PDF que si chaque opération a vraiment besoin du document.
@@ -4163,7 +4398,7 @@ Le plus rapide est de créer un paiement planifié depuis une opération déjà 
 
 1. Touchez une opération dans « Activité », sur l'écran d'un compte ou d'une catégorie — la fiche de l'opération s'ouvre.
 2. En bas — « Créer un paiement planifié ».
-3. « Nouveau paiement planifié » s'ouvre avec le même montant, bénéficiaire, catégorie, compte, note, drapeau et tags. Reçu électronique, photos et PDF, et « Débité » sont vides : chaque paiement a les siens. Il faut joindre un contrat, par exemple ? Ajoutez-le ici. Par-dessus s'ouvre aussitôt la fiche « Répéter » — choisissez la fréquence.
+3. « Nouveau paiement planifié » s'ouvre avec le même montant, bénéficiaire, catégorie, compte, note, drapeau et tags. Reçu électronique, photos et PDF, et « Pointé » sont vides : chaque paiement a les siens. Il faut joindre un contrat, par exemple ? Ajoutez-le ici. Par-dessus s'ouvre aussitôt la fiche « Répéter » — choisissez la fréquence.
 4. La date se met d'elle-même — la prochaine échéance après cette opération, mais pas avant aujourd'hui : depuis une opération du 5, un paiement mensuel commence le 5 du mois suivant.
 5. « Enregistrer ».
 
@@ -4178,7 +4413,7 @@ En haut d'« Aperçu » apparaît le bandeau « Paiements planifiés : 2 en atte
 
 [Écran de confirmation : cartes Employeur +1 400 et Propriétaire −1 200, chacune avec une date de saisie et des flèches, Ignorer, Modifier, Confirmer]
 
-[La même carte, date décalée d'un jour : mentions décalé et réinitialisé]
+[La même carte, date décalée d'un jour : mentions décalé et Rétablir]
 
 (A)
 ##### La carte du paiement
@@ -4188,12 +4423,12 @@ Qui, combien, catégorie, compte et fréquence. L'échéance la plus ancienne en
 (B)
 ##### Date de saisie
 
-D'emblée — la date d'échéance. « ‹ › » la décalent d'un jour avant ou après, toucher la date ouvre un calendrier — un mois dans les deux sens. Une fois décalée, « décalé » et « réinitialisé » apparaissent à côté (deuxième capture) ; « réinitialisé » remet la date d'échéance.
+D'emblée — la date d'échéance. « ‹ › » la décalent d'un jour avant ou après, toucher la date ouvre un calendrier — un mois dans les deux sens. Une fois décalée, « décalé » et « Rétablir » apparaissent à côté (deuxième capture) ; « Rétablir » remet la date d'échéance.
 
 (C)
 ##### « Confirmer »
 
-L'opération est enregistrée à la date choisie et apparaît dans « Activité » avec tout ce que contient le paiement : tags, reçu, photos et PDF, la marque « Débité ». La carte disparaît, et l'échéance passe à la suivante.
+L'opération est enregistrée à la date choisie et apparaît dans « Activité » avec tout ce que contient le paiement : tags, reçu, photos et PDF, la marque « Pointé ». La carte disparaît, et l'échéance passe à la suivante.
 
 *Comment ça marche:*
 L'échéance suivante se compte à partir de la date d'ÉCHÉANCE, pas de la date de saisie : un loyer dû le 1er payé le 3 — l'échéance suivante reste le 1er. Sinon le calendrier glisserait à chaque retard.
@@ -4269,6 +4504,35 @@ L'application rappelle l'échéance par une notification : « Aujourd'hui : … 
 **« Objectifs »** — si une catégorie a un paiement planifié, la carte de l'objectif suggère « Depuis le paiement planifié : … ». En détail — l'article [« Objectifs »](#goals-new).
 
 **Résumé de la semaine** — s'il est activé, il contient les paiements planifiés à venir. En détail — dans [« Paramètres » → « Rappels »](#settings-reminders).
+
+## Rapport de la semaine {#weekly}
+
+Une fois par semaine, un résumé en notification — et en le touchant, un rapport : ce qui est entré et sorti, où est allé l’essentiel, les gros achats, les paiements planifiés et ce qui attend la semaine prochaine.
+
+*la notification « Résumé de la semaine » ou « Paramètres » → « Rappels » → « Dernier rapport »*
+
+### L’activer {#weekly-on}
+
+« Paramètres » → « Rappels » → section « Résumé de la semaine » → « Envoyer un résumé ». Le résumé arrive le dernier jour de la semaine, à l’heure choisie là. Le dernier jour dépend du début de semaine : une semaine qui commence lundi finit dimanche.
+
+### Ce qu’il contient {#weekly-inside}
+
+- « Bilan de la semaine » — ce qui est entré, ce qui a été dépensé et le solde net.
+- « Où est parti l'argent » — les catégories de la semaine, chacune avec sa part des dépenses.
+- « Plus grosses dépenses » — les plus gros achats de la semaine.
+- « Paiements prévus de la semaine » — quels paiements planifiés ont été saisis et lesquels non.
+- « Budget actuel » — combien reste non attribué, où il y a dépassement et ce qui s’épuise.
+- La semaine prochaine — dépenses prévues et objectifs datés.
+
+Les lignes n’ouvrent rien : c’est un rapport, pas un écran de modification.
+
+### Face à la semaine passée {#weekly-compare}
+
+Sous le titre : « Par rapport à la semaine dernière ». Dépenses et catégories disent de combien c’est plus ou moins, aussi en couleur : plus en rougeâtre, moins en verdâtre. Revenus et net montrent le montant de la semaine passée.
+
+### Sans notification {#weekly-last}
+
+Notification balayée ou résumé désactivé ? « Paramètres » → « Rappels » → « Dernier rapport » ouvre la dernière semaine terminée.
 
 ## Écrans et appareils {#devices}
 
@@ -4378,6 +4642,8 @@ Le budget vit dans votre téléphone. Cette section des paramètres répond à t
 1. [Connecter un cloud](#sync-auth) — Google Drive, Dropbox ou WebDAV (Nextcloud, ownCloud, pCloud, votre propre serveur).
 2. [Définir un mot de passe](#sync-password) si vous ne voulez pas que quelqu'un d'autre puisse lire vos données dans le cloud. Notez-le.
 3. C'est tout. Ensuite, la synchronisation et les sauvegardes se font toutes seules : à chaque ouverture de l'application.
+
+**Sans cloud, les sauvegardes restent sur le même téléphone.** L'application fait des sauvegardes même sans cloud, mais les garde dans la mémoire du téléphone — à côté du budget. Perdez le téléphone, et vous perdez le budget, les sauvegardes et les photos des reçus. Pour utiliser pleinement l'application et garder vos sauvegardes en sécurité, il faut un cloud.
 
 ### Autorisation : connecter un cloud {#sync-auth}
 
@@ -4498,7 +4764,11 @@ Les modifications d'un autre appareil qui n'étaient pas encore arrivées ici ne
 
 **« Photos du cloud non déchiffrées : N »** — les données sont arrivées, pas les photos : elles sont chiffrées avec un mot de passe qui n'est pas défini ici ou qui est différent. Définissez le même mot de passe que sur l'autre appareil — les photos arriveront à la prochaine synchronisation.
 
-**« Conflit »** — un même enregistrement a été modifié sur deux appareils. La carte montre en quoi les versions diffèrent : « Garder » conserve la version de cet appareil, « Prendre » prend celle du cloud.
+**« Photos non envoyées vers le cloud : N »** — la synchronisation est terminée, mais une partie des photos et PDF n'est pas partie. L'application réessaie à la prochaine synchronisation ; d'ici là, ces fichiers ne sont que sur cet appareil.
+
+**« Photos et PDF uniquement sur cet appareil : N »** — dans l'Aperçu, quand un cloud est connecté mais que « Synchroniser les photos » et « Sauvegarde auto vers le cloud depuis cet appareil » sont désactivés. Ces fichiers ne sont ni dans le cloud ni dans une sauvegarde cloud. « Synchroniser les photos » les envoie tout de suite. « Compris » affiche un dernier avertissement ; après le second « Compris », l'application ne vous le rappellera plus.
+
+**« Conflit »** — un même enregistrement a été modifié sur deux appareils. La carte montre en quoi les versions diffèrent, avec deux boutons : « Garder la version locale » et « Utiliser la version du cloud ».
 
 **« Lignes du cloud non reprises : N »** — la synchronisation est passée, le reste des données est arrivé, mais quelques lignes du cloud n’ont pas pu être appliquées. Cela ne se corrige pas depuis l’application : envoyez-nous le journal des événements — « Paramètres → À propos → Journal des événements ».
 
@@ -4572,7 +4842,7 @@ Avant de restaurer, l’application fait une sauvegarde manuelle ordinaire de ce
 
 On restaure une sauvegarde pour se débarrasser des dernières modifications : le mauvais compte supprimé, le mauvais fichier importé. Mais la restauration ne change le budget que sur ce téléphone. Le cloud garde le budget avec ces mêmes modifications, et la synchronisation additionne le téléphone et le cloud, la modification la plus récente l’emportant : tout ce dont vous vouliez vous débarrasser reviendrait du cloud en une demi-minute.
 
-C’est pourquoi, si un cloud est connecté, juste après la restauration l’application demande « Remplacer le cloud par cette sauvegarde ? ».
+C’est pourquoi, si un cloud est connecté, juste après la restauration l’application demande « Remplacer les données du budget dans le cloud par cette sauvegarde ? ».
 
 - « Remplacer » — le cloud reçoit le budget restauré. L’application garde le fichier actuel du cloud à côté des sauvegardes : si vous changez d’avis, il peut être restauré.
 - « Garder le cloud » — le cloud reste tel quel, et la prochaine synchronisation ramène ses données. Utile si vous n’avez restauré la sauvegarde que pour regarder.
@@ -4681,9 +4951,9 @@ Un nouveau téléphone, une réinstallation ou un second appareil. Le budget est
 *Comment ça marche:*
 Pas de liste, ou votre budget n'y figure pas ? Touchez « Saisir le nom à la main » et tapez le nom exactement tel qu'il s'appelle sur le premier appareil : le nom du budget est l'adresse de son dossier dans le cloud. La casse n'a pas d'importance. Le nom figure dans l'en-tête d'« Aperçu » sur le premier appareil.
 
-Si cet appareil a déjà des données, l'application redemande : « Remplacer les données par celles du cloud ? » : tout ce qui n'est pas dans le cloud est perdu.
+Si cet appareil a déjà des données, l'application redemande : « Remplacer les données du budget sur cet appareil par la copie du cloud ? » : tout ce qui n'est pas dans le cloud est perdu.
 
-**Mot de passe** — si un mot de passe est défini sur le premier appareil, définissez le même ici. Sans lui, la synchronisation s'arrête, et les photos de reçus arrivent mais ne s'ouvrent pas.
+**Mot de passe** — si un mot de passe est défini sur le premier appareil, définissez le même ici. Sans lui, le budget ne se charge pas depuis le cloud, et la synchronisation s'arrête.
 
 ### Transfert local : sans cloud {#sync-local}
 
@@ -4734,7 +5004,7 @@ Tout ce qui se répète : paiements réguliers et rappels.
 
 **Dépenses du jour** — « Rappeler de saisir les dépenses » — le soir, si vous n'avez rien noté aujourd'hui. Si vous avez noté, il se tait. **Juste après l'installation :** désactivé, heure 21:00.
 
-**Résumé de la semaine** — « Envoyer un résumé » — le dernier jour de la semaine : combien a été dépensé et pour quoi surtout, quelles catégories s'épuisent, quels paiements planifiés arrivent. **Juste après l'installation :** désactivé.
+**Résumé de la semaine** — « Envoyer un résumé » — le dernier jour de la semaine : combien a été dépensé et pour quoi surtout, quelles catégories s'épuisent, quels paiements planifiés arrivent. Touchez la notification pour ouvrir le rapport de la semaine : bilan, où est parti l'argent, plus grosses dépenses, paiements prévus, budget actuel et semaine prochaine ; les dépenses sont comparées à la semaine dernière. La ligne « Dernier rapport » ouvre le rapport de la dernière semaine, même sans notification. **Juste après l'installation :** désactivé.
 
 **Tous les rappels** — « Autoriser l'heure exacte ». La ligne n'apparaît que tant qu'Android n'accorde pas l'heure exacte à l'application (en général à partir d'Android 14) : sans cette autorisation, un rappel peut arriver avec des heures de retard. Un appui ouvre les paramètres d'Android où l'autorisation se donne. Une fois accordée, la section disparaît : les rappels arrivent à l'heure choisie.
 
@@ -4748,16 +5018,22 @@ Les listes du budget et l'échange de données avec d'autres programmes.
 
 **Bénéficiaires et Tags** — des listes qui se remplissent d'elles-mêmes à mesure que vous notez des opérations. Tout à leur sujet — l'article [« Bénéficiaires et tags »](#payees-tags).
 
+**À trier** — à la caisse, le montant seul ; le compte et la catégorie, plus tard. Comment ça marche — l'article [« Formulaire d'opération »](#entry). **Juste après l'installation :** désactivé.
+
+#### L'écran « Import et export » {#settings-import-export}
+
+Un écran à part, deux sections — « Exporter » et « Importer ».
+
 **Export CSV** — toutes les opérations du budget actuel dans un fichier tableur — à ouvrir dans Excel ou Google Sheets.
 
 *En détail:*
-Le fichier contient tout ce qu'a une opération : date, compte, bénéficiaire, catégorie et son groupe, montant et devise, « débité », note, parties d'un montant ventilé, virement, tags, drapeau, reçus électroniques, mois du budget (pour un salaire « pour le mois prochain » — le mois où il est mis de côté), et pour un virement entre devises — combien est arrivé, dans quelle devise et à quel taux. Seuls les photos et PDF ne sont pas exportés : ce sont des fichiers sur le téléphone.
+Le fichier contient tout ce qu'a une opération : date, compte, bénéficiaire, catégorie et son groupe, montant et devise, « pointé », note, parties d'un montant ventilé, virement, tags, drapeau, reçus électroniques, mois du budget (pour un salaire « pour le mois prochain » — le mois où il est mis de côté), et pour un virement entre devises — combien est arrivé, dans quelle devise et à quel taux. Seuls les photos et PDF ne sont pas exportés : ce sont des fichiers sur le téléphone.
 
 Les noms de colonnes sont en anglais (`date`, `amount`, `tags`…) et ne dépendent pas de la langue de l'application : ainsi les formules et tableaux croisés ne cassent pas si vous changez de langue. Les nombres du fichier sont toujours réels, même si « Masquer les montants » est activé. Le séparateur de champs s'adapte au format des nombres, pour que le tableau s'ouvre en colonnes et non en une seule ligne.
 
-**Import depuis YNAB** — transférer un budget depuis YNAB 4 (fichier .y4backup) ou YNAB web (export .zip) : comptes, catégories et tout l'historique. Après l'import, un lexique indique comment s'appelle ici chaque mot de YNAB.
+**Import depuis CSV, QIF et une sauvegarde Family 13** — reprendre dans un nouveau budget l’historique d’une autre application : Wallet (BudgetBakers), Family 13, Quicken, GnuCash — ou le fichier « Export CSV » de cette application. Pas à pas, avec captures — [« Venir d’une autre application »](#migrate).
 
-**À trier** — à la caisse, le montant seul ; le compte et la catégorie, plus tard. Comment ça marche — l'article [« Formulaire d'opération »](#entry). **Juste après l'installation :** désactivé.
+**Import depuis YNAB** — transférer un budget depuis YNAB 4 (fichier .y4backup) ou YNAB web (export .zip) : comptes, catégories et tout l'historique. Après l'import, un lexique indique comment s'appelle ici chaque mot de YNAB.
 
 ### Synchronisation {#settings-s-sync}
 
@@ -4836,7 +5112,7 @@ Deux écrans : la langue avec les formats, et toute l'apparence de l'application
 
 **Format des montants** — séparateurs des milliers et des décimales, côté du symbole de la devise. D'emblée — selon l'usage de la langue choisie : « 1 234 567,89 € ».
 
-**Saisie du montant** — « Avec virgule » ou « Depuis les centimes, comme un terminal » (1-2-5-0, c'est 12,50). **Juste après l'installation :** avec virgule.
+**Saisie du montant** — « Avec séparateur décimal » ou « Depuis les centimes, comme un terminal » (1-2-5-0, c'est 12,50). **Juste après l'installation :** avec virgule.
 
 **Pavé du montant** — « Pour la main droite » — les chiffres à droite, les opérations à gauche ; « Pour la main gauche » — l'inverse. **Juste après l'installation :** pour la main droite.
 
@@ -4934,4 +5210,4 @@ Une ligne, et derrière elle un écran avec la version, les documents et la main
 **Réinitialiser toutes les données** — supprimer tous les comptes, catégories, opérations, paiements planifiés et objectifs. L'application redemande : « Réinitialiser toutes les données ? ». Impossible d'annuler.
 
 *En détail:*
-Si la synchronisation est connectée, les données reviendront du cloud à la prochaine synchronisation. Pour tout supprimer définitivement, déconnectez le cloud ou supprimez-y le fichier de synchronisation. Avant de réinitialiser, faites une copie dans « Sauvegardes ».
+Si la synchronisation est connectée, les données reviendront du cloud à la prochaine synchronisation. Pour qu’elles ne reviennent pas, déconnectez le cloud ou supprimez-y le fichier de synchronisation. La déconnexion ne supprime rien : les données et les sauvegardes restent dans le cloud. Avant de réinitialiser, faites une copie dans « Sauvegardes ».

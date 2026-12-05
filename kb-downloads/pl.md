@@ -86,7 +86,7 @@ Metoda kopert w dziesięć minut: skąd przychodzą pieniądze, jak je podzieli�
 
 ### Koperty: główna idea {#start-idea}
 
-Wyobraź sobie, że wypłatę wybrałeś w gotówce i rozłożyłeś do kopert: „Zakupy spożywcze”, „Media i rachunki”, „Urlop”. Kupując jedzenie, bierzesz pieniądze tylko z tej koperty. Pusta koperta oznacza, że na to pieniędzy już nie ma. Aplikacja robi dokładnie to samo, tylko bez papieru.
+Wyobraź sobie, że wypłatę wybrałeś w gotówce i rozłożyłeś do kopert: „Zakupy spożywcze”, „Media”, „Urlop”. Kupując jedzenie, bierzesz pieniądze tylko z tej koperty. Pusta koperta oznacza, że na to pieniędzy już nie ma. Aplikacja robi dokładnie to samo, tylko bez papieru.
 
 (1)
 ##### Pieniądze na kontach
@@ -105,7 +105,7 @@ Gotówka — 600 zł
 
 Zakupy spożywcze — 1650 zł
 
-Media i rachunki — 510 zł
+Media — 510 zł
 
 …i tak dalej, aż zostanie 0
 
@@ -139,7 +139,7 @@ Jest połowa miesiąca, na koncie 4200 zł. Masz ochotę na słuchawki za 840 z�
 *Jak to działa:*
 **Zapisywanie wydatków** widzi 4200 zł i mówi: „śmiało”. Ale za tydzień czynsz — 2400 zł, do tego rachunki i jedzenie do wypłaty. Słuchawki kupione, na czynsz brakuje.
 
-**Koperty** widzą te same 4200 zł, ale podzielone: „Czynsz” — 2400 zł, „Media i rachunki” — 510 zł, „Zakupy spożywcze” — 780 zł, „Rozrywka i hobby” — 510 zł. Na słuchawki wolne jest 510 zł. Chcesz kupić je teraz? Zdecyduj, z której koperty weźmiesz brakujące 330 zł. Decyzję podejmujesz Ty i podejmujesz ją przed zakupem, a nie po nim.
+**Koperty** widzą te same 4200 zł, ale podzielone: „Czynsz” — 2400 zł, „Media” — 510 zł, „Zakupy spożywcze” — 780 zł, „Rozrywka” — 510 zł. Na słuchawki wolne jest 510 zł. Chcesz kupić je teraz? Zdecyduj, z której koperty weźmiesz brakujące 330 zł. Decyzję podejmujesz Ty i podejmujesz ją przed zakupem, a nie po nim.
 
 (?)
 #### Czyli zapisywania wydatków tu nie ma?
@@ -161,17 +161,17 @@ Patrzeć w lusterko warto: widać, skąd jedziesz. Ale do przodu prowadzi tylko 
 
 Obróć telefon poziomo — ekran „Budżet” zmieni się w tabelę, a trzy liczby koperty będą podpisane prosto w nagłówkach kolumn.
 
-[Budżet w poziomie: kolumny Kategoria, Zaplanowano, Wydano, Dostępne; Media i rachunki 300, −278, 89]
+[Budżet w poziomie: kolumny Kategoria, Zaplanowano, Wydano, Dostępne; Media 300, −278, 89]
 Telefon obrócony poziomo: ten sam „Budżet” jako tabela. W zwykłym widoku „Dostępne” to kwota po prawej od kategorii, a „Wydano … z …” to linijka pod paskiem.
 
-1. **„Zaplanowano”** — ile włożyłeś do koperty w tym miesiącu. To decyzja: „300 zł na rachunki w listopadzie”.
+1. **„Zaplanowano”** — ile włożyłeś do koperty w tym miesiącu. To decyzja: „300 zł na rachunki w grudniu”.
 
 2. **„Wydano”** — ile już wyszło z koperty: wszystkie wydatki tej kategorii w miesiącu, ze znakiem minus. Zwrot za oddany towar zmniejsza tę liczbę.
 
 3. **„Dostępne”** — ile jeszcze możesz wydać: przeniesione z poprzedniego miesiąca + zaplanowane − wydane.
 
    *Jak to działa:*
-   Na zrzucie „Media i rachunki” mają zaplanowane 300, wydane 278 — wydawałoby się, że zostało 22. A dostępne jest 89: 67 zł nie zostało wydane w październiku i przeszło na listopad. Tak koperta się zbiera.
+   Na zrzucie „Media” mają zaplanowane 300, wydane 278 — wydawałoby się, że zostało 22. A dostępne jest 89: 67 zł nie zostało wydane w listopadzie i przeszło na grudzień. Tak koperta się zbiera.
 
    Zielony chip oznacza, że w kopercie są pieniądze, szare zero — że jest pusta, a czerwony — minus: wydano więcej, niż było.
 
@@ -185,7 +185,7 @@ Jak to wygląda na ekranie i co gdzie nacisnąć — w artykule [„Budżet”](
 Wypłata sama nie wpada do koperty: trafia do „nierozdysponowane”, a dzielisz ją Ty.
 
 *Jak to działa:*
-W formularzu transakcji przychód domyślnie zapisuje się jako „Przychód na listopad”, czyli do „nierozdysponowane” tego miesiąca. Można też wybrać „Przychód na grudzień” — zobacz sekcję [„Wiek pieniędzy w szczegółach”](#overview) artykułu „Przegląd”.
+W formularzu transakcji przychód domyślnie zapisuje się jako „Przychód na grudzień”, czyli do „nierozdysponowane” tego miesiąca. Można też wybrać „Przychód na styczeń” — zobacz sekcję [„Wiek pieniędzy w szczegółach”](#overview) artykułu „Przegląd”.
 
 (↺)
 #### Zwrot wraca do koperty
@@ -245,7 +245,7 @@ Kupiłeś jedzenie kartą kredytową za 105 zł — koperta „Zakupy spożywcze
 (2)
 #### Pieniądze na spłatę odkładają się same
 
-Aplikacja przenosi te 105 zł do grupy „Płatności kartami”, do kategorii Twojej karty kredytowej.
+Aplikacja przenosi te 105 zł do grupy „Spłaty kart kredytowych”, do kategorii Twojej karty kredytowej.
 
 *Jak to działa:*
 Dzięki temu w dniu spłaty pieniądze na nią są już odłożone i nie wydasz ich przypadkiem. Sam niczego odkładać nie musisz.
@@ -398,10 +398,10 @@ Wymyśl własną nazwę: „Rodzinny”, „Osobisty”. Zostawisz pole puste �
 (•)
 #### Krok 3. Gdzie są twoje pieniądze
 
-Dodaj każde miejsce, w którym trzymasz pieniądze, z dzisiejszym saldem: portfel, karty we wszystkich bankach, kartę kredytową, oszczędności.
+Dodaj każde miejsce, w którym trzymasz pieniądze, z dzisiejszym saldem: portfel, rachunki we wszystkich bankach, kartę kredytową, oszczędności.
 
 *Jak to działa:*
-Pominiesz choćby jedną kartę — i budżet nie zgodzi się z tym, co naprawdę masz. Naciśnij „+” obok pasującego szablonu — otworzy się arkusz nowego konta z już wybranym typem. Saldo konta trafia prosto do „nierozdysponowane” — na zrzucie dwa konta wniosły 5700 zł. Więcej o kontach w artykule [„Konta”](#accounts).
+Pominiesz choćby jeden rachunek — i budżet nie zgodzi się z tym, co naprawdę masz. Naciśnij „+” obok pasującego szablonu — otworzy się arkusz nowego konta z już wybranym typem. Saldo konta trafia prosto do „nierozdysponowane” — na zrzucie dwa konta wniosły 5700 zł. Więcej o kontach w artykule [„Konta”](#accounts).
 
 [Krok 4. Twoje kategorie]
 
@@ -445,7 +445,7 @@ Na górze ekranu „Przegląd” pojawia się karta z listą. Jest w niej to, cz
 [Przegląd z kartą Pierwsze kroki: 3 z 6, rozwinięte Pieniądze rozdysponowane, 5700 nierozdysponowane, przycisk Do budżetu]
 
 1. **Gotówka w portfelu** — Portfel jako osobne konto. Gotówka ginie najpierw: bez własnego konta budżet rozjeżdża się z pieniędzmi w ręku już przy pierwszym zakupie. Nie masz gotówki? — „Nie mam gotówki”.
-2. **Karty ze wszystkich banków** — Wszystkie karty i konta są dodane. Jeśli dodałeś je w kreatorze, punkt jest już zaznaczony.
+2. **Twoje rachunki bankowe** — Każdy rachunek bankowy jest dodany tylko raz. Karty powiązane z tym samym rachunkiem mają wspólne saldo. Jeśli dodałeś je w kreatorze, punkt jest już zaznaczony.
 3. **Kategorie na miarę** — Lista kategorii dopasowana. Przeszedłeś krok kategorii — jest zaznaczony. Przycisk otwiera ten sam ekran co w kreatorze. Kategorii, która ma już transakcje, krzyżyk nie usuwa, tylko ukrywa: transakcje zostają na swoim miejscu.
 4. **Pieniądze rozdysponowane** — „Nierozdysponowane” doszło do zera. Do tego czasu punkt pokazuje, ile zostało, i prowadzi na ekran „Budżet”.
 5. **Pierwsza transakcja** — Zapisałeś pierwszy zakup — budżet ożył. Przycisk otwiera formularz.
@@ -464,7 +464,7 @@ Pierwszy niezrobiony — albo ten, który dotknąłeś. Mówi, co zrobić i po c
 (3)
 #### Główny przycisk to drzwi
 
-Prowadzi prosto tam, gdzie punkt się wykonuje: formularz konta, „Budżet”, formularz transakcji, logowanie do chmury. Czasem obok jest drugi — Twoja odpowiedź: „Nie mam gotówki”, „Wszystkie dodane”, „Zostaw tak”.
+Prowadzi prosto tam, gdzie punkt się wykonuje: formularz konta, „Budżet”, formularz transakcji, logowanie do chmury. Czasem obok jest drugi — Twoja odpowiedź: „Nie mam gotówki”, „Wszystkie rachunki dodane”, „Zostaw tak”.
 
 (⋮)
 #### Ukryj listę
@@ -483,6 +483,129 @@ Jeśli przeszedłeś z YNAB, lista jest inna: uzgodnienie sald kont z bankiem, g
 3. **Koperta zrobiła się czerwona — przełóż pieniądze** z innej. To normalne: pierwszy miesiąc zawsze pokazuje, czego nie doszacowałeś.
 4. **Raz w tygodniu uzgadniaj konta** z bankiem — menu konta, „Uzgodnienie salda” (artykuł [„Konta”](#accounts)).
 5. **Pod koniec miesiąca zajrzyj na ekran „Przegląd”**: „Gdzie poszły pieniądze”, „Wydatki miesiąca”. W następnym miesiącu rozdysponujesz już z doświadczeniem.
+
+## Przeprowadzka z innej aplikacji {#migrate}
+
+Zabierz ze sobą historię: konta, kategorie, przelewy i wszystkie operacje — z Wallet, Family 13, Quicken, GnuCash i YNAB. Jak przygotować budżet, przenieść go krok po kroku i co zrobić, jeśli twojej aplikacji nie ma na liście.
+
+*„Ustawienia” → „Dane” → „Import i eksport”*
+
+### Co można przenieść {#migrate-formats}
+
+| Skąd | Jaki plik |
+|---|---|
+| Wallet (BudgetBakers) | Eksport CSV. Przy eksporcie zaznacz „Include account transfers” — inaczej przelewy między kontami nie przyjadą. W tym pliku nie ma sald kont: wpiszesz je sam. |
+| Family 13 | Kopia zapasowa, plik `.fbf`. Ukryte konta zostaną ukryte. Kopii Family 12 i starszych nie da się odczytać. |
+| Quicken, GnuCash, Moneydance i inne | Plik QIF. W QIF nie ma waluty — konta dostaną walutę budżetu. |
+| YNAB 4 i webowy YNAB | Osobną pozycją — [niżej](#migrate-ynab). |
+| Ta aplikacja | Plik z „Eksport do CSV”: wszystko jak było, z przelewami, podziałami i tagami. |
+
+Wyciąg bankowy to co innego: dopisuje historię jednego konta, a nie przenosi budżetu. Zob. [Import wyciągu](#statement).
+
+### Kategoria to koperta {#migrate-envelopes}
+
+Większość aplikacji do finansów liczy, gdzie pieniądze **poszły**. Kategorii bywa tam setka i to nie przeszkadza: są potrzebne do raportu. Tu kategoria to koperta: odkłada się do niej pieniądze na wydatki **z góry**. Co miesiąc rozdzielasz dochód między koperty. Sto kopert to sto decyzji co miesiąc.
+
+Dlatego przygotuj budżet przed przeprowadzką:
+
+- **Zwykle wystarczy 15–25 kopert.** Pomyśl, na co odkładasz pieniądze, a nie jak chcesz widzieć wydatki w raporcie.
+- **Kilka kategorii z pliku można złożyć w jedną kopertę.** *Kawiarnia*, *Restauracje* i *Kawa na wynos* to najpewniej jedna koperta *Jedzenie na mieście*. Składa się je w kroku „Kategorie” — [niżej](#migrate-how).
+- **Starą aplikację zostaw na miesiąc lub dwa.** Porównuj z nią salda i szukaj w niej starych operacji, jeśli coś się nie zgadza.
+
+Jeśli przeniesienie wyszło zagmatwane, zacznij od zera: nowy budżet, bieżące salda kont — i tylko nowe operacje. Historia zostanie w starej aplikacji.
+
+### Krok po kroku {#migrate-how}
+
+#### 1. „Import i eksport”
+
+„Ustawienia” → sekcja „Dane” → „Import i eksport”.
+
+[Ekran Import i eksport: Eksport do CSV, Import z CSV, QIF i kopii Family 13, Import z YNAB, Baza wiedzy]
+
+(1)
+**„Import z CSV, QIF i kopii Family 13”** — Wallet, Family 13, QIF i plik tej aplikacji. Dotknij i wybierz plik. Aplikacja sama rozpozna, co to za plik.
+
+(2)
+**„Import z YNAB”** — YNAB 4 i webowy YNAB, [niżej](#migrate-ynab).
+
+(3)
+**„Baza wiedzy”** — ten artykuł.
+
+#### 2. „Co jest w pliku”
+
+Aplikacja przeczyta plik i pokaże, co w nim jest. Nic jeszcze nie jest zapisane.
+
+[Arkusz Co jest w pliku: konta, transakcje, miesiące budżetu, uwaga o kopertach i link Baza wiedzy, konta z typami]
+
+(1)
+**Podsumowanie** — ile kont i operacji, z jakich dat.
+
+(2)
+**„Baza wiedzy”** — właśnie sekcja [„Kategoria to koperta”](#migrate-envelopes). Link pojawia się przy plikach z innych aplikacji.
+
+(3)
+**Konta** — każde z typem, który zaproponowała aplikacja. Nie ten — wybierz inny: „Gotówka”, „Konto bankowe”, „Karta kredytowa” itd. Plik Wallet nie ma sald: dotknij konta i wpisz jego bieżące saldo. Saldo, którego nie podasz, będzie równe sumie operacji z pliku.
+
+Niżej — czego w pliku nie ma. Dotknij „Dalej”. Jeśli otwarty budżet nie jest pusty, aplikacja zaproponuje utworzenie nowego: przeprowadzka trafia tylko do nowego budżetu.
+
+#### 3. „Twoje kategorie”
+
+Zbierz grupy i kategorie nowego budżetu — te właśnie koperty.
+
+[Ekran Twoje kategorie: grupy wydatków, kategorie z krzyżykami, Dodaj kategorię, przycisk Dalej]
+
+Aplikacja proponuje swoją domyślną listę. Dotknij kategorii, żeby zmienić nazwę, usuń zbędną krzyżykiem — także całą grupę. „Dodaj kategorię” jest w każdej grupie, nowa grupa — na dole. Potem dotknij „Dalej”.
+
+#### 4. „Kategorie”: dokąd trafią operacje
+
+Tu każda kategoria z pliku dostaje swoją kopertę.
+
+[Arkusz Kategorie: kategorie z pliku, pod każdą kategoria budżetu, Zmień grupy i kategorie, przycisk Importuj]
+
+(1)
+**Kategoria z pliku** — z lewej nazwa z pliku, pod nią — dokąd trafią jej operacje. Z prawej suma i liczba operacji. „Prezenty · nowa” — nie masz takiej kategorii, aplikacja ją utworzy. Dotknij wiersza, żeby wybrać inną kategorię.
+
+(2)
+**„Zmień grupy i kategorie”** — powrót do kroku „Twoje kategorie”.
+
+(3)
+**„Importuj”** — gdy wszystkie wiersze są rozłożone. W minionych miesiącach „Zaplanowano” będzie równe wydanemu, bieżący miesiąc rozdzielisz sam.
+
+Żeby złożyć kilka kategorii z pliku w jedną kopertę, wybierz dla nich tę samą kategorię.
+
+#### 5. Wybór kategorii
+
+Dotknięcie wiersza otwiera wybór kategorii. W wyszukiwaniu jest już nazwa z pliku.
+
+[Wybór kategorii: w wyszukiwaniu nazwa z pliku, znalezione podobne kategorie, niżej Utwórz w grupie i lista grup]
+
+(1)
+**Wyszukiwanie** — nazwa kategorii z pliku. Podobne kategorie budżetu są na liście. Usuń lub dopisz litery, żeby znaleźć inną.
+
+(2)
+**„Utwórz „Prezenty” w grupie”** — jeśli takiej kategorii nie ma, utwórz ją od razu w odpowiedniej grupie.
+
+Jeśli plik ma więcej niż dwa poziomy (Family, QIF), nadmiarowe trafią do nazwy kategorii po `·`. Takie lepiej od razu sprowadzić do swoich kategorii: później trzeba by je przenosić przez filtr.
+
+### Z YNAB {#migrate-ynab}
+
+„Import z YNAB” przenosi budżet z YNAB 4 (plik `.y4backup`) lub z webowego YNAB (eksport `.zip`): konta, kategorie, plan na miesiące i całą historię. Kategorie YNAB to już koperty, nie trzeba ich rozkładać. Po imporcie aplikacja pokaże słowniczek: jak tu nazywa się każde słowo YNAB.
+
+Z YNAB można też zacząć w kreatorze pierwszego uruchomienia — drzwi „Przechodzę z YNAB”, szczegóły w [„Pierwsze kroki”](#first-steps).
+
+### Czego nie będzie {#migrate-missing}
+
+W tych plikach nie ma celów, płatności planowanych ani zdjęć paragonów. Konta inwestycyjne z QIF są pomijane. Z kopii Family nie przechodzą plan budżetu, cele i płatności planowane. Prowizja potrącona przy przelewie w Family trafi jako osobna operacja bez kategorii, a zmiana salda — jako korekta uzgodnienia.
+
+### Brak twojej aplikacji? {#migrate-send}
+
+Chcesz przejść z aplikacji, której formatu nie ma na liście? Przyślij nam próbny eksport. Czego potrzebujemy:
+
+- plik dokładnie taki, jaki daje twoja aplikacja, i jej nazwa;
+- lepiej próbny budżet niż prawdziwy: kilka kont, przychód, przelew między własnymi kontami, zakup podzielony na części i, jeśli masz, konto w innej walucie;
+- kilka zdań o tym, gdzie co jest w twojej aplikacji.
+
+Pisz na support@envelopesbudget.org albo do grupy t.me/Envelopes_My_Budget. I bądź gotów pobyć trochę testerem: wyślemy wersję, która już czyta twój format, i poprosimy o sprawdzenie jej na prawdziwych danych.
 
 ## Jeden budżet na kilku urządzeniach {#scenario-devices}
 
@@ -710,12 +833,12 @@ Każde ma własny budżet na swoim telefonie: z własną chmurą albo bez chmury
 
 ##### Jak ustawić — każde na swoim telefonie
 
-1. Załóż kategorię na swoją część wspólnych wydatków — na przykład „Rodzina” w grupie „Wydatki stałe”. Co miesiąc wkładaj do niej tyle, ile umówiliście się dokładać do wspólnej puli.
+1. Załóż kategorię na swoją część wspólnych wydatków — na przykład „Rodzina” w grupie „Stałe”. Co miesiąc wkładaj do niej tyle, ile umówiliście się dokładać do wspólnej puli.
 2. Zapłaciłeś za coś wspólnego — zakupy do domu, rachunki? Zapisz zakup w tej kategorii.
 3. W polu „Tagi” utwórz tag „wspólne” i stawiaj go na każdym takim zakupie.
 4. Na ekranie „Przegląd”, w bloku „Moje tagi” → „⋮” → „Wybierz tagi…”, zaznacz „wspólne”, a okres ustaw na „Suma za ten miesiąc”.
 
-*Dlaczego jedna kategoria, a nie „Zakupy spożywcze” i „Media i rachunki”:*
+*Dlaczego jedna kategoria, a nie „Zakupy spożywcze” i „Media”:*
 Osobisty budżet odpowiada na pytanie „ile wydaję ja”. Twoja część wspólnego domu to jedna pozycja, jak czynsz: „Rodzina”. Jeśli chcesz widzieć, na co idą wspólne pieniądze, otwórz ekran tagu „wspólne”: jest tam „Według kategorii”. Wtedy zapisuj wspólne wydatki w zwykłych kategoriach, a tag je zbierze.
 
 ### Koniec miesiąca: kto komu ile {#scenario-couple-month}
@@ -756,7 +879,7 @@ Na każdym telefonie są dwa budżety: własny i wspólny „Nasz dom”. Każde
 
 Wymiana idzie w obie strony: Piotr dostaje zmiany Oli, a jego zmiany idą do Oli — i transakcje, i zdjęcia paragonów. Nie ma znaczenia, kto z was wysyła, a kto odbiera.
 
-**„To chyba inny budżet” — naciśnij „Anuluj”.** Jeśli ktoś z was ma otwarty własny budżet zamiast budżetu „Nasz dom”, oba budżety nie mają wspólnych kont ani transakcji, i aplikacja pyta przed scaleniem. „Kontynuuj mimo to” wlałoby osobiste wydatki do wspólnego budżetu, a rozdzielić ich z powrotem nie będzie jak.
+**„To chyba inny budżet” — naciśnij „Anuluj”.** Jeśli ktoś z was ma otwarty własny budżet zamiast budżetu „Nasz dom”, oba budżety nie mają wspólnych kont ani transakcji, i aplikacja pyta przed scaleniem. „Scal z otwartym budżetem” wlałoby osobiste wydatki do wspólnego budżetu, a rozdzielić ich z powrotem nie będzie jak.
 
 *A jeśli budżety jednak się scaliły?:*
 Ręcznie ich nie rozdzielisz, ale oba można cofnąć do automatycznej kopii zapasowej — aplikacja robi je sama, domyślnie co 5 dni. Wymiana idzie w obie strony, więc zepsute są dwa budżety: osobisty Piotra (wszedł do niego „Nasz dom”) i „Nasz dom” Oli (weszły do niego osobiste wydatki Piotra). Każde naprawia swój na swoim telefonie.
@@ -820,13 +943,13 @@ Zapisuj każdą wpłatę nie na ten miesiąc, tylko na **następny**. Wtedy 1-go
 
 1. „+ Transakcja” → „+ Przychodzące”, odbiorca — klient, kwota.
 2. Dotknij pola „Kategoria” — otworzy się „Gdzie zaksięgować przychód”.
-3. Wybierz „Przychód na grudzień” zamiast „Przychód na listopad”. Zapisz.
+3. Wybierz „Przychód na styczeń” zamiast „Przychód na grudzień”. Zapisz.
 
 Data transakcji zostaje prawdziwa. Zmienia się tylko miesiąc budżetu, w którym pojawią się pieniądze.
 
 ##### Od czego zacząć
 
-W pierwszym miesiącu trzeba będzie i wydawać to, co jest, i odkładać na następny. Zacznij od wpłaty, której jeszcze nie rozdysponowałeś. Dopóki nie uzbiera się na miesiąc do przodu, kładź na następny miesiąc choć część: ile już tam jest, aplikacja pokazuje w „Budżet miesiąca” na ekranie „Przegląd” — linijka „Budżet grudnia”.
+W pierwszym miesiącu trzeba będzie i wydawać to, co jest, i odkładać na następny. Zacznij od wpłaty, której jeszcze nie rozdysponowałeś. Dopóki nie uzbiera się na miesiąc do przodu, kładź na następny miesiąc choć część: ile już tam jest, aplikacja pokazuje w „Budżet miesiąca” na ekranie „Przegląd” — linijka „Budżet stycznia”.
 
 Cel — „Wiek pieniędzy” 30 dni lub więcej: znaczy, że wydajesz pieniądze z poprzedniego miesiąca. Więcej w artykule [„Przegląd”](#overview-age-month).
 
@@ -901,7 +1024,7 @@ Dopóki płatność nie jest potwierdzona, nie ma jej w budżecie: obiecanymi pi
 
 | Gdzie | Co mówi |
 |---|---|
-| „Przegląd” → „Budżet miesiąca” | „Średni dochód miesięcznie” z 12 miesięcy i „Budżet grudnia” — ile już masz na następny miesiąc. |
+| „Przegląd” → „Budżet miesiąca” | „Średni dochód miesięcznie” z 12 miesięcy i „Budżet stycznia” — ile już masz na następny miesiąc. |
 | „Przegląd” → „Wiek pieniędzy” | 30 dni lub więcej — żyjesz z pieniędzy poprzedniego miesiąca. |
 | „Przegląd” → „Wydatki miesiąca” | Czy wydajesz teraz więcej niż zwykle. |
 | „Raporty” → „Przychody i wydatki” | Tabela według miesięcy: przychody według źródeł — każdy klient ma własny wiersz — wydatki według grup i „Stopa oszczędności”. Widać i sezonowość, i kto ile płaci. |
@@ -1021,15 +1144,15 @@ Ubezpieczenie, prezenty i naprawa butów przestają rozwalać miesiąc, jeśli o
 (3)
 ##### Pieniądze na miesiąc do przodu
 
-Co miesiąc zostawiaj trochę ponad. Gdy uzbierasz cały miesiąc, zapisz wypłatę na następny miesiąc: „Kategoria” → „Przychód na grudzień”. Odtąd każdy miesiąc jest opłacony z góry, a dzień wypłaty przestaje mieć znaczenie.
+Co miesiąc zostawiaj trochę ponad. Gdy uzbierasz cały miesiąc, zapisz wypłatę na następny miesiąc: „Kategoria” → „Przychód na styczeń”. Odtąd każdy miesiąc jest opłacony z góry, a dzień wypłaty przestaje mieć znaczenie.
 
-Ile już masz na następny miesiąc — „Budżet miesiąca” na ekranie „Przegląd”, linijka „Budżet grudnia”. Jak idzie — „Wiek pieniędzy”: 30 dni lub więcej znaczy, że wyrwałeś się z kołowrotka. Więcej w artykule [„Przegląd”](#overview-age-month) i w artykule [„Jak działa budżet”](#start-ladder).
+Ile już masz na następny miesiąc — „Budżet miesiąca” na ekranie „Przegląd”, linijka „Budżet stycznia”. Jak idzie — „Wiek pieniędzy”: 30 dni lub więcej znaczy, że wyrwałeś się z kołowrotka. Więcej w artykule [„Przegląd”](#overview-age-month) i w artykule [„Jak działa budżet”](#start-ladder).
 
 ## Karty kredytowe i długi {#scenario-credit}
 
 Karta kredytowa, kredyt na samochód, dług sprzed aplikacji. Jak je ustawić, jak płacić, żeby budżet nie kłamał, i jak patrzeć, jak dług maleje.
 
-*„Konta”, „Budżet” → „Płatności kartami”, „Raporty” → „Dług na kartach” i „Majątek”*
+*„Konta”, „Budżet” → „Spłaty kart kredytowych”, „Raporty” → „Dług na kartach” i „Majątek”*
 
 ### Karta kredytowa {#scenario-credit-card}
 
@@ -1040,7 +1163,7 @@ Zasada jest jedna: zakup kartą kredytową wydaje pieniądze z koperty tak samo 
 1. „Konta” → „⋮” → „Dodaj konto”.
 2. Typ — „Karta kredytowa”. Nazwa — tak, jak nazywasz kartę.
 3. Kwota — ile jesteś teraz winien bankowi. Wpisz ją i naciśnij „±”, żeby była ujemna.
-4. Zapisz. Karta trafi do sekcji „Karty kredytowe”, a na ekranie „Budżet” w grupie „Płatności kartami” pojawi się kategoria o tej samej nazwie.
+4. Zapisz. Karta trafi do sekcji „Karty kredytowe”, a na ekranie „Budżet” w grupie „Spłaty kart kredytowych” pojawi się kategoria o tej samej nazwie.
 
 Tej kategorii nie ruszaj: aplikacja liczy w niej dług właśnie tej karty. Więcej w artykule [„Konta”](#accounts-screen).
 
@@ -1101,7 +1224,7 @@ Kredyt na samochód, hipoteka, raty — pieniądze, które już wydałeś i odda
 
 ##### Koperta na ratę
 
-Utwórz kategorię na miesięczną ratę — na przykład „Kredyty” w grupie „Wydatki stałe” — i cel „Co miesiąc” na kwotę raty. Co miesiąc cel przypomni, żeby odłożyć pieniądze. Więcej w artykule [„Cele”](#goals-monthly).
+Utwórz kategorię na miesięczną ratę — na przykład „Kredyty” w grupie „Stałe” — i cel „Co miesiąc” na kwotę raty. Co miesiąc cel przypomni, żeby odłożyć pieniądze. Więcej w artykule [„Cele”](#goals-monthly).
 
 ### Rata kredytu {#scenario-credit-loan-payment}
 
@@ -1120,7 +1243,7 @@ Utwórz płatność zaplanowaną jako przelew: „Ustawienia” → „Płatnoś
 | Gdzie | Co mówi |
 |---|---|
 | „Konta” | Sekcje „Karty kredytowe” i „Długi” — ile jesteś winien teraz. |
-| „Budżet” → „Płatności kartami” | Ile odłożono na spłatę każdej karty. |
+| „Budżet” → „Spłaty kart kredytowych” | Ile odłożono na spłatę każdej karty. |
 | „Raporty” → „Dług na kartach” | Dług na wszystkich kartach kredytowych miesiąc po miesiącu: maleje czy rośnie. Dostępny, jeśli masz kartę kredytową. |
 | „Raporty” → „Majątek” | Wszystko, co masz, minus wszystkie długi. Każda rata kredytu podnosi linię. |
 
@@ -1136,7 +1259,7 @@ Laptop, remont, samochód, wkład własny na mieszkanie. Jak odkładać po troch
 
 Pieniądze na laptop wymieszane z pieniędzmi na życie idą na pierwszy ogień. Osobna koperta je chroni: dopóki leżą w „Laptop”, nie widać ich w „Zakupy spożywcze”.
 
-1. Na ekranie „Budżet” znajdź grupę, w której są „Duże zakupy” i „Podróże i urlop”.
+1. Na ekranie „Budżet” znajdź grupę, w której są „Duże zakupy” i „Urlop”.
 2. Naciśnij „⊕” obok jej nazwy — nowa kategoria. Nazwij ją jak zakup: „Laptop”.
 3. Albo oszczędzaj w gotowych „Duże zakupy”, jeśli zakup jest jeden.
 
@@ -1208,11 +1331,11 @@ Za nocleg dla czterech zapłaciłeś Ty, za kolację — kolega, paliwo na pół
 
 ### Przed wyjazdem {#scenario-trip-before}
 
-Oszczędzaj w „Podróże i urlop” z celem „Do daty”: kwota — ile planujesz wydać, miesiąc — kiedy jedziesz. Aplikacja policzy miesięczną wpłatę. Więcej w scenariuszu [„Oszczędzanie na coś dużego”](#scenario-saving-goal).
+Oszczędzaj w „Urlop” z celem „Do daty”: kwota — ile planujesz wydać, miesiąc — kiedy jedziesz. Aplikacja policzy miesięczną wpłatę. Więcej w scenariuszu [„Oszczędzanie na coś dużego”](#scenario-saving-goal).
 
 ### Tag wyjazdu {#scenario-trip-tag}
 
-Wydatki z wyjazdu trafiają do różnych kategorii — „Zakupy spożywcze”, „Transport”, „Podróże i urlop”. Tag zbiera je razem.
+Wydatki z wyjazdu trafiają do różnych kategorii — „Zakupy spożywcze”, „Transport”, „Urlop”. Tag zbiera je razem.
 
 1. Przy pierwszym zakupie na wyjeździe otwórz „Dodatkowo” → „Tagi” → wpisz nazwę, na przykład „Chorwacja”, → „Utwórz tag „…””.
 2. Stawiaj ten tag na każdym zakupie z wyjazdu.
@@ -1228,8 +1351,8 @@ Zapłaciłeś za nocleg dla czterech: 2400 zł. Twoja część to 600 zł, a poz
 
 1. Zapisz zakup za 2400 zł, konto — Twoja karta, tag — „Chorwacja”.
 2. „Kategoria” → „Podziel kwotę”.
-3. Pierwsza część — „Podróże i urlop”, 600 zł: to Twoja część.
-4. Druga część — też „Podróże i urlop”, 1800 zł, a na niej „+ tag” → nowy tag „Chorwacja: znajomi oddadzą”.
+3. Pierwsza część — „Urlop”, 600 zł: to Twoja część.
+4. Druga część — też „Urlop”, 1800 zł, a na niej „+ tag” → nowy tag „Chorwacja: znajomi oddadzą”.
 5. Otwórz ekran tagu „Chorwacja: znajomi oddadzą” → „⋮” → „Rozliczenie”.
 
 Teraz ekran tagu mówi „do zebrania 1800 zł”: tyle Ci są winni. Więcej o podzielonych kwotach w artykule [„Formularz transakcji”](#entry-split).
@@ -1240,7 +1363,7 @@ Teraz ekran tagu mówi „do zebrania 1800 zł”: tyle Ci są winni. Więcej o 
 ### Kolega oddał {#scenario-trip-paid-back}
 
 1. „+ Transakcja” → „Przychodzące”. Odbiorca — kolega, kwota — ile oddał, konto — gdzie wpłynęły pieniądze.
-2. „Kategoria” → „Do kategorii wydatków…” → „Podróże i urlop”. To nie przychód — to Twoje pieniądze wracają do koperty.
+2. „Kategoria” → „Do kategorii wydatków…” → „Urlop”. To nie przychód — to Twoje pieniądze wracają do koperty.
 3. Tagi — „Chorwacja” i „Chorwacja: znajomi oddadzą”.
 
 Gdy oddadzą wszyscy trzej, ekran tagu „Chorwacja: znajomi oddadzą” pokaże na zielono „Rozliczone”. A w tagu „Chorwacja” „Netto” będzie o 1800 zł mniejsze niż „Wydano” — za nocleg zostanie dokładnie Twoja część. Więcej w artykule [„Formularz transakcji”](#entry-refund).
@@ -1249,7 +1372,7 @@ Gdy oddadzą wszyscy trzej, ekran tagu „Chorwacja: znajomi oddadzą” pokaże
 
 Kolega zapłacił za kolację, a Twoja część to 150 zł. Z Twojej karty pieniądze jeszcze nie wyszły — nie ma czego zapisywać.
 
-Gdy oddasz koledze, wtedy zapisz: wydatek, odbiorca — kolega, kategoria — „Podróże i urlop”, tag — „Chorwacja”. Dopóki nie oddasz, trzymaj dług w głowie albo w notatce — aplikacja nie śledzi cudzych portfeli.
+Gdy oddasz koledze, wtedy zapisz: wydatek, odbiorca — kolega, kategoria — „Urlop”, tag — „Chorwacja”. Dopóki nie oddasz, trzymaj dług w głowie albo w notatce — aplikacja nie śledzi cudzych portfeli.
 
 ### Za granicą {#scenario-trip-abroad}
 
@@ -1263,10 +1386,10 @@ Utwórz konto „Gotówka €”: „Konta” → „⋮” → „Dodaj konto�
 
 ##### Wymiana i wydawanie gotówki
 
-1. Wymieniłeś pieniądze — zapisz przelew z karty na „Gotówka €”. Pod odbiorcą pojawią się „Wpłynęło” i „Kurs”: ile euro dostałeś.
-2. Konto jest poza budżetem, więc aplikacja pyta o kategorię: „Podróże i urlop”. Pieniądze wyszły z koperty już przy wymianie.
+1. Wymieniłeś pieniądze — zapisz przelew z karty na „Gotówka €”. Pod odbiorcą pojawią się „Kwota wpływu” i „Kurs”: ile euro dostałeś.
+2. Konto jest poza budżetem, więc aplikacja pyta o kategorię: „Urlop”. Pieniądze wyszły z koperty już przy wymianie.
 3. Wydatki gotówką zapisuj w euro na koncie „Gotówka €” — kategoria nie jest potrzebna, koperta już zapłaciła. Tag „Chorwacja” stawiaj jak zwykle.
-4. Zostały euro i wymieniłeś je z powrotem? Przelew z „Gotówka €” na kartę, „Kategoria” → „Do kategorii wydatków…” → „Podróże i urlop”. Pieniądze wrócą do koperty.
+4. Zostały euro i wymieniłeś je z powrotem? Przelew z „Gotówka €” na kartę, „Kategoria” → „Do kategorii wydatków…” → „Urlop”. Pieniądze wrócą do koperty.
 
 Więcej o walutach w scenariuszu [„Kilka walut i nietypowe przypadki”](#scenario-currencies).
 
@@ -1274,7 +1397,7 @@ Więcej o walutach w scenariuszu [„Kilka walut i nietypowe przypadki”](#scen
 
 - Ekran tagu „Chorwacja”: „Netto” — ile kosztował Cię wyjazd po wszystkich zwrotach, „Według kategorii” — dokąd poszły pieniądze. Przyda się, gdy będziesz odkładać na następny. Wydatki w euro są osobną linijką: przeliczenia po kursie nie ma, a sama wymiana to przelew, więc nie ma jej w „Wydano”.
 - Tag niepotrzebny już w wyborze? „⋮” tagu → „Ukryj z wyboru”. Na transakcjach zostaje.
-- W „Podróże i urlop” zostały pieniądze? Niech leżą do następnego urlopu: plus przechodzi z miesiąca na miesiąc.
+- W „Urlop” zostały pieniądze? Niech leżą do następnego urlopu: plus przechodzi z miesiąca na miesiąc.
 
 ## Kilka walut i nietypowe przypadki {#scenario-currencies}
 
@@ -1315,7 +1438,7 @@ Kupiłeś euro za złote? To przelew między własnymi kontami, tylko z kursem.
 
 1. „+ Transakcja”, konto — Twoja karta w złotych, „Odbiorca” → „Przelewy” → konto w euro.
 2. Kwota — ile złotych wyszło.
-3. Pod odbiorcą są „Wpłynęło” i „Kurs”. Wpisz albo kurs, albo ile euro wpłynęło — drugie się policzy. Przycisk obok kursu odwraca jego kierunek: złotych za jedno euro albo euro za jednego złotego.
+3. Pod odbiorcą są „Kwota wpływu” i „Kurs”. Wpisz kurs, a aplikacja obliczy kwotę w euro. Jeśli wpiszesz kwotę w euro, aplikacja obliczy kurs. Przycisk obok kursu odwraca jego kierunek: złotych za jedno euro albo euro za jednego złotego.
 4. Konto w euro jest poza budżetem — aplikacja pyta o kategorię: z której koperty wyszły pieniądze. Na przykład „Na czarną godzinę” albo „Inwestycje”.
 
 Więcej w artykule [„Formularz transakcji”](#entry-transfer).
@@ -1337,7 +1460,7 @@ Liczbę miejsc po przecinku wybiera się raz: gdy konto ma już transakcje, prze
 
 ### Waluty bez groszy {#scenario-currencies-no-cents}
 
-Jen, won i dong nie mają drobnych jednostek, ale aplikacja i tak pokazuje „,00”. To tylko wygląd: liczby całe wpisuj jak zwykle. Przy wpisywaniu „Z przecinkiem” 1500 to 1500, a nie 15,00. Jak wpisuje się kwoty — „Ustawienia” → „Język i formaty” → „Wpisywanie kwoty”.
+Jen, won i dong nie mają drobnych jednostek, ale aplikacja i tak pokazuje „,00”. To tylko wygląd: liczby całe wpisuj jak zwykle. Przy wpisywaniu „Z separatorem dziesiętnym” 1500 to 1500, a nie 15,00. Jak wpisuje się kwoty — „Ustawienia” → „Język i formaty” → „Wpisywanie kwoty”.
 
 ### Jak zapisywane są kwoty {#scenario-currencies-format}
 
@@ -1400,7 +1523,7 @@ Dotknij dowolnego zrzutu, żeby otworzyć go na cały ekran.
    *Jak to działa:*
    Podpis zmienia się razem z liczbą:
 
-   - **„Nierozdysponowane”** — jest co rozdać. Na zrzucie to 900 zł: przyszła wypłata, a koperty na listopad są już napełnione.
+   - **„Nierozdysponowane”** — jest co rozdać. Na zrzucie to 900 zł: przyszła wypłata, a koperty na grudzień są już napełnione.
    - **„Wszystko rozdysponowano”**, na zielono — każdy złoty ma zadanie. To jest cel.
    - **„Rozdysponowano za dużo”**, na czerwono — do kopert włożono więcej, niż jest na kontach. Zabierz nadmiar z którejś kategorii na ekranie „Budżet”.
 
@@ -1447,7 +1570,7 @@ Koperty, które potrzebują uwagi teraz. Dotknij wiersza, by otworzyć ekran tej
 
 *Jak to działa:*
 - **„Przekroczenie”**, na czerwono — kategoria jest na minusie: wydałeś więcej, niż odłożyłeś. Ikona portfela oznacza minus z własnych pieniędzy; zabierze z „nierozdysponowane” następnego miesiąca. Ikona karty i żółty kolor oznaczają minus na karcie kredytowej: zamiast zjeść Twoje pieniądze, urósł w dług na karcie. Usunąć minus — na ekranie [„Budżet”](#budget).
-- **„Kończy się”**, na żółto — w kopercie jest jeszcze dość pieniędzy, ale wydajesz szybciej, niż mija miesiąc. Aplikacja dzieli plan miesiąca równo na dni i daje 15% zapasu. Na zrzucie dziś jest 10 listopada, a na „Zakupy spożywcze” wydano więcej, niż wypadało do tego dnia, nawet z zapasem.
+- **„Kończy się”**, na żółto — w kopercie jest jeszcze dość pieniędzy, ale wydajesz szybciej, niż mija miesiąc. Aplikacja dzieli plan miesiąca równo na dni i daje 15% zapasu. Na zrzucie dziś jest 10 grudnia, a na „Zakupy spożywcze” wydano więcej, niż wypadało do tego dnia, nawet z zapasem.
 - **„Wszystko pod kontrolą”** — bez minusów i bez ostrzeżeń. Blok pokazuje to zamiast pustki.
 
 Kategorie, w których zostało dokładnie zero, się tu nie pojawiają: plan wykonano co do grosza.
@@ -1459,7 +1582,7 @@ Kategorie, w których zostało dokładnie zero, się tu nie pojawiają: plan wyk
 Pięć najdroższych kategorii miesiąca: kwota, procent wszystkich wydatków i pasek tej samej długości.
 
 *Jak to działa:*
-Na zrzucie „Czynsz” to 76% wydatków listopada: czynsz płaci się 1-go, od razu w całości, a inne wydatki zbierają się dzień po dniu. Pod koniec miesiąca procenty się wyrównają.
+Na zrzucie „Czynsz” to 76% wydatków grudnia: czynsz płaci się 1-go, od razu w całości, a inne wydatki zbierają się dzień po dniu. Pod koniec miesiąca procenty się wyrównają.
 
 Przesuń kartę palcem w prawo, żeby zobaczyć poprzedni miesiąc, w lewo — następny. Powrót do bieżącego miesiąca — chip „Dziś”, który pojawia się w nagłówku karty, gdy przejdziesz do innego miesiąca.
 
@@ -1470,7 +1593,7 @@ Przesuń kartę palcem w prawo, żeby zobaczyć poprzedni miesiąc, w lewo — n
 Najbliższe płatności zaplanowane i cele, którym brakuje pieniędzy — do sześciu wierszy, według daty.
 
 *Jak to działa:*
-Płatność zaplanowana ma ikonę kalendarza, cel — flagę. Na zrzucie są dwa cele: „Na czarną godzinę” brakuje 3375 zł do końca listopada, „Podróże i urlop” — 300 zł. Kwota na żółto to ile jeszcze trzeba włożyć.
+Płatność zaplanowana ma ikonę kalendarza, cel — flagę. Na zrzucie są dwa cele: „Na czarną godzinę” brakuje 3375 zł do końca grudnia, „Urlop” — 300 zł. Kwota na żółto to ile jeszcze trzeba włożyć.
 
 Wierszy się nie naciska: włożyć pieniądze do kategorii — ekran [„Budżet”](#budget), płatności zaplanowane — „Ustawienia → Planowanie”.
 
@@ -1483,14 +1606,14 @@ Skąd się wzięła liczba „Nierozdysponowane”: drabinka od reszty z poprzed
 *Jak to działa:*
 Czytaj z góry na dół, jak paragon:
 
-- **Przeniesione z października** — ile nie zostało rozdysponowane w poprzednim miesiącu.
-- **Budżet listopada** — przychód tego miesiąca: na zrzucie dwie wypłaty po 4200 zł.
-- **Rozdysponowano w listopadzie** — ile już rozłożono do kopert.
+- **Przeniesione z listopada** — ile nie zostało rozdysponowane w poprzednim miesiącu.
+- **Budżet grudnia** — przychód tego miesiąca: na zrzucie dwie wypłaty po 4200 zł.
+- **Rozdysponowano w grudniu** — ile już rozłożono do kopert.
 - **Nierozdysponowane** — wynik, ta sama liczba co na chipie na górze ekranu.
 
-Pod kreską jest „Plan”: ile już jest na grudzień, średni dochód miesięcznie i ile miesięcznie proszą Twoje cele, z procentem dochodu. Czasem pojawia się więcej wierszy — przekroczenie z poprzedniego miesiąca, pieniądze z oszczędności, pieniądze odłożone naprzód; puste wiersze blok chowa.
+Pod kreską jest „Plan”: ile już jest na styczeń, średni dochód miesięcznie i ile miesięcznie proszą Twoje cele, z procentem dochodu. Czasem pojawia się więcej wierszy — przekroczenie z poprzedniego miesiąca, pieniądze z oszczędności, pieniądze odłożone naprzód; puste wiersze blok chowa.
 
-Kartę można przesuwać w obie strony, także naprzód: pieniądze na grudzień da się rozdysponować już w listopadzie.
+Kartę można przesuwać w obie strony, także naprzód: pieniądze na styczeń da się rozdysponować już w grudniu.
 
 [Blok „Majątek” na zrzucie ekranu „Przegląd”]
 
@@ -1523,7 +1646,7 @@ Jaki procent dochodu odkładasz dla siebie z przyszłości — za miesiąc, trzy
 *Jak to działa:*
 Zasada stara i prosta: z każdej wypłaty najpierw zapłać sobie, a dopiero potem wszystkim innym. Norma to 10% dochodu.
 
-Na zrzucie w listopadzie odłożono 11,2% — o 102,00 zł powyżej normy. Jeśli jest poniżej normy, pod procentem stoi „brakuje” z kwotą.
+Na zrzucie w grudniu odłożono 11,2% — o 102,00 zł powyżej normy. Jeśli jest poniżej normy, pod procentem stoi „brakuje” z kwotą.
 
 Które kategorie liczą się jako „odłożone”, wybierasz sam: „Ustawienia → Budżet → Zapłać sobie”. Zwykle to oszczędności: „Na czarną godzinę”, „Inwestycje”. Nic nie wybrano — bloku nie ma.
 
@@ -1575,7 +1698,7 @@ Dużą czcionką — wydatki od 1-go: 4863 zł. Po prawej — różnica od zwyk�
 
 Najżywszy blok ekranu „Przegląd”: cały miesiąc na jednej karcie. Przebiegnij po nim wzrokiem — i widać, które dni były drogie, a które minęły zupełnie bez wydatków.
 
-[Blok „Kalendarz”: chipy Wydatki, Przychody, Zaplanowane, siatka listopada, dziś — dzień 10, „3 dni bez wydatków”]
+[Blok „Kalendarz”: chipy Wydatki, Przychody, Zaplanowane, siatka grudnia, dziś — dzień 10, „3 dni bez wydatków”]
 
 (E)
 #### Tryby
@@ -1626,7 +1749,7 @@ Pusta komórka w przeszłości to dzień bez wydatków. Jeśli jedyne, co tego d
 
 Od dołu wysuwa się arkusz: w nagłówku data i suma dnia, a pod spodem każda transakcja. Kwota podzielona jest pokazana w częściach: na zrzucie „Rossmann” — 183 zł na jedzenie i 75 zł na chemię domową.
 
-[Arkusz dnia 10 listopada: suma −129,00 zł, dwie części zakupu w „Rossmann”, zwrot od Andrzeja]
+[Arkusz dnia 10 grudnia: suma −129,00 zł, dwie części zakupu w „Rossmann”, zwrot od Andrzeja]
 
 Jak go otworzyć: na ekranie „Przegląd” znajdź „Kalendarz” i dotknij liczby potrzebnego dnia — na zrzucie wyżej to 10, obwiedzione jako „dziś” (G). Arkusz pokazuje to, co koloruje kalendarz: w trybie „Wydatki” — wydatki dnia, w „Przychody” — wpływy. Żeby widzieć jedno i drugie naraz, włącz „Cały dzień w arkuszu dnia” w menu kalendarza (F). Żeby zamknąć arkusz, przesuń go w dół albo dotknij poza nim.
 
@@ -1682,7 +1805,7 @@ Skoro wydatki opłaca już poprzednia wypłata, temu miesiącowi bieżąca nie j
 
 1. Zapisz wypłatę jak zwykle: „+ Transakcja” → „Przychodzące”, odbiorca, kwota.
 2. Dotknij pola „Kategoria”. Otworzy się arkusz „Gdzie zaksięgować przychód”.
-3. Wybierz „Przychód na grudzień” — następny miesiąc — zamiast „Przychód na listopad”. Zapisz.
+3. Wybierz „Przychód na styczeń” — następny miesiąc — zamiast „Przychód na grudzień”. Zapisz.
 
 Data transakcji zostaje prawdziwa — dzień, w którym przyszły pieniądze. Zmienia się tylko miesiąc budżetu, w którym się pojawią. Już zapisaną wypłatę przenosi się tak samo: otwórz ją i zmień kategorię.
 
@@ -1693,7 +1816,7 @@ Od tej, której jeszcze nie rozłożyłeś do kopert. Przeniesienie zmniejsza �
 ##### Jak zmienia się budżet
 
 - **Ten miesiąc** żyje z tego, co przyszło wcześniej. Nowa wypłata nie trafia już do jego „nierozdysponowane”.
-- **Następny miesiąc** dostaje pieniądze z góry. Na ekranie „Budżet” przewiń naprzód strzałką „›” — wypłata już jest w jego „nierozdysponowane”, i koperty można napełnić przed 1-ym. Na ekranie „Przegląd”, w „Budżet miesiąca” pod kreską — wiersz „Budżet grudnia”.
+- **Następny miesiąc** dostaje pieniądze z góry. Na ekranie „Budżet” przewiń naprzód strzałką „›” — wypłata już jest w jego „nierozdysponowane”, i koperty można napełnić przed 1-ym. Na ekranie „Przegląd”, w „Budżet miesiąca” pod kreską — wiersz „Budżet stycznia”.
 - **1-go** cały miesiąc jest już opłacony. Pieniądze rozdysponowuje się raz, na początku miesiąca, a nie po kawałku po każdej wpłacie. „Rozdysponowane w zeszłym miesiącu” w automatycznym rozdysponowaniu robi to jednym dotknięciem.
 - **Cele „% dochodu”** od dochodu miesiąca są znane od pierwszego dnia: dochód miesiąca przyszedł w poprzednim.
 - **Raporty** („Przychody i wydatki”, „Zapłać sobie”) liczą taką wypłatę w miesiącu, na który jest odłożona.
@@ -1768,7 +1891,7 @@ Twoje koperty. Tu decydujesz, ile pieniędzy odłożyć na jedzenie, czynsz i ws
 
 ### Po co ten ekran {#budget-why}
 
-Wyobraź sobie stos kopert z napisami „Zakupy spożywcze”, „Czynsz”, „Media i rachunki”. W dzień wypłaty rozkładasz do nich pieniądze. Kiedy wydajesz, bierzesz z właściwej koperty. Koperta pusta — na to w tym miesiącu pieniędzy już nie ma, chyba że przełożysz trochę z innej.
+Wyobraź sobie stos kopert z napisami „Zakupy spożywcze”, „Czynsz”, „Media”. W dzień wypłaty rozkładasz do nich pieniądze. Kiedy wydajesz, bierzesz z właściwej koperty. Koperta pusta — na to w tym miesiącu pieniędzy już nie ma, chyba że przełożysz trochę z innej.
 
 Ekran „Budżet” to właśnie ten stos kopert. Każdy wiersz to koperta (w aplikacji nazywa się kategorią), a kwota po prawej — ile jest w niej teraz. Główna zasada jest jedna: rozdaj wszystkie pieniądze do kopert, aż na górze pojawi się „Wszystko rozdysponowano”.
 
@@ -1778,7 +1901,7 @@ Przyszły pieniądze — na górze pojawiło się „nierozdysponowane”. Rozda
 
 ##### Sprawdź przed zakupem
 
-„Stać mnie na nowe buty?” — spójrz na kwotę obok „Odzież i obuwie”.
+„Stać mnie na nowe buty?” — spójrz na kwotę obok „Ubrania”.
 
 ##### Usuń czerwień
 
@@ -1818,9 +1941,9 @@ Dotknij dowolnego zrzutu, żeby otworzyć go na cały ekran.
 5. **Grupa** — półka podobnych kopert.
 
    *Jak to działa:*
-   „Wydatki stałe”, „Wydatki codzienne”… Po prawej — ile jest we wszystkich kopertach tej grupy. Dotknij nazwy, by zwinąć grupę z widoku. Przytrzymaj — menu: „Zmień nazwę grupy”, dodaj kategorię albo nową grupę, usuń.
+   „Stałe”, „Codzienne”… Po prawej — ile jest we wszystkich kopertach tej grupy. Dotknij nazwy, by zwinąć grupę z widoku. Przytrzymaj — menu: „Zmień nazwę grupy”, dodaj kategorię albo nową grupę, usuń.
 
-   Włącz „Procent dochodu” w menu „⋮” — a pod kwotą grupy zobaczysz, jaki procent dochodu miesiąca włożyłeś do wszystkich jej kopert razem. Od razu widać, że „Wydatki stałe” biorą, powiedzmy, pół wypłaty, a „Wydatki codzienne” dostają jedną trzecią. Procent liczy wszystkie koperty grupy, nawet jeśli grupa jest zwinięta albo część kopert ukrył filtr.
+   Włącz „Procent dochodu” w menu „⋮” — a pod kwotą grupy zobaczysz, jaki procent dochodu miesiąca włożyłeś do wszystkich jej kopert razem. Od razu widać, że „Stałe” biorą, powiedzmy, pół wypłaty, a „Codzienne” dostają jedną trzecią. Procent liczy wszystkie koperty grupy, nawet jeśli grupa jest zwinięta albo część kopert ukrył filtr.
 
 6. **⊕ obok grupy** — nowa koperta w tej grupie.
 
@@ -1844,7 +1967,7 @@ Dotknij dowolnego zrzutu, żeby otworzyć go na cały ekran.
    1. Dotknij kwoty po prawej.
    2. Otworzy się okno z klawiaturą. Pokazuje nie saldo, tylko ile już odłożyłeś w tej kopercie w tym miesiącu.
    3. Wpisz nową kwotę — pierwsza cyfra zastępuje starą. Chcesz dodać, a nie zastąpić? Naciśnij „+”, wpisz 105 i „=”.
-   4. Koperta ma cel? Naciśnij „Do celu: …” — potrzebna kwota wpisze się sama.
+   4. Koperta ma cel? Naciśnij „Ustaw kwotę na …” — potrzebna kwota wpisze się sama.
    5. Naciśnij „Gotowe”.
 
    Pieniądze biorą się z „nierozdysponowane” na górze — zmniejsza się dokładnie o tyle samo.
@@ -1854,14 +1977,14 @@ Dotknij dowolnego zrzutu, żeby otworzyć go na cały ekran.
    1. Dotknij czerwonej kwoty.
    2. Otworzy się arkusz „Przekroczenie: Zakupy spożywcze” z dwoma punktami. „Zmień budżet” otwiera klawiaturę kwoty tej koperty, żeby dołożyć z „nierozdysponowane”. „Pokryj z innej kategorii” przekłada pieniądze z innych kopert; o tym niżej.
    3. Naciśnij „Pokryj z innej kategorii”. Na górze — „Do pokrycia: 105 zł”, niżej — „Skąd wziąć pieniądze:”: pierwszy wiersz to „Nierozdysponowane”, potem każda koperta, w której są pieniądze, z saldem każdej.
-   4. Każdy wiersz ma przycisk „Weź …”: aplikacja już policzyła, ile można stamtąd wziąć. Naciśnij go obok koperty, którą możesz uszczuplić. Na przykład „Rozrywka i hobby”.
+   4. Każdy wiersz ma przycisk „Weź …”: aplikacja już policzyła, ile można stamtąd wziąć. Naciśnij go obok koperty, którą możesz uszczuplić. Na przykład „Rozrywka”.
    5. Otworzy się klawiatura z tą kwotą. Zgadzasz się — naciśnij „Weź …”. Chcesz wziąć mniej? Wpisz własną kwotę.
    6. Jedna koperta nie wystarczyła? Resztę weź z następnej. Gdy minus zniknie, arkusz powie „Przekroczenie pokryte!”.
 
 9. **Pasek** — ile z odłożonego już wydano.
 
    *Jak to działa:*
-   Przy „Media i rachunki” na zrzucie pasek jest prawie pełny: prawie wszystko odłożone na miesiąc już poszło. Wyjdziesz poza koniec — pasek zrobi się czerwony.
+   Przy „Media” na zrzucie pasek jest prawie pełny: prawie wszystko odłożone na miesiąc już poszło. Wyjdziesz poza koniec — pasek zrobi się czerwony.
 
    Jeśli koperta ma cel, pasek pokazuje już nie wydatki, tylko na ile cel jest wykonany. Paski można wyłączyć w menu „⋮”.
 
@@ -1870,7 +1993,7 @@ Dotknij dowolnego zrzutu, żeby otworzyć go na cały ekran.
 10. **„Wydano … z …”** — wydatki tego miesiąca na tle tego, co odłożono w tym miesiącu.
 
     *Jak to działa:*
-    „Wydano 278,00 zł z 300,00 zł” przy „Media i rachunki”: odłożyłeś 300 zł, wydałeś 278 zł. Czemu więc po prawej stoi 89, a nie 22? Bo w kopercie leżały też pieniądze z minionych miesięcy — saldo przechodzi razem z kopertą.
+    „Wydano 278,00 zł z 300,00 zł” przy „Media”: odłożyłeś 300 zł, wydałeś 278 zł. Czemu więc po prawej stoi 89, a nie 22? Bo w kopercie leżały też pieniądze z minionych miesięcy — saldo przechodzi razem z kopertą.
 
     Z tego samego powodu „Zakupy spożywcze” mają czerwoną linijkę — „Wydano 400,00 zł ponad 1 200,00 zł” — a kwota po prawej jest zielona: plan miesiąca przekroczono, ale zapas z minionych miesięcy pokrył przekroczenie. Koperta jest na plusie, wszystko w porządku.
 
@@ -1949,7 +2072,7 @@ Jaki procent dochodu miesiąca odkładasz w każdej kopercie.
 *Jak to działa:*
 Obok kwoty pojawia się etykieta w rodzaju „12%”: czynsz zjada 40% dochodu, jedzenie 15%. Każda grupa pokazuje pod swoją kwotą własny łączny procent, ze wszystkich swoich kopert. Wydatki procentu nie zmieniają — tylko to, ile odkładasz, i sam dochód miesiąca.
 
-**Od czego liczony jest procent.** Nie od wszystkich pieniędzy, które rozdajesz, tylko od linijki „Budżet listopada” w karcie „Budżet miesiąca” na ekranie „Przegląd”: od dochodu przypisanego do tego miesiąca. „Przeniesione z października” do niego nie wchodzi. Rozdasz też resztę z poprzedniego miesiąca — procenty wyjdą wyższe, niż są naprawdę, a razem mogą przekroczyć 100%. Ile z rozdysponowanego to dochód tego miesiąca, a ile reszta — widać w tej samej karcie ([„Przegląd”](#overview-blocks)).
+**Od czego liczony jest procent.** Nie od wszystkich pieniędzy, które rozdajesz, tylko od linijki „Budżet grudnia” w karcie „Budżet miesiąca” na ekranie „Przegląd”: od dochodu przypisanego do tego miesiąca. „Przeniesione z listopada” do niego nie wchodzi. Rozdasz też resztę z poprzedniego miesiąca — procenty wyjdą wyższe, niż są naprawdę, a razem mogą przekroczyć 100%. Ile z rozdysponowanego to dochód tego miesiąca, a ile reszta — widać w tej samej karcie ([„Przegląd”](#overview-blocks)).
 
 **Zaraz po instalacji:** wyłączone. **Zobacz też:** automatyczne rozdysponowanie „Według procentów” — dotknij „nierozdysponowane”.
 
@@ -1983,7 +2106,7 @@ W wierszu nie ma przycisków „zmień” i „usuń”. Zamiast nich przesuwasz
 | Przesuń w prawo | Po lewej pojawia się czerwony przycisk „Usuń”. Pusta koperta, bez jednego zakupu, usuwa się po pytaniu „Usunąć kategorię?”. Jeśli były wydatki, aplikacja powie „Nie można usunąć — są transakcje” i zaproponuje „Ukryj”: koperta zniknie z listy, a jej historia zostanie. Przywrócić ukrytą — menu „⋮” → „Ukryte kategorie”. |
 | Przytrzymaj grupę | Menu grupy: „Zmień nazwę grupy”, dodaj kategorię albo nową grupę, usuń grupę. |
 
-Kopert z grupy „Płatności kartami” przesuwać się nie da: zarządza nimi sama karta kredytowa, a pieniądze odkładają się w nich automatycznie.
+Kopert z grupy „Spłaty kart kredytowych” przesuwać się nie da: zarządza nimi sama karta kredytowa, a pieniądze odkładają się w nich automatycznie.
 
 ## Cele {#goals}
 
@@ -1997,7 +2120,7 @@ Koperta odpowiada na pytanie „ile tu jest”. Cel odpowiada na „ile tu powin
 
 **„Jedzenie to 1200 zł miesięcznie”** — cel „Miesięcznie” na „Zakupy spożywcze”. Co miesiąc aplikacja przypomni, żeby odłożyć te 1200 zł.
 
-**„Urlop w marcu, potrzebuję 6000 zł”** — cel „Do daty”. Aplikacja sama rozłoży kwotę na miesiące: tyle w listopadzie, tyle w grudniu.
+**„Urlop w kwietniu, potrzebuję 6000 zł”** — cel „Do daty”. Aplikacja sama rozłoży kwotę na miesiące: tyle w grudniu, tyle w styczniu.
 
 **„W funduszu na czarną godzinę ma leżeć 12 000 zł”** — cel „Saldo”. Wydasz część — aplikacja poprosi, by ją oddać.
 
@@ -2005,9 +2128,9 @@ Sam cel pieniędzy nie przekłada: tylko liczy. Pieniądze do koperty wkładasz 
 
 ### Co gdzie jest na ekranie {#goals-screen}
 
-Ekran „Cele” otwiera się z ekranu „Budżet”: „⋮” → „Cele”. Są na nim wszystkie kategorie ze swoimi celami na wybrany miesiąc. Zrzut pokazuje listopad w budżecie demonstracyjnym: pięć celów pięciu rodzajów.
+Ekran „Cele” otwiera się z ekranu „Budżet”: „⋮” → „Cele”. Są na nim wszystkie kategorie ze swoimi celami na wybrany miesiąc. Zrzut pokazuje grudzień w budżecie demonstracyjnym: pięć celów pięciu rodzajów.
 
-[Ekran Cele: miesiąc listopad 2026, podsumowanie Razem 5 celów, Koszt miesiąca 7627, Brakuje 4825; grupy kategorii; Zakupy spożywcze — miesięcznie 1200, Osiągnięty; Prezenty — lista 520; Podróże — do daty 6000; Na czarną godzinę — saldo 12 000; Inwestycje — % dochodu 840]
+[Ekran Cele: miesiąc listopad 2026, podsumowanie Razem 5 celów, Na cele w miesiącu 7627, Brakuje 4825; grupy kategorii; Zakupy spożywcze — miesięcznie 1200, Osiągnięty; Prezenty — lista 520; Podróże — do daty 6000; Na czarną godzinę — saldo 12 000; Inwestycje — % dochodu 840]
 
 (1)
 **Miesiąc** — strzałki „‹ ›” przewijają miesiące, dotknięcie nazwy otwiera wybór miesiąca. Cele liczą się dla tego miesiąca. Wyjdziesz z bieżącego — na dole pojawi się przycisk „Dziś”.
@@ -2016,7 +2139,7 @@ Ekran „Cele” otwiera się z ekranu „Budżet”: „⋮” → „Cele”. 
 **Menu „⋮”** — które kategorie pokazywać, paski postępu, wskazówki — [niżej](#goals-menu).
 
 (3)
-**Podsumowanie** — „Razem” to ile jest celów. „Koszt miesiąca” to ile potrzebują wszystkie cele w tym miesiącu. „Brakuje” to ile jeszcze nie włożono.
+**Podsumowanie** — „Razem” to ile jest celów. „Na cele w miesiącu” to ile potrzebują wszystkie cele w tym miesiącu. „Brakuje” to ile jeszcze nie włożono.
 
 (4)
 **Grupa** — te same grupy co na ekranie „Budżet”. Pod nazwą — ile celów ma grupa i ile im brakuje albo „wszystko pokryte”. Dotknięcie zwija grupę.
@@ -2030,7 +2153,7 @@ Ekran „Cele” otwiera się z ekranu „Budżet”: „⋮” → „Cele”. 
 *Jak to działa:*
 Pierwsza linijka: nazwa kategorii, rodzaj celu („miesięcznie”, „do daty”, „saldo”, „% dochodu”, „lista”) i kwota celu. Druga: pasek — ile zrobiono — i stan: zielona flaga i „Osiągnięty” albo flaga i „jeszcze …” — ile dołożyć. Trzecia: warunek celu słowami i procent wykonania.
 
-Na zrzucie „Zakupy spożywcze” są osiągnięte: w listopadzie w kopercie odłożono już 1200 zł. A „Podróże i urlop” brakuje w tym miesiącu 300 zł — tyle trzeba miesięcznie, żeby do marca uzbierać 6000 zł.
+Na zrzucie „Zakupy spożywcze” są osiągnięte: w grudniu w kopercie odłożono już 1200 zł. A „Urlop” brakuje w tym miesiącu 300 zł — tyle trzeba miesięcznie, żeby do kwietnia uzbierać 6000 zł.
 
 #### Menu „⋮” {#goals-menu}
 
@@ -2083,7 +2206,7 @@ Rodzaj celu to zasada, według której aplikacja liczy, „ile potrzeba w tym mi
 **Jak się liczy** — co miesiąc trzeba odłożyć tę samą kwotę. Cel patrzy na to, ile włożyłeś do koperty **w tym miesiącu**, a nie na to, ile w niej zostało.
 
 *Jak to działa:*
-„Zakupy spożywcze”, 1200 zł miesięcznie. Odłożyłeś w listopadzie 1200 zł — cel „Osiągnięty”, nawet jeśli połowa już wydana. Na wydatki te pieniądze właśnie są. Włożyłeś 810 zł — „jeszcze 390,00 zł”.
+„Zakupy spożywcze”, 1200 zł miesięcznie. Odłożyłeś w grudniu 1200 zł — cel „Osiągnięty”, nawet jeśli połowa już wydana. Na wydatki te pieniądze właśnie są. Włożyłeś 810 zł — „jeszcze 390,00 zł”.
 
 Na jedzenie, internet, transport, subskrypcje.
 
@@ -2094,7 +2217,7 @@ Na jedzenie, internet, transport, subskrypcje.
 **Jak się liczy** — to, czego jeszcze brakuje do całej kwoty, dzieli się przez pozostałe miesiące, licząc ten. Wychodzi wpłata miesiąca.
 
 *Jak to działa:*
-„Podróże i urlop”, 6000 zł do marca. Na początku listopada w kopercie leży 2250 zł, więc brakuje 3750 zł. Do marca, licząc listopad, jest pięć miesięcy — 750 zł miesięcznie. Odłożono już w listopadzie 450 zł — cel mówi „jeszcze 300,00 zł”.
+„Urlop”, 6000 zł do kwietnia. Na początku grudnia w kopercie leży 2250 zł, więc brakuje 3750 zł. Do kwietnia, licząc grudzień, jest pięć miesięcy — 750 zł miesięcznie. Odłożono już w grudniu 450 zł — cel mówi „jeszcze 300,00 zł”.
 
 Opuścisz miesiąc — brak rozłoży się na pozostałe i wpłata sama urośnie. Włożysz więcej — następne wpłaty się zmniejszą.
 
@@ -2113,9 +2236,9 @@ Na fundusz awaryjny, apteczkę, zapas na naprawę auta.
 
 #### „% dochodu” — odkładaj procent dochodu {#goals-percent}
 
-[Arkusz Edytuj cel: Rodzaj celu % dochodu, Procent dochodu 10%, wybrane Od dochodu z tego miesiąca, Od średniego dochodu; Dochód za listopad 8400, Cel na miesiąc 840]
+[Arkusz Edytuj cel: Rodzaj celu % dochodu, Procent dochodu 10%, wybrane Od dochodu z tego miesiąca, Od średniego dochodu; Dochód za grudzień 8400, Cel na miesiąc 840]
 
-**Jak się liczy** — cel miesiąca to Twój procent dochodu. Aplikacja pokazuje kwotę od razu w arkuszu: „Dochód za listopad: 8 400,00 zł · Cel na miesiąc: 840,00 zł”.
+**Jak się liczy** — cel miesiąca to Twój procent dochodu. Aplikacja pokazuje kwotę od razu w arkuszu: „Dochód za grudzień: 8 400,00 zł · Cel na miesiąc: 840,00 zł”.
 
 **„Od dochodu z tego miesiąca”** — liczony od pieniędzy, które **już przyszły**. Przyszła pierwsza część pensji — jeden cel; przyszła druga — cel urósł. Dopóki w miesiącu nie ma dochodu, cel jest zerem i liczy się jako wykonany. **Domyślnie:** wybrany ten.
 
@@ -2127,13 +2250,13 @@ Na fundusz awaryjny, apteczkę, zapas na naprawę auta.
 
 Cel z wierszy: wypisz, na co pójdą pieniądze kategorii w tym miesiącu — a kwota celu zsumuje się sama. Każdy miesiąc ma własną listę.
 
-[Arkusz Edytuj cel: Rodzaj celu Lista, Lista na listopad: Urodziny mamy 300, Tort 120 — zapisano 130, Koleżanka 100 — zapisano 70 · 2 transakcje; Dodaj wiersz; Cel na listopad 520]
+[Arkusz Edytuj cel: Rodzaj celu Lista, Lista na grudzień: Urodziny mamy 300, Tort 120 — zapisano 130, Koleżanka 100 — zapisano 70 · 2 transakcje; Dodaj wiersz; Cel na grudzień 520]
 
-[Ekran kategorii Prezenty i święta: karta Cel — 520 miesięcznie, z listy; Rozdysponować jeszcze 310; wiersze listy]
+[Ekran kategorii Prezenty: karta Cel — 520 miesięcznie, z listy; Rozdysponować jeszcze 310; wiersze listy]
 
 [Arkusz Wiersz listy: Koleżanka, Kwota planowana 100; Zapisano 70 z 100, Zmniejsz do 70; dwie transakcje — 60 i 10; Zapisz transakcję; Usuń, Zapisz]
 
-**Wiersze** — wybierz „Lista” w „Rodzaj celu”, a wiersze miesiąca pojawią się od razu w arkuszu. „⊕ Dodaj wiersz” — nazwa i kwota. Na dole — „Cel na listopad”: suma wszystkich wierszy. Dopóki wierszy nie ma, „Zapisz” jest szary.
+**Wiersze** — wybierz „Lista” w „Rodzaj celu”, a wiersze miesiąca pojawią się od razu w arkuszu. „⊕ Dodaj wiersz” — nazwa i kwota. Na dole — „Cel na grudzień”: suma wszystkich wierszy. Dopóki wierszy nie ma, „Zapisz” jest szary.
 
 **Na ekranie kategorii** — wiersze mieszkają w karcie „Cel” pod paskiem. Tam się z nimi pracuje: dotknij wiersza, by go zmienić, przesuń w lewo — „Zapisz”, w prawo — „Usuń” (z „Cofnij” w komunikacie na dole).
 
@@ -2142,15 +2265,15 @@ Cel z wierszy: wypisz, na co pójdą pieniądze kategorii w tym miesiącu — a 
 *Jak to działa:*
 Wiersz można zapisać jeszcze raz: zakup bywa kilkoma płatnościami — opony, potem montaż. Formularz wstawi resztę planu, a pod wierszem pojawi się suma wszystkich zapisów i ich liczba. W arkuszu wiersza jest link do każdej transakcji i „Zapisz transakcję”; przycisk „Zmniejsz do …” zrównuje plan z zapisaną kwotą. Zapisanego wiersza nie da się przenieść na inny miesiąc.
 
-**Przenieść na inny miesiąc** — przytrzymaj wiersz, by włączyć wybór. Zaznacz potrzebne; na dole — ich suma i „⋮”: „Przenieś na grudzień”, „Przenieś na inny miesiąc…”, „Usuń”.
+**Przenieść na inny miesiąc** — przytrzymaj wiersz, by włączyć wybór. Zaznacz potrzebne; na dole — ich suma i „⋮”: „Przenieś na styczeń”, „Przenieś na inny miesiąc…”, „Usuń”.
 
-**Nowy miesiąc** — lista jest pusta: „Lista na grudzień jest pusta” i przycisk „Weź wiersze z listopada · kwota”: wiersze poprzedniego miesiąca są kopiowane (bez znaczków „zapisano”), a poprzedni miesiąc się nie zmienia.
+**Nowy miesiąc** — lista jest pusta: „Lista na styczeń jest pusta” i przycisk „Weź wiersze z grudnia · kwota”: wiersze poprzedniego miesiąca są kopiowane (bez znaczków „zapisano”), a poprzedni miesiąc się nie zmienia.
 
 ### Karta „Cel” na ekranie kategorii {#goals-card}
 
 Dotknij kategorii na ekranie „Budżet” — otworzy się [jej ekran](#category). Jego karta „Cel” pokazuje cel na miesiąc ekranu i mówi, ile włożyć.
 
-[Ekran kategorii Podróże i urlop: podsumowanie, karta Cel — Uzbierać 6000 do marca, Rozdysponować jeszcze 300 w tym miesiącu, przełącznik Według kwoty / Według terminu, Odkładać miesięcznie 1200, suwak, Uzbierać do miesiąca Luty 2027, 1 mies. przed terminem, Ustaw jako termin celu]
+[Ekran kategorii Urlop: podsumowanie, karta Cel — Uzbierać 6000 do kwietnia, Rozdysponować jeszcze 300 w tym miesiącu, przełącznik Według kwoty / Według terminu, Odkładać miesięcznie 1200, suwak, Uzbierać do miesiąca Marzec 2027, 1 mies. przed terminem, Ustaw jako termin celu]
 
 **Nagłówek** — opis celu i ołówek do edycji. Niżej — pasek i „Rozdysponować jeszcze … w tym miesiącu” albo „Cel miesiąca osiągnięty”.
 
@@ -2159,7 +2282,7 @@ Dotknij kategorii na ekranie „Budżet” — otworzy się [jej ekran](#categor
 *Jak to działa:*
 Oszacowanie niczego nie zapisuje: wyjdziesz z ekranu — i wszystko jest jak było. Nowa data się podoba? Naciśnij „Ustaw jako termin celu: …”, a cel ją przyjmie.
 
-Na zrzucie: wkładając 1200 zł miesięcznie, pieniądze na urlop będą gotowe w lutym — miesiąc przed terminem.
+Na zrzucie: wkładając 1200 zł miesięcznie, pieniądze na urlop będą gotowe w marcu — miesiąc przed terminem.
 
 **Brak celu** — karta ma jeden przycisk, „Dodaj cel”. Jeśli jest płatność zaplanowana, obok pojawia się podpowiedź „Z płatności zaplanowanej: …”.
 
@@ -2167,15 +2290,15 @@ Na zrzucie: wkładając 1200 zł miesięcznie, pieniądze na urlop będą gotowe
 
 Przyszła wypłata — podziel ją na wszystkie cele jednym przyciskiem. „Budżet” → „⋮” → „Rozdysponuj na cele”.
 
-[Okno Rozdysponować na cele: 690 do 3 kategorii — Prezenty i święta +310, Podróże i urlop +300, Na czarną godzinę +80; Pozostanie 0,00; Anuluj, Rozdysponuj]
+[Okno Rozdysponować na cele: 690 do 3 kategorii — Prezenty +310, Urlop +300, Na czarną godzinę +80; Pozostanie 0,00; Anuluj, Rozdysponuj]
 
 **Co robi** — bierze pieniądze z „nierozdysponowane” i wkłada do kopert, których celom w tym miesiącu czegoś brakuje. Najpierw pokazuje plan — ile do której koperty; „Rozdysponuj” to wykonuje, „Anuluj” niczego nie zmienia.
 
-**Jeśli nie starcza na wszystko** — cele są pokrywane po kolei, z góry na dół, tak jak ułożone są kategorie na ekranie „Budżet”, a ostatni dostaje to, co zostało. Na zrzucie 690 zł wystarczyło na „Prezenty i święta” i „Podróże i urlop” w całości, a „Na czarną godzinę” dostała 80 zł z 3375 zł. Ważniejsze trzymaj wyżej — kolejność zmienia się na ekranie „Budżet”: „⋮” → „Zacznij przestawianie”.
+**Jeśli nie starcza na wszystko** — cele są pokrywane po kolei, z góry na dół, tak jak ułożone są kategorie na ekranie „Budżet”, a ostatni dostaje to, co zostało. Na zrzucie 690 zł wystarczyło na „Prezenty” i „Urlop” w całości, a „Na czarną godzinę” dostała 80 zł z 3375 zł. Ważniejsze trzymaj wyżej — kolejność zmienia się na ekranie „Budżet”: „⋮” → „Zacznij przestawianie”.
 
 **Jeśli nie ma czego rozdysponować** — „nierozdysponowane” jest puste — aplikacja to powie. Nie ma celów — podpowie, gdzie je ustawić. Wszystkie cele już wykonane — pokaże dla każdego, ile odłożono i ile trzeba.
 
-**To samo w automatycznym rozdysponowaniu** — dotknij „nierozdysponowane” w nagłówku ekranu „Budżet” — tryb „Niedofinansowane” robi to samo. A kalkulator kwoty kategorii na ekranie „Budżet” ma przycisk „Do celu: …” — wpisuje dokładnie to, czego brakuje.
+**To samo w automatycznym rozdysponowaniu** — dotknij „nierozdysponowane” w nagłówku ekranu „Budżet” — tryb „Niedofinansowane” robi to samo. A kalkulator kwoty kategorii na ekranie „Budżet” ma przycisk „Ustaw kwotę na …” — wpisuje dokładnie to, czego brakuje.
 
 ### Gdzie jeszcze widać cele {#goals-elsewhere}
 
@@ -2225,7 +2348,7 @@ Ekran się przewija: na górze podsumowanie, potem karty „Cel”, „Notatka�
 
 3. **Miesiąc** — „‹ ›” przewijają miesiące: minione i przyszłe, bez ograniczeń. Szczegóły — [niżej](#category-months).
 
-4. **„Od …”** — ile zostało w kopercie z poprzedniego miesiąca.
+4. **„Saldo przeniesione z …”** — ile zostało w kopercie z poprzedniego miesiąca.
 
 5. **„Zaplanowano na …”** — ile odłożyłeś w tej kopercie w tym miesiącu. Drobnym drukiem pod kwotą — jaki to procent dochodu miesiąca. Dotknij kwoty, aby otworzyć kalkulator — ten sam co przy wierszu w „Budżet”.
 
@@ -2251,11 +2374,11 @@ Ekran się przewija: na górze podsumowanie, potem karty „Cel”, „Notatka�
 
 Cztery wiersze podsumowania składają się w jedną formułę:
 
-**„Od …”** + **„Zaplanowano”** − **„Wydano”** = **„Dostępne”**
+**„Saldo przeniesione z …”** + **„Zaplanowano”** − **„Wydano”** = **„Dostępne”**
 
 ##### Plus przechodzi na następny miesiąc, minus nie
 
-Nie wydałeś wszystkiego? Reszta zostaje w kopercie i pojawi się w następnym miesiącu w wierszu „Od …”. Wydałeś więcej, niż było? W tym miesiącu „Dostępne” jest czerwone. Gdy kończy się miesiąc, minus się zeruje: w następnym miesiącu „Od …” będzie 0.
+Nie wydałeś wszystkiego? Reszta zostaje w kopercie i pojawi się w następnym miesiącu w wierszu „Saldo przeniesione z …”. Wydałeś więcej, niż było? W tym miesiącu „Dostępne” jest czerwone. Gdy kończy się miesiąc, minus się zeruje: w następnym miesiącu „Saldo przeniesione z …” będzie 0.
 
 *Jak to działa:*
 Dokąd idzie wyzerowany minus, zależy od tego, jak płaciłeś. Gotówką albo kartą debetową — zmniejsza „nierozdysponowane” następnego miesiąca. Kartą kredytową — stał się długiem na karcie. Więcej w artykule [„Budżet”](#budget).
@@ -2276,9 +2399,9 @@ Napisz, co należy do tej kategorii, na co oszczędzasz, na co się umówiliści
 
 Ile zwykle wychodzi z tej kategorii. Liczy 12 pełnych miesięcy przed bieżącym; bieżący miesiąc nie wchodzi, bo się jeszcze nie skończył. Wydatki są po odjęciu zwrotów.
 
-[Karta Trendy wydatków kategorii Duże zakupy: Średnia w aktywnym miesiącu 1440, Średnie miesięczne wydatki 288, Wydano w poprzednim miesiącu 0]
+[Karta Trendy wydatków kategorii Duże zakupy: Średnia w aktywnym miesiącu 1440, Średnia miesięczna 288, Wydano w poprzednim miesiącu 0]
 
-**„Średnie miesięczne wydatki”** — ile średnio wychodzi miesięcznie, licząc też miesiące bez wydatków. Tyle warto odkładać co miesiąc, żeby koperta nie weszła na minus.
+**„Średnia miesięczna”** — ile średnio wychodzi miesięcznie, licząc też miesiące bez wydatków. Tyle warto odkładać co miesiąc, żeby koperta nie weszła na minus.
 
 **„Średnia w aktywnym miesiącu”** — średnia tylko z miesięcy z wydatkami. Pojawia się, gdy wydatki nie były co miesiąc: na zrzucie „Duże zakupy” mają 1440 zł w miesiącu z zakupem i 288 zł średnio na każdy miesiąc.
 
@@ -2341,9 +2464,9 @@ Jeśli transakcje są, aplikacja powie „Nie można usunąć — są transakcje
 
 #### Zmiana nazwy i przeniesienie do innej grupy {#category-edit}
 
-[Arkusz Edytuj kategorię: Nazwa Zakupy spożywcze, Grupa Wydatki codzienne, przyciski Usuń i Zapisz]
+[Arkusz Edytuj kategorię: Nazwa Zakupy spożywcze, Grupa Codzienne, przyciski Usuń i Zapisz]
 
-[Arkusz Grupa: Wydatki stałe, Wydatki codzienne, Wydatki nieregularne, Oszczędności]
+[Arkusz Grupa: Stałe, Codzienne, Rzadkie wydatki, Oszczędności]
 
 (E)
 ##### „Nazwa”
@@ -2356,7 +2479,7 @@ Nowa nazwa kategorii. Transakcje, cel i pieniądze zostają przy niej.
 Dotknij, by otworzyć listę grup. Wybierz inną i naciśnij „Zapisz”: kategoria przejdzie na koniec tej grupy razem z pieniędzmi i historią.
 
 *Jak to działa:*
-Kategorie z grupy „Płatności kartami” tego pola nie mają: ich grupą zarządza aplikacja.
+Kategorie z grupy „Spłaty kart kredytowych” tego pola nie mają: ich grupą zarządza aplikacja.
 
 (G)
 ##### „Usuń”
@@ -2371,6 +2494,17 @@ To samo co „Usuń kategorię” w menu.
 4. „Zapisz”.
 
 To samo można zrobić od razu na ekranie „Budżet”: przesuń wiersz kategorii w lewo → „Edytuj”.
+
+#### Połączyć dwie kategorie w jedną {#category-merge}
+
+Osobnego polecenia nie ma: przenosi się transakcje i usuwa opustoszałą kategorię.
+
+1. „Transakcje” → „⋮” → „Filtr” → „Kategoria” — wybierz kategorię, z której przenosisz. „Zastosuj”.
+2. „⋮” → „Zaznaczanie transakcji”, potem „Wszystkie”.
+3. „⋮” obok sumy na dole → „Kategoria” — wybierz, dokąd przenieść.
+4. Otwórz starą kategorię: „⋮” → „Usuń kategorię”.
+
+**Jeśli kategorie przyszły z importu**, w minionych miesiącach mają „Zaplanowano”. Zostaje ono przy starej kategorii: po jej usunięciu te pieniądze wrócą do „nierozdysponowane”, a nowa pokaże w tych miesiącach przekroczenie. Dlatego lepiej łączyć kategorie już przy imporcie — w arkuszu „Kategorie” wybierz dla obu kategorii z pliku tę samą.
 
 ### Na tablecie {#category-tablet}
 
@@ -2552,9 +2686,9 @@ Tak więc jedno zdjęcie paragonu o wadze 300 KB może zająć w kopiach prawie 
 Jeden zakup — kilka kategorii. W formularzu to „Podziel kwotę” na liście kategorii; w karcie transakcji części są pod nagłówkiem „Podział”.
 
 *Jak to działa:*
-W „Rossmann” na zrzucie zapłaciłeś 258 zł jedną płatnością, ale kupiłeś i jedzenie, i chemię. Gdybyś zapisał wszystko w „Zakupy spożywcze”, koperta na jedzenie schudłaby o zbędne 75 zł, a „Chemia i artykuły domowe” zostałaby nietknięta — i budżet zacząłby kłamać.
+W „Rossmann” na zrzucie zapłaciłeś 258 zł jedną płatnością, ale kupiłeś i jedzenie, i chemię. Gdybyś zapisał wszystko w „Zakupy spożywcze”, koperta na jedzenie schudłaby o zbędne 75 zł, a „Chemia” zostałaby nietknięta — i budżet zacząłby kłamać.
 
-Dlatego kwotę się dzieli: 183 zł do „Zakupy spożywcze”, 75 zł do „Chemia i artykuły domowe”. W taśmie taka transakcja ma chip na każdą część, a jej karta — sekcję „Podział”. Kwotę można podzielić w formularzu transakcji przy wyborze kategorii.
+Dlatego kwotę się dzieli: 183 zł do „Zakupy spożywcze”, 75 zł do „Chemia”. W taśmie taka transakcja ma chip na każdą część, a jej karta — sekcję „Podział”. Kwotę można podzielić w formularzu transakcji przy wyborze kategorii.
 
 ##### Wypłata gotówki przy kasie to też podział
 
@@ -2673,7 +2807,7 @@ Od dołu wysuwa się karta transakcji: wszystko, co o niej zapisałeś, na jedny
 [Karta transakcji „Biedronka”: kwota, odbiorca, kategoria, konto, data, paragon elektroniczny, notatka, tag „działka”, zdjęcie paragonu, przyciski „Powtórz”, „Edytuj”, „Utwórz płatność zaplanowaną”]
 **Zakup z paragonem i zdjęciem.**
 
-[Karta podziału „Rossmann”: części podziału — Zakupy spożywcze 183 zł i Chemia i artykuły domowe 75 zł]
+[Karta podziału „Rossmann”: części podziału — Zakupy spożywcze 183 zł i Chemia 75 zł]
 **Kwota podzielona.** Na dole — części podziału.
 
 - **Dużo na górze** — kwota ze znakiem: minus to wydatek, plus to przychód.
@@ -2701,7 +2835,7 @@ Dziesięć raportów: dokąd idą pieniądze, jak zmieniają się wydatki, skąd
 
 Na ekranie jeden raport naraz. Na górze — który raport i za jaki okres, pod spodem sam raport. Aplikacja pamięta raport i okres: otworzysz „Trend wydatków” za pół roku — i następnym razem otworzy się właśnie on.
 
-[Raport Gdzie poszły pieniądze za wrzesień — listopad: pierścień, suma 17 679, lista kategorii]
+[Raport Gdzie poszły pieniądze za październik — grudzień: pierścień, suma 17 679, lista kategorii]
 
 1. **Nazwa raportu** — dotknij, by otworzyć listę wszystkich raportów (zrzut niżej).
 
@@ -2710,7 +2844,7 @@ Na ekranie jeden raport naraz. Na górze — który raport i za jaki okres, pod 
    *Jak to działa:*
    Wyłącz kategorię „Czynsz” — zniknie z raportów wydatków, a obraz codziennych wydatków stanie się wyraźniejszy. Filtry są zapamiętywane dla każdego budżetu.
 
-3. **Okres** — strzałki „‹ ›” przesuwają okno o miesiąc wstecz albo naprzód, a dotknięcie podpisu otwiera wybór okresu: miesiąc, 3, 6, 12 miesięcy, od początku roku albo własny zakres.
+3. **Okres** — strzałki „‹ ›” przesuwają okno o miesiąc wstecz albo naprzód, a dotknięcie podpisu otwiera wybór okresu: miesiąc, 3, 6, 12 miesięcy, od początku roku albo własny zakres. Chip ustala długość, przycisk miesiąca — położenie: miesiąc i okres od początku roku mają jeden przycisk; przy 3, 6 i 12 miesiącach wybór jednej granicy dopasowuje drugą; dwie dowolne daty tylko przy własnym zakresie.
 
    *Jak to działa:*
    Odszedłeś od bieżącego miesiąca? Obok pojawi się „Dziś”, żeby wrócić. Każdy raport ma własny okres: wydatki wygodnie oglądać po miesiącu, a trend — po roku.
@@ -2763,7 +2897,7 @@ Chcesz widzieć codzienne wydatki bez czynszu i rachunków? Usuń je w filtrze �
 
 Czy Twoje wydatki rosną, czy maleją — według miesięcy, ze średnią i linią trendu.
 
-[Trend wydatków czerwiec — listopad: słupki według miesięcy, dynamika, linie trendu i średniej, Łącznie za okres 34 770]
+[Trend wydatków lipiec — grudzień: słupki według miesięcy, dynamika, linie trendu i średniej, Łącznie za okres 34 770]
 
 (•)
 #### Na górze
@@ -2784,7 +2918,7 @@ Każdy miesiąc i jak daleko jest od średniej — w złotych i w procentach. Do
 
 Ogólny trend tego nie powie: są w nim wszystkie wydatki naraz, a wzrost jednej kategorii ginie w reszcie. Zostaw w raporcie tylko jedną kategorię.
 
-[Filtry raportu: Kategorie 1 z 18, Odznacz wszystko, zaznaczone tylko Media i rachunki]
+[Filtry raportu: Kategorie 1 z 18, Odznacz wszystko, zaznaczone tylko Media]
 **Filtr.** W raporcie została jedna kategoria.
 
 [Trend wydatków tylko dla rachunków: 292 zł/mies., maleją ≈ 11,80 zł/mies., październik −20% do średniej]
@@ -2794,7 +2928,7 @@ Ogólny trend tego nie powie: są w nim wszystkie wydatki naraz, a wzrost jednej
 
 7. **„Odznacz wszystko”** — odznacza wszystkie kategorie naraz, zamiast po jednej.
 
-8. **Potrzebna kategoria** — zaznacz „Media i rachunki”. Pod „Kategorie” stoi teraz „1 z 18”. Zamknij arkusz: przesuń go w dół albo dotknij poza nim.
+8. **Potrzebna kategoria** — zaznacz „Media”. Pod „Kategorie” stoi teraz „1 z 18”. Zamknij arkusz: przesuń go w dół albo dotknij poza nim.
 
 9. **Liczba na lejku** — ile filtrów jest włączonych. Dopóki świeci, raport nie pokazuje wszystkich wydatków.
 
@@ -2802,7 +2936,7 @@ Teraz raport mówi tylko o rachunkach: średnio 292 zł miesięcznie, rachunki m
 
 #### Najczęstsi odbiorcy {#reports-r-payees}
 
-To samo co „Gdzie poszły pieniądze”, ale według odbiorców: komu płacisz najwięcej.
+To samo co „Gdzie poszły pieniądze”, ale według odbiorców: komu płacisz najwięcej — albo od kogo przychodzą pieniądze.
 
 [Najczęstsi odbiorcy: pierścień, Właściciel mieszkania 10 800, Biedronka, IKEA, Lidl]
 
@@ -2812,15 +2946,25 @@ To samo co „Gdzie poszły pieniądze”, ale według odbiorców: komu płacisz
 Pierścień, bąbelki albo kafelki — ten raport ma własny wybór.
 
 (•)
+#### Wydatki i przychody
+
+Chipy „Wydatki” i „Przychody” są po lewej stronie ikon widoku. „Przychody” pokazuje, kto i ile zapłacił ci w okresie. Liczą się tylko pieniądze zapisane jako przychód: zwrot zakupu nie jest przychodem. Odbiorca, który ma jedno i drugie, jest na obu listach. Raport zapamiętuje wybór.
+
+(•)
+#### Łącznie za okres
+
+W bańkach i kafelkach suma jest pierwszym wierszem listy, w pierścieniu — w jego środku.
+
+(•)
 #### Dotknięcie
 
-Wiersz albo wycinek otwiera ekran odbiorcy: wszystkie wydatki u niego, według kategorii i według miesięcy (artykuł [„Odbiorcy i tagi”](#payees-tags)).
+Wiersz albo wycinek otwiera ekran odbiorcy: wszystkie wydatki u niego albo wszystkie wpływy od niego, według kategorii i według miesięcy (artykuł [„Odbiorcy i tagi”](#payees-tags)).
 
 #### Odchylenie {#reports-r-deviation}
 
 Gdzie w tym miesiącu wydajesz więcej albo mniej niż zwykle — na pierwszy rzut oka. Porównanie dotyczy Twoich 12 miesięcy przed okresem: bieżący miesiąc porównuje się z tymi samymi dniami minionych miesięcy, od 1. do dzisiejszego dnia, a okres kilku miesięcy — ze zwykłym miesiącem pomnożonym przez ich liczbę.
 
-[Odchylenie — wydatki listopada: kafelki według kategorii, kolor pokazuje więcej albo mniej niż zwykle]
+[Odchylenie — wydatki grudnia: kafelki według kategorii, kolor pokazuje więcej albo mniej niż zwykle]
 
 (•)
 #### Kafelki
@@ -2830,7 +2974,7 @@ Rozmiar kafelka to ile wydano, kolor — o ile więcej (czerwonawy) albo mniej (
 (•)
 #### „Zwykle”
 
-Środek Twoich minionych miesięcy z roku: jeden wyjątkowo drogi miesiąc go nie przesunie. Dla bieżącego miesiąca — „zwykle do tego dnia”: 10 listopada porównuje się z tymi samymi dniami minionych miesięcy.
+Środek Twoich minionych miesięcy z roku: jeden wyjątkowo drogi miesiąc go nie przesunie. Dla bieżącego miesiąca — „zwykle do tego dnia”: 10 grudnia porównuje się z tymi samymi dniami minionych miesięcy.
 
 (•)
 #### Podsumowanie słowami
@@ -2959,6 +3103,8 @@ Ile jesteś winien na kartach kredytowych — i czy dług rośnie.
 
 Dług na wszystkich kartach kredytowych na koniec okresu i o ile urósł albo zmalał w okresie.
 
+Nadpłata na jednej karcie nie zmniejsza długu na innej: pieniądze na karcie są Twoje, a bankowi nadal jesteś winien. Nadpłatę widać w raporcie [Majątek](#reports-r-networth) wśród aktywów.
+
 (•)
 #### Kiedy go widać
 
@@ -3020,11 +3166,11 @@ Dotknij dowolnego zrzutu, żeby otworzyć go na cały ekran.
 6. **„Karty kredytowe”** — osobna sekcja na karty kredytowe. Czerwona suma to ile jesteś winien bankowi. Dla każdej karty kredytowej aplikacja sama tworzy specjalną kategorię na ekranie „Budżet” — nie ruszaj jej.
 
    *Jak to działa:*
-   Wydatki kartą kredytową zmniejszają koperty tak samo jak wydatki kartą debetową. Ale pieniądze na spłatę aplikacja odkłada sama — do grupy „Płatności kartami” na ekranie „Budżet”. Spłata karty kredytowej to przelew z karty debetowej na kredytową.
+   Wydatki kartą kredytową zmniejszają koperty tak samo jak wydatki kartą debetową. Ale pieniądze na spłatę aplikacja odkłada sama — do grupy „Spłaty kart kredytowych” na ekranie „Budżet”. Spłata karty kredytowej to przelew z karty debetowej na kredytową.
 
-   **Specjalna kategoria.** Gdy tworzysz konto typu „Karta kredytowa”, aplikacja tworzy w grupie „Płatności kartami” na ekranie „Budżet” kategorię o tej samej nazwie co karta. Pod jej nazwą jest napisane „Dług na karcie …”. Aplikacja odkłada w niej pieniądze na spłatę: wydałeś kartą kredytową 105 zł — 105 zł przeszło tu z koperty zakupu.
+   **Specjalna kategoria.** Gdy tworzysz konto typu „Karta kredytowa”, aplikacja tworzy w grupie „Spłaty kart kredytowych” na ekranie „Budżet” kategorię o tej samej nazwie co karta. Pod jej nazwą jest napisane „Dług na karcie …”. Aplikacja odkłada w niej pieniądze na spłatę: wydałeś kartą kredytową 105 zł — 105 zł przeszło tu z koperty zakupu.
 
-   **Tej kategorii nie ruszaj** — zresztą aplikacja i tak nie pozwoli: nie da się zmienić jej nazwy, usunąć jej ani przenieść do innej grupy, a do grupy „Płatności kartami” nie można dodać własnej kategorii. Aplikacja liczy w niej dług właśnie tej karty. Zmienisz nazwę karty na ekranie „Konta” — kategoria zmieni nazwę sama. Zmienisz kartę na inny typ — kategoria zniknie, a jej pieniądze wrócą do „nierozdysponowane”.
+   **Tej kategorii nie ruszaj** — zresztą aplikacja i tak nie pozwoli: nie da się zmienić jej nazwy, usunąć jej ani przenieść do innej grupy, a do grupy „Spłaty kart kredytowych” nie można dodać własnej kategorii. Aplikacja liczy w niej dług właśnie tej karty. Zmienisz nazwę karty na ekranie „Konta” — kategoria zmieni nazwę sama. Zmienisz kartę na inny typ — kategoria zniknie, a jej pieniądze wrócą do „nierozdysponowane”.
 
    Jedna rzecz przy niej jest wciąż Twoja: **dług, który karta miała, zanim zacząłeś prowadzić rachunki**. Na niego aplikacja pieniędzy nie odkłada — żeby go spłacić, wkładasz pieniądze do tej kategorii jak do każdej koperty, po trochu albo od razu.
 
@@ -3050,7 +3196,7 @@ Nowe konto samo trafia do swojej sekcji, według typu: „Gotówka” i „Konto
 
 Nowe konto i sposób pokazywania listy.
 
-[Menu „⋮” ekranu „Konta”: Dodaj konto, Salda bieżące, Zacznij przestawianie, Ukryte konta, Wskazówki, Baza wiedzy]
+[Menu „⋮” ekranu „Konta”: Dodaj konto, Saldo po transakcjach, Zacznij przestawianie, Ukryte konta, Wskazówki, Baza wiedzy]
 
 (F)
 #### Dodaj konto
@@ -3065,12 +3211,12 @@ Nowa karta, portfel albo lokata.
 5. Zapisz. Kwota stanie się saldem początkowym. Przy gotówce i koncie bankowym trafi od razu do „nierozdysponowane” na ekranie „Budżet” — rozdaj ją do kopert.
 
 (G)
-#### Salda bieżące
+#### Saldo po transakcjach
 
 Pokazuj saldo po każdej transakcji — dla wszystkich kont naraz.
 
 *Jak to działa:*
-To samo co „Saldo bieżące” w menu pojedynczego konta, tylko dla wszystkich. **Zaraz po instalacji:** wyłączone.
+To samo co „Saldo po każdej transakcji” w menu pojedynczego konta, tylko dla wszystkich. **Zaraz po instalacji:** wyłączone.
 
 (H)
 #### Zacznij przestawianie
@@ -3113,7 +3259,7 @@ Wiersz konta nie ma przycisków. Dotknij go, przytrzymaj albo przesuń w bok.
 
 Wiersz konta nie ma własnego „⋮”, żeby nie zabierać miejsca nazwie. Menu otwiera się długim naciśnięciem, tam, gdzie jest Twój palec. Te same punkty są w „⋮” na ekranie samego konta.
 
-[Menu konta po długim naciśnięciu: Uzgodnienie salda, Saldo bieżące, Ukryj konto, Edytuj konto, Usuń konto]
+[Menu konta po długim naciśnięciu: Uzgodnienie salda, Saldo po każdej transakcji, Ukryj konto, Edytuj konto, Usuń konto]
 
 (A)
 #### Uzgodnienie salda
@@ -3130,12 +3276,12 @@ Sprawdź, czy aplikacja i bank pokazują to samo.
 Transakcje z kłódką liczą się jako sprawdzone: edycja pyta o potwierdzenie, żeby uzgodnione nie rozjechało się przypadkiem.
 
 (B)
-#### Saldo bieżące
+#### Saldo po każdej transakcji
 
 Pokazuj pod każdą transakcją tego konta, ile było na koncie po niej.
 
 *Jak to działa:*
-Wygodne, żeby znaleźć, gdzie saldo rozeszło się z wyciągiem z banku: idź po transakcjach i porównuj salda wiersz po wierszu. Włącza się tylko dla tego konta; dla wszystkich naraz — „Salda bieżące” w menu „⋮”.
+Wygodne, żeby znaleźć, gdzie saldo rozeszło się z wyciągiem z banku: idź po transakcjach i porównuj salda wiersz po wierszu. Włącza się tylko dla tego konta; dla wszystkich naraz — „Saldo po transakcjach” w menu „⋮”.
 
 (C)
 #### Ukryj konto
@@ -3181,7 +3327,7 @@ Kwota, kategoria i konto. Odbiorca, notatka i cała reszta są opcjonalne.
 
 ##### Nie tylko ręcznie
 
-Aparat nad „+” czyta kod QR paragonu, mikrofon — frazę w rodzaju „kawa 15 Rozrywka i hobby”. Oba przyciski otwierają ten sam formularz, już wypełniony.
+Aparat nad „+” czyta kod QR paragonu, mikrofon — frazę w rodzaju „kawa 15 Rozrywka”. Oba przyciski otwierają ten sam formularz, już wypełniony.
 
 ### Co gdzie jest na ekranie {#entry-screen}
 
@@ -3234,7 +3380,7 @@ Wpisz 120, naciśnij „+”, wpisz 35 i naciśnij „=” — kwota zmieni się
 Jak wpisywać część dziesiętną — wybierasz sam.
 
 *Jak to działa:*
-**Z przecinkiem** — jak na kalkulatorze: 12, przecinek, 50 to 12,50. Dopóki wpisujesz grosze, klawisz przecinka jest podświetlony.
+**Z separatorem dziesiętnym** — jak na kalkulatorze: 12, przecinek, 50 to 12,50. Dopóki wpisujesz grosze, klawisz przecinka jest podświetlony.
 
 **Od groszy** — jak na terminalu płatniczym: 1250 to 12,50. Zamiast przecinka klawiatura ma klawisz „00”: „3”, „00”, „00” to 300,00.
 
@@ -3342,19 +3488,21 @@ Zakup w „Biedronka” z artykułu „Transakcje”: z tagiem, paragonem elektr
 
 Wypłaciłeś gotówkę, spłaciłeś kartę kredytową, przełożyłeś pieniądze na lokatę — to nie wydatek, tylko przemieszczenie pieniędzy. Takie transakcje zapisuj jako przelewy, inaczej budżet policzy je jako wydatki.
 
-[Przelew 900 zapisany jako wyjście z Konta osobistego: Wychodzące, Przelew: Visa, konto Konto osobiste, czerwona poświata]
+[Przelew 900 zapisany jako wyjście z Konta osobistego: Wychodzące, Dokąd: Visa, konto Konto osobiste, czerwona poświata]
 **Sposób 1.** Wyjście z konta osobistego: „Wychodzące”.
 
-[Ten sam przelew 900 zapisany jako wpływ na Visę: Przychodzące, Przelew: Konto osobiste, konto Visa, zielona poświata]
+[Ten sam przelew 900 zapisany jako wpływ na Visę: Przychodzące, Skąd: Konto osobiste, konto Visa, zielona poświata]
 **Sposób 2.** Wpływ na Visę: „Przychodzące”.
 
 (E)
-#### Dokąd — w polu „Odbiorca”
+#### Drugie konto — w polu „Odbiorca”
 
-Wybierz konto w sekcji „Przelewy”. Nagłówek formularza zrobi się szary.
+Stuknij „Odbiorca” i wybierz konto w sekcji „Przelewy”. Pole zmieni się na „Dokąd” albo „Skąd” — zgodnie z przełącznikiem u góry — a nagłówek formularza zrobi się szary.
 
 *Jak to działa:*
 Zrzut pokazuje spłatę karty kredytowej: 900 zł z „Konto osobiste” na „Visa”. W taśmie pojawią się dwa wiersze: minus na koncie osobistym i plus na karcie kredytowej.
+
+Zmiana planów? ✕ w polu usunie przelew: pole i kategoria się wyczyszczą, a transakcja stanie się wydatkiem albo przychodem — zależnie od tego, co wybrano u góry: „Wychodzące” czy „Przychodzące”.
 
 (F)
 #### „Kategoria niepotrzebna”
@@ -3370,7 +3518,7 @@ Wyjątek to przelew między kontem budżetowym a kontem poza budżetem (na przyk
 Kierunek jest z punktu widzenia konta w polu „Konto”.
 
 *Jak to działa:*
-**„Wychodzące”** — pieniądze wychodzą z tego konta na konto z pola „Odbiorca”. Za kwotą łagodnie świeci czerwone kółko. **„Przychodzące”** — pieniądze wpływają na to konto z tego w „Odbiorca”. Kółko jest zielone. Nagłówek przelewu jest szary w obu przypadkach.
+**„Wychodzące”** — pieniądze wychodzą z tego konta na konto z pola „Dokąd”. Za kwotą łagodnie świeci czerwone kółko. **„Przychodzące”** — pieniądze wpływają na to konto z konta z pola „Skąd”. Kółko jest zielone. Nagłówek przelewu jest szary w obu przypadkach.
 
 (!)
 #### Jeden przelew — dwa sposoby zapisu
@@ -3378,8 +3526,8 @@ Kierunek jest z punktu widzenia konta w polu „Konto”.
 Spłatę 900 zł z „Konto osobiste” na „Visa” można zapisać z każdej strony. Wynik jest ten sam.
 
 *Jak to działa:*
-1. **Wyjście z konta osobistego** (lewy zrzut): „Konto” — Konto osobiste, „Odbiorca” — „Przelew: Visa”, „Wychodzące”, czerwona poświata.
-2. **Wpływ na kartę kredytową** (prawy zrzut): „Konto” — Visa, „Odbiorca” — „Przelew: Konto osobiste”, „Przychodzące”, zielona poświata.
+1. **Wyjście z konta osobistego** (lewy zrzut): „Konto” — Konto osobiste, „Dokąd” — Visa, „Wychodzące”, czerwona poświata.
+2. **Wpływ na kartę kredytową** (prawy zrzut): „Konto” — Visa, „Skąd” — Konto osobiste, „Przychodzące”, zielona poświata.
 
 Tak czy inaczej w taśmie pojawią się te same dwa wiersze: −900 na Konto osobiste i +900 na Visa, oba z ikoną przelewu. Wybierz, co wygodniejsze: uzgadniasz wyciąg z konta osobistego — zapisuj jako wyjście z konta; aplikacja banku pisze „spłata karty otrzymana” — zapisuj jako wpływ na kartę. Z ekranu konta formularz otwiera się z tym kontem sam.
 
@@ -3391,13 +3539,13 @@ Tak czy inaczej w taśmie pojawią się te same dwa wiersze: −900 na Konto oso
 Z karty w złotych na konto w euro — formularz sam zaproponuje przeliczenie.
 
 *Jak to działa:*
-Pod odbiorcą pojawią się pola: „Wpłynęło” — ile wpłynie na drugie konto — i „Kurs”, z przyciskiem, który odwraca kierunek kursu. Zmienisz kwotę — „Wpłynęło” się przeliczy; zmienisz kurs — tak samo; wpiszesz „Wpłynęło” — przeliczy się kurs.
+Pod odbiorcą pojawią się pola: „Kwota wpływu” — ile wpłynie na drugie konto — i „Kurs”, z przyciskiem, który odwraca kierunek kursu. Zmienisz kwotę — „Kwota wpływu” się przeliczy; zmienisz kurs — tak samo; wpiszesz „Kwota wpływu” — przeliczy się kurs.
 
 ### Kwota podzielona {#entry-split}
 
-Jeden zakup — kilka kopert: w „Rossmann” kupiłeś jedzenie za 183 zł i chemię za 75 zł. Zapisz to jako jedną transakcję, ale w dwóch kategoriach — wtedy obie koperty uczciwie się zmniejszą.
+W sklepie Rossmann wydajesz 183 zł na żywność i 75 zł na środki czystości. Zapisz zakup jako jedną transakcję i podziel kwotę między dwie kategorie. Z koperty na żywność ubędzie 183 zł, a z koperty na środki czystości 75 zł.
 
-[Podział Rossmann 258: Podział, Razem, Zakupy spożywcze 183, Chemia i artykuły domowe 75, Dodaj część]
+[Podział Rossmann 258: Podział, Razem, Zakupy spożywcze 183, Chemia 75, Dodaj część]
 
 (I)
 #### „Podział”
@@ -3488,7 +3636,7 @@ Koperta „Zakupy spożywcze” zostaje dopełniona, „nierozdysponowane” —
 - „Nierozdysponowane” się nie zmienia: tego nie zarobiłeś, odzyskałeś własne pieniądze.
 - Na ekranach kategorii i sklepu wydatki są liczone po odjęciu zwrotów.
 - W kalendarzu na ekranie „Przegląd” dzień z samymi zwrotami jest oznaczony pustym kółkiem.
-- Zwrot na kartę kredytową? Dług karty maleje, a razem z nim kwota odłożona na spłatę w „Płatności kartami”.
+- Zwrot na kartę kredytową? Dług karty maleje, a razem z nim kwota odłożona na spłatę w „Spłaty kart kredytowych”.
 
 (R)
 #### A jeśli zapiszesz to jako przychód
@@ -3559,7 +3707,7 @@ Przycisk mikrofonu jest zielony, nad „+ Transakcja” na ekranach „Przegląd
 
 ### Za pierwszym razem {#voice-first}
 
-[Arkusz wprowadzania głosem: mikrofon, Powiedz kwotę i swoje nazwy: kategorię, sklep, konto; Na przykład: „211 Zakupy spożywcze”; Rozpoznane trafi do formularza — tam można sprawdzić i poprawić; przyciski Anuluj i Mów]
+[Arkusz wprowadzania głosem: mikrofon, Podaj kwotę oraz nazwy kategorii, sklepu i konta używane w budżecie; Na przykład: „211 Zakupy spożywcze”; Rozpoznane trafi do formularza — tam można sprawdzić i poprawić; przyciski Anuluj i Mów]
 
 1. **Co mówić** — kwotę i swoje nazwy: kategorię, sklep, konto.
 
@@ -3637,7 +3785,7 @@ Przelew między kontami i kwota podzielona: potrzebują od razu obu kont albo ws
 | Na arkuszu | Co się stało |
 |---|---|
 | „Nic nie usłyszałem — spróbuj jeszcze raz” | Telefon nie rozpoznał ani słowa. Mów bliżej mikrofonu i naciśnij „Spróbuj ponownie”. |
-| „Nie rozpoznałem ani kwoty, ani żadnej z Twoich nazw” | Zdanie rozpoznano, ale nie ma w nim liczby ani znanej nazwy. Formularz się nie otworzy — spójrz na przykład i naciśnij „Spróbuj ponownie”. |
+| „Nie rozpoznano kwoty ani nazwy kategorii, sklepu lub konta” | Zdanie rozpoznano, ale nie ma w nim liczby ani znanej nazwy. Formularz się nie otworzy — spójrz na przykład i naciśnij „Spróbuj ponownie”. |
 | „Brak dostępu do mikrofonu albo rozpoznawanie jest niedostępne…” | Aplikacja nie dostała mikrofonu albo telefon nie ma rozpoznawania mowy. Sprawdź uprawnienia aplikacji w ustawieniach telefonu. |
 
 Jeśli nic nie rozpoznano, przykład na arkuszu staje się o krok prostszy. Jeśli rozpoznano nazwę, ale nie kwotę, przykład zostaje ten sam: najpewniej zdanie po prostu się urwało.
@@ -3715,7 +3863,7 @@ Przy pierwszym paragonie z nowego sklepu aplikacja wpisuje tylko kwotę i datę 
 
 [Arkusz Odbiorca nad formularzem: wyszukiwanie, przelewy, odbiorcy]
 
-[Formularz po wyborze: 713,00, Odbiorca Biedronka, Kategoria Zakupy spożywcze, Konto puste, Data 9 listopada, paragon elektroniczny z linkiem do paragonu]
+[Formularz po wyborze: 713,00, Odbiorca Biedronka, Kategoria Zakupy spożywcze, Konto puste, Data 9 grudnia, paragon elektroniczny z linkiem do paragonu]
 
 1. Znajdź sklep na liście albo wpisz nową nazwę.
 2. Kategoria wpisze się sama, jeśli już kupowałeś u tego odbiorcy.
@@ -3766,6 +3914,93 @@ Potrzebujemy tylko kodu QR, kwoty i daty. Ostatnie cyfry karty, imię kasjera, k
 
 *Kiedy to nie zadziała:*
 Jeśli kod QR paragonu zawiera tylko link do strony — bez kwoty i bez daty — dane są na tej stronie. Aplikacja tam nie chodzi: obiecuje działać bez serwera i bez rejestracji. Takie paragony zostają bez skanera, ale ich kod zawsze można zapisać w polu paragonu elektronicznego.
+
+## Import wyciągu {#statement}
+
+Wyciąg z banku w pliku — CSV, XLSX lub OFX — uzupełnia budżet o to, czego zapomniano wpisać, i zaznacza to, co już jest wpisane. Nowe trafia do „Skrzynka” i czeka na rozdzielenie.
+
+*ekran konta → „⋮” → „Importuj wyciąg” albo „Ustawienia” → „Import i eksport” → „Import wyciągu”*
+
+### Po co {#statement-why}
+
+Najwygodniej wpisać transakcję od razu, przy kasie. Ale coś umyka: subskrypcja, prowizja, kawa kartą. Raz w tygodniu albo w miesiącu wyciąg z banku znajduje zapomniane i pokazuje, gdzie twoja kwota i kwota banku się rozeszły.
+
+Aplikacja nic nie wpisuje za twoimi plecami. Nowe transakcje trafiają do „Skrzynka” bez kategorii, a ty rozdzielasz je jednym formularzem.
+
+### Gdzie wejście {#statement-where}
+
+- Na ekranie konta: „⋮” → „Importuj wyciąg”, zaraz pod „Uzgodnienie salda”. Wyciąg trafi na to konto.
+- „Ustawienia” → sekcja „Dane” → „Import i eksport” → „Import wyciągu”. Najpierw aplikacja zapyta o „Konto dla wyciągu”.
+
+Wyciąg potrzebuje „Skrzynka”: tam trafiają nowe transakcje. Jeśli jest wyłączona, aplikacja zapyta „Włączyć „Skrzynka”?”. Bez niej wyciągu nie da się zaimportować. Więcej o „Skrzynka” — w artykule [„Formularz transakcji”](#entry-inbox).
+
+### Jakie pliki {#statement-files}
+
+| Plik | Co trzeba |
+|---|---|
+| CSV | Raz wskazać kolumny — [niżej](#statement-columns). |
+| XLSX | Tak samo jak CSV. |
+| OFX, QFX | Nic: w pliku wszystko jest opisane. |
+
+Wyciąg w pliku daje prawie każdy bank: w serwisie lub aplikacji banku szukaj *Wyciąg*, *Eksport* lub *Pobierz*, format CSV lub Excel.
+
+*Dlaczego nie PDF:*
+PDF to obraz strony dla człowieka: nie ma w nim kolumn, a każdy bank układa go po swojemu. Nie da się go niezawodnie odczytać, a błędna kwota jest gorsza niż brak importu. Jeśli bank daje tylko PDF, poszukaj w serwisie eksportu do CSV lub Excela — często jest, tylko głębiej w menu.
+
+### Kolumny {#statement-columns}
+
+CSV i XLSX to zwykłe tabele, a każdy bank nazywa kolumny po swojemu. Dlatego dla każdego konta aplikacja raz pyta, co gdzie leży, na ekranie „Kolumny wyciągu”.
+
+1. U góry — jedna transakcja z pliku, tak jak zobaczy ją aplikacja. Strzałki „‹ ›” przewijają transakcje: sprawdź dwie, trzy.
+2. Niżej — pola: data, kwota, opis. Każde ma wybraną kolumnę pliku, na przykład „Kolumna 3”, a obok jej wartość w tej transakcji.
+3. Nie ta — dotknij pola i wybierz inną kolumnę. Dla kolumny, której w pliku nie ma — „Puste — nie brać z pliku”.
+4. „Kolumny zostaną zapamiętane dla tego konta”: następnym razem tego ekranu nie będzie.
+
+Banki zapisują kwotę na trzy sposoby — wybierz swój:
+
+| Sposób | Jak wygląda w pliku |
+|---|---|
+| „Jedna kolumna ze znakiem” | −250,00 to wydatek, 1 000,00 to wpływ. |
+| „Uznania i obciążenia w dwóch kolumnach” | Wpływy w jednej kolumnie, wydatki w drugiej. |
+| „Kwoty bez znaku — kierunek określa słowo” | Kwota bez minusa, a obok słowo: *obciążenie* i *uznanie*, *wypłata* i *wpłata*. W „Słowa oznaczające uznanie” zaznacz słowa wpływu — reszta będzie wydatkiem. |
+
+Datę aplikacja rozpozna sama. Jeśli dzień i miesiąc się zamieniły, popraw kolejność w „Format”. Dziwne znaki zamiast tekstu — zmień „Kodowanie”.
+
+### Co pokaże aplikacja {#statement-result}
+
+Przed importem ekran „Wyciąg” rozłoży plik na części. Nic jeszcze nie jest zapisane.
+
+| Część | Co to jest |
+|---|---|
+| „Nowe — do „Skrzynka”” | Tych transakcji nie ma w budżecie. Trafią do „Skrzynka”. |
+| „Już wpisane” | Znalazła się twoja transakcja z tą samą kwotą i bliską datą. Aplikacja zaznaczy ją jako potwierdzoną przez bank. Nowej nie będzie. |
+| „Kwota się nie zgadza” | Transakcja się znalazła, ale kwota jest inna. Kwoty same się nie zmieniają. „Popraw na …” wpisze kwotę z banku. „Zostaw moją” zostawi twoją i założy kłódkę — potem wyciągi tej transakcji już nie ruszają. Uzgodnionej transakcji wyciąg nigdy nie zmienia. |
+| „Zaimportowane wcześniej” | Te wiersze wyciągu już były importowane. Zostaną pominięte. |
+
+Na dole — „Importuj”.
+
+*Zgodność daty:*
+Bank księguje transakcję dzień lub dwa później, niż ją wpisałeś. Dlatego ta sama transakcja to to samo konto, ta sama kwota i data obok. Jak blisko — wybierasz w „Zgodność daty”: „ten sam dzień”, ±1, ±3 (domyślnie) lub ±5 dni. Regułę aplikacja pisze słowami tuż nad listą „Już wpisane”.
+
+### Rozdzielanie {#statement-sort}
+
+Nowe transakcje czekają w „Skrzynka” z oznaczeniem „Rozdziel”. Rozdziela się je tym samym formularzem co przy wpisywaniu: sprawdź kategorię, odbiorcę i konto, dotknij „Zapisz” — otworzy się następna.
+
+- **Tekst banku** (*PŁATNOŚĆ KARTĄ… SKLEP 1234*) trafia do „Notatka”: często jest w nim numer sklepu i terminala, więc nie powinien być odbiorcą.
+- **Odbiorca.** Jeśli taki sam tekst banku już rozdzielałeś, aplikacja wstawi tego samego odbiorcę. Jeśli nie — wybierz go przy rozdzielaniu, a następnym razem wstawi się sam.
+- **Kategoria** wstawi się według odbiorcy — ta, którą ma najczęściej.
+
+### Ponowny import {#statement-again}
+
+Importuj wyciągi na zakładkę bez obawy o duplikaty: każdy wiersz wyciągu jest zapamiętany, a drugi import go pominie. Pamiętają to też twoje inne urządzenia — numer wiersza jedzie z synchronizacją.
+
+Po imporcie to dobry moment na [uzgodnienie salda](#accounts-reconcile): saldo w aplikacji i w banku powinno się zgadzać.
+
+### Czy twój bank ma API? {#statement-api}
+
+Niektóre banki dają wyciąg nie plikiem, lecz bezpośrednio — przez otwarte API z osobistym tokenem. Wtedy transakcje importuje się bez plików, jednym przyciskiem.
+
+Jeśli twój bank to potrafi, napisz nam jego nazwę i link do dokumentacji API: na support@envelopesbudget.org albo na „Czat na Telegramie” („Ustawienia”, sekcja „Pomoc i kontakt”). Im więcej osób poprosi o jeden bank, tym szybciej się pojawi.
 
 ## Widżety i skróty {#widgets}
 
@@ -3928,7 +4163,7 @@ Wydatki liczą się po odjęciu zwrotów. Jeśli odbiorca głównie płaci Tobie
 Na co poszły pieniądze do tego odbiorcy. Pojawia się, gdy kategorii są dwie lub więcej.
 
 *Jak to działa:*
-Na zrzucie Netflix ma dwie kategorie: internet w domu w „Telefon i internet” i abonament w „Subskrypcje”.
+Na zrzucie Netflix ma dwie kategorie: internet w domu w „Telefon” i abonament w „Subskrypcje”.
 
 (I)
 #### Transakcje
@@ -3956,7 +4191,7 @@ Lupa i „⋮” w nagłówku są też na tej zakładce: szukanie tagu po nazwie
 
 Wszystko, co poszło pod jednym tagiem — ile, na co i kiedy. Tu też ustawia się „Rozliczenie”.
 
-[Ekran tagu na pół: 10 listopada, 2 transakcje, do zebrania 129, rozliczono 50%, Wydano 258, Otrzymano 129, Według kategorii, transakcje]
+[Ekran tagu na pół: 10 grudnia, 2 transakcje, do zebrania 129, rozliczono 50%, Wydano 258, Otrzymano 129, Według kategorii, transakcje]
 
 (J)
 #### Okres i transakcje
@@ -4004,7 +4239,7 @@ Nowa nazwa pojawi się na wszystkich transakcjach z tagiem. Nazwy już zajętej 
 (P)
 #### Pokaż w Moich tagach
 
-Dodaj tag do bloku „Moje tagi” na ekranie „Przegląd”. Miejsca są cztery; gdy są zajęte, punkt jest szary i mówi dlaczego: „Moje tagi mają już 4”.
+Dodaj tag do bloku „Moje tagi” na ekranie „Przegląd”. Miejsca są cztery; gdy są zajęte, punkt jest szary i mówi dlaczego: „W sekcji „Moje tagi” masz już 4 tagów”.
 
 (Q)
 #### Rozliczenie
@@ -4144,7 +4379,7 @@ Spłata karty kredytowej, rata kredytu, zasilenie konta oszczędnościowego — 
 - Płatność widać na ekranach **obu** kont, w bloku „Co przed nami”: jako minus na koncie osobistym, jako plus na kredycie.
 - Na ekranie potwierdzenia, w przypomnieniu i w tygodniowym podsumowaniu nazywa się trasą: „Konto osobiste → Kredyt”.
 - „Potwierdź” zapisuje przelew od razu na obu kontach, jak formularz.
-- Konta w różnych walutach — pod odbiorcą pojawią się „Wpłynęło” i „Kurs”: wpisz kurs od razu, przy tworzeniu. Gdy nadejdzie termin, „Potwierdź” otworzy formularz z tymi liczbami — sprawdź kurs z danego dnia i zapisz.
+- Konta w różnych walutach — pod odbiorcą pojawią się „Kwota wpływu” i „Kurs”: wpisz kurs od razu, przy tworzeniu. Gdy nadejdzie termin, „Potwierdź” otworzy formularz z tymi liczbami — sprawdź kurs z danego dnia i zapisz.
 - Przelew na konto poza budżetem (kredyt, lokata) zabiera pieniądze z koperty — aplikacja pyta o kategorię, jak przy zwykłym przelewie. Przelew między kontami budżetowymi (konto osobiste → karta kredytowa) kategorii nie potrzebuje.
 - W „Kalendarz” na ekranie „Przegląd” spłata karty kredytowej nie jest zacieniona jako wydatek: pieniądze zostały w budżecie. Rata kredytu poza budżetem jest zacieniona.
 
@@ -4178,7 +4413,7 @@ Na górze ekranu „Przegląd” pojawia się komunikat: „Płatności zaplanow
 
 [Ekran potwierdzenia: karty Pracodawca +4200 i Właściciel mieszkania −3600, każda z datą zapisu i strzałkami, Pomiń, Edytuj, Potwierdź]
 
-[Ta sama karta z datą przesuniętą o dzień: podpisy przesunięto i wyzerowano]
+[Ta sama karta z datą przesuniętą o dzień: podpisy przesunięto i Przywróć]
 
 (A)
 ##### Karta płatności
@@ -4188,7 +4423,7 @@ Kto, ile, kategoria, konto i częstotliwość. Najstarszy termin na górze.
 (B)
 ##### Data zapisu
 
-Na początku to data terminu. „‹ ›” przesuwają ją o dzień wcześniej albo później, a dotknięcie daty otwiera kalendarz — miesiąc w każdą stronę. Po przesunięciu obok pojawiają się „przesunięto” i „wyzerowano” (drugi zrzut); „wyzerowano” przywraca datę terminu.
+Na początku to data terminu. „‹ ›” przesuwają ją o dzień wcześniej albo później, a dotknięcie daty otwiera kalendarz — miesiąc w każdą stronę. Po przesunięciu obok pojawiają się „przesunięto” i „Przywróć” (drugi zrzut); „Przywróć” przywraca datę terminu.
 
 (C)
 ##### „Potwierdź”
@@ -4211,7 +4446,7 @@ Tym razem płatności nie było. Transakcja się nie zapisuje, a termin przechod
 *Jeśli zebrało się kilka terminów:*
 Nie otwierałeś aplikacji dwa miesiące? Płatność co miesiąc ma za sobą dwa terminy. Karta pokazuje najstarszy; potwierdź go albo pomiń — pojawi się następny, aż dojdziesz do dziś. Gdy nie ma już czego rozdzielać, ekran mówi „Brak płatności do potwierdzenia”.
 
-Zaplanowany przelew zapisuje się jako przelew — od razu na obu kontach. Jeśli konta są w różnych walutach, „Potwierdź” otwiera formularz z polami „Wpłynęło” i „Kurs” wypełnionymi przy tworzeniu — popraw na kurs z danego dnia i zapisz.
+Zaplanowany przelew zapisuje się jako przelew — od razu na obu kontach. Jeśli konta są w różnych walutach, „Potwierdź” otwiera formularz z polami „Kwota wpływu” i „Kurs” wypełnionymi przy tworzeniu — popraw na kurs z danego dnia i zapisz.
 
 ### Wcześniej albo później niż termin {#scheduled-early-late}
 
@@ -4269,6 +4504,35 @@ Aplikacja przypomina o terminie powiadomieniem: „Dziś: …”, „Jutro: …�
 **„Cele”** — jeśli kategoria ma płatność zaplanowaną, karta celu podpowiada „Z płatności zaplanowanej: …”. Więcej w artykule [„Cele”](#goals-new).
 
 **Podsumowanie tygodnia** — jeśli jest włączone, zawiera nadchodzące płatności zaplanowane. Więcej w [„Ustawienia” → „Przypomnienia”](#settings-reminders).
+
+## Raport tygodnia {#weekly}
+
+Raz w tygodniu podsumowanie w powiadomieniu — a po stuknięciu raport: co wpłynęło i wypłynęło, na co najwięcej, duże wydatki, zaplanowane płatności i co czeka w przyszłym tygodniu.
+
+*powiadomienie „Podsumowanie tygodnia” albo „Ustawienia” → „Przypomnienia” → „Ostatni raport”*
+
+### Jak włączyć {#weekly-on}
+
+„Ustawienia” → „Przypomnienia” → sekcja „Podsumowanie tygodnia” → „Wysyłaj podsumowanie”. Podsumowanie przyjdzie w ostatnim dniu tygodnia, o godzinie wybranej tam. Który dzień jest ostatni, decyduje początek tygodnia: tydzień od poniedziałku kończy się w niedzielę.
+
+### Co zawiera {#weekly-inside}
+
+- „Razem w tygodniu” — co wpłynęło, ile wydano i ile zostało netto.
+- „Gdzie poszły pieniądze” — kategorie tygodnia, każda z udziałem w wydatkach.
+- „Największe wydatki” — największe zakupy tygodnia.
+- „Płatności planowane w tygodniu” — które zaplanowane płatności zaksięgowano, a które nie.
+- „Budżet teraz” — ile jest nierozdzielone, gdzie przekroczono budżet i co się kończy.
+- Przyszły tydzień — zaplanowane wydatki i cele z terminem.
+
+Wiersze niczego nie otwierają: to raport, a nie ekran do edycji.
+
+### Wobec zeszłego tygodnia {#weekly-compare}
+
+Pod tytułem: „W porównaniu z zeszłym tygodniem”. Przy wydatkach i kategoriach widać, o ile więcej lub mniej, także kolorem: więcej czerwonawym, mniej zielonkawym. Przy przychodach i netto — kwota z zeszłego tygodnia.
+
+### Bez powiadomienia {#weekly-last}
+
+Powiadomienie zniknęło albo podsumowanie jest wyłączone? „Ustawienia” → „Przypomnienia” → „Ostatni raport” otwiera ostatni zakończony tydzień.
 
 ## Ekrany i urządzenia {#devices}
 
@@ -4378,6 +4642,8 @@ Budżet mieszka w telefonie. Ta sekcja ustawień odpowiada na trzy pytania.
 1. [Podłącz chmurę](#sync-auth) — Google Drive, Dropbox albo WebDAV (Nextcloud, ownCloud, pCloud, własny serwer).
 2. [Ustaw hasło](#sync-password), jeśli nie chcesz, żeby ktoś inny mógł przeczytać Twoje dane w chmurze. Zapisz je.
 3. To wszystko. Synchronizacja i kopie działają odtąd same: przy każdym otwarciu aplikacji.
+
+**Bez chmury kopie zostają na tym samym telefonie.** Aplikacja robi kopie także bez chmury, ale trzyma je w pamięci telefonu — obok budżetu. Zgubisz telefon — stracisz budżet, kopie i zdjęcia paragonów. Do pełnego korzystania z aplikacji i bezpieczeństwa kopii potrzebna jest chmura.
 
 ### Autoryzacja: podłącz chmurę {#sync-auth}
 
@@ -4498,7 +4764,11 @@ Zmiany z innego urządzenia, które jeszcze tu nie dotarły, zostają tylko w us
 
 **„Zdjęcia z chmury nie zostały odszyfrowane: N”** — dane przyszły, a zdjęcia nie: są zaszyfrowane hasłem, którego tu nie ma albo które jest inne. Ustaw to samo hasło co na drugim urządzeniu — zdjęcia przyjdą przy następnej synchronizacji.
 
-**„Konflikt”** — ten sam zapis zmieniono na dwóch urządzeniach. Karta pokazuje, czym różnią się wersje: „Zostaw” zachowuje wersję tego urządzenia, „Weź” bierze wersję z chmury.
+**„Zdjęcia nie wysłane do chmury: N”** — synchronizacja się zakończyła, ale część zdjęć i PDF nie została wysłana. Aplikacja spróbuje przy następnej synchronizacji; do tego czasu te pliki są tylko na tym urządzeniu.
+
+**„Zdjęcia i PDF tylko na tym urządzeniu: N”** — w Przeglądzie, gdy chmura jest podłączona, ale „Synchronizuj zdjęcia” i „Autokopia do chmury z tego urządzenia” są wyłączone. Tych plików nie ma ani w chmurze, ani w kopii w chmurze. „Synchronizuj zdjęcia” wyśle je od razu. „Rozumiem” pokaże ostatnie ostrzeżenie; po drugim „Rozumiem” aplikacja już o tym nie przypomni.
+
+**„Konflikt”** — ten sam zapis zmieniono na dwóch urządzeniach. Karta pokazuje, czym różnią się wersje, i dwa przyciski: „Zachowaj wersję z urządzenia” i „Użyj wersji z chmury”.
 
 **„Nieprzyjęte wiersze z chmury: N”** — synchronizacja przeszła, reszta danych dotarła, ale kilku wierszy z chmury nie udało się przyjąć. Z aplikacji tego nie naprawisz: wyślij nam dziennik zdarzeń — „Ustawienia → O aplikacji → Dziennik zdarzeń”.
 
@@ -4572,7 +4842,7 @@ Przed przywróceniem aplikacja robi zwykłą ręczną kopię tego, co jest teraz
 
 Kopię przywraca się, żeby pozbyć się ostatnich zmian: usunięte nie to konto, zaimportowany nie ten plik. Ale przywrócenie zmienia budżet tylko w tym telefonie. W chmurze zostaje budżet z tymi samymi zmianami, a synchronizacja składa telefon i chmurę, i wygrywa nowsza zmiana: wszystko, czego się pozbywaliście, wróciłoby z chmury w pół minuty.
 
-Dlatego przy podłączonej chmurze zaraz po przywróceniu aplikacja zapyta „Zastąpić chmurę tą kopią?”.
+Dlatego przy podłączonej chmurze zaraz po przywróceniu aplikacja zapyta „Zastąpić dane budżetu w chmurze tą kopią zapasową?”.
 
 - „Zastąp” — chmura dostanie przywrócony budżet. Obecny plik chmury aplikacja zachowa obok kopii zapasowych: jeśli zmienisz zdanie, da się go przywrócić.
 - „Zostaw chmurę” — chmura zostaje bez zmian, a najbliższa synchronizacja przywróci jej dane. Pasuje, jeśli kopię przywróciłeś tylko po to, żeby popatrzeć.
@@ -4681,9 +4951,9 @@ Nowy telefon, ponowna instalacja albo drugie urządzenie. Budżet leży w chmurz
 *Jak to działa:*
 Nie ma listy albo nie ma na niej Twojego budżetu? Naciśnij „Wpisz nazwę ręcznie” i wpisz nazwę dokładnie tak, jak nazywa się na pierwszym urządzeniu: nazwa budżetu to adres jego folderu w chmurze. Wielkość liter nie ma znaczenia. Nazwa jest widoczna w nagłówku ekranu „Przegląd” na pierwszym urządzeniu.
 
-Jeśli na tym urządzeniu są już dane, aplikacja dopyta: „Zastąpić dane kopią z chmury?”: wszystko, czego nie ma w chmurze, przepadnie.
+Jeśli na tym urządzeniu są już dane, aplikacja dopyta: „Zastąpić dane budżetu na tym urządzeniu kopią z chmury?”: wszystko, czego nie ma w chmurze, przepadnie.
 
-**Hasło** — jeśli na pierwszym urządzeniu ustawiono hasło, ustaw tutaj takie samo. Bez niego synchronizacja się zatrzyma, a zdjęcia paragonów dotrą, ale się nie otworzą.
+**Hasło** — jeśli na pierwszym urządzeniu ustawiono hasło, ustaw tutaj takie samo. Bez niego budżet nie wczyta się z chmury, a synchronizacja się zatrzyma.
 
 ### Przesyłanie lokalne: bez chmury {#sync-local}
 
@@ -4748,6 +5018,12 @@ Listy budżetu i wymiana danych z innymi programami.
 
 **Odbiorcy i Tagi** — listy, które budują się same w miarę zapisywania transakcji. Wszystko o nich — w artykule [„Odbiorcy i tagi”](#payees-tags).
 
+**Skrzynka** — przy kasie tylko kwota; konto i kategorię wybierasz później. Jak to działa — w artykule [„Formularz transakcji”](#entry). **Zaraz po instalacji:** wyłączona.
+
+#### Ekran „Import i eksport” {#settings-import-export}
+
+Osobny ekran z dwiema sekcjami — „Eksport” i „Import”.
+
 **Eksport do CSV** — wszystkie transakcje bieżącego budżetu jako plik arkusza — do otwarcia w Excelu albo Arkuszach Google.
 
 *Więcej:*
@@ -4755,9 +5031,9 @@ W pliku jest wszystko, co ma transakcja: data, konto, odbiorca, kategoria i jej 
 
 Nazwy kolumn są po angielsku (`date`, `amount`, `tags`…) i nie zależą od języka aplikacji: dzięki temu formuły i tabele przestawne nie psują się, gdy zmienisz język. Liczby w pliku są zawsze prawdziwe, nawet jeśli włączone jest „Ukryj kwoty”. Separator pól idzie za formatem liczb, więc tabela otwiera się kolumnami, a nie jedną linijką.
 
-**Import z YNAB** — przenieś budżet z YNAB 4 (plik .y4backup) albo z webowego YNAB (eksport .zip): konta, kategorie i całą historię. Po imporcie słowniczek pokaże, jak nazywa się tu każde pojęcie YNAB.
+**Import z CSV, QIF i kopii Family 13** — przenieść do nowego budżetu historię z innej aplikacji: Wallet (BudgetBakers), Family 13, Quicken, GnuCash — albo plik „Eksport do CSV” tej aplikacji. Krok po kroku, ze zrzutami — [„Przeprowadzka z innej aplikacji”](#migrate).
 
-**Skrzynka** — przy kasie tylko kwota; konto i kategorię wybierasz później. Jak to działa — w artykule [„Formularz transakcji”](#entry). **Zaraz po instalacji:** wyłączona.
+**Import z YNAB** — przenieś budżet z YNAB 4 (plik .y4backup) albo z webowego YNAB (eksport .zip): konta, kategorie i całą historię. Po imporcie słowniczek pokaże, jak nazywa się tu każde pojęcie YNAB.
 
 ### Synchronizacja {#settings-s-sync}
 
@@ -4836,7 +5112,7 @@ Dwa ekrany: język z formatami i cały wygląd aplikacji.
 
 **Format kwot** — separatory tysięcy i części dziesiętnej, po której stronie stoi symbol waluty. Domyślnie — jak przyjęto w wybranym języku: „1 234 567,89 zł”.
 
-**Wpisywanie kwoty** — „Z przecinkiem” albo „Od groszy, jak na terminalu” (1-2-5-0 oznacza 12,50). **Zaraz po instalacji:** z przecinkiem.
+**Wpisywanie kwoty** — „Z separatorem dziesiętnym” albo „Od groszy, jak na terminalu” (1-2-5-0 oznacza 12,50). **Zaraz po instalacji:** z przecinkiem.
 
 **Klawiatura kwoty** — „Pod prawą rękę” — cyfry po prawej, działania po lewej; „Pod lewą rękę” — odwrotnie. **Zaraz po instalacji:** pod prawą rękę.
 
@@ -4934,4 +5210,4 @@ Jeden wiersz, a za nim ekran z wersją, dokumentami i punktami serwisowymi.
 **Zresetuj wszystkie dane** — usuń wszystkie konta, kategorie, transakcje, płatności zaplanowane i cele. Aplikacja dopyta: „Zresetować wszystkie dane?”. Tego nie da się cofnąć.
 
 *Więcej:*
-Jeśli podłączona jest synchronizacja, dane wrócą z chmury przy następnej synchronizacji. Żeby usunąć je na dobre, odłącz chmurę albo usuń w niej plik synchronizacji. Przed resetem zrób kopię w „Kopie zapasowe”.
+Jeśli podłączona jest synchronizacja, dane wrócą z chmury przy następnej synchronizacji. Żeby nie wróciły, odłącz chmurę albo usuń w niej plik synchronizacji. Odłączenie niczego nie usuwa: dane i kopie zostają w chmurze. Przed resetem zrób kopię w „Kopie zapasowe”.

@@ -139,7 +139,7 @@ Ayın ortası, vadesiz hesapta ₺35.000 var. ₺7.000’lik bir kulaklık istiy
 *Nasıl çalışır:*
 **Harcama takibi** ₺35.000’i görür ve “al gitsin” der. Ama bir hafta sonra kira var — ₺20.000, üstüne maaşa kadar faturalar ve market. Kulaklık alınır, kiraya para yetmez.
 
-**Zarflar** aynı ₺35.000’i görür, ama bölünmüş olarak: “Kira” — ₺20.000, “Faturalar” — ₺4.250, “Market” — ₺6.500, “Eğlence ve hobiler” — ₺4.250. Kulaklık için ₺4.250 serbest. Hemen mi almak istiyorsunuz? Eksik ₺2.750’nin hangi zarftan geleceğine karar verin. Kararı siz verirsiniz, hem de alışverişten önce, sonra değil.
+**Zarflar** aynı ₺35.000’i görür, ama bölünmüş olarak: “Kira” — ₺20.000, “Faturalar” — ₺4.250, “Market” — ₺6.500, “Eğlence” — ₺4.250. Kulaklık için ₺4.250 serbest. Hemen mi almak istiyorsunuz? Eksik ₺2.750’nin hangi zarftan geleceğine karar verin. Kararı siz verirsiniz, hem de alışverişten önce, sonra değil.
 
 (?)
 #### Peki burada harcama takibi var mı?
@@ -164,14 +164,14 @@ Telefonu yan çevirin — “Bütçe” ekranı tabloya dönüşür ve zarfın �
 [Yatay Bütçe: Kategori, Planlanan, Harcanan, Kullanılabilir sütunları; Faturalar 2.500, −2.319, 735]
 Yan çevrilmiş telefon: aynı “Bütçe”, tablo olarak. Normal görünümde “Kullanılabilir”, kategorinin sağındaki tutardır; “… tutarın … kadarı harcandı” ise çubuğun altındaki satırdır.
 
-1. **“Planlanan”** — bu ay zarfa ne kadar koyduğunuz. Bu bir karardır: “Kasım ayında faturalara ₺2.500”.
+1. **“Planlanan”** — bu ay zarfa ne kadar koyduğunuz. Bu bir karardır: “Aralık ayında faturalara ₺2.500”.
 
 2. **“Harcanan”** — zarftan şimdiden ne kadar çıktığı: bu ay bu kategorideki tüm harcamalar, eksi işaretiyle. İade edilen bir ürünün parası bu sayıyı küçültür.
 
 3. **“Kullanılabilir”** — daha ne kadar harcayabileceğiniz: geçen aydan devreden + planlanan − harcanan.
 
    *Nasıl çalışır:*
-   Ekran görüntüsünde “Faturalar” için planlanan 2.500, harcanan 2.319 — yani 181 kaldı sanırsınız. Ama kullanılabilir tutar 735: Ekim ayında ₺554 harcanmadı ve Kasım ayına devretti. Zarf böyle birikir.
+   Ekran görüntüsünde “Faturalar” için planlanan 2.500, harcanan 2.319 — yani 181 kaldı sanırsınız. Ama kullanılabilir tutar 735: Kasım ayında ₺554 harcanmadı ve Aralık ayına devretti. Zarf böyle birikir.
 
    Yeşil çip zarfta para olduğunu, gri sıfır zarfın boş olduğunu, kırmızı ise eksiyi gösterir: olandan fazlasını harcadınız.
 
@@ -185,7 +185,7 @@ Ekranda nasıl göründüğü ve nereye dokunulacağı [“Bütçe”](#budget) 
 Maaşınız kendiliğinden bir zarfa düşmez: “dağıtılmadı”ya gider, siz de onu paylaştırırsınız.
 
 *Nasıl çalışır:*
-İşlem formunda gelir varsayılan olarak “Kasım için gelir” satırına yazılır — yani bu ayın “dağıtılmadı” tutarına. “Aralık için gelir” satırını da seçebilirsiniz — “Özet” makalesindeki [“Paranın yaşı ayrıntılı”](#overview) bölümüne bakın.
+İşlem formunda gelir varsayılan olarak “Aralık için gelir” satırına yazılır — yani bu ayın “dağıtılmadı” tutarına. “Ocak için gelir” satırını da seçebilirsiniz — “Özet” makalesindeki [“Paranın yaşı ayrıntılı”](#overview) bölümüne bakın.
 
 (↺)
 #### İade zarfa geri döner
@@ -245,7 +245,7 @@ Kredi kartıyla ₺875’lik market alışverişi yaptınız — “Market” za
 (2)
 #### Ödeme parası kendini ayırır
 
-Uygulama bu ₺875’yi “Kart ödemeleri” grubuna, kredi kartınızın kategorisine aktarır.
+Uygulama bu ₺875’yi “Kredi kartı borcu ödemeleri” grubuna, kredi kartınızın kategorisine aktarır.
 
 *Nasıl çalışır:*
 Böylece ödeme gününe kadar kartı kapatacak para zaten ayrılmış olur ve onu yanlışlıkla harcayamazsınız. Kendiniz bir şey ayırmanıza gerek yok.
@@ -327,9 +327,9 @@ Bir ay önce kazandığınız parayı harcıyorsunuz. Bu ayın yeni maaşa ihtiy
 
 Normal harcamaların üç ila altı aylık tutarı kadar bir yedek. İş kaybetmek ya da hastalanmak felaket değil, aksilik olur.
 
-**Burada olduğunuzu nasıl anlarsınız:** “Kara gün fonu” birkaç aylık gideri karşılıyor.
+**Burada olduğunuzu nasıl anlarsınız:** “Acil durum fonu” birkaç aylık gideri karşılıyor.
 
-**Uygulama nasıl yardım eder:** “Kara gün fonu” kategorisinde “Bakiye” hedefi; ortalama aylık harcama — raporlarda ve kategori ekranında.
+**Uygulama nasıl yardım eder:** “Acil durum fonu” kategorisinde “Bakiye” hedefi; ortalama aylık harcama — raporlarda ve kategori ekranında.
 
 (5)
 #### Paranız sizin için çalışıyor
@@ -398,10 +398,10 @@ Kendinize ait bir ad bulun: “Aile”, “Kişisel”. Alanı boş bırakırsan
 (•)
 #### Adım 3. Paranız nerede
 
-Para tuttuğunuz her yeri bugünkü bakiyesiyle ekleyin: cüzdanınız, tüm bankalardaki kartlar, kredi kartı, birikim.
+Para tuttuğunuz her yeri bugünkü bakiyesiyle ekleyin: cüzdanınız, tüm bankalardaki hesaplar, kredi kartı, birikim.
 
 *Nasıl çalışır:*
-Tek bir kartı bile atlarsanız bütçe gerçekte sahip olduğunuzla tutmaz. Uygun bir şablonun yanındaki “+” düğmesine dokunun — yeni hesap sayfası tür zaten seçili olarak açılır. Hesabın bakiyesi doğrudan “dağıtılmadı”ya gider — ekran görüntüsünde iki hesap ₺47.500 getirdi. Hesaplar hakkında daha fazlası [“Hesaplar”](#accounts) makalesinde.
+Tek bir hesabı bile atlarsanız bütçe gerçekte sahip olduğunuzla tutmaz. Uygun bir şablonun yanındaki “+” düğmesine dokunun — yeni hesap sayfası tür zaten seçili olarak açılır. Hesabın bakiyesi doğrudan “dağıtılmadı”ya gider — ekran görüntüsünde iki hesap ₺47.500 getirdi. Hesaplar hakkında daha fazlası [“Hesaplar”](#accounts) makalesinde.
 
 [Adım 4. Kategorileriniz]
 
@@ -444,8 +444,8 @@ Ana kural bir kez daha: “dağıtılmadı” sıfır olana kadar para dağıtma
 
 [İlk adımlar kartlı Özet: 3/6, açık madde Para dağıtıldı, 47.500 dağıtılmadı, Bütçeye git düğmesi]
 
-1. **Cüzdandaki nakit** — Cüzdanınız ayrı bir hesap olarak. Nakit ilk kaybolan şeydir: kendi hesabı olmazsa bütçe daha ilk alışverişte elinizdeki paradan kopar. Nakit yok mu? — “Nakit kullanmıyorum”.
-2. **Tüm bankaların kartları** — Tüm kartlar ve hesaplar eklendi. Onları sihirbazda eklediyseniz madde zaten işaretlidir.
+1. **Cüzdandaki nakit** — Cüzdanınız ayrı bir hesap olarak. Nakit ilk kaybolan şeydir: kendi hesabı olmazsa bütçe daha ilk alışverişte elinizdeki paradan kopar. Nakit yok mu? — “Nakit param yok”.
+2. **Banka hesaplarınız** — Her banka hesabı bir kez eklendi. Aynı hesaba bağlı kartların bakiyesi ortaktır. Onları sihirbazda eklediyseniz madde zaten işaretlidir.
 3. **Size göre kategoriler** — Kategori listesi düzenlendi. Kategoriler adımından geçtiyseniz işaretlidir. Düğme sihirbazdaki ekranın aynısını açar. İşlemleri olan bir kategori çarpıyla silinmez, gizlenir: işlemler yerinde kalır.
 4. **Para dağıtıldı** — “Dağıtılmadı” sıfıra ulaştı. O zamana kadar madde ne kadar kaldığını gösterir ve “Bütçe” ekranına götürür.
 5. **İlk işlem** — İlk alışverişinizi kaydettiniz — bütçe canlandı. Düğme formu açar.
@@ -464,7 +464,7 @@ Ana kural bir kez daha: “dağıtılmadı” sıfır olana kadar para dağıtma
 (3)
 #### Ana düğme bir kapıdır
 
-Doğrudan maddenin yapıldığı yere götürür: hesap formu, “Bütçe”, işlem formu, buluta giriş. Bazen yanında ikincisi vardır — sizin yanıtınız: “Nakit kullanmıyorum”, “Hepsi eklendi”, “Böyle kalsın”.
+Doğrudan maddenin yapıldığı yere götürür: hesap formu, “Bütçe”, işlem formu, buluta giriş. Bazen yanında ikincisi vardır — sizin yanıtınız: “Nakit param yok”, “Tüm hesaplar eklendi”, “Böyle kalsın”.
 
 (⋮)
 #### Listeyi gizleyin
@@ -483,6 +483,129 @@ YNAB’dan geçtiyseniz liste farklıdır: hesap bakiyelerinin bankayla mutabaka
 3. **Bir zarf kırmızıya döndü — para aktarın**, başka bir zarftan. Bu normaldir: ilk ay her zaman neyi hafife aldığınızı gösterir.
 4. **Haftada bir hesaplarınızı bankayla karşılaştırın** — hesap menüsü, “Bakiye mutabakatı” ([“Hesaplar”](#accounts) makalesi).
 5. **Ay sonunda “Özet” ekranına bakın**: “Para nereye gitti”, “Ayın harcamaları”. Gelecek ay deneyime göre dağıtırsınız.
+
+## Başka bir uygulamadan geçiş {#migrate}
+
+Geçmişinizi yanınızda getirin: hesaplar, kategoriler, transferler ve tüm işlemler — Wallet, Family 13, Quicken, GnuCash ve YNAB’dan. Bütçeyi nasıl hazırlayacağınız, adım adım nasıl taşıyacağınız ve uygulamanız listede yoksa ne yapacağınız.
+
+*“Ayarlar” → “İçe ve dışa aktarma”*
+
+### Neler taşınabilir {#migrate-formats}
+
+| Nereden | Hangi dosya |
+|---|---|
+| Wallet (BudgetBakers) | CSV dışa aktarımı. Dışa aktarırken “Include account transfers” seçeneğini işaretleyin, yoksa hesaplar arası transferler gelmez. Bu dosyada hesap bakiyeleri yoktur: onları kendiniz girersiniz. |
+| Family 13 | Yedek, `.fbf` dosyası. Gizli hesaplar gizli kalır. Family 12 ve daha eski yedekler okunmaz. |
+| Quicken, GnuCash, Moneydance ve diğerleri | QIF dosyası. QIF’te para birimi yoktur — hesaplar bütçenin para biriminde olur. |
+| YNAB 4 ve web YNAB | Kendi seçeneğiyle — [aşağıda](#migrate-ynab). |
+| Bu uygulama | “CSV'ye aktar” dosyası: her şey olduğu gibi, transferler, bölünmüş tutarlar ve etiketlerle. |
+
+Banka ekstresi başka bir şeydir: bütçe taşımaz, tek bir hesabın geçmişini tamamlar. Ayrıntılar: [Ekstre içe aktarma](#statement).
+
+### Kategori bir zarftır {#migrate-envelopes}
+
+Çoğu para uygulaması paranın nereye **gittiğini** sayar. Orada yüz kategori olabilir ve sorun değildir: kategoriler rapor içindir. Burada kategori bir zarftır: harcamalar için içine **önceden** para ayrılır. Her ay gelirinizi zarflara dağıtırsınız. Yüz zarf, her ay yüz karar demektir.
+
+Bu yüzden bütçeyi taşımadan önce hazırlayın:
+
+- **Genellikle 15–25 zarf yeterlidir.** Harcamaları raporda nasıl görmek istediğinizi değil, neye para ayırdığınızı düşünün.
+- **Dosyadaki birkaç kategori tek zarfa konabilir.** *Kafe*, *Restoranlar* ve *Paket kahve* büyük olasılıkla tek bir zarftır: *Dışarıda yemek*. Birleştirme “Kategoriler” adımında yapılır — [aşağıda](#migrate-how).
+- **Eski uygulamayı bir iki ay tutun.** Bakiyeleri onunla karşılaştırın, bir şey tutmazsa eski işlemleri orada arayın.
+
+Taşıma karışık olduysa sıfırdan başlayın: yeni bir bütçe, hesapların güncel bakiyeleri ve yalnızca yeni işlemler. Geçmiş eski uygulamada kalır.
+
+### Adım adım {#migrate-how}
+
+#### 1. “İçe ve dışa aktarma”
+
+“Ayarlar” → Veriler bölümü → “İçe ve dışa aktarma”.
+
+[İçe ve dışa aktarma ekranı: CSV’ye aktar, CSV, QIF ve Family 13 yedeğinden içe aktar, YNAB’dan içe aktar, Bilgi bankası]
+
+(1)
+**“CSV, QIF ve Family 13 yedeğinden içe aktar”** — Wallet, Family 13, QIF ve bu uygulamanın dosyası. Dokunun ve dosyayı seçin. Uygulama dosyanın ne olduğunu kendisi tanır.
+
+(2)
+**“YNAB’dan içe aktar”** — YNAB 4 ve web YNAB, [aşağıda](#migrate-ynab).
+
+(3)
+**“Bilgi bankası”** — bu makale.
+
+#### 2. “Dosyada ne var”
+
+Uygulama dosyayı okur ve içinde ne olduğunu gösterir. Henüz hiçbir şey kaydedilmez.
+
+[Dosyada ne var sayfası: hesaplar, işlemler, bütçe ayları, zarflar hakkında not ve Bilgi bankası bağlantısı, türleriyle hesaplar]
+
+(1)
+**Özet** — kaç hesap ve işlem var, hangi tarihler arasında.
+
+(2)
+**“Bilgi bankası”** — tam da [“Kategori bir zarftır”](#migrate-envelopes) bölümü. Bağlantı başka uygulamalardan gelen dosyalarda görünür.
+
+(3)
+**Hesaplar** — her birinde uygulamanın önerdiği tür. Doğru değilse başka birini seçin: “Nakit”, “Banka hesabı”, “Kredi kartı” vb. Wallet dosyasında bakiye yoktur: bir hesaba dokunun ve güncel bakiyesini girin. Girmediğiniz bakiye, dosyadaki işlemlerin toplamına eşit olur.
+
+Altında dosyada neyin olmadığı yazar. “İleri”ye dokunun. Açık bütçe boş değilse uygulama yeni bir bütçe oluşturmayı önerir: taşıma yalnızca yeni bir bütçeye yapılır.
+
+#### 3. “Kategorileriniz”
+
+Yeni bütçenin gruplarını ve kategorilerini, yani zarfların kendisini oluşturun.
+
+[Kategorileriniz ekranı: gider grupları, çarpılı kategoriler, Kategori ekle, İleri düğmesi]
+
+Uygulama varsayılan listesini önerir. Yeniden adlandırmak için kategoriye dokunun, fazlasını çarpıyla kaldırın — bir grubu bütünüyle de. “Kategori ekle” her grupta, yeni grup en alttadır. Sonra “İleri”ye dokunun.
+
+#### 4. “Kategoriler”: işlemler nereye gider
+
+Burada dosyadaki her kategori kendi zarfını alır.
+
+[Kategoriler sayfası: dosyadaki kategoriler ve her birinin altında bütçe kategorisi, Grupları ve kategorileri düzenle, İçe aktar düğmesi]
+
+(1)
+**Dosyadaki kategori** — solda dosyadaki ad, altında işlemlerinin gideceği yer. Sağda toplam ve işlem sayısı. “Hediyeler · yeni”: bu kategori sizde yok, uygulama onu oluşturur. Başka bir kategori seçmek için satıra dokunun.
+
+(2)
+**“Grupları ve kategorileri düzenle”** — “Kategorileriniz” adımına geri döner.
+
+(3)
+**“İçe aktar”** — tüm satırlar yerleştiğinde. Geçmiş aylarda “Planlanan” harcanana eşit olur; içinde bulunduğunuz ayı kendiniz dağıtırsınız.
+
+Dosyadaki birkaç kategoriyi tek zarfa koymak için hepsine aynı kategoriyi seçin.
+
+#### 5. Kategori seçimi
+
+Satıra dokunmak kategori seçimini açar. Aramada dosyadaki ad zaten yazılıdır.
+
+[Kategori seçimi: aramada dosyadaki ad, bulunan benzer kategoriler, altında grupta oluştur ve grup listesi]
+
+(1)
+**Arama** — dosyadaki kategori adı. Bütçenin benzer kategorileri listededir. Başka birini bulmak için harf silin veya ekleyin.
+
+(2)
+**““Hediyeler” kategorisini şu grupta oluştur”** — böyle bir kategori yoksa onu hemen doğru grupta oluşturun.
+
+Dosyada ikiden fazla düzey varsa (Family, QIF), fazlası `·` ile kategori adına girer. Bunları hemen kendi kategorilerinize bağlamak daha iyidir: sonra filtre ile taşımanız gerekir.
+
+### YNAB’dan {#migrate-ynab}
+
+“YNAB’dan içe aktar”, YNAB 4’ten (`.y4backup` dosyası) veya web YNAB’dan (`.zip` dışa aktarımı) bütçeyi taşır: hesaplar, kategoriler, aylık plan ve tüm geçmiş. YNAB kategorileri zaten zarftır, yerleştirmeye gerek yoktur. İçe aktarmadan sonra uygulama küçük bir sözlük gösterir: her YNAB sözcüğünün burada ne dendiğini.
+
+YNAB ile ilk açılış sihirbazında da başlayabilirsiniz — “YNAB’dan geçiyorum” kapısı; ayrıntılar [“İlk adımlar”](#first-steps) makalesinde.
+
+### Neler gelmez {#migrate-missing}
+
+Bu dosyalarda hedefler, planlı ödemeler ve fiş fotoğrafları yoktur. QIF yatırım hesapları atlanır. Family yedeğinden bütçe planı, hedefler ve planlı ödemeler gelmez. Family’de transferde kesilen komisyon kategorisiz ayrı bir işlem olur, bakiye değişikliği ise mutabakat düzeltmesi olarak gelir.
+
+### Uygulamanız yok mu? {#migrate-send}
+
+Biçimi listede olmayan bir uygulamadan mı geçmek istiyorsunuz? Bize deneme dışa aktarımı gönderin. Gerekenler:
+
+- uygulamanızın verdiği haliyle dosya ve uygulamanın adı;
+- gerçek bütçe yerine deneme bütçesi daha iyi: birkaç hesap, gelir, kendi hesaplarınız arasında transfer, bölünmüş bir alışveriş ve varsa başka para biriminde bir hesap;
+- uygulamanızda neyin nerede olduğuna dair birkaç satır.
+
+support@envelopesbudget.org adresine ya da t.me/Envelopes_My_Budget grubuna yazın. Biraz test kullanıcısı olmaya da hazır olun: biçiminizi okuyan bir sürüm gönderip gerçek verilerle denemenizi isteyeceğiz.
 
 ## Birkaç cihazda tek bütçe {#scenario-devices}
 
@@ -756,7 +879,7 @@ Her telefonda iki bütçe var: kendi bütçeniz ve ortak “Evimiz”. Her birin
 
 Değiş tokuş iki yönlüdür: Can, Elif’in değişikliklerini alır, onun değişiklikleri de Elif’e gider — işlemler de fiş fotoğrafları da. Hanginizin gönderip hanginizin aldığı önemli değildir.
 
-**“Bu başka bir bütçeye benziyor” — “İptal”e dokunun.** Biriniz “Evimiz” yerine kendi bütçesini açmışsa, iki bütçenin ortak hesabı ya da işlemi yoktur ve uygulama birleştirmeden önce sorar. “Yine de devam et”, kişisel harcamaları ortak bütçeye dökerdi ve onları yeniden ayırmanın yolu olmazdı.
+**“Bu başka bir bütçeye benziyor” — “İptal”e dokunun.** Biriniz “Evimiz” yerine kendi bütçesini açmışsa, iki bütçenin ortak hesabı ya da işlemi yoktur ve uygulama birleştirmeden önce sorar. “Açık bütçeyle birleştir”, kişisel harcamaları ortak bütçeye dökerdi ve onları yeniden ayırmanın yolu olmazdı.
 
 *Ya bütçeler birleştiyse?:*
 Elle ayıramazsınız, ama ikisini de otomatik bir yedeğe geri alabilirsiniz — uygulama bunları kendisi alır, varsayılan olarak 5 günde bir. Değiş tokuş iki yönlü olduğundan iki bütçe bozulur: Can’ın kişisel bütçesi (içine “Evimiz” girdi) ve Elif’in “Evimiz”i (içine Can’ın kişisel harcamaları girdi). Herkes kendininkini kendi telefonunda düzeltir.
@@ -820,13 +943,13 @@ Her ödemeyi bu aya değil, **bir sonraki** aya kaydedin. Böylece ayın 1’ine
 
 1. “+ İşlem” → “+ Gelen”, alıcı — müşteri, tutar.
 2. “Kategori” alanına dokunun — “Gelir nereye yazılsın” açılır.
-3. “Aralık için gelir”i seçin, “Kasım için gelir”i değil. Kaydedin.
+3. “Ocak için gelir”i seçin, “Aralık için gelir”i değil. Kaydedin.
 
 İşlemin tarihi gerçek tarih olarak kalır. Yalnızca paranın göründüğü bütçe ayı değişir.
 
 ##### Nereden başlamalı
 
-İlk ay hem elinizdekini harcamanız hem de bir sonraki ay için biriktirmeniz gerekecek. Henüz dağıtmadığınız bir ödemeyle başlayın. Bir ay önde olacak kadar biriktirene dek en azından bir kısmını bir sonraki aya koyun: orada ne kadar olduğunu uygulama “Özet” ekranındaki “Ay bütçesi”nde gösterir — “Aralık bütçesi” satırı.
+İlk ay hem elinizdekini harcamanız hem de bir sonraki ay için biriktirmeniz gerekecek. Henüz dağıtmadığınız bir ödemeyle başlayın. Bir ay önde olacak kadar biriktirene dek en azından bir kısmını bir sonraki aya koyun: orada ne kadar olduğunu uygulama “Özet” ekranındaki “Ay bütçesi”nde gösterir — “Ocak bütçesi” satırı.
 
 Hedef, 30 gün ya da daha fazla bir “Paranın yaşı”dır: bu, geçen ayın parasını harcadığınız anlamına gelir. Ayrıntılar [“Özet”](#overview-age-month) makalesinde.
 
@@ -836,7 +959,7 @@ Bir ay önde para olsa bile art arda iki zayıf ay olur. Yastık, sizi bunlardan
 
 ##### Nasıl kurulur
 
-1. “Kara gün fonu” kategorisi — ya da kendinize ait bir kategori, “Yastık”.
+1. “Acil durum fonu” kategorisi — ya da kendinize ait bir kategori, “Yastık”.
 2. Bir “Bakiye” hedefi: tutar, 3–6 aylık olağan harcamanızdır. Bunun ne kadar olduğu — aşağıda, “Aylık ortalama gelir” ve “Harcama eğilimi”.
 3. İyi bir ayda olağanın üstündeki her şeyi yastığa koyun.
 
@@ -844,7 +967,7 @@ Bir ay önde para olsa bile art arda iki zayıf ay olur. Yastık, sizi bunlardan
 
 ##### Zayıf bir ay
 
-Zarflara yetmedi ve harcamalar kırmızıya düştü. “Bütçe” ekranında kırmızı tutara dokunun → “Başka kategoriden karşıla” → “Kara gün fonu” satırında “… al”. Para yastıktan eksinin olduğu yere geçer. Ayrıntılar [“Bütçe”](#budget-screen) makalesinde.
+Zarflara yetmedi ve harcamalar kırmızıya düştü. “Bütçe” ekranında kırmızı tutara dokunun → “Başka kategoriden karşıla” → “Acil durum fonu” satırında “… al”. Para yastıktan eksinin olduğu yere geçer. Ayrıntılar [“Bütçe”](#budget-screen) makalesinde.
 
 ### Vergiler — doğrudan kendi zarflarına {#scenario-freelance-taxes}
 
@@ -868,7 +991,7 @@ Her ödemeyi elle paylaştırmak yorar. “Yüzdeye göre” otomatik dağıtım
 ##### Bir kez ayarlayın
 
 1. “Bütçe” ekranında başlıktaki “dağıtılmadı”ya dokunun — “Bütçeyi otomatik dağıt” açılır.
-2. “Yüzdeye göre” → “Yüzdeleri belirle”: örneğin “Vergiler” — %5, “Kara gün fonu” — %20, “Yatırımlar” — %10.
+2. “Yüzdeye göre” → “Yüzdeleri belirle”: örneğin “Vergiler” — %5, “Acil durum fonu” — %20, “Yatırımlar” — %10.
 3. Yüzdeler hatırlanır. Bir yüzdeyle karşılanmayan her şey “dağıtılmadı”da kalır — onu ayın zarflarına kendiniz dağıtın.
 
 Bundan sonra: para geldi — “dağıtılmadı”ya dokunun → “Yüzdeye göre”. Uygulama tam olarak şu anda dağıtılmamış olanı paylaştırır.
@@ -901,7 +1024,7 @@ Fatura kesildi, para da ayın 15’ine kadar söz verildi. Unutmamak ve neyin ge
 
 | Nerede | Size ne söyler |
 |---|---|
-| “Özet” → “Ay bütçesi” | 12 aylık “Aylık ortalama gelir” ve “Aralık bütçesi” — gelecek ay için zaten ne kadar paranız var. |
+| “Özet” → “Ay bütçesi” | 12 aylık “Aylık ortalama gelir” ve “Ocak bütçesi” — gelecek ay için zaten ne kadar paranız var. |
 | “Özet” → “Paranın yaşı” | 30 gün ya da daha fazla — geçen ayın parasıyla yaşıyorsunuz. |
 | “Özet” → “Ayın harcamaları” | Şu anda olağandan fazla harcayıp harcamadığınız. |
 | “Raporlar” → “Gelirler ve giderler” | Ay ay bir tablo: kaynağa göre gelir — her müşterinin kendi satırı var —, gruba göre giderler ve “Tasarruf oranı”. Hem mevsimselliği hem de kimin ne kadar ödediğini görürsünüz. |
@@ -1011,7 +1134,7 @@ Amaç yalnızca idare etmek değil, bir gün bir ay önce kazanılan parayla ya�
 (1)
 ##### Küçük bir yastık
 
-“Bakiye” hedefli “Kara gün fonu” kategorisi — başlangıç için en az bir haftalık harcamaya yetecek kadar. Telefonunuz bozulur — para yiyecek zarfından değil, buradan gelir. Ayrıntılar [“Hedefler”](#goals-balance) makalesinde.
+“Bakiye” hedefli “Acil durum fonu” kategorisi — başlangıç için en az bir haftalık harcamaya yetecek kadar. Telefonunuz bozulur — para yiyecek zarfından değil, buradan gelir. Ayrıntılar [“Hedefler”](#goals-balance) makalesinde.
 
 (2)
 ##### Düzensiz giderler — azar azar
@@ -1021,15 +1144,15 @@ Sigorta, hediyeler ve ayakkabı tamiri, her ay onlar için para ayırırsanız a
 (3)
 ##### Bir ay önde para
 
-Her ay üstüne biraz bırakın. Bütün bir ayı biriktirdiğinizde maaşınızı gelecek aya kaydedin: “Kategori” → “Aralık için gelir”. Bundan sonra her ay önceden ödenmiş olur ve maaş günü artık önemli değildir.
+Her ay üstüne biraz bırakın. Bütün bir ayı biriktirdiğinizde maaşınızı gelecek aya kaydedin: “Kategori” → “Ocak için gelir”. Bundan sonra her ay önceden ödenmiş olur ve maaş günü artık önemli değildir.
 
-Gelecek ay için zaten ne kadar paranız olduğu — “Özet” ekranındaki “Ay bütçesi”, “Aralık bütçesi” satırı. Nasıl gittiği — “Paranın yaşı”: 30 gün ya da daha fazlası kısır döngüden çıktığınız anlamına gelir. Ayrıntılar [“Özet”](#overview-age-month) makalesinde ve [“Bütçe nasıl çalışır”](#start-ladder) makalesinde.
+Gelecek ay için zaten ne kadar paranız olduğu — “Özet” ekranındaki “Ay bütçesi”, “Ocak bütçesi” satırı. Nasıl gittiği — “Paranın yaşı”: 30 gün ya da daha fazlası kısır döngüden çıktığınız anlamına gelir. Ayrıntılar [“Özet”](#overview-age-month) makalesinde ve [“Bütçe nasıl çalışır”](#start-ladder) makalesinde.
 
 ## Kredi kartları ve borçlar {#scenario-credit}
 
 Bir kredi kartı, bir taşıt kredisi, uygulamadan önce var olan bir borç. Nasıl kurulur, bütçe yalan söylemesin diye nasıl ödenir ve borcun küçülmesi nasıl izlenir.
 
-*“Hesaplar”, “Bütçe” → “Kart ödemeleri”, “Raporlar” → “Kart borcu” ve “Net varlık”*
+*“Hesaplar”, “Bütçe” → “Kredi kartı borcu ödemeleri”, “Raporlar” → “Kart borcu” ve “Net varlık”*
 
 ### Kredi kartı {#scenario-credit-card}
 
@@ -1040,7 +1163,7 @@ Tek bir kural var: kredi kartıyla yapılan alışveriş, banka kartıyla yapıl
 1. “Hesaplar” → “⋮” → “Hesap ekle”.
 2. Tür — “Kredi kartı”. Ad — karta ne diyorsanız.
 3. Tutar — şu anda bankaya ne kadar borçlu olduğunuz. Yazın ve eksi yapmak için “±”ya dokunun.
-4. Kaydedin. Kart “KREDİ KARTLARI” bölümüne gider, “Bütçe” ekranında da “Kart ödemeleri” grubunda aynı adlı bir kategori belirir.
+4. Kaydedin. Kart “KREDİ KARTLARI” bölümüne gider, “Bütçe” ekranında da “Kredi kartı borcu ödemeleri” grubunda aynı adlı bir kategori belirir.
 
 O kategoriye dokunmayın: uygulama bu kartın borcunu onunla sayar. Ayrıntılar [“Hesaplar”](#accounts-screen) makalesinde.
 
@@ -1120,7 +1243,7 @@ Planlı ödemeyi transfer olarak oluşturun: “Ayarlar” → “Planlı ödeme
 | Nerede | Size ne söyler |
 |---|---|
 | “Hesaplar” | “KREDİ KARTLARI” ve “Borçlar” bölümleri — şu anda ne kadar borçlu olduğunuz. |
-| “Bütçe” → “Kart ödemeleri” | Her kartı kapatmak için ne kadar ayrıldığı. |
+| “Bütçe” → “Kredi kartı borcu ödemeleri” | Her kartı kapatmak için ne kadar ayrıldığı. |
 | “Raporlar” → “Kart borcu” | Tüm kredi kartlarındaki borç ay ay: küçülüyor mu, büyüyor mu. Kredi kartınız varsa kullanılabilir. |
 | “Raporlar” → “Net varlık” | Sahip olduğunuz her şey eksi tüm borçlar. Her kredi ödemesi çizgiyi yukarı taşır. |
 
@@ -1136,7 +1259,7 @@ Bir dizüstü bilgisayar, bir tadilat, bir araba, bir evin peşinatı. Azar azar
 
 Dizüstü bilgisayar parası geçim parasıyla karışırsa ilk o harcanır. Ayrı bir zarf onu korur: “Dizüstü” içinde durduğu sürece “Market”te görünmez.
 
-1. “Bütçe” ekranında “Büyük alışverişler” ve “Seyahat ve tatil”in bulunduğu grubu bulun.
+1. “Bütçe” ekranında “Büyük alışverişler” ve “Tatil”in bulunduğu grubu bulun.
 2. Adının yanındaki “⊕”ya dokunun — yeni bir kategori. Ona alışverişin adını verin: “Dizüstü”.
 3. Ya da tek bir alışveriş varsa hazır “Büyük alışverişler”de biriktirin.
 
@@ -1198,7 +1321,7 @@ Bu da olur: “Dizüstü”deki para kartı kapatmak için ayrılır. Krediyle y
 
 ### Ne kadar biriktiriyorum {#scenario-saving-pay-yourself}
 
-“Özet” ekranındaki “Önce kendine öde” bloğu, gelirinizin yüzde kaçını ayırdığınızı gösterir — ay, üç ay ve yıl için. Olağan oran %10’dur. Hangi kategorilerin “biriktirilen” sayılacağını “Ayarlar → Bütçe → Önce kendine öde” içinde seçin: “Büyük alışverişler”, “Dizüstü”, “Kara gün fonu”. Ayrıntılar [“Özet”](#overview-blocks) makalesinde.
+“Özet” ekranındaki “Önce kendine öde” bloğu, gelirinizin yüzde kaçını ayırdığınızı gösterir — ay, üç ay ve yıl için. Olağan oran %10’dur. Hangi kategorilerin “biriktirilen” sayılacağını “Ayarlar → Bütçe → Önce kendine öde” içinde seçin: “Büyük alışverişler”, “Dizüstü”, “Acil durum fonu”. Ayrıntılar [“Özet”](#overview-blocks) makalesinde.
 
 ## Arkadaşlarla seyahat {#scenario-trip}
 
@@ -1208,11 +1331,11 @@ Dört kişinin konaklamasını siz ödediniz, akşam yemeğini bir arkadaş öde
 
 ### Seyahatten önce {#scenario-trip-before}
 
-“Tarihe kadar” hedefiyle “Seyahat ve tatil”de biriktirin: tutar harcamayı beklediğiniz kadar, ay da gideceğiniz ay. Aylık katkıyı uygulama hesaplar. Ayrıntılar [“Büyük bir şey için birikim”](#scenario-saving-goal) senaryosunda.
+“Tarihe kadar” hedefiyle “Tatil”de biriktirin: tutar harcamayı beklediğiniz kadar, ay da gideceğiniz ay. Aylık katkıyı uygulama hesaplar. Ayrıntılar [“Büyük bir şey için birikim”](#scenario-saving-goal) senaryosunda.
 
 ### Seyahat için bir etiket {#scenario-trip-tag}
 
-Seyahat harcamaları farklı kategorilere düşer — “Market”, “Ulaşım”, “Seyahat ve tatil”. Etiket onları bir araya toplar.
+Seyahat harcamaları farklı kategorilere düşer — “Market”, “Ulaşım”, “Tatil”. Etiket onları bir araya toplar.
 
 1. Seyahatin ilk alışverişinde “Ek bilgiler” → “Etiketler”i açın → bir ad yazın, örneğin “Yunanistan”, → ““…” etiketini oluştur”.
 2. Bu etiketi seyahatin her alışverişine koyun.
@@ -1228,8 +1351,8 @@ Dört kişinin konaklamasını siz ödediniz: ₺20.000. Sizin payınız ₺5.00
 
 1. ₺20.000’lik alışverişi kaydedin, hesap — kartınız, etiket — “Yunanistan”.
 2. “Kategori” → “Tutarı böl”.
-3. İlk parça “Seyahat ve tatil”, ₺5.000: bu sizin payınız.
-4. İkinci parça da “Seyahat ve tatil”, ₺15.000, ve üzerinde “+ etiket” → yeni bir etiket “Yunanistan: arkadaşlar ödeyecek”.
+3. İlk parça “Tatil”, ₺5.000: bu sizin payınız.
+4. İkinci parça da “Tatil”, ₺15.000, ve üzerinde “+ etiket” → yeni bir etiket “Yunanistan: arkadaşlar ödeyecek”.
 5. “Yunanistan: arkadaşlar ödeyecek” etiketinin ekranını açın → “⋮” → “Hesaplaşma”.
 
 Artık etiket ekranında “toplanacak ₺15.000” yazar: size borçlu olunan tutar. Bölünmüş tutarlar hakkında daha fazlası [“İşlem formu”](#entry-split) makalesinde.
@@ -1240,7 +1363,7 @@ Artık etiket ekranında “toplanacak ₺15.000” yazar: size borçlu olunan t
 ### Arkadaş parayı geri verdi {#scenario-trip-paid-back}
 
 1. “+ İşlem” → “+ Gelen”. Alıcı — arkadaş, tutar — ne kadar geri verdiği, hesap — paranın geldiği yer.
-2. “Kategori” → “Bir gider kategorisine…” → “Seyahat ve tatil”. Bu gelir değil — zarfa geri dönen kendi paranızdır.
+2. “Kategori” → “Bir gider kategorisine…” → “Tatil”. Bu gelir değil — zarfa geri dönen kendi paranızdır.
 3. Etiketler — “Yunanistan” ve “Yunanistan: arkadaşlar ödeyecek”.
 
 Üçü de ödediğinde “Yunanistan: arkadaşlar ödeyecek” etiketinin ekranında yeşil renkte “Kapandı” yazar. “Yunanistan” için de “Net”, “Harcanan”dan ₺15.000 az olur — konaklamada tam sizin payınız kalır. Ayrıntılar [“İşlem formu”](#entry-refund) makalesinde.
@@ -1249,7 +1372,7 @@ Artık etiket ekranında “toplanacak ₺15.000” yazar: size borçlu olunan t
 
 Akşam yemeğini bir arkadaş ödedi, sizin payınız ₺1.250. Kartınızdan henüz para çıkmadı — kaydedilecek bir şey yok.
 
-Arkadaşınıza ödediğinizde o zaman kaydedin: bir gider, alıcı — arkadaş, kategori — “Seyahat ve tatil”, etiket — “Yunanistan”. Ödeyene kadar borcu aklınızda ya da bir notta tutun — uygulama başkalarının cüzdanını izlemez.
+Arkadaşınıza ödediğinizde o zaman kaydedin: bir gider, alıcı — arkadaş, kategori — “Tatil”, etiket — “Yunanistan”. Ödeyene kadar borcu aklınızda ya da bir notta tutun — uygulama başkalarının cüzdanını izlemez.
 
 ### Yurt dışında {#scenario-trip-abroad}
 
@@ -1263,10 +1386,10 @@ Bir “Nakit €” hesabı oluşturun: “Hesaplar” → “⋮” → “Hesa
 
 ##### Nakit bozdurmak ve harcamak
 
-1. Para bozdurdunuz — kartınızdan “Nakit €”ya bir transfer kaydedin. Alıcının altında “Yatan” ve “Kur” belirir: kaç avro aldığınız.
-2. Hesap bütçe dışı, bu yüzden uygulama kategori sorar: “Seyahat ve tatil”. Para daha bozdururken zarftan çıktı.
+1. Para bozdurdunuz — kartınızdan “Nakit €”ya bir transfer kaydedin. Alıcının altında “Hesaba geçecek tutar” ve “Kur” belirir: kaç avro aldığınız.
+2. Hesap bütçe dışı, bu yüzden uygulama kategori sorar: “Tatil”. Para daha bozdururken zarftan çıktı.
 3. Avro cinsinden nakit harcamaları “Nakit €” hesabına kaydedin — kategori gerekmez, zarf zaten ödedi. Her zamanki gibi “Yunanistan” etiketini ekleyin.
-4. Avro kaldı ve geri mi bozdurdunuz? “Nakit €”dan kartınıza bir transfer, “Kategori” → “Bir gider kategorisine…” → “Seyahat ve tatil”. Para zarfa döner.
+4. Avro kaldı ve geri mi bozdurdunuz? “Nakit €”dan kartınıza bir transfer, “Kategori” → “Bir gider kategorisine…” → “Tatil”. Para zarfa döner.
 
 Para birimleri hakkında daha fazlası [“Birkaç para birimi ve özel durumlar”](#scenario-currencies) senaryosunda.
 
@@ -1274,7 +1397,7 @@ Para birimleri hakkında daha fazlası [“Birkaç para birimi ve özel durumlar
 
 - “Yunanistan” etiketinin ekranı: “Net”, tüm geri ödemelerden sonra seyahatin size neye mal olduğudur, “Kategoriye göre” de paranın nereye gittiğini gösterir. Bir sonrakine biriktirirken işe yarar. Avro harcamaları ayrı bir satırdadır: kurla dönüştürme yoktur, bozdurmanın kendisi de bir transferdir, bu yüzden “Harcanan”da değildir.
 - Etikete seçimde artık ihtiyacınız yok mu? Etiketin “⋮” menüsü → “Seçimden gizle”. İşlemlerde kalır.
-- “Seyahat ve tatil”de para mı kaldı? Bir sonraki tatile kadar dursun: artı aydan aya devreder.
+- “Tatil”de para mı kaldı? Bir sonraki tatile kadar dursun: artı aydan aya devreder.
 
 ## Birkaç para birimi ve özel durumlar {#scenario-currencies}
 
@@ -1315,8 +1438,8 @@ Lirayla avro mu aldınız? Bu, kendi hesaplarınız arasında bir transferdir, y
 
 1. “+ İşlem”, hesap — lira kartınız, “Alıcı” → “Transferler” → avro hesabı.
 2. Tutar — kaç lira çıktığı.
-3. Alıcının altında “Yatan” ve “Kur” vardır. Ya kuru ya da kaç avro geldiğini girin — diğeri hesaplanır. Kurun yanındaki düğme yönünü çevirir: bir avro başına lira ya da bir lira başına avro.
-4. Avro hesabı bütçe dışıdır — uygulama kategori sorar: paranın hangi zarftan çıktığı. Örneğin “Kara gün fonu” ya da “Yatırımlar”.
+3. Alıcının altında “Hesaba geçecek tutar” ve “Kur” vardır. Ya kuru ya da kaç avro geldiğini girin — diğeri hesaplanır. Kurun yanındaki düğme yönünü çevirir: bir avro başına lira ya da bir lira başına avro.
+4. Avro hesabı bütçe dışıdır — uygulama kategori sorar: paranın hangi zarftan çıktığı. Örneğin “Acil durum fonu” ya da “Yatırımlar”.
 
 Ayrıntılar [“İşlem formu”](#entry-transfer) makalesinde.
 
@@ -1337,7 +1460,7 @@ Ondalık basamak sayısı bir kez seçilir: hesapta işlemler olduğunda anahtar
 
 ### Kuruşsuz para birimleri {#scenario-currencies-no-cents}
 
-Yen, won ve dong’un alt birimi yoktur, ama uygulama yine de “,00” gösterir. Bu yalnızca görünüştür: tam sayıları her zamanki gibi yazın. “Virgülle” girişte 1500, 15,00 değil 1.500’dür. Tutarların nasıl yazıldığı — “Ayarlar” → “Dil ve biçimler” → “Tutar girişi”.
+Yen, won ve dong’un alt birimi yoktur, ama uygulama yine de “,00” gösterir. Bu yalnızca görünüştür: tam sayıları her zamanki gibi yazın. “Ondalık ayırıcıyla” girişte 1500, 15,00 değil 1.500’dür. Tutarların nasıl yazıldığı — “Ayarlar” → “Dil ve biçimler” → “Tutar girişi”.
 
 ### Tutarlar nasıl yazılır {#scenario-currencies-format}
 
@@ -1400,7 +1523,7 @@ Tam ekran açmak için herhangi bir ekran görüntüsüne dokunun.
    *Nasıl çalışır:*
    Yazı sayıyla birlikte değişir:
 
-   - **“Dağıtılmadı”** — dağıtılacak para var. Ekran görüntüsünde ₺7.500: maaş geldi, Kasım ayının zarfları da zaten dolu.
+   - **“Dağıtılmadı”** — dağıtılacak para var. Ekran görüntüsünde ₺7.500: maaş geldi, Aralık ayının zarfları da zaten dolu.
    - Yeşil **“Tümü dağıtıldı”** — her liranın bir görevi var. Hedef bu.
    - Kırmızı **“Fazla dağıtıldı”** — zarflara hesaplarda olandan fazlası kondu. Fazlasını “Bütçe” ekranında bir kategoriden geri alın.
 
@@ -1447,7 +1570,7 @@ Buradaki satırlara dokunulamaz. Bir işlemi düzeltmek için [“İşlemler”]
 
 *Nasıl çalışır:*
 - Kırmızı **“Aşım”** — kategori eksiye düştü: ayırdığınızdan fazlasını harcadınız. Cüzdan simgesi, kendi paranızdan gelen bir eksi demektir; gelecek ayın “dağıtılmadı” tutarından alır. Kart simgesi ve sarı renk, kredi kartındaki bir eksi demektir: paranızı yemek yerine kart borcuna dönüştü. Eksiyi kapatmak için — [“Bütçe”](#budget) ekranı.
-- Sarı **“Tükeniyor”** — zarfta hâlâ yeterli para var, ama ayın ilerleyişinden hızlı harcıyorsunuz. Uygulama ayın planını günlere eşit böler ve %15 pay bırakır. Ekran görüntüsünde bugün 10 Kasım, “Market”e de payla birlikte bile bu tarihe kadar gerekenden fazlası harcandı.
+- Sarı **“Tükeniyor”** — zarfta hâlâ yeterli para var, ama ayın ilerleyişinden hızlı harcıyorsunuz. Uygulama ayın planını günlere eşit böler ve %15 pay bırakır. Ekran görüntüsünde bugün 10 Aralık, “Market”e de payla birlikte bile bu tarihe kadar gerekenden fazlası harcandı.
 - **“Her şey kontrol altında”** — eksi yok, uyarı yok. Blok boş kalmak yerine bunu gösterir.
 
 Tam olarak sıfır kalan kategoriler burada görünmez: plan kuruşu kuruşuna tuttu.
@@ -1459,7 +1582,7 @@ Tam olarak sıfır kalan kategoriler burada görünmez: plan kuruşu kuruşuna t
 Ayın en pahalı beş kategorisi: tutar, tüm harcamalardaki yüzdesi ve aynı uzunlukta bir çubuk.
 
 *Nasıl çalışır:*
-Ekran görüntüsünde “Kira”, Kasım ayı harcamalarının %76’sı: kira ayın 1’inde bir seferde ödenir, diğer harcamalar ise gün gün birikir. Ay sonuna doğru yüzdeler dengelenir.
+Ekran görüntüsünde “Kira”, Aralık ayı harcamalarının %76’sı: kira ayın 1’inde bir seferde ödenir, diğer harcamalar ise gün gün birikir. Ay sonuna doğru yüzdeler dengelenir.
 
 Geçen ayı görmek için kartı parmağınızla sağa, sonraki için sola kaydırın. Geçerli aya dönmek için — başka bir aya geçtiğinizde kartın başlığında beliren “Bugün” çipi.
 
@@ -1470,7 +1593,7 @@ Geçen ayı görmek için kartı parmağınızla sağa, sonraki için sola kayd�
 En yakın planlı ödemeler ve parası eksik hedefler — tarihe göre en fazla altı satır.
 
 *Nasıl çalışır:*
-Planlı ödemede takvim simgesi, hedefte bayrak vardır. Ekran görüntüsünde iki hedef var: “Kara gün fonu”na Kasım ayı sonuna kadar ₺28.114 eksik, “Seyahat ve tatil”e — ₺2.500. Sarı tutar, daha ne kadar konulması gerektiğidir.
+Planlı ödemede takvim simgesi, hedefte bayrak vardır. Ekran görüntüsünde iki hedef var: “Acil durum fonu”na Aralık ayı sonuna kadar ₺28.114 eksik, “Tatil”e — ₺2.500. Sarı tutar, daha ne kadar konulması gerektiğidir.
 
 Satırlara dokunulamaz: bir kategoriye para koymak için — [“Bütçe”](#budget) ekranı, planlı ödemeler için — “Ayarlar → PLANLAMA”.
 
@@ -1483,14 +1606,14 @@ Satırlara dokunulamaz: bir kategoriye para koymak için — [“Bütçe”](#bu
 *Nasıl çalışır:*
 Bir fiş gibi yukarıdan aşağıya okuyun:
 
-- **Ekim ayından devir** — geçen ay ne kadarının dağıtılmadığı.
-- **Kasım bütçesi** — bu ayın geliri: ekran görüntüsünde ₺35.000’lik iki maaş.
-- **Kasım ayında dağıtılan** — ne kadarının zarflara bölündüğü.
+- **Kasım ayından devir** — geçen ay ne kadarının dağıtılmadığı.
+- **Aralık bütçesi** — bu ayın geliri: ekran görüntüsünde ₺35.000’lik iki maaş.
+- **Aralık ayında dağıtılan** — ne kadarının zarflara bölündüğü.
 - **Dağıtılmadı** — toplam, ekranın üstündeki çipteki sayının aynısı.
 
-Çizginin altında “Plan” var: Aralık için şimdiden ne kadar olduğu, aylık ortalama gelir ve hedeflerinizin ayda ne kadar istediği, gelirin yüzdesiyle. Bazen başka satırlar da çıkar — geçen ayın aşımı, birikimden gelen para, ileriye ayrılan para; blok boş satırları gizler.
+Çizginin altında “Plan” var: Ocak için şimdiden ne kadar olduğu, aylık ortalama gelir ve hedeflerinizin ayda ne kadar istediği, gelirin yüzdesiyle. Bazen başka satırlar da çıkar — geçen ayın aşımı, birikimden gelen para, ileriye ayrılan para; blok boş satırları gizler.
 
-Kart iki yöne de kaydırılabilir, ileriye de: Aralık ayı için parayı daha Kasım ayında dağıtabilirsiniz.
+Kart iki yöne de kaydırılabilir, ileriye de: Ocak ayı için parayı daha Aralık ayında dağıtabilirsiniz.
 
 [“Özet” ekran görüntüsünde “Net varlık” bloğu]
 
@@ -1523,9 +1646,9 @@ Gelirinizin yüzde kaçını gelecekteki kendiniz için ayırdığınız — bir
 *Nasıl çalışır:*
 Kural eski ve basittir: her maaştan önce kendinize ödeyin, ancak sonra herkese. Olağan oran gelirin %10’udur.
 
-Ekran görüntüsünde Kasım ayında %11,2 ayrıldı — olağanın ₺850 üzerinde. Olağanın altındaysa yüzdenin altında bir tutarla birlikte “eksik” yazar.
+Ekran görüntüsünde Aralık ayında %11,2 ayrıldı — olağanın ₺850 üzerinde. Olağanın altındaysa yüzdenin altında bir tutarla birlikte “eksik” yazar.
 
-Hangi kategorilerin “biriktirilen” sayılacağı sizin seçiminiz: “Ayarlar → Bütçe → Önce kendine öde”. Genellikle birikimlerdir: “Kara gün fonu”, “Yatırımlar”. Hiçbiri seçili değilse blok olmaz.
+Hangi kategorilerin “biriktirilen” sayılacağı sizin seçiminiz: “Ayarlar → Bütçe → Önce kendine öde”. Genellikle birikimlerdir: “Acil durum fonu”, “Yatırımlar”. Hiçbiri seçili değilse blok olmaz.
 
 [“Özet” ekran görüntüsünde “Büyük harcamalar” bloğu]
 
@@ -1575,7 +1698,7 @@ Büyük harflerle — ayın 1’inden beri harcanan: ₺40.526. Sağda — olağ
 
 “Özet” ekranının en canlı bloğu: bütün bir ay tek kartta. Gözünüzü üzerinde gezdirin — hangi günlerin pahalı olduğunu, hangilerinin hiç harcama olmadan geçtiğini görürsünüz.
 
-[“Takvim” bloğu: Harcama, Gelir, Planlanan çipleri, Kasım ızgarası, bugün — 10. gün, “3 gün harcamasız”]
+[“Takvim” bloğu: Harcama, Gelir, Planlanan çipleri, Aralık ızgarası, bugün — 10. gün, “3 gün harcamasız”]
 
 (E)
 #### Modlar
@@ -1626,7 +1749,7 @@ Geçmişteki boş bir hücre, harcamasız bir gündür. O gün olan tek şey bir
 
 Aşağıdan bir sayfa kayarak gelir: başlıkta tarih ve günün toplamı, altında her işlem. Bölünmüş bir tutar parçalar halinde gösterilir: ekran görüntüsünde “Gratis” — market için ₺1.525 ve temizlik ürünleri için ₺625.
 
-[10 Kasım için gün sayfası: toplam −₺1.075,00, “Gratis”teki alışverişin iki parçası, Ahmet’in iadesi]
+[10 Aralık için gün sayfası: toplam −₺1.075,00, “Gratis”teki alışverişin iki parçası, Ahmet’in iadesi]
 
 Nasıl açılır: “Özet” ekranında “Takvim”i bulun ve istediğiniz günün sayısına dokunun — yukarıdaki ekran görüntüsünde bu, “bugün” olarak çevresi çizili olan 10’dur (G). Sayfa takvimin renklendirdiğini gösterir: “Harcama” modunda — günün harcamalarını, “Gelir” modunda — gelen parayı. İkisini birden görmek için takvim menüsünde “Gün sayfasında tüm gün”ü açın (F). Sayfayı kapatmak için aşağı kaydırın ya da dışına dokunun.
 
@@ -1682,7 +1805,7 @@ Harcamalarınız zaten son maaşla ödendiğine göre bu ayın şimdiki maaşa i
 
 1. Maaşı her zamanki gibi kaydedin: “+ İşlem” → “+ Gelen”, alıcı, tutar.
 2. “Kategori” alanına dokunun. “Gelir nereye yazılsın” sayfası açılır.
-3. “Aralık için gelir”i — gelecek ayı — seçin, “Kasım için gelir”i değil. Kaydedin.
+3. “Ocak için gelir”i — gelecek ayı — seçin, “Aralık için gelir”i değil. Kaydedin.
 
 İşlemin tarihi gerçek tarih olarak kalır — paranın geldiği gün. Yalnızca göründüğü bütçe ayı değişir. Zaten kaydettiğiniz bir maaş da aynı şekilde taşınır: açın ve kategorisini değiştirin.
 
@@ -1693,7 +1816,7 @@ Henüz zarflara bölmediğiniz maaşla. Onu taşımak, bu ayın “dağıtılmad
 ##### Bütçe nasıl değişir
 
 - **Bu ay** daha önce gelenle yaşar. Yeni maaş artık onun “dağıtılmadı” tutarına düşmez.
-- **Gelecek ay** parasını önceden alır. “Bütçe” ekranında “›” okuyla ileri gidin — maaş zaten onun “dağıtılmadı” tutarındadır ve zarfları ayın 1’inden önce doldurabilirsiniz. “Özet” ekranında, “Ay bütçesi”nde çizginin altında — “Aralık bütçesi” satırı.
+- **Gelecek ay** parasını önceden alır. “Bütçe” ekranında “›” okuyla ileri gidin — maaş zaten onun “dağıtılmadı” tutarındadır ve zarfları ayın 1’inden önce doldurabilirsiniz. “Özet” ekranında, “Ay bütçesi”nde çizginin altında — “Ocak bütçesi” satırı.
 - **Ayın 1’inde** bütün ay zaten ödenmiştir. Para her ödemeden sonra parça parça değil, ayın başında bir kez dağıtılır. Otomatik dağıtımdaki “Geçen ay dağıtılan” bunu tek dokunuşla yapar.
 - Ayın gelirine dayanan **“% gelir” hedefleri** ilk günden bellidir: ayın geliri geçen ay geldi.
 - **Raporlar** (“Gelirler ve giderler”, “Önce kendine öde”) böyle bir maaşı ayrıldığı ayda sayar.
@@ -1778,7 +1901,7 @@ Para geldi — üstte “dağıtılmadı” belirdi. Onu zarflara dağıtın.
 
 ##### Almadan önce bakın
 
-“Yeni spor ayakkabıya param yeter mi?” — “Giyim ve ayakkabı”nın yanındaki tutara bakın.
+“Yeni spor ayakkabıya param yeter mi?” — “Giyim”in yanındaki tutara bakın.
 
 ##### Kırmızıyı temizleyin
 
@@ -1818,9 +1941,9 @@ Tam ekran açmak için herhangi bir ekran görüntüsüne dokunun.
 5. **Grup** — benzer zarfların bulunduğu bir raf.
 
    *Nasıl çalışır:*
-   “Sabit giderler”, “Günlük giderler”… Sağda — bu grubun tüm zarflarında ne kadar olduğu. Grubu kenara katlamak için adına dokunun. Bir menü için basılı tutun: yeniden adlandırma, kategori ya da yeni grup ekleme, silme.
+   “Sabit giderler”, “Günlük”… Sağda — bu grubun tüm zarflarında ne kadar olduğu. Grubu kenara katlamak için adına dokunun. Bir menü için basılı tutun: yeniden adlandırma, kategori ya da yeni grup ekleme, silme.
 
-   “⋮” menüsünde “Gelirden yüzde”yi açın — grubun tutarının altında, ayın gelirinin yüzde kaçını onun tüm zarflarına birlikte koyduğunuzu görürsünüz. “Sabit giderler”in diyelim ki maaşınızın yarısını aldığını, “Günlük giderler”in üçte birini aldığını hemen görürsünüz. Yüzde, grup katlanmış olsa ya da bazı zarflar filtreyle gizlenmiş olsa bile gruptaki her zarfı sayar.
+   “⋮” menüsünde “Gelirden yüzde”yi açın — grubun tutarının altında, ayın gelirinin yüzde kaçını onun tüm zarflarına birlikte koyduğunuzu görürsünüz. “Sabit giderler”in diyelim ki maaşınızın yarısını aldığını, “Günlük”ün üçte birini aldığını hemen görürsünüz. Yüzde, grup katlanmış olsa ya da bazı zarflar filtreyle gizlenmiş olsa bile gruptaki her zarfı sayar.
 
 6. **Grubun yanındaki ⊕** — bu grupta yeni bir zarf.
 
@@ -1844,7 +1967,7 @@ Tam ekran açmak için herhangi bir ekran görüntüsüne dokunun.
    1. Sağdaki tutara dokunun.
    2. Tuş takımlı bir pencere açılır. Bakiyeyi değil, bu ay bu zarfa şimdiye kadar ne kadar ayırdığınızı gösterir.
    3. Yeni tutarı yazın — ilk rakam eskisinin yerine geçer. Üstüne mi eklemek istiyorsunuz? “+”ya dokunun, 875 yazın ve “=”.
-   4. Zarfın bir hedefi mi var? “Hedefe: …”ya dokunun — gereken tutar kendiliğinden dolar.
+   4. Zarfın bir hedefi mi var? “Tutarı …”ya dokunun — gereken tutar kendiliğinden dolar.
    5. “Tamam”a dokunun.
 
    Para üstteki “dağıtılmadı”dan gelir — o da tam aynı miktarda azalır.
@@ -1854,7 +1977,7 @@ Tam ekran açmak için herhangi bir ekran görüntüsüne dokunun.
    1. Kırmızı tutara dokunun.
    2. İki maddeli “Aşım: Market” sayfası açılır. “Bütçeyi değiştir”, “dağıtılmadı”dan doldurmak için bu zarfın tutar tuş takımını açar. “Başka kategoriden karşıla” diğer zarflardan para aktarır; bunun hakkında daha fazlası aşağıda.
    3. “Başka kategoriden karşıla”ya dokunun. Üstte — “Karşılanacak: ₺875”, altında — “Parayı nereden alacaksınız”: ilk satır “Dağıtılmadı”, sonra parası olan her zarf, her birinin bakiyesiyle.
-   4. Her satırda bir “… al” düğmesi var: uygulama oradan ne kadar alınabileceğini zaten hesapladı. Vazgeçebileceğiniz bir zarfın yanındakine dokunun. Örneğin “Eğlence ve hobiler”.
+   4. Her satırda bir “… al” düğmesi var: uygulama oradan ne kadar alınabileceğini zaten hesapladı. Vazgeçebileceğiniz bir zarfın yanındakine dokunun. Örneğin “Eğlence”.
    5. Bu tutarla bir tuş takımı açılır. Kabul edin — “… al”a dokunun. Daha az mı almak istiyorsunuz? Kendi tutarınızı yazın.
    6. Bir zarf yetmedi mi? Kalanı bir sonrakinden alın. Eksi temizlendiğinde sayfa “Aşım karşılandı!” der.
 
@@ -1949,7 +2072,7 @@ Her zarfa ayın gelirinin yüzde kaçını ayırdığınız.
 *Nasıl çalışır:*
 Tutarın yanında “%12” gibi bir etiket belirir: kira gelirin %40’ını, market %15’ini yer. Her grup, tutarının altında tüm zarfları için kendi toplam yüzdesini gösterir. Harcamalar yüzdeyi değiştirmez — yalnızca ne kadar ayırdığınız ve ayın gelirinin kendisi.
 
-**Yüzde neye göre sayılır.** Dağıttığınız tüm paraya göre değil, “Özet” ekranındaki “Ay bütçesi” kartının “Kasım bütçesi” satırına göre: bu aya ayrılan gelir. “Ekim ayından devir” buna dahil değildir. Geçen ayın artanını da dağıtın, yüzdeler gerçekte olduğundan yüksek çıkar ve birlikte %100’ü aşabilir. Dağıttığınızın ne kadarının bu ayın geliri, ne kadarının artan olduğunu aynı kartta görürsünüz ([“Özet”](#overview-blocks)).
+**Yüzde neye göre sayılır.** Dağıttığınız tüm paraya göre değil, “Özet” ekranındaki “Ay bütçesi” kartının “Aralık bütçesi” satırına göre: bu aya ayrılan gelir. “Kasım ayından devir” buna dahil değildir. Geçen ayın artanını da dağıtın, yüzdeler gerçekte olduğundan yüksek çıkar ve birlikte %100’ü aşabilir. Dağıttığınızın ne kadarının bu ayın geliri, ne kadarının artan olduğunu aynı kartta görürsünüz ([“Özet”](#overview-blocks)).
 
 **Kurulumdan hemen sonra:** kapalı. **Ayrıca bakın:** “Yüzdeye göre” otomatik dağıtım — “dağıtılmadı”ya dokunun.
 
@@ -1983,7 +2106,7 @@ Satırda “düzenle” ve “sil” düğmeleri yoktur. Bunun yerine zarfın sa
 | Sağa kaydırın | Solda kırmızı bir “Sil” düğmesi belirir. Tek bir alışverişi olmayan boş bir zarf “Kategori silinsin mi?” sorusundan sonra silinir. Harcama olduysa uygulama “Silinemez — işlemler var” der ve “Gizle”yi önerir: zarf listeden kaybolur, geçmişi kalır. Gizli bir zarfı geri getirmek için — “⋮” menüsü → “Gizli kategoriler”. |
 | Bir grubu basılı tutun | Grup menüsü: yeniden adlandırma, kategori ya da yeni grup ekleme, grubu silme. |
 
-“Kart ödemeleri” grubundaki zarflar kaydırılamaz: onları kredi kartının kendisi yönetir, içlerine para kendiliğinden ayrılır.
+“Kredi kartı borcu ödemeleri” grubundaki zarflar kaydırılamaz: onları kredi kartının kendisi yönetir, içlerine para kendiliğinden ayrılır.
 
 ## Hedefler {#goals}
 
@@ -1997,17 +2120,17 @@ Zarf “burada ne kadar var” sorusunu yanıtlar. Hedef ise “burada ne kadar 
 
 **“Yiyeceğe ayda ₺10.000 gidiyor”** — “Market” üzerinde bir “Aylık” hedef. Uygulama her ay o ₺10.000’yi ayırmanızı hatırlatır.
 
-**“Mart ayında tatil, ₺50.000 lazım”** — bir “Tarihe kadar” hedef. Uygulama tutarı aylara kendisi böler: Kasım ayında şu kadar, Aralık ayında şu kadar.
+**“Nisan ayında tatil, ₺50.000 lazım”** — bir “Tarihe kadar” hedef. Uygulama tutarı aylara kendisi böler: Aralık ayında şu kadar, Ocak ayında şu kadar.
 
-**“Kara gün fonunda ₺100.000 olmalı”** — bir “Bakiye” hedefi. Bir kısmını harcayın, uygulama geri koymanızı ister.
+**“Acil durum fonunda ₺100.000 olmalı”** — bir “Bakiye” hedefi. Bir kısmını harcayın, uygulama geri koymanızı ister.
 
 Hedefin kendisi para taşımaz: yalnızca sayar. Parayı zarfa siz koyarsınız — “Bütçe” ekranında ya da tek bir “Hedeflere dağıt” düğmesiyle (bunun hakkında daha fazlası [aşağıda](#goals-allocate)). Her kategorinin bir hedefi vardır.
 
 ### Ekranda ne nerede {#goals-screen}
 
-“Hedefler” ekranı “Bütçe”den açılır: “⋮” → “Hedefler”. Seçili ay için tüm kategoriler hedefleriyle birlikte buradadır. Ekran görüntüsü demo bütçede Kasım ayını gösteriyor: beş türden beş hedef.
+“Hedefler” ekranı “Bütçe”den açılır: “⋮” → “Hedefler”. Seçili ay için tüm kategoriler hedefleriyle birlikte buradadır. Ekran görüntüsü demo bütçede Aralık ayını gösteriyor: beş türden beş hedef.
 
-[Hedefler ekranı: Kasım 2026 ayı, özet Toplam 5 hedef, Aylık maliyet 63.589, Eksik 40.239; kategori grupları; Market — aylık 10.000, Ulaşıldı; Hediyeler — liste 4.375; Seyahat — tarihe kadar 50.000; Kara gün fonu — bakiye 100.000; Yatırımlar — % gelir 7.000]
+[Hedefler ekranı: Kasım 2026 ayı, özet Toplam 5 hedef, Bu ayki hedefler 63.589, Eksik 40.239; kategori grupları; Market — aylık 10.000, Ulaşıldı; Hediyeler — liste 4.375; Seyahat — tarihe kadar 50.000; Acil durum fonu — bakiye 100.000; Yatırımlar — % gelir 7.000]
 
 (1)
 **Ay** — “‹ ›” okları aylar arasında gezdirir, ada dokunmak bir ay seçici açar. Hedefler bu ay için hesaplanır. Geçerli aydan çıkın, altta bir “Bugün” düğmesi belirir.
@@ -2016,7 +2139,7 @@ Hedefin kendisi para taşımaz: yalnızca sayar. Parayı zarfa siz koyarsınız 
 **“⋮” menüsü** — hangi kategorilerin gösterileceği, ilerleme çubukları, ipuçları — [aşağıda](#goals-menu).
 
 (3)
-**Özet** — “Toplam” kaç hedef olduğudur. “Aylık maliyet” tüm hedeflerin bu ay ne kadar gerektirdiğidir. “Eksik” ne kadarının henüz konulmadığıdır.
+**Özet** — “Toplam” kaç hedef olduğudur. “Bu ayki hedefler” tüm hedeflerin bu ay ne kadar gerektirdiğidir. “Eksik” ne kadarının henüz konulmadığıdır.
 
 (4)
 **Grup** — “Bütçe”deki grupların aynısı. Adın altında — grubun kaç hedefi olduğu ve ne kadar eksik oldukları ya da “tamamı karşılandı”. Dokunmak grubu katlar.
@@ -2030,7 +2153,7 @@ Hedefin kendisi para taşımaz: yalnızca sayar. Parayı zarfa siz koyarsınız 
 *Nasıl çalışır:*
 İlk satır: kategori adı, hedefin türü (“aylık”, “tarihe kadar”, “bakiye”, “% gelir”, “liste”) ve hedef tutarı. İkincisi: bir çubuk — ne kadarının tamam olduğu — ve durum: yeşil bir bayrak ve “Ulaşıldı” ya da bir bayrak ve “… kaldı” — ne kadar ekleneceği. Üçüncüsü: hedefin koşulu sözcüklerle ve tamamlanma yüzdesi.
 
-Ekran görüntüsünde “Market” tamam: Kasım ayında zarfa ₺10.000 zaten ayrıldı. “Seyahat ve tatil”in ise bu ay ₺2.500 eksiği var — Mart ayına kadar ₺50.000’ye ulaşmak için ayda gereken bu kadar.
+Ekran görüntüsünde “Market” tamam: Aralık ayında zarfa ₺10.000 zaten ayrıldı. “Tatil”in ise bu ay ₺2.500 eksiği var — Nisan ayına kadar ₺50.000’ye ulaşmak için ayda gereken bu kadar.
 
 #### “⋮” menüsü {#goals-menu}
 
@@ -2083,7 +2206,7 @@ Hedefin türü, uygulamanın “bu ay ne kadar gerekiyor” sorusunu hesaplarken
 **Nasıl hesaplanır** — her ay aynı tutarı ayırmanız gerekir. Hedef, zarfta ne kadar kaldığına değil, **bu ay** zarfa ne kadar koyduğunuza bakar.
 
 *Nasıl çalışır:*
-“Market”, ayda ₺10.000. Kasım ayı için ₺10.000 koyun — yarısı harcanmış olsa bile hedef “Ulaşıldı” olur. Bu para zaten harcamak içindir. ₺6.750 koyun — “₺3.250 kaldı”.
+“Market”, ayda ₺10.000. Aralık ayı için ₺10.000 koyun — yarısı harcanmış olsa bile hedef “Ulaşıldı” olur. Bu para zaten harcamak içindir. ₺6.750 koyun — “₺3.250 kaldı”.
 
 Market, internet, ulaşım, abonelikler için.
 
@@ -2094,7 +2217,7 @@ Market, internet, ulaşım, abonelikler için.
 **Nasıl hesaplanır** — tutarın tamamından hâlâ eksik olan, bu ay da dahil kalan aylara bölünür. Bu, ayın katkısını verir.
 
 *Nasıl çalışır:*
-“Seyahat ve tatil”, Mart ayına kadar ₺50.000. Kasım ayının başında zarfta ₺18.750 var, yani ₺31.250 eksik. Mart ayına kadar, Kasım dahil, beş ay var — ayda ₺6.250. Kasım ayında ₺3.750 zaten ayrıldı — hedef “₺2.500 kaldı” diyor.
+“Tatil”, Nisan ayına kadar ₺50.000. Aralık ayının başında zarfta ₺18.750 var, yani ₺31.250 eksik. Nisan ayına kadar, Aralık dahil, beş ay var — ayda ₺6.250. Aralık ayında ₺3.750 zaten ayrıldı — hedef “₺2.500 kaldı” diyor.
 
 Bir ayı atlayın, eksik kalan geri kalan aylara yayılır ve katkı kendiliğinden büyür. Fazla koyun, sonraki katkılar küçülür.
 
@@ -2107,15 +2230,15 @@ Bir ayı atlayın, eksik kalan geri kalan aylara yayılır ve katkı kendiliğin
 **Nasıl hesaplanır** — zarfta her zaman bu tutar olmalıdır. Ayın başında ne kadar eksikse hedef onu ister.
 
 *Nasıl çalışır:*
-“Kara gün fonu”, ₺100.000. Zarfta şu anda ₺71.886 var — hedef “₺28.114 kaldı” diyor. Son tarih yok: yapabildiğinizde doldurun. Yedekten bir tamir için mi aldınız? Hedef yeniden geri koymanızı ister.
+“Acil durum fonu”, ₺100.000. Zarfta şu anda ₺71.886 var — hedef “₺28.114 kaldı” diyor. Son tarih yok: yapabildiğinizde doldurun. Yedekten bir tamir için mi aldınız? Hedef yeniden geri koymanızı ister.
 
 Acil durum fonu, ecza dolabı, araba tamiri yedeği için.
 
 #### “% gelir” — gelirin bir yüzdesini ayırın {#goals-percent}
 
-[Hedefi düzenle sayfası: Hedef türü % gelir, Gelirden yüzde %10, Bu ayın gelirinden seçili, Ortalama gelirden; Kasım geliri 70.000, Aylık hedef 7.000]
+[Hedefi düzenle sayfası: Hedef türü % gelir, Gelirden yüzde %10, Bu ayın gelirinden seçili, Ortalama gelirden; Aralık geliri 70.000, Aylık hedef 7.000]
 
-**Nasıl hesaplanır** — ayın hedefi, gelirin sizin belirlediğiniz yüzdesidir. Uygulama tutarı doğrudan sayfada gösterir: “Kasım 2026 geliri: ₺70.000,00 · Aylık hedef: ₺7.000,00”.
+**Nasıl hesaplanır** — ayın hedefi, gelirin sizin belirlediğiniz yüzdesidir. Uygulama tutarı doğrudan sayfada gösterir: “Aralık 2026 geliri: ₺70.000,00 · Aylık hedef: ₺7.000,00”.
 
 **“Bu ayın gelirinden”** — **zaten gelmiş** paradan hesaplanır. Maaşınızın ilk kısmı geldi — bir hedef; ikinci kısmı geldi — hedef büyüdü. Ayda gelir olmadığı sürece hedef sıfırdır ve tutturulmuş sayılır. **Varsayılan olarak:** bu seçilidir.
 
@@ -2127,13 +2250,13 @@ Acil durum fonu, ecza dolabı, araba tamiri yedeği için.
 
 Satırlardan oluşan bir hedef: kategorinin parasının bu ay nereye gideceğini yazın — hedef tutarı kendiliğinden toplanır. Her ayın kendi listesi vardır.
 
-[Hedefi düzenle sayfası: Hedef türü Liste, Kasım listesi: Annemin doğum günü 2.500, Pasta 1.000 — 1.075 kaydedildi, İş arkadaşı 875 — 600 kaydedildi · 2 işlem; Satır ekle; Kasım hedefi 4.375]
+[Hedefi düzenle sayfası: Hedef türü Liste, Aralık listesi: Annemin doğum günü 2.500, Pasta 1.000 — 1.075 kaydedildi, İş arkadaşı 875 — 600 kaydedildi · 2 işlem; Satır ekle; Aralık hedefi 4.375]
 
-[Hediyeler ve bayramlar kategori ekranı: Hedef kartı — listeye göre ayda 4.375; 2.625 daha dağıt; liste satırları]
+[Hediyeler kategori ekranı: Hedef kartı — listeye göre ayda 4.375; 2.625 daha dağıt; liste satırları]
 
 [Liste satırı sayfası: İş arkadaşı, Planlanan tutar 875; Kaydedildi 600 / 875, 600 olarak azalt; iki işlem — 500 ve 100; İşlem kaydet; Sil, Kaydet]
 
-**Satırlar** — “Hedef türü”nde “Liste”yi seçin, ayın satırları doğrudan sayfada belirir. “⊕ Satır ekle” — bir ad ve bir tutar. Altta — “Kasım hedefi”: tüm satırların toplamı. Satır olmadıkça “Kaydet” gridir.
+**Satırlar** — “Hedef türü”nde “Liste”yi seçin, ayın satırları doğrudan sayfada belirir. “⊕ Satır ekle” — bir ad ve bir tutar. Altta — “Aralık hedefi”: tüm satırların toplamı. Satır olmadıkça “Kaydet” gridir.
 
 **Kategori ekranında** — satırlar çubuğun altında, “Hedef” kartında yaşar. Onlarla orada çalışırsınız: düzenlemek için bir satıra dokunun, sola kaydırın — “Kayda geçir”, sağa kaydırın — “Sil” (alttaki mesajda “Geri al” ile).
 
@@ -2142,15 +2265,15 @@ Satırlardan oluşan bir hedef: kategorinin parasının bu ay nereye gideceğini
 *Nasıl çalışır:*
 Bir satır yeniden kaydedilebilir: bir alışveriş bazen birkaç ödemedir — lastikler, sonra montaj. Form planın kalanını yazar, satırın altında da tüm kayıtların toplamı ve sayısı görünür. Satırın sayfasında her işleme bir bağlantı ve “İşlem kaydet” vardır; “… olarak azalt” düğmesi planı kaydedilen tutara eşitler. Kaydedilmiş bir satır başka bir aya taşınamaz.
 
-**Başka bir aya taşıyın** — seçimi açmak için bir satırı basılı tutun. İstediklerinizi işaretleyin; altta — toplamları ve “⋮”: “Aralık ayına taşı”, “Başka bir aya taşı…”, “Sil”.
+**Başka bir aya taşıyın** — seçimi açmak için bir satırı basılı tutun. İstediklerinizi işaretleyin; altta — toplamları ve “⋮”: “Ocak ayına taşı”, “Başka bir aya taşı…”, “Sil”.
 
-**Yeni bir ay** — liste boş: “Aralık listesi boş” ve bir “Kasım satırlarını al · tutar” düğmesi: geçen ayın satırları kopyalanır (“kaydedildi” işaretleri olmadan), geçen ay da değişmez.
+**Yeni bir ay** — liste boş: “Ocak listesi boş” ve bir “Aralık satırlarını al · tutar” düğmesi: geçen ayın satırları kopyalanır (“kaydedildi” işaretleri olmadan), geçen ay da değişmez.
 
 ### Kategori ekranındaki “Hedef” kartı {#goals-card}
 
 “Bütçe” ekranında bir kategoriye dokunun — [ekranı](#category) açılır. Onun “Hedef” kartı ekranın ayı için hedefi gösterir ve ne kadar koymanız gerektiğini söyler.
 
-[Seyahat ve tatil kategori ekranı: özet, Hedef kartı — Mart tarihine kadar 50.000 biriktir, Bu ay 2.500 daha dağıt, Tutara göre / Tarihe göre anahtarı, Aylık ayır 10.000, kaydırıcı, Şu aya kadar biriktir Şubat 2027, Son tarihten 1 ay önce, Hedef tarihi yap]
+[Tatil kategori ekranı: özet, Hedef kartı — Nisan tarihine kadar 50.000 biriktir, Bu ay 2.500 daha dağıt, Tutara göre / Tarihe göre anahtarı, Aylık ayır 10.000, kaydırıcı, Şu aya kadar biriktir Mart 2027, Son tarihten 1 ay önce, Hedef tarihi yap]
 
 **Başlık** — hedefin açıklaması ve düzenlemek için bir kalem. Altında — bir çubuk ve “Bu ay … daha dağıt” ya da “Ayın hedefi tamamlandı”.
 
@@ -2159,7 +2282,7 @@ Bir satır yeniden kaydedilebilir: bir alışveriş bazen birkaç ödemedir — 
 *Nasıl çalışır:*
 Tahmin hiçbir şeyi kaydetmez: ekrandan çıkın, her şey eskisi gibidir. Yeni tarih hoşunuza mı gitti? “Hedef tarihi yap: …”ya dokunun, hedef onu alır.
 
-Ekran görüntüsünde: ayda ₺10.000 koyarak tatil parası Şubat ayında hazır olur — son tarihten bir ay önce.
+Ekran görüntüsünde: ayda ₺10.000 koyarak tatil parası Mart ayında hazır olur — son tarihten bir ay önce.
 
 **Hedef yok** — kartta tek bir düğme vardır, “Hedef ekle”. Planlanan bir ödeme varsa yanında bir “Planlı ödemeden: …” önerisi belirir.
 
@@ -2167,15 +2290,15 @@ Ekran görüntüsünde: ayda ₺10.000 koyarak tatil parası Şubat ayında haz�
 
 Maaşınız geldi — onu tek bir düğmeyle tüm hedeflere paylaştırın. “Bütçe” → “⋮” → “Hedeflere dağıt”.
 
-[Hedeflere dağıt penceresi: 3 kategoriye 5.750 — Hediyeler ve bayramlar +2.625, Seyahat ve tatil +2.500, Kara gün fonu +625; dağıtılmadan kalacak 0,00; İptal, Dağıt]
+[Hedeflere dağıt penceresi: 3 kategoriye 5.750 — Hediyeler +2.625, Tatil +2.500, Acil durum fonu +625; dağıtılmadan kalacak 0,00; İptal, Dağıt]
 
 **Ne yapar** — “dağıtılmadı”dan para alır ve hedefleri bu ay bir eksiği olan zarflara koyar. Önce planı gösterir — hangi zarfa ne kadar gidiyor; “Dağıt” bunu yapar, “İptal” hiçbir şeyi değiştirmez.
 
-**Hepsine yetmiyorsa** — hedefler sırayla, kategorilerin “Bütçe” ekranında dizildiği gibi yukarıdan aşağıya karşılanır, sonuncu da kalanı alır. Ekran görüntüsünde ₺5.750, “Hediyeler ve bayramlar” ve “Seyahat ve tatil” için tamamen yetti, “Kara gün fonu” ise ₺28.114’ün ₺625’ini aldı. Önemli olanı yukarıda tutun — sıra “Bütçe” ekranında değiştirilir: “⋮” → “Yeniden düzenlemeyi başlat”.
+**Hepsine yetmiyorsa** — hedefler sırayla, kategorilerin “Bütçe” ekranında dizildiği gibi yukarıdan aşağıya karşılanır, sonuncu da kalanı alır. Ekran görüntüsünde ₺5.750, “Hediyeler” ve “Tatil” için tamamen yetti, “Acil durum fonu” ise ₺28.114’ün ₺625’ini aldı. Önemli olanı yukarıda tutun — sıra “Bütçe” ekranında değiştirilir: “⋮” → “Yeniden düzenlemeyi başlat”.
 
 **Dağıtılacak bir şey yoksa** — “dağıtılmadı” boş — uygulama bunu söyler. Hedef yok — nerede belirleneceğini söyler. Tüm hedefler zaten tutturuldu — her biri için ne kadar ayrıldığını ve ne kadar gerektiğini gösterir.
 
-**Otomatik dağıtımda da aynısı** — “Bütçe” başlığındaki “dağıtılmadı”ya dokunun — “Eksik” modu aynı şeyi yapar. “Bütçe” ekranındaki kategori tutarı hesap makinesinde de bir “Hedefe: …” düğmesi var — tam olarak eksik olanı doldurur.
+**Otomatik dağıtımda da aynısı** — “Bütçe” başlığındaki “dağıtılmadı”ya dokunun — “Eksik” modu aynı şeyi yapar. “Bütçe” ekranındaki kategori tutarı hesap makinesinde de bir “Tutarı …” düğmesi var — tam olarak eksik olanı doldurur.
 
 ### Hedefler başka nerede görünür {#goals-elsewhere}
 
@@ -2225,7 +2348,7 @@ Ekran kaydırılır: üstte özet, sonra “Hedef”, “Not” ve “Harcama e�
 
 3. **Ay** — “‹ ›” aylar arasında gezdirir: geçmiş ve gelecek, sınırsız. Ayrıntılar — [aşağıda](#category-months).
 
-4. **“… ayından itibaren”** — zarfta geçen aydan ne kadar kaldığı.
+4. **“Önceki aydan devir (…)”** — zarfta geçen aydan ne kadar kaldığı.
 
 5. **“… için planlanan”** — bu ay bu zarfa ne kadar ayırdığınız. Tutarın altında küçük harflerle — bunun ayın gelirinin yüzde kaçı olduğu. Tutara dokunun — hesap makinesi açılır, “Bütçe” satırındakiyle aynı.
 
@@ -2251,11 +2374,11 @@ Ekran kaydırılır: üstte özet, sonra “Hedef”, “Not” ve “Harcama e�
 
 Özetin dört satırı tek bir formülde toplanır:
 
-**“… ayından itibaren”** + **“Planlanan”** − **“Harcanan”** = **“Kullanılabilir”**
+**“Önceki aydan devir (…)”** + **“Planlanan”** − **“Harcanan”** = **“Kullanılabilir”**
 
 ##### Artı sonraki aya devreder, eksi devretmez
 
-Hepsini harcamadınız mı? Kalan zarfta kalır ve gelecek ay “… ayından itibaren” satırında görünür. Olandan fazlasını mı harcadınız? Bu ay “Kullanılabilir” kırmızıdır. Ay değişince eksi sıfırlanır: gelecek ay “… ayından itibaren” 0 olur.
+Hepsini harcamadınız mı? Kalan zarfta kalır ve gelecek ay “Önceki aydan devir (…)” satırında görünür. Olandan fazlasını mı harcadınız? Bu ay “Kullanılabilir” kırmızıdır. Ay değişince eksi sıfırlanır: gelecek ay “Önceki aydan devir (…)” 0 olur.
 
 *Nasıl çalışır:*
 Sıfırlanan eksinin nereye gittiği nasıl ödediğinize bağlıdır. Nakitle ya da banka kartıyla — gelecek ayın “dağıtılmadı” tutarını azaltır. Kredi kartıyla — kart borcuna dönüştü. Ayrıntılar [“Bütçe”](#budget) makalesinde.
@@ -2276,9 +2399,9 @@ Bu kategoriye neyin ait olduğunu, ne için biriktirdiğinizi, ne üzerinde anla
 
 Bu kategoriden genelde ne kadar çıktığı. Bu aydan önceki 12 tam ayı sayar; geçerli ay henüz bitmediği için dahil edilmez. Harcamalar iadelerden sonradır.
 
-[Büyük alışverişler kategorisi için Harcama eğilimleri kartı: Etkin bir aydaki ortalama 12.000, Ortalama aylık harcama 2.400, geçen ay harcanan 0]
+[Büyük alışverişler kategorisi için Harcama eğilimleri kartı: Etkin bir aydaki ortalama 12.000, Aylık ortalama 2.400, geçen ay harcanan 0]
 
-**“Ortalama aylık harcama”** — harcamasız aylar da sayılarak ayda ortalama ne kadar çıktığı. Zarf eksiye düşmesin diye her ay ayırmaya değer tutar budur.
+**“Aylık ortalama”** — harcamasız aylar da sayılarak ayda ortalama ne kadar çıktığı. Zarf eksiye düşmesin diye her ay ayırmaya değer tutar budur.
 
 **“Etkin bir aydaki ortalama”** — yalnızca harcamalı aylar üzerinden ortalama. Her ay harcama olmadığında görünür: ekran görüntüsünde “Büyük alışverişler” alışveriş olan bir ayda ₺12.000, tüm aylarda ortalama ₺2.400.
 
@@ -2341,9 +2464,9 @@ Yalnızca kategorinin hiç işlemi yoksa. O zaman “Kategori silinsin mi?” so
 
 #### Yeniden adlandırma ve başka bir gruba taşıma {#category-edit}
 
-[Kategoriyi düzenle sayfası: Ad Market, Grup Günlük giderler, Sil ve Kaydet düğmeleri]
+[Kategoriyi düzenle sayfası: Ad Market, Grup Günlük, Sil ve Kaydet düğmeleri]
 
-[Grup sayfası: Sabit giderler, Günlük giderler, Ara sıra giderler, Birikim]
+[Grup sayfası: Sabit giderler, Günlük, Seyrek harcamalar, Birikim]
 
 (E)
 ##### “Ad”
@@ -2356,7 +2479,7 @@ Kategorinin yeni adı. İşlemler, hedef ve para onunla kalır.
 Grup listesini açmak için dokunun. Başka birini seçin ve “Kaydet”e dokunun: kategori parası ve geçmişiyle birlikte o grubun sonuna taşınır.
 
 *Nasıl çalışır:*
-“Kart ödemeleri” grubundaki kategorilerde bu alan yoktur: gruplarını uygulama yönetir.
+“Kredi kartı borcu ödemeleri” grubundaki kategorilerde bu alan yoktur: gruplarını uygulama yönetir.
 
 (G)
 ##### “Sil”
@@ -2371,6 +2494,17 @@ Menüdeki “Kategoriyi sil” ile aynı.
 4. “Kaydet”.
 
 Aynısını doğrudan “Bütçe” ekranında da yapabilirsiniz: kategori satırını sola kaydırın → “Düzenle”.
+
+#### İki kategoriyi birleştirmek {#category-merge}
+
+Ayrı bir komut yok: işlemler taşınır, sonra boşalan kategori silinir.
+
+1. “İşlemler” → “⋮” → “Filtre” → “Kategori” — taşıyacağınız kategoriyi seçin. “Uygula”.
+2. “⋮” → “İşlem seçimi”, sonra “Tümü”.
+3. Alttaki toplamın yanındaki “⋮” → “Kategori” — nereye toplanacağını seçin.
+4. Eski kategoriyi açın: “⋮” → “Kategoriyi sil”.
+
+**Kategoriler içe aktarmadan geldiyse**, geçmiş aylarda “Planlanan” vardır. Bu eski kategoride kalır: silindikten sonra o para “dağıtılmadı”a döner, yenisi de o aylarda aşım gösterir. Bu yüzden kategorileri içe aktarırken birleştirmek daha iyidir — “Kategoriler” sayfasında dosyanın iki kategorisi için aynısını seçin.
 
 ### Tablette {#category-tablet}
 
@@ -2552,9 +2686,9 @@ Böylece 300 KB’lık tek bir fiş fotoğrafı yedeklerde neredeyse 6 MB, yüz 
 Tek bir alışveriş — birkaç kategori. Formda kategori listesindeki “Tutarı böl”dür; işlem kartında parçalar “BÖLME” başlığı altında durur.
 
 *Nasıl çalışır:*
-Ekran görüntüsündeki “Gratis”te tek bir ödemeyle ₺2.150 ödediniz, ama hem yiyecek hem temizlik ürünü aldınız. Hepsini “Market”e kaydetseydiniz market zarfı fazladan ₺625 küçülürdü, “Ev gereçleri” ise el değmeden kalırdı — ve bütçe yalan söylemeye başlardı.
+Ekran görüntüsündeki “Gratis”te tek bir ödemeyle ₺2.150 ödediniz, ama hem yiyecek hem temizlik ürünü aldınız. Hepsini “Market”e kaydetseydiniz market zarfı fazladan ₺625 küçülürdü, “Temizlik” ise el değmeden kalırdı — ve bütçe yalan söylemeye başlardı.
 
-Bu yüzden tutar bölünür: “Market”e ₺1.525, “Ev gereçleri”ne ₺625. Akışta böyle bir işlemin her parça için bir çipi, kartında da bir “BÖLME” bölümü vardır. Tutarı işlem formunda kategori seçerken bölebilirsiniz.
+Bu yüzden tutar bölünür: “Market”e ₺1.525, “Temizlik”ne ₺625. Akışta böyle bir işlemin her parça için bir çipi, kartında da bir “BÖLME” bölümü vardır. Tutarı işlem formunda kategori seçerken bölebilirsiniz.
 
 ##### Kasada nakit çekmek de bir bölmedir
 
@@ -2673,7 +2807,7 @@ Satırda “düzenle” ve “sil” düğmeleri yoktur — okumayı engellemesi
 [“Migros” işlem kartı: tutar, alıcı, kategori, hesap, tarih, e-fiş, not, “yazlık” etiketi, fiş fotoğrafı, “Tekrarla”, “Düzenle”, “Planlı ödeme oluştur” düğmeleri]
 **Fişli ve fotoğraflı bir alışveriş.**
 
-[“Gratis” bölünmüş kartı: bölme parçaları — Market ₺1.525 ve Ev gereçleri ₺625]
+[“Gratis” bölünmüş kartı: bölme parçaları — Market ₺1.525 ve Temizlik ₺625]
 **Bölünmüş bir tutar.** Altta — bölme parçaları.
 
 - **Üstte büyük** — işaretli tutar: eksi gider, artı gelirdir.
@@ -2701,7 +2835,7 @@ On rapor: paranızın nereye gittiği, harcamaların nasıl değiştiği, geliri
 
 Ekranda her seferinde bir rapor. Üstte hangi rapor ve hangi dönem, altında raporun kendisi. Uygulama raporu ve dönemi hatırlar: “Harcama eğilimi”ni altı aylık açın, bir dahaki sefere o açılır.
 
-[Eylül — Kasım için Para nereye gitti raporu: halka, toplam 147.333, kategori listesi]
+[Ekim — Aralık için Para nereye gitti raporu: halka, toplam 147.333, kategori listesi]
 
 1. **Rapor adı** — tüm raporların listesini açmak için dokunun (aşağıdaki ekran görüntüsü).
 
@@ -2710,7 +2844,7 @@ Ekranda her seferinde bir rapor. Üstte hangi rapor ve hangi dönem, altında ra
    *Nasıl çalışır:*
    “Kira” kategorisini kapatın — harcama raporlarından kaybolur ve günlük harcamalarınızın resmi netleşir. Filtreler her bütçe için hatırlanır.
 
-3. **Dönem** — “‹ ›” okları pencereyi bir ay geri ya da ileri kaydırır, yazıya dokunmak dönem seçiciyi açar: bir ay, 3, 6, 12 ay, yılbaşından bugüne ya da kendi aralığınız.
+3. **Dönem** — “‹ ›” okları pencereyi bir ay geri ya da ileri kaydırır, yazıya dokunmak dönem seçiciyi açar: bir ay, 3, 6, 12 ay, yılbaşından bugüne ya da kendi aralığınız. Çip süreyi, ay düğmesi konumu belirler: tek ay ve yılbaşından bugüne tek düğmedir; 3, 6 ve 12 ayda bir ucu seçmek diğerini de kaydırır; iki serbest tarih yalnızca özel aralıkta vardır.
 
    *Nasıl çalışır:*
    Geçerli aydan mı uzaklaştınız? Geri dönmek için yanında “Bugün” belirir. Her raporun kendi dönemi vardır: harcamalara aylık, eğilime yıllık bakmak kullanışlıdır.
@@ -2721,7 +2855,7 @@ Ekranda her seferinde bir rapor. Üstte hangi rapor ve hangi dönem, altında ra
 
 Başlıktaki “⋮” menüsü: sekmenin “İpuçları” ve “Bilgi bankası” — sitede ekrandaki raporun makalesini açar.
 
-[Rapor seçme sayfası: Harcamalar, Para hareketi, Varlık bölümleri]
+[Rapor seçme sayfası: Harcamalar, Para hareketi, Net varlık bölümleri]
 **Rapor seçimi.** Üç bölüm — raporun yanıtladığı soruya göre.
 
 [Rapor filtreleri sayfası: Dönem, Kategoriler, Hesaplar, Etiketler]
@@ -2763,7 +2897,7 @@ Kira ve faturalar olmadan günlük harcamaları mı görmek istiyorsunuz? Onlar�
 
 Harcamalarınız artıyor mu, azalıyor mu — aylara göre, ortalama ve bir eğilim çizgisiyle.
 
-[Harcama eğilimi Haziran — Kasım: aylara göre sütunlar, seyir, eğilim ve ortalama çizgileri, Dönem toplamı 289.773]
+[Harcama eğilimi Temmuz — Aralık: aylara göre sütunlar, seyir, eğilim ve ortalama çizgileri, Dönem toplamı 289.773]
 
 (•)
 #### Üstte
@@ -2802,7 +2936,7 @@ Artık rapor yalnızca faturalarla ilgili: ayda ortalama ₺2.432, faturalar ayd
 
 #### En çok ödenen alıcılar {#reports-r-payees}
 
-“Para nereye gitti”nin aynısı, ama alıcıya göre: en çok kime ödüyorsunuz.
+“Para nereye gitti”nin aynısı, ama alıcıya göre: en çok kime ödüyorsunuz — ya da para kimden geliyor.
 
 [En çok ödenen alıcılar: halka, Ev sahibi 90.000, Migros, IKEA, BİM]
 
@@ -2812,15 +2946,25 @@ Artık rapor yalnızca faturalarla ilgili: ayda ortalama ₺2.432, faturalar ayd
 Halka, baloncuklar ya da kutucuklar — bu rapor kendi seçimini tutar.
 
 (•)
+#### Harcama ve gelir
+
+“Harcama” ve “Gelir” çipleri görünüm simgelerinin solundadır. “Gelir”, dönemde size kimin ne kadar ödediğini gösterir. Yalnızca gelir olarak kaydedilen para sayılır: iade gelir değildir. İkisi de olan alıcı iki listede de yer alır. Rapor seçiminizi hatırlar.
+
+(•)
+#### Dönem toplamı
+
+Baloncuk ve karolarda toplam listenin ilk satırıdır, halkada ise ortasında.
+
+(•)
 #### Dokunma
 
-Bir satır ya da bir dilim alıcı ekranını açar: onunla tüm harcamalar, kategoriye ve aya göre ([“Alıcılar ve etiketler”](#payees-tags) makalesi).
+Bir satır ya da bir dilim alıcı ekranını açar: onunla tüm harcamalar ya da ondan gelen tüm para, kategoriye ve aya göre ([“Alıcılar ve etiketler”](#payees-tags) makalesi).
 
 #### Sapma {#reports-r-deviation}
 
 Bu ay nerede olağandan fazla ya da az harcadığınız — bir bakışta. Karşılaştırma, dönemden önceki 12 ayınızla yapılır: devam eden ay, geçmiş ayların ayın 1’inden bugünkü tarihe kadarki aynı günleriyle; birkaç aylık bir dönem ise ay sayısıyla çarpılmış olağan bir ayla karşılaştırılır.
 
-[Kasım için Sapma: kategorilere göre kutucuklar, renk olağandan fazla mı az mı olduğunu gösterir]
+[Aralık için Sapma: kategorilere göre kutucuklar, renk olağandan fazla mı az mı olduğunu gösterir]
 
 (•)
 #### Kutucuklar
@@ -2830,7 +2974,7 @@ Kutucuğun büyüklüğü ne kadar harcandığı, rengi olağandan ne kadar fazl
 (•)
 #### “Genelde”
 
-Yıl içindeki geçmiş aylarınızın ortası: alışılmadık derecede pahalı tek bir ay onu kaydırmaz. Geçerli ay için — “bu tarihe kadar genelde”: 10 Kasım, geçmiş ayların aynı günleriyle karşılaştırılır.
+Yıl içindeki geçmiş aylarınızın ortası: alışılmadık derecede pahalı tek bir ay onu kaydırmaz. Geçerli ay için — “bu tarihe kadar genelde”: 10 Aralık, geçmiş ayların aynı günleriyle karşılaştırılır.
 
 (•)
 #### Sözcüklerle özet
@@ -2928,7 +3072,7 @@ Dönem sonundaki yaş — “Özet” ekranındaki sayının aynısı.
 
 Tamponunuzun büyüyüp büyümediğini görürsünüz. Yukarı giden bir çizgi, “maaştan maaşa”dan gitgide uzaklaştığınız anlamına gelir. Sayının ne anlama geldiği ve nasıl hesaplandığı — [“Özet”](#overview) makalesinin “Paranın yaşı ayrıntılı” bölümünde.
 
-### Varlık {#reports-capital}
+### Net varlık {#reports-capital}
 
 Sahip olduğunuz ve borçlu olduğunuz her şey.
 
@@ -2958,6 +3102,8 @@ Kredi kartlarına ne kadar borçlu olduğunuz — ve borcun büyüyüp büyümed
 #### Üstteki sayı
 
 Dönem sonunda tüm kredi kartlarındaki borç ve dönem içinde ne kadar büyüdüğü ya da küçüldüğü.
+
+Bir karttaki fazla ödeme başka bir kartın borcunu azaltmaz: karttaki para sizindir, bankaya ise hâlâ borçlusunuz. Fazla ödeme [Net varlık](#reports-r-networth) raporunda varlıklar arasında görünür.
 
 (•)
 #### Ne zaman görürsünüz
@@ -3020,11 +3166,11 @@ Tam ekran açmak için herhangi bir ekran görüntüsüne dokunun.
 6. **“KREDİ KARTLARI”** — kredi kartları için ayrı bir bölüm. Kırmızı toplam, bankaya ne kadar borçlu olduğunuzdur. Uygulama her kredi kartı için “Bütçe” ekranında kendiliğinden özel bir kategori oluşturur — ona dokunmayın.
 
    *Nasıl çalışır:*
-   Kredi kartı harcamaları, banka kartı harcamaları gibi zarfları küçültür. Ama kartı kapatacak parayı uygulama kendisi ayırır — “Bütçe” ekranındaki “Kart ödemeleri” grubuna. Kredi kartı ödemesi, banka kartınızdan kredi kartına bir transferdir.
+   Kredi kartı harcamaları, banka kartı harcamaları gibi zarfları küçültür. Ama kartı kapatacak parayı uygulama kendisi ayırır — “Bütçe” ekranındaki “Kredi kartı borcu ödemeleri” grubuna. Kredi kartı ödemesi, banka kartınızdan kredi kartına bir transferdir.
 
-   **Özel kategori.** “Kredi kartı” türünde bir hesap oluşturduğunuzda uygulama “Bütçe” ekranında, “Kart ödemeleri” grubunda kartla aynı adlı bir kategori oluşturur. Adının altında “Kart borcu …” yazar. Uygulama ödeme için parayı ona ayırır: kredi kartıyla ₺875 harcadınız — alışverişin zarfından buraya ₺875 geçti.
+   **Özel kategori.** “Kredi kartı” türünde bir hesap oluşturduğunuzda uygulama “Bütçe” ekranında, “Kredi kartı borcu ödemeleri” grubunda kartla aynı adlı bir kategori oluşturur. Adının altında “Kart borcu …” yazar. Uygulama ödeme için parayı ona ayırır: kredi kartıyla ₺875 harcadınız — alışverişin zarfından buraya ₺875 geçti.
 
-   **Bu kategoriye dokunmayın** — zaten uygulama da izin vermez: yeniden adlandırılamaz, silinemez ya da başka bir gruba taşınamaz; “Kart ödemeleri” grubuna da kendi kategorinizi ekleyemezsiniz. Uygulama bu kartın borcunu onunla sayar. Kartı “Hesaplar” ekranında yeniden adlandırın — kategori kendini yeniden adlandırır. Kartı başka bir türe çevirin — kategori kaybolur, parası da “dağıtılmadı”ya döner.
+   **Bu kategoriye dokunmayın** — zaten uygulama da izin vermez: yeniden adlandırılamaz, silinemez ya da başka bir gruba taşınamaz; “Kredi kartı borcu ödemeleri” grubuna da kendi kategorinizi ekleyemezsiniz. Uygulama bu kartın borcunu onunla sayar. Kartı “Hesaplar” ekranında yeniden adlandırın — kategori kendini yeniden adlandırır. Kartı başka bir türe çevirin — kategori kaybolur, parası da “dağıtılmadı”ya döner.
 
    Onunla ilgili bir şey yine de sizindir: **kartın siz takibe başlamadan önceki borcu**. Uygulama onun için para ayırmaz — kapatmak için bu kategoriye, her zarf gibi, azar azar ya da bir seferde para koyarsınız.
 
@@ -3050,7 +3196,7 @@ Yeni bir hesap türüne göre kendi bölümüne kendiliğinden düşer: “Nakit
 
 Yeni bir hesap ve listenin nasıl gösterileceği.
 
-[“Hesaplar” ekranının “⋮” menüsü: Hesap ekle, Yürüyen bakiyeler, Yeniden düzenlemeyi başlat, Gizli hesaplar, İpuçları, Bilgi bankası]
+[“Hesaplar” ekranının “⋮” menüsü: Hesap ekle, İşlem sonrası bakiyeler, Yeniden düzenlemeyi başlat, Gizli hesaplar, İpuçları, Bilgi bankası]
 
 (F)
 #### Hesap ekle
@@ -3065,12 +3211,12 @@ Yeni bir kart, cüzdan ya da mevduat.
 5. Kaydedin. Tutar başlangıç bakiyesi olur. Nakit ve banka hesabı için doğrudan “Bütçe” ekranındaki “dağıtılmadı”ya gider — onu zarflara dağıtın.
 
 (G)
-#### Yürüyen bakiyeler
+#### İşlem sonrası bakiyeler
 
 Her işlemden sonraki bakiyeyi gösterin — tüm hesaplar için birden.
 
 *Nasıl çalışır:*
-Tek bir hesabın menüsündeki “Yürüyen bakiye”nin aynısı, yalnızca hepsi için. **Kurulumdan hemen sonra:** kapalı.
+Tek bir hesabın menüsündeki “İşlem sonrası bakiye”nin aynısı, yalnızca hepsi için. **Kurulumdan hemen sonra:** kapalı.
 
 (H)
 #### Yeniden düzenlemeyi başlat
@@ -3113,7 +3259,7 @@ Hesap satırında düğme yoktur. Dokunun, basılı tutun ya da yana kaydırın.
 
 Hesap satırının, addan yer çalmasın diye kendi “⋮” menüsü yoktur. Menü, parmağınızın olduğu yerde uzun basışla açılır. Aynı maddeler hesabın kendi ekranındaki “⋮” menüsünde de var.
 
-[Uzun basışta hesap menüsü: Bakiye mutabakatı, Yürüyen bakiye, Hesabı gizle, Hesabı düzenle, Hesabı sil]
+[Uzun basışta hesap menüsü: Bakiye mutabakatı, İşlem sonrası bakiye, Hesabı gizle, Hesabı düzenle, Hesabı sil]
 
 (A)
 #### Bakiye mutabakatı
@@ -3130,12 +3276,12 @@ Uygulamanın ve bankanın aynı şeyi gösterdiğini kontrol edin.
 Kilitli işlemler kontrol edilmiş sayılır: birini düzenlemek onay ister, mutabık olan yanlışlıkla kaymasın diye.
 
 (B)
-#### Yürüyen bakiye
+#### İşlem sonrası bakiye
 
 Bu hesabın her işleminin altında, ondan sonra hesapta ne kadar olduğunu gösterin.
 
 *Nasıl çalışır:*
-Bakiyenin banka dökümünden nerede ayrıldığını bulmak için kullanışlıdır: işlemleri gezin ve bakiyeleri satır satır karşılaştırın. Yalnızca bu hesap için açılır; hepsi için birden — “⋮” menüsündeki “Yürüyen bakiyeler”.
+Bakiyenin banka dökümünden nerede ayrıldığını bulmak için kullanışlıdır: işlemleri gezin ve bakiyeleri satır satır karşılaştırın. Yalnızca bu hesap için açılır; hepsi için birden — “⋮” menüsündeki “İşlem sonrası bakiyeler”.
 
 (C)
 #### Hesabı gizle
@@ -3234,7 +3380,7 @@ Telefonun normal klavyesi tutarlar için kullanışsızdır: küçük rakamlar, 
 Kesirli kısmın nasıl yazılacağı size kalmış.
 
 *Nasıl çalışır:*
-**Virgülle** — hesap makinesi gibi: 12, virgül, 50, 12,50’dir. Kuruşları yazarken virgül tuşu vurguludur.
+**Ondalık ayırıcıyla** — hesap makinesi gibi: 12, virgül, 50, 12,50’dir. Kuruşları yazarken virgül tuşu vurguludur.
 
 **Kuruştan** — kart terminali gibi: 1250, 12,50’dir. Tuş takımında virgül yerine bir “00” tuşu vardır: “3”, “00”, “00”, 300,00’dür.
 
@@ -3342,19 +3488,21 @@ Tek bir alışveriş — birkaç kategori. [Aşağıda](#entry-split) anlatılı
 
 Nakit çektiniz, kredi kartını ödediniz, mevduata para aktardınız — bu harcama değil, paranın yer değiştirmesidir. Böyle işlemleri transfer olarak kaydedin, yoksa bütçe onları gider sayar.
 
-[Vadesiz hesaptan çıkış olarak kaydedilen 7.500’lük transfer: Giden, Transfer: Visa, hesap Vadesiz hesap, kırmızı parıltı]
+[Vadesiz hesaptan çıkış olarak kaydedilen 7.500’lük transfer: Giden, Nereye: Visa, hesap Vadesiz hesap, kırmızı parıltı]
 **1. yol.** Vadesiz hesaptan çıkış: “Giden”.
 
-[Aynı 7.500’lük transfer Visa’ya giriş olarak kaydedilmiş: Gelen, Transfer: Vadesiz hesap, hesap Visa, yeşil parıltı]
+[Aynı 7.500’lük transfer Visa’ya giriş olarak kaydedilmiş: Gelen, Nereden: Vadesiz hesap, hesap Visa, yeşil parıltı]
 **2. yol.** Visa’ya giriş: “Gelen”.
 
 (E)
-#### Nereye — “Alıcı” alanında
+#### Diğer hesap — “Alıcı” alanında
 
-“Transferler” bölümünde bir hesap seçin. Formun başlığı griye döner.
+“Alıcı”ya dokunun ve “Transferler” bölümünde bir hesap seçin. Alan, üstteki anahtara göre “Nereye” ya da “Nereden” olur; formun başlığı griye döner.
 
 *Nasıl çalışır:*
 Ekran görüntüsü bir kredi kartı ödemesini gösteriyor: “Vadesiz hesap”tan “Visa”ya ₺7.500. Akışta iki satır belirir: vadesiz hesapta bir eksi, kredi kartında bir artı.
+
+Fikrinizi mi değiştirdiniz? Alandaki ✕ transferi kaldırır: alan ve kategori boşalır; işlem, üstte hangisi seçiliyse ona göre gider ya da gelir olur: “Giden” veya “Gelen”.
 
 (F)
 #### “Kategori gerekmiyor”
@@ -3370,7 +3518,7 @@ Para hâlâ sizin — yalnızca yer değiştirdi. “Bütçe” ekranındaki zar
 Yön, “Hesap” alanındaki hesabın bakış açısındandır.
 
 *Nasıl çalışır:*
-**“Giden”** — para bu hesaptan “Alıcı” alanındaki hesaba çıkar. Tutarın arkasında hafif kırmızı bir daire parlar. **“Gelen”** — para “Alıcı”daki hesaptan bu hesaba gelir. Daire yeşildir. Transferin başlığı her durumda gridir.
+**“Giden”** — para bu hesaptan “Nereye” alanındaki hesaba çıkar. Tutarın arkasında hafif kırmızı bir daire parlar. **“Gelen”** — para “Nereden” alanındaki hesaptan bu hesaba gelir. Daire yeşildir. Transferin başlığı her durumda gridir.
 
 (!)
 #### Tek transfer — iki kayıt yolu
@@ -3378,8 +3526,8 @@ Yön, “Hesap” alanındaki hesabın bakış açısındandır.
 “Vadesiz hesap”tan “Visa”ya ₺7.500’lük bir ödeme iki taraftan da kaydedilebilir. Sonuç aynıdır.
 
 *Nasıl çalışır:*
-1. **Vadesiz hesaptan çıkış** (soldaki ekran görüntüsü): “Hesap” — Vadesiz hesap, “Alıcı” — “Transfer: Visa”, “Giden”, kırmızı parıltı.
-2. **Kredi kartına giriş** (sağdaki ekran görüntüsü): “Hesap” — Visa, “Alıcı” — “Transfer: Vadesiz hesap”, “Gelen”, yeşil parıltı.
+1. **Vadesiz hesaptan çıkış** (soldaki ekran görüntüsü): “Hesap” — Vadesiz hesap, “Nereye” — Visa, “Giden”, kırmızı parıltı.
+2. **Kredi kartına giriş** (sağdaki ekran görüntüsü): “Hesap” — Visa, “Nereden” — Vadesiz hesap, “Gelen”, yeşil parıltı.
 
 Her iki durumda da akışta aynı iki satır belirir: Vadesiz hesapta −7.500 ve Visa’da +7.500, ikisi de transfer simgesiyle. Hangisi kolayınıza gelirse onu seçin: vadesiz hesabın dökümünü karşılaştırıyorsanız vadesizden çıkış olarak kaydedin; bankanızın uygulaması “kredi kartı ödemesi alındı” diyorsa karta giriş olarak kaydedin. Bir hesap ekranından form o hesapla kendiliğinden açılır.
 
@@ -3391,13 +3539,13 @@ Her iki durumda da akışta aynı iki satır belirir: Vadesiz hesapta −7.500 v
 Lira kartından avro hesabına — form dönüştürmeyi kendisi önerir.
 
 *Nasıl çalışır:*
-Alıcının altında alanlar belirir: “Yatan” — ikinci hesaba ne kadar geldiği — ve kurun yönünü çeviren bir düğmeyle “Kur”. Tutarı değiştirin, “Yatan” yeniden hesaplanır; kuru değiştirin — aynısı; “Yatan”ı girin — kur yeniden hesaplanır.
+Alıcının altında alanlar belirir: “Hesaba geçecek tutar” — ikinci hesaba ne kadar geldiği — ve kurun yönünü çeviren bir düğmeyle “Kur”. Tutarı değiştirin, “Hesaba geçecek tutar” yeniden hesaplanır; kuru değiştirin — aynısı; “Hesaba geçecek tutar”ı girin — kur yeniden hesaplanır.
 
 ### Bölünmüş bir tutar {#entry-split}
 
-Tek bir alışveriş — birkaç zarf: “Gratis”te ₺1.525’lik yiyecek ve ₺625’lik temizlik ürünü aldınız. Bunu tek bir işlem, ama iki kategoride kaydedin — o zaman iki zarf da dürüstçe küçülür.
+Gratis’te yiyecek için ₺1.525, temizlik malzemeleri için ₺625 harcadınız. Alışverişi tek işlem olarak kaydedip tutarı iki kategoriye bölün. Yiyecek zarfından ₺1.525, temizlik zarfından ₺625 düşülür.
 
-[Gratis bölmesi 2.150: BÖLME, Toplam, Market 1.525, Ev gereçleri 625, Parça ekle]
+[Gratis bölmesi 2.150: BÖLME, Toplam, Market 1.525, Temizlik 625, Parça ekle]
 
 (I)
 #### “BÖLME”
@@ -3488,7 +3636,7 @@ Bozuk sütü iade ettiniz, olmayan bir ceketi geri götürdünüz — para geri 
 - “Dağıtılmadı” değişmez: bu parayı kazanmadınız, kendi paranızı geri aldınız.
 - Kategori ve mağaza ekranlarında harcamalar iadelerden sonra sayılır.
 - “Özet” takviminde yalnızca iade olan bir gün boş bir halkayla işaretlenir.
-- Kredi kartına mı iade edildi? Kartın borcu azalır, onunla birlikte “Kart ödemeleri”nde ödemesi için ayrılan tutar da.
+- Kredi kartına mı iade edildi? Kartın borcu azalır, onunla birlikte “Kredi kartı borcu ödemeleri”nde ödemesi için ayrılan tutar da.
 
 (R)
 #### Ya gelir olarak kaydederseniz
@@ -3559,7 +3707,7 @@ Mikrofon düğmesi yeşildir; “Özet”te, “İşlemler”de, hesap ve katego
 
 ### İlk kez {#voice-first}
 
-[Sesle giriş sayfası: mikrofon, Tutarı ve kendi adlarınızı söyleyin: kategori, mağaza, hesap; Örneğin: «1759 Market»; Tanınanlar forma aktarılır — orada kontrol edip düzeltebilirsiniz; İptal ve Konuş düğmeleri]
+[Sesle giriş sayfası: mikrofon, Tutarı ve bütçenizde kullandığınız kategori, mağaza ve hesap adlarını söyleyin; Örneğin: «1759 Market»; Tanınanlar forma aktarılır — orada kontrol edip düzeltebilirsiniz; İptal ve Konuş düğmeleri]
 
 1. **Ne söylemeli** — tutar ve kendi adlarınız: kategori, mağaza, hesap.
 
@@ -3635,7 +3783,7 @@ Hesaplar arası transfer ve bölünmüş tutar: bunlara iki hesap ya da tüm par
 | Sayfada | Ne oldu |
 |---|---|
 | “Hiçbir şey duyamadım — tekrar deneyin” | Telefon tek bir sözcük tanımadı. Mikrofona yakın konuşun ve “Yeniden dene”ye dokunun. |
-| “Ne tutarı ne de adlarınızdan birini tanıyabildim” | Cümle tanındı, ama içinde ne sayı ne de tanıdık bir ad var. Form açılmaz — örneğe bakın ve “Yeniden dene”ye dokunun. |
+| “Tutar, kategori adı, mağaza adı veya hesap adı tanınmadı” | Cümle tanındı, ama içinde ne sayı ne de tanıdık bir ad var. Form açılmaz — örneğe bakın ve “Yeniden dene”ye dokunun. |
 | “Mikrofona erişim yok ya da tanıma kullanılamıyor…” | Uygulamaya mikrofon verilmedi ya da telefonda konuşma tanıma yok. Telefon ayarlarında uygulamanın izinlerini kontrol edin. |
 
 Hiçbir şey tanınmadıysa sayfadaki örnek bir adım basitleşir. Bir ad tanındı ama tutar tanınmadıysa örnek aynı kalır: büyük olasılıkla cümle yalnızca yarıda kesildi.
@@ -3715,7 +3863,7 @@ Yeni bir mağazadan gelen ilk fiş için uygulama yalnızca tutarı ve tarihi do
 
 [Formun üstünde Alıcı sayfası: arama, transferler, alıcılar]
 
-[Seçimden sonra form: 713,00, Alıcı Migros, Kategori Market, Hesap boş, Tarih Kasım 9, fişe bağlantılı E-fiş]
+[Seçimden sonra form: 713,00, Alıcı Migros, Kategori Market, Hesap boş, Tarih Aralık 9, fişe bağlantılı E-fiş]
 
 1. Mağazayı listede bulun ya da yeni bir ad yazın.
 2. Bu alıcıdan daha önce alışveriş yaptıysanız kategori kendiliğinden dolar.
@@ -3766,6 +3914,93 @@ Bize yalnızca QR kodu, tutar ve tarih gerekir. Kartınızın son rakamları, ka
 
 *Ne zaman işe yaramaz:*
 Fişin QR kodunda yalnızca bir web sitesine bağlantı varsa — tutar ve tarih olmadan — veriler o web sitesindedir. Uygulama oraya gitmez: sunucusuz ve kayıtsız çalışacağına söz verir. Böyle fişler tarayıcısız kalır, ama kodlarını her zaman “E-fiş (URL veya kod)” alanında saklayabilirsiniz.
+
+## Hesap özeti içe aktarma {#statement}
+
+Dosya olarak banka hesap özeti — CSV, XLSX veya OFX — girmeyi unuttuklarınızı bütçeye ekler ve girilmiş olanları işaretler. Yeniler “Gelen kutusu”na düşer ve sınıflandırılmayı bekler.
+
+*hesap ekranı → “⋮” → “Hesap özeti içe aktar” ya da “Ayarlar” → “İçe ve dışa aktarma” → “Hesap özeti içe aktarma”*
+
+### Ne işe yarar {#statement-why}
+
+Bir işlemi en kolay hemen, kasada girersiniz. Ama bazıları gözden kaçar: bir abonelik, bir ücret, kartla bir kahve. Haftada ya da ayda bir, bankanın hesap özeti unutulanı bulur ve sizin tutarınızla bankanınkinin nerede ayrıştığını gösterir.
+
+Uygulama sizden habersiz hiçbir şey girmez. Yeni işlemler kategorisiz olarak “Gelen kutusu”na düşer, siz de onları tek bir formla sınıflandırırsınız.
+
+### Nereden başlanır {#statement-where}
+
+- Bir hesap ekranında: “⋮” → “Hesap özeti içe aktar”, hemen “Bakiye mutabakatı”nın altında. Özet bu hesaba gelir.
+- “Ayarlar” → “Veriler” bölümü → “İçe ve dışa aktarma” → “Hesap özeti içe aktarma”. Uygulama önce “Hesap özeti için hesap” sorar.
+
+Hesap özeti için “Gelen kutusu” gerekir: yeni işlemler oraya düşer. Kapalıysa uygulama ““Gelen kutusu” açılsın mı?” diye sorar. O olmadan özet içe aktarılamaz. “Gelen kutusu” hakkında daha fazlası — [“İşlem formu”](#entry-inbox) makalesinde.
+
+### Hangi dosyalar {#statement-files}
+
+| Dosya | Ne gerekir |
+|---|---|
+| CSV | Sütunları bir kez belirtmek — [aşağıda](#statement-columns). |
+| XLSX | CSV ile aynı. |
+| OFX, QFX | Hiçbir şey: dosyada her şey etiketli. |
+
+Neredeyse her banka hesap özetini dosya olarak verir: bankanın web sitesinde veya uygulamasında *Hesap özeti*, *Dışa aktar* ya da *İndir* arayın, CSV veya Excel biçiminde.
+
+*Neden PDF değil:*
+PDF, insan için bir sayfanın resmidir: sütunu yoktur ve her banka onu kendine göre dizer. Güvenilir biçimde okunamaz, yanlış bir tutar ise hiç aktarmamaktan kötüdür. Bankanız yalnızca PDF veriyorsa web sitesinde CSV veya Excel dışa aktarımı arayın — çoğu zaman vardır, yalnızca menünün derinlerindedir.
+
+### Sütunlar {#statement-columns}
+
+CSV ve XLSX düz tablolardır ve her banka sütunlarına kendi adını verir. Bu yüzden uygulama her hesap için bir kez neyin nerede olduğunu sorar — “Hesap özeti sütunları” ekranında.
+
+1. Üstte — dosyadan bir işlem, uygulamanın göreceği hâliyle. “‹ ›” okları işlemler arasında gezer: iki üç tanesine bakın.
+2. Altta — alanlar: tarih, tutar, açıklama. Her birine dosyanın bir sütunu seçilmiştir, örneğin “Sütun 3”, yanında da bu işlemdeki değeri.
+3. Yanlışsa — alana dokunun ve başka bir sütun seçin. Dosyada olmayan bir sütun için — “Boş — dosyadan alınmaz”.
+4. “Sütunlar bu hesap için hatırlanacak”: bir dahaki sefere bu ekran çıkmaz.
+
+Bankalar tutarı üç şekilde yazar — sizinkini seçin:
+
+| Şekil | Dosyada nasıl görünür |
+|---|---|
+| “İşaretli tek sütun” | −250,00 çıkış, 1.000,00 giriştir. |
+| “Giriş ve çıkış — iki sütun” | Girişler bir sütunda, çıkışlar başka bir sütunda. |
+| “İşaretsiz — çıkış ya da giriş bir kelimeyle” | Tutarda eksi yoktur, yanında bir kelime vardır: *borç* ve *alacak*, *B* ve *A*. “Giriş şudur” bölümünde giriş kelimelerini işaretleyin — geri kalan çıkış olur. |
+
+Tarihi uygulama kendisi tanır. Gün ve ay yer değiştirdiyse sırayı “Biçim” bölümünde düzeltin. Metin yerine tuhaf işaretler — “Kodlama”yı değiştirin.
+
+### Uygulama ne gösterir {#statement-result}
+
+İçe aktarmadan önce “Hesap özeti” ekranı dosyayı bölümlere ayırır. Henüz hiçbir şey kaydedilmez.
+
+| Bölüm | Nedir |
+|---|---|
+| “Yeni — “Gelen kutusu” bölümüne” | Bu işlemler bütçede yok. “Gelen kutusu”na düşecekler. |
+| “Zaten girilmiş” | Aynı tutarlı ve yakın tarihli işleminiz bulundu. Uygulama onu banka tarafından onaylanmış olarak işaretler. Yenisi eklenmez. |
+| “Tutar uyuşmuyor” | İşlem bulundu ama tutar farklı. Tutarlar asla kendiliğinden değişmez. “… olarak düzelt” bankanın tutarını yazar. “Benimkini bırak” sizinkini bırakır ve kilidi takar — bundan sonra hesap özetleri bu işleme dokunmaz. Hesap özeti, mutabık kılınmış bir işlemi asla değiştirmez. |
+| “Daha önce aktarılmış” | Özetin bu satırları zaten aktarılmıştı. Atlanırlar. |
+
+Altta — “İçe aktar”.
+
+*Tarih eşleşmesi:*
+Banka bir işlemi sizin girdiğinizden bir iki gün sonra işler. Bu yüzden aynı işlem demek aynı hesap, aynı tutar ve yakın bir tarih demektir. Ne kadar yakın olduğu “Tarih eşleşmesi” bölümünde seçilir: “aynı gün”, ±1, ±3 (varsayılan) ya da ±5 gün. Uygulama kuralı “Zaten girilmiş” listesinin hemen üstüne kelimelerle yazar.
+
+### Sınıflandırma {#statement-sort}
+
+Yeni işlemler “Gelen kutusu”nda “Sınıflandır” etiketiyle bekler. Sınıflandırma, giriş yaptığınız formla yapılır: kategoriyi, alıcıyı ve hesabı kontrol edin, “Kaydet”e dokunun — sıradaki açılır.
+
+- **Bankanın metni** (*KART ODEME… MAGAZA 1234*) “Not” alanına gider: içinde çoğu zaman mağaza veya terminal numarası olur, alıcı yapılmamalıdır.
+- **Alıcı.** Aynı banka metnini daha önce sınıflandırdıysanız uygulama aynı alıcıyı yazar. Sınıflandırmadıysanız — sınıflandırırken seçin, bir dahaki sefere kendiliğinden gelir.
+- **Kategori** alıcıya göre gelir — onda en sık olan.
+
+### Yeniden içe aktarma {#statement-again}
+
+Çakışan özetleri kopya korkusu olmadan aktarın: özetin her satırı hatırlanır ve ikinci aktarım onu atlar. Diğer cihazlarınız da bunu bilir — satır numarası eşitlemeyle gider.
+
+Aktarımdan sonra [bakiye mutabakatı](#accounts-reconcile) için iyi bir an: uygulamadaki ve bankadaki bakiye aynı olmalı.
+
+### Bankanızın API’si var mı? {#statement-api}
+
+Bazı bankalar özeti dosya olarak değil, doğrudan verir — kişisel bir token ile açık bir API üzerinden. O zaman işlemler dosyasız, tek bir düğmeyle aktarılır.
+
+Bankanız bunu yapabiliyorsa adını ve API belgelerinin bağlantısını bize yazın: support@envelopesbudget.org adresine ya da “Telegram sohbeti”ne (“Ayarlar”, “Yardım ve iletişim” bölümü). Bir bankayı ne kadar çok kişi isterse o kadar erken gelir.
 
 ## Widget’lar ve kısayollar {#widgets}
 
@@ -3928,7 +4163,7 @@ Harcamalar iadelerden sonra sayılır. Alıcı size çoğunlukla ödeme yapıyor
 Bu alıcıya giden paranın neye gittiği. İki ya da daha fazla kategori olduğunda görünür.
 
 *Nasıl çalışır:*
-Ekran görüntüsünde Netflix’in iki kategorisi var: “Telefon ve internet”te ev interneti ve “Abonelikler”de abonelik.
+Ekran görüntüsünde Netflix’in iki kategorisi var: “İletişim”de ev interneti ve “Abonelikler”de abonelik.
 
 (I)
 #### İşlemler
@@ -3956,7 +4191,7 @@ Başlıktaki büyüteç ve “⋮” bu sekmede de var: etiketi adına göre ara
 
 Tek bir etiketin altına giren her şey — ne kadar, neye ve ne zaman. “Hesaplaşma” da burada ayarlanır.
 
-[yarı yarıya etiket ekranı: Kasım 10, 2 işlem, toplanacak 1.075, %50 kapandı, Harcanan 2.150, Alınan 1.075, Kategoriye göre, işlemler]
+[yarı yarıya etiket ekranı: Aralık 10, 2 işlem, toplanacak 1.075, %50 kapandı, Harcanan 2.150, Alınan 1.075, Kategoriye göre, işlemler]
 
 (J)
 #### Aralık ve işlemler
@@ -4004,7 +4239,7 @@ Yeni ad, etiketli tüm işlemlerde görünür. Uygulama zaten alınmış bir ad�
 (P)
 #### “Etiketlerim'de göster”
 
-Etiketi “Özet” ekranındaki “Etiketlerim” bloğuna ekleyin. Dört yer vardır; dolu olduklarında madde gridir ve nedenini söyler: “Etiketlerim'de zaten 4 var”.
+Etiketi “Özet” ekranındaki “Etiketlerim” bloğuna ekleyin. Dört yer vardır; dolu olduklarında madde gridir ve nedenini söyler: ““Etiketlerim” bölümünde zaten 4 etiket var”.
 
 (Q)
 #### Hesaplaşma
@@ -4144,7 +4379,7 @@ Bir kredi kartı ödemesi, bir kredi taksiti, bir birikim hesabına para yatırm
 - Ödeme **iki** hesabın ekranında da, “Sırada ne var” bloğunda görünür: vadesiz hesapta eksi, kredide artı olarak.
 - Onay ekranında, hatırlatmada ve haftalık özette güzergâhıyla adlandırılır: “Vadesiz hesap → Kredi”.
 - “Onayla”, formun yaptığı gibi transferi iki hesaba birden kaydeder.
-- Farklı para birimlerindeki hesaplar — alıcının altında “Yatan” ve “Kur” belirir: kuru hemen, oluştururken girin. Vade geldiğinde “Onayla” formu bu sayılarla açar — günün kurunu kontrol edin ve kaydedin.
+- Farklı para birimlerindeki hesaplar — alıcının altında “Hesaba geçecek tutar” ve “Kur” belirir: kuru hemen, oluştururken girin. Vade geldiğinde “Onayla” formu bu sayılarla açar — günün kurunu kontrol edin ve kaydedin.
 - Bütçe dışı bir hesaba (kredi, mevduat) yapılan transfer bir zarftan para çıkarır — uygulama normal bir transferdeki gibi kategori sorar. Bütçe hesapları arasındaki bir transfere (vadesiz hesap → kredi kartı) kategori gerekmez.
 - “Özet” ekranındaki “Takvim”de kredi kartı ödemesi harcama olarak boyanmaz: para bütçede kaldı. Bütçe dışı bir kredinin taksiti ise boyanır.
 
@@ -4178,7 +4413,7 @@ Vade günü ödeme onay beklemeye başlar. Kendiliğinden girilmez: kira bir gü
 
 [Onay ekranı: İşveren +35.000 ve Ev sahibi −30.000 kartları, her biri bir giriş tarihi ve oklarla, Atla, Düzenle, Onayla]
 
-[Tarihi bir gün kaydırılmış aynı kart: kaydırıldı ve sıfırlandı yazıları]
+[Tarihi bir gün kaydırılmış aynı kart: kaydırıldı ve Sıfırla yazıları]
 
 (A)
 ##### Ödeme kartı
@@ -4188,7 +4423,7 @@ Kim, ne kadar, kategori, hesap ve sıklık. En eski vade en üstte.
 (B)
 ##### Giriş tarihi
 
-Vade tarihi olarak başlar. “‹ ›” onu bir gün öne ya da sonraya alır, tarihe dokunmak bir takvim açar — iki yönde birer ay. Kaydırıldıktan sonra yanında “kaydırıldı” ve “sıfırlandı” belirir (ikinci ekran görüntüsü); “sıfırlandı” vade tarihini geri getirir.
+Vade tarihi olarak başlar. “‹ ›” onu bir gün öne ya da sonraya alır, tarihe dokunmak bir takvim açar — iki yönde birer ay. Kaydırıldıktan sonra yanında “kaydırıldı” ve “Sıfırla” belirir (ikinci ekran görüntüsü); “Sıfırla” vade tarihini geri getirir.
 
 (C)
 ##### “Onayla”
@@ -4211,7 +4446,7 @@ Bu sefer ödeme olmadı. Hiçbir işlem kaydedilmez, vade bir sonrakine geçer. 
 *Birkaç vade birikmişse:*
 Uygulamayı iki ay açmadınız mı? Aylık bir ödemenin geride iki vadesi vardır. Kart en eskisini gösterir; onaylayın ya da atlayın — bir sonraki belirir, bugüne ulaşana kadar. Düzenlenecek bir şey kalmadığında ekran “Onaylanacak ödeme yok” der.
 
-Planlı bir transfer bir transfer olarak — iki hesaba birden — girilir. Hesaplar farklı para birimlerindeyse “Onayla” formu, oluştururken doldurulan “Yatan” ve “Kur” alanlarıyla açar — günün kuruna göre düzeltin ve kaydedin.
+Planlı bir transfer bir transfer olarak — iki hesaba birden — girilir. Hesaplar farklı para birimlerindeyse “Onayla” formu, oluştururken doldurulan “Hesaba geçecek tutar” ve “Kur” alanlarıyla açar — günün kuruna göre düzeltin ve kaydedin.
 
 ### Vadeden önce ya da sonra {#scheduled-early-late}
 
@@ -4269,6 +4504,35 @@ Uygulama bir vadeyi bir bildirimle hatırlatır: “Bugün: …”, “Yarın: �
 **“Hedefler”** — bir kategorinin planlı ödemesi varsa hedef kartı “Planlı ödemeden: …” önerir. Ayrıntılar [“Hedefler”](#goals-new) makalesinde.
 
 **Haftalık özet** — açıksa yaklaşan planlı ödemeleri içerir. Ayrıntılar [“Ayarlar” → “Hatırlatıcılar”](#settings-reminders) içinde.
+
+## Haftalık rapor {#weekly}
+
+Haftada bir bildirimle özet — dokununca da rapor: ne geldi ne gitti, en çok neye, büyük harcamalar, planlı ödemeler ve gelecek hafta neler var.
+
+*“Haftalık özet” bildirimi ya da “Ayarlar” → “Hatırlatıcılar” → “Son rapor”*
+
+### Açmak {#weekly-on}
+
+“Ayarlar” → “Hatırlatıcılar” → “Haftalık özet” bölümü → “Özet gönder”. Özet haftanın son günü, orada seçtiğiniz saatte gelir. Hangi günün son olduğunu haftanın başlangıcı belirler: pazartesi başlayan hafta pazar biter.
+
+### İçinde ne var {#weekly-inside}
+
+- “Haftanın toplamı” — ne geldi, ne harcandı ve net ne kaldı.
+- “Para nereye gitti” — haftanın kategorileri, her birinin harcamadaki payıyla.
+- “En büyük giderler” — haftanın en büyük alışverişleri.
+- “Haftanın planlı ödemeleri” — hangi planlı ödemeler girildi, hangileri girilmedi.
+- “Şu anki bütçe” — ne kadarı dağıtılmadı, nerede aşım var ve ne bitmek üzere.
+- Gelecek hafta — planlı giderler ve tarihli hedefler.
+
+Satırlar hiçbir şey açmaz: bu bir rapor, düzenleme ekranı değil.
+
+### Geçen haftayla {#weekly-compare}
+
+Başlığın altında: “Geçen haftayla karşılaştırma”. Harcama ve kategorilerde ne kadar fazla ya da az olduğu yazar, renkle de: fazlası kırmızımsı, azı yeşilimsi. Gelir ve nette geçen haftanın tutarı görünür.
+
+### Bildirimsiz {#weekly-last}
+
+Bildirimi kaydırıp attınız ya da özet kapalı mı? “Ayarlar” → “Hatırlatıcılar” → “Son rapor” son biten haftayı açar.
 
 ## Ekranlar ve cihazlar {#devices}
 
@@ -4379,6 +4643,8 @@ Bütçe telefonunuzda yaşar. Ayarların bu bölümü üç soruyu yanıtlar.
 2. Buluttaki verilerinizi başka kimsenin okuyamamasını istiyorsanız [bir parola belirleyin](#sync-password). Bir yere yazın.
 3. Hepsi bu. Eşitleme ve yedekler bundan sonra kendiliğinden çalışır: uygulamayı her açışınızda.
 
+**Bulut olmadan yedekler aynı telefonda kalır.** Uygulama bulut olmadan da yedek alır, ama onları telefonun belleğinde, bütçenin yanında tutar. Telefon kaybolursa bütçe, yedekler ve fiş fotoğrafları da gider. Uygulamayı tam kullanmak ve yedekleri güvende tutmak için bulut gerekir.
+
 ### Yetkilendirme: bir bulut bağlayın {#sync-auth}
 
 Buluta burada giriş yaparsınız. Üç bulut var, birini ya da birkaçını bağlayabilirsiniz. Ekran görüntüsünde Dropbox zaten bağlı, Google Drive ve WebDAV ise henüz değil: böylece iki tür bloğu da görürsünüz.
@@ -4472,7 +4738,7 @@ Uygulama otomatik eşitlemeler hakkında susar. “Eşitlendi” mesajı yalnız
 
 “Eşitleme” ekranında bir kart belirir: ne olduğu ve ne yapılacağı. İşte türleri.
 
-**““…” bütçesi bulutta verileriyle zaten var”** — kartın altında “Buluttan” ve “Birleştir” düğmeleriyle.
+**“Bulutta “…” bütçesine ait veriler var”** — kartın altında “Buluttan” ve “Birleştir” düğmeleriyle.
 
 **Ne oldu.** Bir bulut bağladınız, içinde bu cihazdaki bütçeyle **aynı adlı** bir bütçe zaten var — ve ikisinde de zaten veri var. Genellikle bu ikinci bir telefondur: biri önce ona hesaplar ya da birkaç alışveriş ekledi, ancak sonra ilk telefonun bulutunu bağladı. Uygulama bunun tek bir bütçe mi yoksa aynı adlı iki farklı bütçe mi olduğunu anlayamaz, bu yüzden hiçbir şeye dokunmaz ve yanıtınızı bekler. Bir kez sorar — bu bütçenin ilk eşitlemesinde.
 
@@ -4498,7 +4764,11 @@ Başka bir cihazdan gelip henüz buraya ulaşmamış değişiklikler yalnızca b
 
 **“Buluttan gelen fotoğraflar çözülemedi: N”** — veriler geldi, ama fotoğraflar gelmedi: burada belirlenmemiş ya da farklı bir parolayla şifrelenmişler. Diğer cihazdakiyle aynı parolayı belirleyin — fotoğraflar bir sonraki eşitlemede gelir.
 
-**“Çakışma”** — aynı kayıt iki cihazda değiştirildi. Kart sürümlerin nasıl farklı olduğunu gösterir: “Bırak” bu cihazın sürümünü tutar, “Al” buluttakini alır.
+**“Buluta gönderilmeyen fotoğraflar: N”** — eşitleme bitti, ama fotoğraf ve PDF'lerin bir kısmı gitmedi. Uygulama bir sonraki eşitlemede yeniden dener; o zamana kadar bu dosyalar yalnızca bu cihazdadır.
+
+**“Yalnızca bu cihazdaki fotoğraf ve PDF'ler: N”** — Özet ekranında, bulut bağlıyken “Fotoğrafları eşitle” ve “Bu cihazdan buluta otomatik yedek” kapalıysa. Bu dosyalar ne bulutta ne de bulut yedeğinde var. “Fotoğrafları eşitle” onları hemen gönderir. “Anladım” son bir uyarı gösterir; ikinci “Anladım”dan sonra uygulama bunu bir daha hatırlatmaz.
+
+**“Çakışma”** — aynı kayıt iki cihazda değiştirildi. Kart sürümlerin nasıl farklı olduğunu ve iki düğmeyi gösterir: “Cihazdaki sürümü koru” ve “Buluttaki sürümü kullan”.
 
 **“Buluttan alınmayan satırlar: N”** — eşitleme tamamlandı, verilerin geri kalanı geldi ama buluttan birkaç satır işlenemedi. Bu, uygulamadan düzeltilemez: bize olay kaydını gönderin — “Ayarlar → Hakkında → Olay kaydı”.
 
@@ -4572,7 +4842,7 @@ Geri yüklemeden önce uygulama, şu anki halin sıradan bir elle yedeğini alı
 
 Bir yedek, son değişikliklerden kurtulmak için geri yüklenir: yanlış hesap silindi, yanlış dosya içe aktarıldı. Ama geri yükleme bütçeyi yalnızca bu telefonda değiştirir. Bulutta aynı değişikliklerle bütçe kalır; eşitleme telefonla bulutu birleştirir ve daha yeni değişiklik kazanır: kurtulmak istediğiniz her şey yarım dakikada buluttan geri gelirdi.
 
-Bu yüzden bulut bağlıysa uygulama geri yüklemenin hemen ardından sorar: “Bulut bu yedekle değiştirilsin mi?”.
+Bu yüzden bulut bağlıysa uygulama geri yüklemenin hemen ardından sorar: “Buluttaki bütçe verileri bu yedekle değiştirilsin mi?”.
 
 - “Değiştir” — bulut geri yüklenen bütçeyi alır. Uygulama buluttaki mevcut dosyayı yedeklerin yanına kaydeder: fikrinizi değiştirirseniz geri yüklenebilir.
 - “Bulutu koru” — bulut olduğu gibi kalır, sıradaki eşitleme verilerini geri getirir. Yedeği yalnızca bakmak için geri yüklediyseniz uygundur.
@@ -4681,9 +4951,9 @@ Yeni bir telefon, yeniden kurulum ya da ikinci bir cihaz. Bütçe bulutta kendi 
 *Nasıl çalışır:*
 Liste yok mu ya da bütçeniz içinde değil mi? “Adı elle yaz”a dokunun ve adı ilk cihazdaki gibi tam olarak yazın: bütçe adı, buluttaki klasörünün adresidir. Büyük küçük harf fark etmez. Ad ilk cihazda “Özet” başlığında görünür.
 
-Bu cihazda zaten veri varsa uygulama tekrar sorar: “Veriler buluttakiyle değiştirilsin mi?”: bulutta olmayan her şey kaybolur.
+Bu cihazda zaten veri varsa uygulama tekrar sorar: “Bu cihazdaki bütçe verileri buluttaki kopyayla değiştirilsin mi?”: bulutta olmayan her şey kaybolur.
 
-**Parola** — ilk cihazda bir parola belirlendiyse burada da aynısını belirleyin. Onsuz eşitleme durur, fiş fotoğrafları da gelir ama açılmaz.
+**Parola** — ilk cihazda bir parola belirlendiyse burada da aynısını belirleyin. Onsuz bütçe buluttan yüklenmez ve eşitleme durur.
 
 ### Yerel aktarım: bulutsuz {#sync-local}
 
@@ -4748,6 +5018,12 @@ Bütçenin listeleri ve diğer programlarla veri alışverişi.
 
 **Alıcılar ve Etiketler** — siz işlem kaydettikçe kendiliğinden oluşan listeler. Onlarla ilgili her şey — [“Alıcılar ve etiketler”](#payees-tags) makalesinde.
 
+**Gelen kutusu** — kasada yalnızca tutar; hesabı ve kategoriyi sonra seçersiniz. Nasıl çalıştığı — [“İşlem formu”](#entry) makalesinde. **Kurulumdan hemen sonra:** kapalı.
+
+#### “İçe ve dışa aktarma” ekranı {#settings-import-export}
+
+Ayrı bir ekran, iki bölüm — “Dışa aktar” ve “İçe aktar”.
+
 **CSV'ye aktar** — geçerli bütçenin tüm işlemleri, Excel ya da Google E-Tablolar’da açmak için bir tablo dosyası olarak.
 
 *Daha fazlası:*
@@ -4755,9 +5031,9 @@ Dosyada bir işlemin sahip olduğu her şey vardır: tarih, hesap, alıcı, kate
 
 Sütun adları İngilizcedir (`date`, `amount`, `tags`…) ve uygulamanın dilinden bağımsızdır: böylece dili değiştirirseniz formüller ve pivot tablolar bozulmaz. Dosyadaki sayılar, “Tutarları gizle” açık olsa bile her zaman gerçektir. Alan ayırıcı sayı biçimini izler, böylece tablo tek bir satır değil, sütunlar halinde açılır.
 
-**YNAB’dan içe aktar** — YNAB 4’ten (bir .y4backup dosyası) ya da web YNAB’dan (bir .zip dışa aktarımı) bir bütçe taşıyın: hesaplar, kategoriler ve tüm geçmiş. İçe aktarmadan sonra bir sözlük, YNAB’daki her terimin burada ne dendiğini gösterir.
+**CSV, QIF ve Family 13 yedeğinden içe aktar** — başka bir uygulamanın geçmişini yeni bir bütçeye taşır: Wallet (BudgetBakers), Family 13, Quicken, GnuCash — ya da bu uygulamanın “CSV'ye aktar” dosyası. Adım adım, ekran görüntüleriyle — [“Başka bir uygulamadan geçiş”](#migrate).
 
-**Gelen kutusu** — kasada yalnızca tutar; hesabı ve kategoriyi sonra seçersiniz. Nasıl çalıştığı — [“İşlem formu”](#entry) makalesinde. **Kurulumdan hemen sonra:** kapalı.
+**YNAB’dan içe aktar** — YNAB 4’ten (bir .y4backup dosyası) ya da web YNAB’dan (bir .zip dışa aktarımı) bir bütçe taşıyın: hesaplar, kategoriler ve tüm geçmiş. İçe aktarmadan sonra bir sözlük, YNAB’daki her terimin burada ne dendiğini gösterir.
 
 ### Eşitleme {#settings-s-sync}
 
@@ -4836,7 +5112,7 @@ Tek bir bütçenin bile yedeği gitmediyse (ağ yok), uygulama durur — “Kopy
 
 **Tutar biçimi** — binlik ve ondalık ayırıcılar, para birimi simgesinin hangi tarafta olduğu. Varsayılan olarak — seçilen dilde olağan olduğu gibi: “₺1.234.567,89”.
 
-**Tutar girişi** — “Virgülle” ya da “Kuruştan, POS cihazındaki gibi” (1-2-5-0, 12,50 demektir). **Kurulumdan hemen sonra:** virgülle.
+**Tutar girişi** — “Ondalık ayırıcıyla” ya da “Kuruştan, POS cihazındaki gibi” (1-2-5-0, 12,50 demektir). **Kurulumdan hemen sonra:** virgülle.
 
 **Tutar tuş takımı** — “Sağ el için” — rakamlar sağda, işlemler solda; “Sol el için” — tam tersi. **Kurulumdan hemen sonra:** sağ el için.
 
@@ -4934,4 +5210,4 @@ Tek bir satır, arkasında da sürüm, belgeler ve bakım maddeleriyle bir ekran
 **Tüm verileri sıfırla** — tüm hesapları, kategorileri, işlemleri, planlı ödemeleri ve hedefleri silin. Uygulama tekrar sorar: “Tüm veriler sıfırlansın mı?”. Bu geri alınamaz.
 
 *Daha fazlası:*
-Eşitleme bağlıysa veriler bir sonraki eşitlemede buluttan geri gelir. Kalıcı olarak silmek için bulutun bağlantısını kesin ya da içindeki eşitleme dosyasını silin. Sıfırlamadan önce “Yedekler”de bir kopya alın.
+Eşitleme bağlıysa veriler bir sonraki eşitlemede buluttan geri gelir. Geri gelmemeleri için bulutun bağlantısını kesin ya da içindeki eşitleme dosyasını silin. Bağlantıyı kesmek hiçbir şeyi silmez: veriler ve yedekler bulutta kalır. Sıfırlamadan önce “Yedekler”de bir kopya alın.

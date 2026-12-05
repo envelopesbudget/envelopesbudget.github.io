@@ -139,7 +139,7 @@ Es ist Monatsmitte, auf dem Girokonto liegen 1.400 €. Sie möchten Kopfhörer 
 *So funktioniert es:*
 **Das Ausgabenbuch** sieht 1.400 € und sagt: „Nur zu“. Aber in einer Woche ist die Miete fällig — 800 €, dazu Nebenkosten und Lebensmittel bis zum Gehalt. Die Kopfhörer sind gekauft, und für die Miete fehlt es.
 
-**Umschläge** sehen dieselben 1.400 €, aber aufgeteilt: „Miete“ — 800 €, „Nebenkosten“ — 170 €, „Lebensmittel“ — 260 €, „Freizeit & Hobbys“ — 170 €. Für Kopfhörer sind 170 € frei. Sie wollen sie jetzt kaufen? Entscheiden Sie, aus welchem Umschlag die fehlenden 110 € kommen. Die Entscheidung treffen Sie — und zwar vor dem Kauf, nicht danach.
+**Umschläge** sehen dieselben 1.400 €, aber aufgeteilt: „Miete“ — 800 €, „Nebenkosten“ — 170 €, „Lebensmittel“ — 260 €, „Freizeit“ — 170 €. Für Kopfhörer sind 170 € frei. Sie wollen sie jetzt kaufen? Entscheiden Sie, aus welchem Umschlag die fehlenden 110 € kommen. Die Entscheidung treffen Sie — und zwar vor dem Kauf, nicht danach.
 
 (?)
 #### Gibt es hier also kein Ausgabenbuch?
@@ -164,14 +164,14 @@ Drehen Sie das Telefon quer — der Bildschirm „Budget“ wird zur Tabelle, un
 [Budget im Querformat: Spalten Kategorie, Geplant, Ausgegeben, Verfügbar; Nebenkosten 100, −92,74, 29,44]
 Telefon quer: dasselbe „Budget“ als Tabelle. In der normalen Ansicht ist „Verfügbar“ der Betrag rechts neben der Kategorie, und „… von … ausgegeben“ die Zeile unter dem Balken.
 
-1. **„Geplant“** — wie viel Sie in diesem Monat in den Umschlag gelegt haben. Das ist eine Entscheidung: „100 € für Nebenkosten im November“.
+1. **„Geplant“** — wie viel Sie in diesem Monat in den Umschlag gelegt haben. Das ist eine Entscheidung: „100 € für Nebenkosten im Dezember“.
 
 2. **„Ausgegeben“** — wie viel den Umschlag schon verlassen hat: alle Ausgaben dieser Kategorie im Monat, mit Minus. Eine Erstattung für eine zurückgegebene Ware verringert diese Zahl.
 
 3. **„Verfügbar“** — wie viel Sie noch ausgeben können: Übertrag aus dem Vormonat + geplant − ausgegeben.
 
    *So funktioniert es:*
-   Auf dem Bild stehen bei „Nebenkosten“ geplant 100, ausgegeben 92,74 — man würde 7,26 Rest erwarten. Verfügbar sind aber 29,44: Im Oktober blieben 22,18 € übrig und sind in den November übertragen worden. So füllt sich ein Umschlag.
+   Auf dem Bild stehen bei „Nebenkosten“ geplant 100, ausgegeben 92,74 — man würde 7,26 Rest erwarten. Verfügbar sind aber 29,44: Im November blieben 22,18 € übrig und sind in den Dezember übertragen worden. So füllt sich ein Umschlag.
 
    Ein grüner Chip heißt: Im Umschlag ist Geld. Eine graue Null: Er ist leer. Rot heißt Minus: Es wurde mehr ausgegeben, als da war.
 
@@ -185,7 +185,7 @@ Wie das auf dem Bildschirm aussieht und wo man tippt, steht im Artikel [„Budge
 Das Gehalt landet nicht von selbst in einem Umschlag: Es geht nach „nicht verteilt“, und Sie teilen es auf.
 
 *So funktioniert es:*
-Im Buchungsformular wird Einkommen standardmäßig auf „Einnahmen für November“ gebucht — also auf „nicht verteilt“ dieses Monats. Sie können auch „Einnahmen für Dezember“ wählen — siehe den Abschnitt [„Alter des Geldes im Detail“](#overview) im Artikel „Überblick“.
+Im Buchungsformular wird Einkommen standardmäßig auf „Einnahmen für Dezember“ gebucht — also auf „nicht verteilt“ dieses Monats. Sie können auch „Einnahmen für Januar“ wählen — siehe den Abschnitt [„Alter des Geldes im Detail“](#overview) im Artikel „Überblick“.
 
 (↺)
 #### Eine Erstattung geht in den Umschlag zurück
@@ -245,7 +245,7 @@ Sie haben mit der Kreditkarte für 35 € Lebensmittel gekauft — der Umschlag 
 (2)
 #### Das Geld für die Rückzahlung legt sich selbst zurück
 
-Die App verschiebt diese 35 € in die Gruppe „Kartenzahlungen“, in die Kategorie Ihrer Kreditkarte.
+Die App verschiebt diese 35 € in die Gruppe „Kreditkartenrückzahlungen“, in die Kategorie Ihrer Kreditkarte.
 
 *So funktioniert es:*
 So liegt das Geld für die Rückzahlung zum Fälligkeitstag schon bereit, und Sie können es nicht versehentlich ausgeben. Selbst zurücklegen müssen Sie nichts.
@@ -338,7 +338,7 @@ Das Polster steht, unregelmäßige Ausgaben sind gedeckt, Sie sind einen Monat v
 
 **Woran Sie es erkennen:** Jeden Monat geht ein Teil des Einkommens in „Investitionen“, und für Alltagsausgaben rühren Sie es nicht an.
 
-**Wie die App hilft:** die Gruppe „Ersparnisse“ mit der Kategorie „Investitionen“; „Zahl dir selbst“ im „Überblick“ zeigt, wie viel Prozent des Einkommens Sie zurücklegen (die Norm sind 10 % und mehr); ein Konto „Nur Übersicht“ für Festgeld oder Depot; „Vermögen“ im „Überblick“ — wie alles wächst, was Sie besitzen.
+**Wie die App hilft:** die Gruppe „Ersparnisse“ mit der Kategorie „Investitionen“; „Zahl dir selbst“ im „Überblick“ zeigt, wie viel Prozent des Einkommens Sie zurücklegen (die Norm sind 10 % und mehr); ein Konto „Nur Übersicht“ für Festgeld oder Depot; „Nettovermögen“ im „Überblick“ — wie alles wächst, was Sie besitzen.
 
 Wie lange der Weg dauert, hängt von Einkommen und Gewohnheiten ab. Der erste Schritt ist meist der erste Monat. Einen Monat voraus zu sein dauert drei Monate bis ein Jahr. Wichtig ist ein Schritt jeden Monat, kein Sprung.
 
@@ -398,10 +398,10 @@ Denken Sie sich einen eigenen Namen aus: „Familie“, „Privat“. Bleibt das
 (•)
 #### Schritt 3. Wo Ihr Geld liegt
 
-Fügen Sie jeden Ort hinzu, an dem Sie Geld haben, mit dem heutigen Stand: Portemonnaie, Karten bei allen Banken, Kreditkarte, Ersparnisse.
+Fügen Sie jeden Ort hinzu, an dem Sie Geld haben, mit dem heutigen Stand: Portemonnaie, Konten bei allen Banken, Kreditkarte, Ersparnisse.
 
 *So funktioniert es:*
-Fehlt auch nur eine Karte, stimmt das Budget nicht mit dem überein, was Sie wirklich haben. Tippen Sie auf „+“ neben einer passenden Vorlage — das Blatt für ein neues Konto öffnet sich mit bereits gewählter Art. Der Kontostand geht direkt nach „nicht verteilt“ — auf dem Bild haben zwei Konten 1.900 € gebracht. Mehr über Konten im Artikel [„Konten“](#accounts).
+Fehlt auch nur ein Konto, stimmt das Budget nicht mit dem überein, was Sie wirklich haben. Tippen Sie auf „+“ neben einer passenden Vorlage — das Blatt für ein neues Konto öffnet sich mit bereits gewählter Art. Der Kontostand geht direkt nach „nicht verteilt“ — auf dem Bild haben zwei Konten 1.900 € gebracht. Mehr über Konten im Artikel [„Konten“](#accounts).
 
 [Schritt 4. Ihre Kategorien]
 
@@ -445,7 +445,7 @@ Oben im „Überblick“ erscheint eine Listenkarte. Darin steht, was das Budget
 [Überblick mit der Karte Erste Schritte: 3 von 6, Geld verteilt aufgeklappt, 1.900 nicht verteilt, Taste Zum Budget]
 
 1. **Bargeld im Portemonnaie** — Das Portemonnaie als eigenes Konto. Bargeld geht zuerst verloren: Ohne eigenes Konto entfernt sich das Budget schon beim ersten Kauf vom Geld in Ihrer Hand. Kein Bargeld? — „Kein Bargeld“.
-2. **Karten aller Banken** — Alle Karten und Konten sind angelegt. Haben Sie sie im Assistenten angelegt, ist der Punkt schon abgehakt.
+2. **Ihre Bankkonten** — Jedes Bankkonto ist einmal angelegt. Nutzen mehrere Karten dasselbe Konto, teilen sie sich den Saldo. Haben Sie sie im Assistenten angelegt, ist der Punkt schon abgehakt.
 3. **Passende Kategorien** — Die Kategorieliste ist angepasst. Den Schritt Kategorien durchlaufen — abgehakt. Die Taste öffnet denselben Bildschirm wie im Assistenten. Eine Kategorie, die schon Buchungen hat, löscht das Kreuz nicht, sondern blendet sie aus: Die Buchungen bleiben, wo sie sind.
 4. **Geld verteilt** — „Nicht verteilt“ hat null erreicht. Bis dahin zeigt der Punkt, wie viel übrig ist, und führt zum „Budget“.
 5. **Erste Buchung** — Sie haben den ersten Kauf erfasst — das Budget lebt. Die Taste öffnet das Formular.
@@ -464,7 +464,7 @@ Der erste unerledigte — oder der, auf den Sie getippt haben. Er sagt, was zu t
 (3)
 #### Die Haupttaste ist eine Tür
 
-Sie führt direkt dorthin, wo der Punkt erledigt wird: Kontoformular, „Budget“, Buchungsformular, Anmeldung in der Cloud. Manchmal steht daneben eine zweite — Ihre Antwort: „Kein Bargeld“, „Alle angelegt“, „So lassen“.
+Sie führt direkt dorthin, wo der Punkt erledigt wird: Kontoformular, „Budget“, Buchungsformular, Anmeldung in der Cloud. Manchmal steht daneben eine zweite — Ihre Antwort: „Kein Bargeld“, „Alle Konten angelegt“, „So lassen“.
 
 (⋮)
 #### Die Liste ausblenden
@@ -483,6 +483,129 @@ Wenn Sie von YNAB gewechselt sind, ist die Liste anders: Kontostände mit der Ba
 3. **Ein Umschlag ist rot geworden — schieben Sie Geld** aus einem anderen herüber. Das ist normal: Der erste Monat zeigt immer, was Sie unterschätzt haben.
 4. **Einmal pro Woche die Konten** mit der Bank abgleichen — Menü des Kontos, „Saldoabgleich“ (Artikel [„Konten“](#accounts)).
 5. **Am Monatsende in den „Überblick“ schauen**: „Wohin das Geld ging“, „Ausgaben im Monat“. Im nächsten Monat verteilen Sie mit Erfahrung.
+
+## Umzug aus einer anderen App {#migrate}
+
+Deine Geschichte mitnehmen: Konten, Kategorien, Umbuchungen und alle Buchungen — aus Wallet, Family 13, Quicken, GnuCash und YNAB. Wie du das Budget vorbereitest, Schritt für Schritt umziehst und was du tust, wenn deine App nicht auf der Liste steht.
+
+*„Einstellungen“ → „Daten“ → „Import und Export“*
+
+### Was sich umziehen lässt {#migrate-formats}
+
+| Woher | Welche Datei |
+|---|---|
+| Wallet (BudgetBakers) | CSV-Export. Hake beim Export „Include account transfers“ an — sonst kommen Umbuchungen zwischen Konten nicht mit. Kontostände stehen nicht in dieser Datei: die gibst du selbst ein. |
+| Family 13 | Sicherung, eine `.fbf`-Datei. Ausgeblendete Konten bleiben ausgeblendet. Sicherungen von Family 12 und älter lassen sich nicht lesen. |
+| Quicken, GnuCash, Moneydance und andere | QIF-Datei. QIF kennt keine Währung — die Konten bekommen die Währung des Budgets. |
+| YNAB 4 und Web-YNAB | Eigener Punkt — [unten](#migrate-ynab). |
+| Diese App | Die Datei aus „CSV-Export“: alles wie es war, mit Umbuchungen, Splits und Tags. |
+
+Ein Kontoauszug ist etwas anderes: Er ergänzt die Geschichte eines Kontos, zieht aber kein Budget um. Siehe [Kontoauszug importieren](#statement).
+
+### Eine Kategorie ist ein Umschlag {#migrate-envelopes}
+
+Die meisten Finanz-Apps zählen, wohin das Geld **gegangen** ist. Dort gibt es oft hundert Kategorien, und das stört nicht: Sie sind für den Bericht da. Hier ist eine Kategorie ein Umschlag: In ihn legst du Geld für Ausgaben **im Voraus** zurück. Jeden Monat verteilst du dein Einkommen auf die Umschläge. Hundert Umschläge sind hundert Entscheidungen jeden Monat.
+
+Bereite das Budget deshalb vor dem Umzug vor:
+
+- **15–25 Umschläge reichen meist.** Denk daran, wofür du Geld zurücklegst, nicht daran, wie du Ausgaben im Bericht sehen willst.
+- **Mehrere Kategorien der Datei können in einen Umschlag.** *Café*, *Restaurant* und *Kaffee to go* sind sehr wahrscheinlich ein Umschlag *Essen gehen*. Zusammengelegt wird im Schritt „Kategorien“ — [unten](#migrate-how).
+- **Behalte die alte App ein, zwei Monate.** Vergleiche mit ihr die Kontostände und suche dort alte Buchungen, wenn etwas nicht aufgeht.
+
+Ist der Umzug unübersichtlich geworden, fang neu an: ein neues Budget, die aktuellen Kontostände — und nur neue Buchungen. Die Geschichte bleibt in der alten App.
+
+### Schritt für Schritt {#migrate-how}
+
+#### 1. „Import und Export“
+
+„Einstellungen“ → Bereich „Daten“ → „Import und Export“.
+
+[Bildschirm Import und Export: CSV-Export, Import aus CSV, QIF und Family-13-Sicherung, Import aus YNAB, Hilfe-Center]
+
+(1)
+**„Import aus CSV, QIF und Family-13-Sicherung“** — Wallet, Family 13, QIF und die Datei dieser App. Tippe darauf und wähle die Datei. Die App erkennt selbst, was für eine Datei es ist.
+
+(2)
+**„Import aus YNAB“** — YNAB 4 und Web-YNAB, [unten](#migrate-ynab).
+
+(3)
+**„Hilfe-Center“** — dieser Artikel.
+
+#### 2. „Was in der Datei steht“
+
+Die App liest die Datei und zeigt, was darin steht. Noch ist nichts gespeichert.
+
+[Blatt Was in der Datei steht: Konten, Buchungen, Budgetmonate, Hinweis zu Umschlägen mit Link Hilfe-Center, Konten mit Typen]
+
+(1)
+**Übersicht** — wie viele Konten und Buchungen, für welchen Zeitraum.
+
+(2)
+**„Hilfe-Center“** — genau der Abschnitt [„Eine Kategorie ist ein Umschlag“](#migrate-envelopes). Der Link erscheint bei Dateien aus anderen Apps.
+
+(3)
+**Konten** — jedes mit dem Typ, den die App vorschlägt. Passt er nicht, wähle einen anderen: „Bargeld“, „Bankkonto“, „Kreditkarte“ usw. Eine Wallet-Datei hat keine Kontostände: Tippe auf ein Konto und gib seinen aktuellen Stand ein. Ein Saldo, den du nicht angibst, entspricht der Summe der Buchungen der Datei.
+
+Darunter steht, was die Datei nicht enthält. Tippe auf „Weiter“. Ist das geöffnete Budget nicht leer, schlägt die App vor, ein neues anzulegen: Ein Umzug landet nur in einem neuen Budget.
+
+#### 3. „Ihre Kategorien“
+
+Stell die Gruppen und Kategorien des neuen Budgets zusammen — eben die Umschläge.
+
+[Bildschirm Ihre Kategorien: Ausgabengruppen, Kategorien mit Kreuzen, Kategorie hinzufügen, Schaltfläche Weiter]
+
+Die App schlägt ihre Standardliste vor. Tippe auf eine Kategorie, um sie umzubenennen, entferne überflüssige mit dem Kreuz — auch eine ganze Gruppe. „Kategorie hinzufügen“ steht in jeder Gruppe, eine neue Gruppe ganz unten. Dann tippe auf „Weiter“.
+
+#### 4. „Kategorien“: wohin die Buchungen gehen
+
+Hier bekommt jede Kategorie der Datei ihren Umschlag.
+
+[Blatt Kategorien: Kategorien der Datei, unter jeder die Budgetkategorie, Gruppen und Kategorien bearbeiten, Schaltfläche Importieren]
+
+(1)
+**Kategorie der Datei** — links der Name aus der Datei, darunter, wohin ihre Buchungen gehen. Rechts Summe und Anzahl der Buchungen. „Geschenke · neu“ heißt: Diese Kategorie hast du nicht, die App legt sie an. Tippe auf die Zeile, um eine andere Kategorie zu wählen.
+
+(2)
+**„Gruppen und Kategorien bearbeiten“** — zurück zum Schritt „Ihre Kategorien“.
+
+(3)
+**„Importieren“** — wenn alle Zeilen zugeordnet sind. In vergangenen Monaten wird „Geplant“ gleich dem Ausgegebenen, den aktuellen Monat verteilst du selbst.
+
+Um mehrere Kategorien der Datei in einen Umschlag zu legen, wähle für sie dieselbe Kategorie.
+
+#### 5. Kategorie wählen
+
+Ein Tipp auf die Zeile öffnet die Kategorienauswahl. In der Suche steht schon der Name aus der Datei.
+
+[Kategorienauswahl: in der Suche der Name aus der Datei, ähnliche Kategorien gefunden, darunter anlegen in Gruppe und die Gruppenliste]
+
+(1)
+**Suche** — der Kategoriename aus der Datei. Ähnliche Kategorien des Budgets stehen in der Liste. Lösch oder ergänze Buchstaben, um eine andere zu finden.
+
+(2)
+**„„Geschenke“ anlegen in Gruppe“** — gibt es die Kategorie nicht, leg sie gleich in der passenden Gruppe an.
+
+Hat die Datei mehr als zwei Ebenen (Family, QIF), werden die übrigen mit `·` Teil des Kategorienamens. Solche ordnest du am besten gleich eigenen Kategorien zu: später müsstest du sie über einen Filter verschieben.
+
+### Aus YNAB {#migrate-ynab}
+
+„Import aus YNAB“ zieht ein Budget aus YNAB 4 (Datei `.y4backup`) oder aus Web-YNAB (Export `.zip`) um: Konten, Kategorien, den Plan nach Monaten und die ganze Geschichte. YNAB-Kategorien sind schon Umschläge, zuordnen musst du nichts. Nach dem Import zeigt die App ein kleines Wörterbuch: wie welches YNAB-Wort hier heißt.
+
+Mit YNAB kannst du auch im Einrichtungsassistenten beginnen — Tür „Ich wechsle von YNAB“, ausführlich in [„Erste Schritte“](#first-steps).
+
+### Was nicht mitkommt {#migrate-missing}
+
+Ziele, geplante Zahlungen und Belegfotos stehen nicht in diesen Dateien. Investmentkonten aus QIF werden übersprungen. Aus einer Family-Sicherung kommen Budgetplan, Ziele und geplante Zahlungen nicht mit. Eine bei einer Umbuchung in Family einbehaltene Gebühr wird eine eigene Buchung ohne Kategorie, eine Saldoänderung eine Abgleichskorrektur.
+
+### Ihre App fehlt? {#migrate-send}
+
+Sie möchten aus einer App umziehen, deren Format fehlt? Schicken Sie uns einen Probeexport. Was wir brauchen:
+
+- die Datei genau so, wie Ihre App sie liefert, und den Namen der App;
+- am besten ein Testbudget statt des echten: ein paar Konten, Einnahmen, eine Überweisung zwischen eigenen Konten, ein aufgeteilter Kauf und, falls vorhanden, ein Konto in anderer Währung;
+- ein paar Zeilen dazu, wo in Ihrer App was steht.
+
+Schreiben Sie an support@envelopesbudget.org oder in die Gruppe t.me/Envelopes_My_Budget. Und seien Sie bereit, ein wenig Tester zu sein: Wir schicken eine Version, die Ihr Format schon liest, und bitten Sie, sie mit echten Daten zu prüfen.
 
 ## Ein Budget auf mehreren Geräten {#scenario-devices}
 
@@ -710,7 +833,7 @@ Jeder hat sein eigenes Budget auf seinem Telefon: mit eigener Cloud oder ganz oh
 
 ##### So richten Sie es ein — jeder auf seinem Telefon
 
-1. Legen Sie eine Kategorie für Ihren Anteil an den gemeinsamen Ausgaben an — zum Beispiel „Familie“ in der Gruppe „Feste Ausgaben“. Legen Sie jeden Monat so viel hinein, wie Sie für den gemeinsamen Topf vereinbart haben.
+1. Legen Sie eine Kategorie für Ihren Anteil an den gemeinsamen Ausgaben an — zum Beispiel „Familie“ in der Gruppe „Fixkosten“. Legen Sie jeden Monat so viel hinein, wie Sie für den gemeinsamen Topf vereinbart haben.
 2. Etwas Gemeinsames bezahlt — Lebensmittel für zu Hause, Nebenkosten? Erfassen Sie den Kauf in dieser Kategorie.
 3. Legen Sie im Feld „Tags“ einen Tag „gemeinsam“ an und setzen Sie ihn auf jeden solchen Kauf.
 4. Im „Überblick“ im Block „Meine Tags“ → „⋮“ → „Tags auswählen…“ „gemeinsam“ anhaken und als Zeitraum „Summe für diesen Monat“ wählen.
@@ -756,7 +879,7 @@ Jedes Telefon hat zwei Budgets: das eigene und das gemeinsame „Unser Zuhause�
 
 Der Austausch geht in beide Richtungen: Peter bekommt Annas Änderungen, und seine gehen an Anna — Buchungen wie Belegfotos. Wer von Ihnen sendet und wer empfängt, ist egal.
 
-**„Das sieht nach einem anderen Budget aus“ — tippen Sie auf „Abbrechen“.** Hat einer von Ihnen statt „Unser Zuhause“ sein eigenes Budget offen, haben die beiden Budgets keine gemeinsamen Konten oder Buchungen, und die App fragt vor dem Vereinen. „Trotzdem fortfahren“ schüttete eigene Ausgaben ins gemeinsame Budget, und trennen ließe sich das nicht mehr.
+**„Das sieht nach einem anderen Budget aus“ — tippen Sie auf „Abbrechen“.** Hat einer von Ihnen statt „Unser Zuhause“ sein eigenes Budget offen, haben die beiden Budgets keine gemeinsamen Konten oder Buchungen, und die App fragt vor dem Vereinen. „Mit dem offenen Budget zusammenführen“ schüttete eigene Ausgaben ins gemeinsame Budget, und trennen ließe sich das nicht mehr.
 
 *Und wenn die Budgets doch vereint wurden?:*
 Von Hand trennen lassen sie sich nicht, aber Sie können beide auf eine automatische Sicherung zurücksetzen — die App macht sie selbst, standardmäßig alle 5 Tage. Der Austausch geht in beide Richtungen, also sind zwei Budgets verdorben: Peters eigenes („Unser Zuhause“ ist hineingeraten) und Annas „Unser Zuhause“ (Peters eigene Ausgaben sind hineingeraten). Jeder repariert seins auf seinem Telefon.
@@ -820,13 +943,13 @@ Buchen Sie jede Zahlung nicht auf diesen Monat, sondern auf den **nächsten**. D
 
 1. „+ Buchung“ → „+ Eingehend“, Empfänger — der Kunde, Betrag.
 2. Tippen Sie auf das Feld „Kategorie“ — „Wohin mit der Einnahme“ öffnet sich.
-3. Wählen Sie „Einnahmen für Dezember“ statt „Einnahmen für November“. Speichern.
+3. Wählen Sie „Einnahmen für Januar“ statt „Einnahmen für Dezember“. Speichern.
 
 Das Datum der Buchung bleibt das echte. Es ändert sich nur der Budgetmonat, in dem das Geld erscheint.
 
 ##### Wo anfangen
 
-Im ersten Monat müssen Sie sowohl ausgeben, was da ist, als auch für den nächsten ansparen. Beginnen Sie mit einer Zahlung, die Sie noch nicht verteilt haben. Bis es für einen Monat voraus reicht, legen Sie wenigstens einen Teil in den nächsten Monat: Wie viel dort schon liegt, zeigt die App im „Monatsbudget“ im „Überblick“ — Zeile „Budget Dezember“.
+Im ersten Monat müssen Sie sowohl ausgeben, was da ist, als auch für den nächsten ansparen. Beginnen Sie mit einer Zahlung, die Sie noch nicht verteilt haben. Bis es für einen Monat voraus reicht, legen Sie wenigstens einen Teil in den nächsten Monat: Wie viel dort schon liegt, zeigt die App im „Monatsbudget“ im „Überblick“ — Zeile „Budget Januar“.
 
 Das Ziel ist ein „Alter des Geldes“ von 30 Tagen oder mehr: Dann geben Sie das Geld des Vormonats aus. Mehr im Artikel [„Überblick“](#overview-age-month).
 
@@ -874,7 +997,7 @@ Jede Zahlung von Hand aufzuteilen ermüdet. Die automatische Verteilung „Nach 
 Ab dann: Geld ist gekommen — tippen Sie auf „nicht verteilt“ → „Nach Prozent“. Die App teilt genau das auf, was gerade nicht verteilt ist.
 
 *Warum Prozente und nicht Beträge:*
-Bei unregelmäßigem Einkommen ist ein fester Betrag in einem Monat unmöglich und im nächsten lächerlich. Ein Prozentsatz steigt und fällt mit dem Einkommen. Runden — die Chips „Auf ganze“, „Auf 10“, „Auf 100“ im selben Blatt.
+Bei unregelmäßigem Einkommen ist ein fester Betrag in einem Monat unmöglich und im nächsten lächerlich. Ein Prozentsatz steigt und fällt mit dem Einkommen. Runden — die Chips „Ganze Einheiten“, „Auf 10“, „Auf 100“ im selben Blatt.
 
 ### Kunden und Projekte {#scenario-freelance-clients}
 
@@ -901,7 +1024,7 @@ Solange die Zahlung nicht bestätigt ist, steht sie nicht im Budget: Umschläge 
 
 | Wo | Was Sie sehen |
 |---|---|
-| „Überblick“ → „Monatsbudget“ | „Durchschnittliches Monatseinkommen“ über 12 Monate und „Budget Dezember“ — wie viel Sie für den nächsten Monat schon haben. |
+| „Überblick“ → „Monatsbudget“ | „Durchschnittliches Monatseinkommen“ über 12 Monate und „Budget Januar“ — wie viel Sie für den nächsten Monat schon haben. |
 | „Überblick“ → „Alter des Geldes“ | 30 Tage oder mehr — Sie leben vom Geld des Vormonats. |
 | „Überblick“ → „Ausgaben im Monat“ | Ob Sie gerade mehr ausgeben als sonst. |
 | „Berichte“ → „Einnahmen und Ausgaben“ | Eine Tabelle nach Monaten: Einkommen nach Quellen — jeder Kunde bekommt eine eigene Zeile —, Ausgaben nach Gruppen und „Sparquote“. Sie sehen Saisonalität und wer wie viel zahlt. |
@@ -1021,15 +1144,15 @@ Versicherung, Geschenke und Schuhreparaturen ruinieren den Monat nicht mehr, wen
 (3)
 ##### Geld einen Monat voraus
 
-Lassen Sie jeden Monat ein wenig obendrauf liegen. Haben Sie einen ganzen Monat angespart, buchen Sie Ihr Gehalt für den nächsten Monat: „Kategorie“ → „Einnahmen für Dezember“. Von da an ist jeder Monat im Voraus bezahlt, und der Zahltag spielt keine Rolle mehr.
+Lassen Sie jeden Monat ein wenig obendrauf liegen. Haben Sie einen ganzen Monat angespart, buchen Sie Ihr Gehalt für den nächsten Monat: „Kategorie“ → „Einnahmen für Januar“. Von da an ist jeder Monat im Voraus bezahlt, und der Zahltag spielt keine Rolle mehr.
 
-Wie viel Sie für den nächsten Monat schon haben — „Monatsbudget“ im „Überblick“, die Zeile „Budget Dezember“. Wie es läuft — „Alter des Geldes“: 30 Tage oder mehr heißt, Sie sind aus dem Hamsterrad heraus. Mehr im Artikel [„Überblick“](#overview-age-month) und im Artikel [„Wie das Budget funktioniert“](#start-ladder).
+Wie viel Sie für den nächsten Monat schon haben — „Monatsbudget“ im „Überblick“, die Zeile „Budget Januar“. Wie es läuft — „Alter des Geldes“: 30 Tage oder mehr heißt, Sie sind aus dem Hamsterrad heraus. Mehr im Artikel [„Überblick“](#overview-age-month) und im Artikel [„Wie das Budget funktioniert“](#start-ladder).
 
 ## Kreditkarten und Schulden {#scenario-credit}
 
 Eine Kreditkarte, ein Autokredit, eine Schuld aus der Zeit vor der App. Wie man sie anlegt, wie man zahlt, damit das Budget nicht lügt, und wie man der Schuld beim Schrumpfen zusieht.
 
-*„Konten“, „Budget“ → „Kartenzahlungen“, „Berichte“ → „Kartenschulden“ und „Vermögen“*
+*„Konten“, „Budget“ → „Kreditkartenrückzahlungen“, „Berichte“ → „Kartenschulden“ und „Nettovermögen“*
 
 ### Kreditkarte {#scenario-credit-card}
 
@@ -1040,7 +1163,7 @@ Es gibt eine Regel: Ein Kauf mit Kreditkarte gibt Umschlaggeld genauso aus wie e
 1. „Konten“ → „⋮“ → „Konto hinzufügen“.
 2. Art — „Kreditkarte“. Name — wie Sie die Karte nennen.
 3. Betrag — wie viel Sie der Bank gerade schulden. Tippen Sie ihn und dann „±“, damit er negativ wird.
-4. Speichern. Die Karte kommt in den Abschnitt „Kreditkarten“, und im „Budget“ erscheint in der Gruppe „Kartenzahlungen“ eine gleichnamige Kategorie.
+4. Speichern. Die Karte kommt in den Abschnitt „Kreditkarten“, und im „Budget“ erscheint in der Gruppe „Kreditkartenrückzahlungen“ eine gleichnamige Kategorie.
 
 Lassen Sie diese Kategorie, wie sie ist: Mit ihr zählt die App die Schuld genau dieser Karte. Mehr im Artikel [„Konten“](#accounts-screen).
 
@@ -1101,7 +1224,7 @@ Ein Autokredit, eine Hypothek, eine Ratenzahlung — Geld, das Sie schon ausgege
 
 ##### Ein Umschlag für die Rate
 
-Legen Sie eine Kategorie für die monatliche Rate an — zum Beispiel „Kredite“ in der Gruppe „Feste Ausgaben“ — und ein Ziel „Pro Monat“ in Höhe der Rate. Jeden Monat erinnert das Ziel daran, das Geld zurückzulegen. Mehr im Artikel [„Ziele“](#goals-monthly).
+Legen Sie eine Kategorie für die monatliche Rate an — zum Beispiel „Kredite“ in der Gruppe „Fixkosten“ — und ein Ziel „Pro Monat“ in Höhe der Rate. Jeden Monat erinnert das Ziel daran, das Geld zurückzulegen. Mehr im Artikel [„Ziele“](#goals-monthly).
 
 ### Einen Kredit zahlen {#scenario-credit-loan-payment}
 
@@ -1120,9 +1243,9 @@ Legen Sie eine geplante Zahlung als Überweisung an: „Einstellungen“ → „
 | Wo | Was Sie sehen |
 |---|---|
 | „Konten“ | Die Abschnitte „Kreditkarten“ und „Schulden“ — wie viel Sie gerade schulden. |
-| „Budget“ → „Kartenzahlungen“ | Wie viel für die Rückzahlung jeder Karte zurückgelegt ist. |
+| „Budget“ → „Kreditkartenrückzahlungen“ | Wie viel für die Rückzahlung jeder Karte zurückgelegt ist. |
 | „Berichte“ → „Kartenschulden“ | Die Schuld aller Kreditkarten Monat für Monat: Schrumpft oder wächst sie? Verfügbar, wenn Sie eine Kreditkarte haben. |
-| „Berichte“ → „Vermögen“ | Alles, was Sie besitzen, minus alle Schulden. Jede Kreditrate hebt die Linie. |
+| „Berichte“ → „Nettovermögen“ | Alles, was Sie besitzen, minus alle Schulden. Jede Kreditrate hebt die Linie. |
 
 Mehr über die Berichte im Artikel [„Berichte“](#reports-capital).
 
@@ -1136,7 +1259,7 @@ Ein Laptop, eine Renovierung, ein Auto, eine Anzahlung für die Wohnung. Wie man
 
 Geld für einen Laptop, das mit dem Geld zum Leben vermischt ist, wird zuerst ausgegeben. Ein eigener Umschlag schützt es: Solange es in „Laptop“ liegt, taucht es nicht in „Lebensmittel“ auf.
 
-1. Suchen Sie im „Budget“ die Gruppe mit „Große Anschaffungen“ und „Reisen & Urlaub“.
+1. Suchen Sie im „Budget“ die Gruppe mit „Große Anschaffungen“ und „Urlaub“.
 2. Tippen Sie auf „⊕“ neben ihrem Namen — eine neue Kategorie. Nennen Sie sie nach dem Kauf: „Laptop“.
 3. Oder sparen Sie in der fertigen „Große Anschaffungen“, wenn es nur einen Kauf gibt.
 
@@ -1208,11 +1331,11 @@ Sie haben die Unterkunft für vier bezahlt, ein Freund das Abendessen, das Benzi
 
 ### Vor der Reise {#scenario-trip-before}
 
-Sparen Sie in „Reisen & Urlaub“ mit einem Ziel „Bis Datum“: Der Betrag ist, was Sie auszugeben erwarten, der Monat, wann Sie fahren. Die App rechnet die monatliche Rate aus. Mehr im Szenario [„Auf etwas Großes sparen“](#scenario-saving-goal).
+Sparen Sie in „Urlaub“ mit einem Ziel „Bis Datum“: Der Betrag ist, was Sie auszugeben erwarten, der Monat, wann Sie fahren. Die App rechnet die monatliche Rate aus. Mehr im Szenario [„Auf etwas Großes sparen“](#scenario-saving-goal).
 
 ### Ein Tag für die Reise {#scenario-trip-tag}
 
-Ausgaben der Reise landen in verschiedenen Kategorien — „Lebensmittel“, „Transport“, „Reisen & Urlaub“. Ein Tag sammelt sie zusammen.
+Ausgaben der Reise landen in verschiedenen Kategorien — „Lebensmittel“, „Transport“, „Urlaub“. Ein Tag sammelt sie zusammen.
 
 1. Öffnen Sie beim allerersten Kauf der Reise „Zusätzlich“ → „Tags“ → tippen Sie einen Namen, zum Beispiel „Schweiz“, → „Tag „…“ erstellen“.
 2. Setzen Sie diesen Tag auf jeden Kauf der Reise.
@@ -1228,8 +1351,8 @@ Sie haben die Unterkunft für vier bezahlt: 800 €. Ihr Anteil sind 200 €, di
 
 1. Erfassen Sie den Kauf über 800 €, Konto — Ihre Karte, Tag — „Schweiz“.
 2. „Kategorie“ → „Betrag aufteilen“.
-3. Der erste Teil ist „Reisen & Urlaub“, 200 €: Das ist Ihr Anteil.
-4. Der zweite Teil ist auch „Reisen & Urlaub“, 600 €, und darauf „+ Tag“ → ein neuer Tag „Schweiz: Freunde schulden“.
+3. Der erste Teil ist „Urlaub“, 200 €: Das ist Ihr Anteil.
+4. Der zweite Teil ist auch „Urlaub“, 600 €, und darauf „+ Tag“ → ein neuer Tag „Schweiz: Freunde schulden“.
 5. Öffnen Sie die Seite des Tags „Schweiz: Freunde schulden“ → „⋮“ → „Abrechnung“.
 
 Jetzt steht auf der Seite des Tags „einsammeln 600 €“: So viel schuldet man Ihnen. Mehr über aufgeteilte Beträge im Artikel [„Buchungsformular“](#entry-split).
@@ -1240,7 +1363,7 @@ Jetzt steht auf der Seite des Tags „einsammeln 600 €“: So viel schuldet ma
 ### Ein Freund hat zurückgezahlt {#scenario-trip-paid-back}
 
 1. „+ Buchung“ → „Eingehend“. Empfänger — der Freund, Betrag — wie viel er zurückgezahlt hat, Konto — wo das Geld ankam.
-2. „Kategorie“ → „In eine Ausgabenkategorie…“ → „Reisen & Urlaub“. Das ist kein Einkommen — es ist Ihr Geld, das in den Umschlag zurückkehrt.
+2. „Kategorie“ → „In eine Ausgabenkategorie…“ → „Urlaub“. Das ist kein Einkommen — es ist Ihr Geld, das in den Umschlag zurückkehrt.
 3. Tags — „Schweiz“ und „Schweiz: Freunde schulden“.
 
 Haben alle drei zurückgezahlt, steht auf der Seite des Tags „Schweiz: Freunde schulden“ grün „Ausgeglichen“. Und bei „Schweiz“ ist „Netto“ um 600 € kleiner als „Ausgegeben“ — für die Unterkunft bleibt genau Ihr Anteil. Mehr im Artikel [„Buchungsformular“](#entry-refund).
@@ -1249,7 +1372,7 @@ Haben alle drei zurückgezahlt, steht auf der Seite des Tags „Schweiz: Freunde
 
 Ein Freund hat das Abendessen bezahlt, Ihr Anteil sind 50 €. Von Ihrer Karte ist noch kein Geld abgegangen — es gibt nichts zu erfassen.
 
-Wenn Sie dem Freund das Geld geben, erfassen Sie es dann: eine Ausgabe, Empfänger — der Freund, Kategorie — „Reisen & Urlaub“, Tag — „Schweiz“. Bis Sie zahlen, behalten Sie die Schuld im Kopf oder in einer Notiz — fremde Geldbörsen verfolgt die App nicht.
+Wenn Sie dem Freund das Geld geben, erfassen Sie es dann: eine Ausgabe, Empfänger — der Freund, Kategorie — „Urlaub“, Tag — „Schweiz“. Bis Sie zahlen, behalten Sie die Schuld im Kopf oder in einer Notiz — fremde Geldbörsen verfolgt die App nicht.
 
 ### Im Ausland {#scenario-trip-abroad}
 
@@ -1264,9 +1387,9 @@ Legen Sie ein Konto „Bargeld CHF“ an: „Konten“ → „⋮“ → „Kont
 ##### Bargeld tauschen und ausgeben
 
 1. Sie haben Geld getauscht — erfassen Sie eine Überweisung von der Karte auf „Bargeld CHF“. Unter dem Empfänger erscheinen „Gutschrift“ und „Kurs“: wie viele Franken Sie bekommen haben.
-2. Das Konto liegt außerhalb des Budgets, also fragt die App nach einer Kategorie: „Reisen & Urlaub“. Das Geld hat den Umschlag schon beim Tausch verlassen.
+2. Das Konto liegt außerhalb des Budgets, also fragt die App nach einer Kategorie: „Urlaub“. Das Geld hat den Umschlag schon beim Tausch verlassen.
 3. Bargeldausgaben in Franken erfassen Sie auf dem Konto „Bargeld CHF“ — eine Kategorie ist nicht nötig, der Umschlag hat schon bezahlt. Den Tag „Schweiz“ setzen Sie wie gewohnt.
-4. Franken übrig und zurückgetauscht? Eine Überweisung von „Bargeld CHF“ auf die Karte, „Kategorie“ → „In eine Ausgabenkategorie…“ → „Reisen & Urlaub“. Das Geld kehrt in den Umschlag zurück.
+4. Franken übrig und zurückgetauscht? Eine Überweisung von „Bargeld CHF“ auf die Karte, „Kategorie“ → „In eine Ausgabenkategorie…“ → „Urlaub“. Das Geld kehrt in den Umschlag zurück.
 
 Mehr über Währungen im Szenario [„Mehrere Währungen und Sonderfälle“](#scenario-currencies).
 
@@ -1274,7 +1397,7 @@ Mehr über Währungen im Szenario [„Mehrere Währungen und Sonderfälle“](#s
 
 - Die Seite des Tags „Schweiz“: „Netto“ ist, was die Reise Sie nach allen Rückzahlungen gekostet hat, „Nach Kategorien“ zeigt, wohin das Geld ging. Praktisch, wenn Sie auf die nächste sparen. Ausgaben in Franken stehen in einer eigenen Zeile: Es gibt keine Umrechnung zum Kurs, und der Tausch selbst ist eine Überweisung, also steht er nicht in „Ausgegeben“.
 - Den Tag in der Auswahl nicht mehr nötig? „⋮“ des Tags → „Aus der Auswahl ausblenden“. Auf den Buchungen bleibt er.
-- Geld in „Reisen & Urlaub“ übrig? Lassen Sie es bis zum nächsten Urlaub liegen: Ein Plus wird von Monat zu Monat übertragen.
+- Geld in „Urlaub“ übrig? Lassen Sie es bis zum nächsten Urlaub liegen: Ein Plus wird von Monat zu Monat übertragen.
 
 ## Mehrere Währungen und Sonderfälle {#scenario-currencies}
 
@@ -1337,7 +1460,7 @@ Die Zahl der Nachkommastellen wählt man einmal: Hat das Konto Buchungen, sagt d
 
 ### Währungen ohne Cent {#scenario-currencies-no-cents}
 
-Yen, Won und Dong haben keine Untereinheiten, die App zeigt trotzdem „,00“. Das ist nur die Anzeige: Tippen Sie ganze Zahlen wie gewohnt. Bei der Eingabe „Mit Komma“ ist 1500 eben 1.500 und nicht 15,00. Wie Beträge getippt werden — „Einstellungen“ → „Sprache und Formate“ → „Betragseingabe“.
+Yen, Won und Dong haben keine Untereinheiten, die App zeigt trotzdem „,00“. Das ist nur die Anzeige: Tippen Sie ganze Zahlen wie gewohnt. Bei der Eingabe „Mit Dezimaltrennzeichen“ ist 1500 eben 1.500 und nicht 15,00. Wie Beträge getippt werden — „Einstellungen“ → „Sprache und Formate“ → „Betragseingabe“.
 
 ### Wie Beträge geschrieben werden {#scenario-currencies-format}
 
@@ -1346,7 +1469,7 @@ Yen, Won und Dong haben keine Untereinheiten, die App zeigt trotzdem „,00“. 
 ### Was fehlt {#scenario-currencies-not-yet}
 
 - **Kurse aus dem Internet.** Den Kurs geben Sie selbst ein, beim Tausch. Das ist auch ein Schutz: Die App fragt keinen Dienst nach Kursen, also erfährt draußen niemand, in welchen Währungen Ihr Geld liegt. Ihre Daten bleiben bei Ihnen — so steht es auch in der [Datenschutzerklärung](#settings-s-about).
-- **Umrechnung in eine Währung.** „Vermögen“ zählt nur Konten in der Budgetwährung: Ein Franken-Konto ist nicht dabei. In „Konten“ zeigt ein Abschnitt mit einem Konto in anderer Währung keine Summe — Euro und Franken lassen sich nicht addieren.
+- **Umrechnung in eine Währung.** „Nettovermögen“ zählt nur Konten in der Budgetwährung: Ein Franken-Konto ist nicht dabei. In „Konten“ zeigt ein Abschnitt mit einem Konto in anderer Währung keine Summe — Euro und Franken lassen sich nicht addieren.
 - **Budgetkonten in anderer Währung.** Warum — [oben](#scenario-currencies-rule).
 
 ## Überblick {#overview}
@@ -1400,7 +1523,7 @@ Tippen Sie auf ein Bild, um es groß zu öffnen.
    *So funktioniert es:*
    Die Beschriftung ändert sich mit der Zahl:
 
-   - **„Nicht verteilt“** — es gibt Geld zu verteilen. Auf dem Bild sind es 300 €: Ein Gehalt ist gekommen, und die Umschläge für den November sind schon gefüllt.
+   - **„Nicht verteilt“** — es gibt Geld zu verteilen. Auf dem Bild sind es 300 €: Ein Gehalt ist gekommen, und die Umschläge für den Dezember sind schon gefüllt.
    - **„Alles verteilt“**, grün — jeder Euro hat eine Aufgabe. Das ist das Ziel.
    - **„Zu viel verteilt“**, rot — in Umschläge wurde mehr gelegt, als auf den Konten ist. Nehmen Sie das Zuviel auf dem Bildschirm „Budget“ aus einer Kategorie heraus.
 
@@ -1447,7 +1570,7 @@ Umschläge, die gerade Aufmerksamkeit brauchen. Tippen Sie auf eine Zeile, um di
 
 *So funktioniert es:*
 - **„Überzogen“**, rot — die Kategorie ist im Minus: Sie haben mehr ausgegeben als zurückgelegt. Eine Geldbörse heißt ein Minus aus eigenem Geld; es nimmt vom „nicht verteilt“ des nächsten Monats. Eine Karte und Gelb heißen ein Minus auf der Kreditkarte: Es ist zur Kartenschuld geworden, statt Ihr Geld zu fressen. Ein Minus beseitigen — auf dem Bildschirm [„Budget“](#budget).
-- **„Geht zur Neige“**, gelb — im Umschlag ist noch genug Geld, aber Sie geben schneller aus, als der Monat vergeht. Die App verteilt den Plan des Monats gleichmäßig auf die Tage und lässt 15 % Spielraum. Auf dem Bild ist heute der 10. November, und für „Lebensmittel“ wurde mehr ausgegeben, als bis zu diesem Tag fällig wäre, selbst mit Spielraum.
+- **„Geht zur Neige“**, gelb — im Umschlag ist noch genug Geld, aber Sie geben schneller aus, als der Monat vergeht. Die App verteilt den Plan des Monats gleichmäßig auf die Tage und lässt 15 % Spielraum. Auf dem Bild ist heute der 10. Dezember, und für „Lebensmittel“ wurde mehr ausgegeben, als bis zu diesem Tag fällig wäre, selbst mit Spielraum.
 - **„Alles im Griff“** — keine Minus, keine Warnungen. Der Block zeigt das, statt leer zu sein.
 
 Kategorien mit genau null Rest erscheinen hier nicht: Der Plan wurde auf den Cent erfüllt.
@@ -1459,7 +1582,7 @@ Kategorien mit genau null Rest erscheinen hier nicht: Der Plan wurde auf den Cen
 Die fünf teuersten Kategorien des Monats: Betrag, Prozent aller Ausgaben und ein Balken gleicher Länge.
 
 *So funktioniert es:*
-Auf dem Bild macht „Miete“ 76 % der Ausgaben des November aus: Die Miete wird am 1. auf einmal bezahlt, andere Ausgaben sammeln sich Tag für Tag an. Bis zum Monatsende gleichen sich die Prozente an.
+Auf dem Bild macht „Miete“ 76 % der Ausgaben des Dezember aus: Die Miete wird am 1. auf einmal bezahlt, andere Ausgaben sammeln sich Tag für Tag an. Bis zum Monatsende gleichen sich die Prozente an.
 
 Wischen Sie die Karte mit dem Finger nach rechts, um den Vormonat zu sehen, nach links für den nächsten. Zurück zum aktuellen Monat — mit dem Chip „Heute“, der im Kopf der Karte erscheint, wenn Sie zu einem anderen Monat gewechselt sind.
 
@@ -1470,7 +1593,7 @@ Wischen Sie die Karte mit dem Finger nach rechts, um den Vormonat zu sehen, nach
 Die nächsten geplanten Zahlungen und Ziele, denen Geld fehlt — bis zu sechs Zeilen, nach Datum.
 
 *So funktioniert es:*
-Eine geplante Zahlung hat ein Kalendersymbol, ein Ziel eine Fahne. Auf dem Bild gibt es zwei Ziele: „Notgroschen“ fehlen bis Ende November 1.124,53 €, „Reisen & Urlaub“ — 100 €. Der gelbe Betrag ist, wie viel noch hinein muss.
+Eine geplante Zahlung hat ein Kalendersymbol, ein Ziel eine Fahne. Auf dem Bild gibt es zwei Ziele: „Notgroschen“ fehlen bis Ende Dezember 1.124,53 €, „Urlaub“ — 100 €. Der gelbe Betrag ist, wie viel noch hinein muss.
 
 Die Zeilen lassen sich nicht antippen: Geld in eine Kategorie legen — auf dem Bildschirm [„Budget“](#budget), geplante Zahlungen — „Einstellungen → Planung“.
 
@@ -1483,23 +1606,23 @@ Woher die Zahl „Nicht verteilt“ kommt: eine Leiter vom Rest des Vormonats bi
 *So funktioniert es:*
 Lesen Sie sie von oben nach unten, wie einen Beleg:
 
-- **Rest aus Oktober** — wie viel im Vormonat nicht verteilt wurde.
-- **Budget November** — das Einkommen dieses Monats: auf dem Bild zwei Gehälter zu je 1.400 €.
-- **Verteilt im November** — wie viel schon auf Umschläge verteilt ist.
+- **Rest aus November** — wie viel im Vormonat nicht verteilt wurde.
+- **Budget Dezember** — das Einkommen dieses Monats: auf dem Bild zwei Gehälter zu je 1.400 €.
+- **Verteilt im Dezember** — wie viel schon auf Umschläge verteilt ist.
 - **Nicht verteilt** — die Summe, dieselbe Zahl wie auf dem Chip oben auf dem Bildschirm.
 
-Unter dem Strich steht der „Plan“: wie viel für den Dezember schon da ist, das durchschnittliche Monatseinkommen und wie viel Ihre Ziele pro Monat verlangen, mit dem Prozentsatz des Einkommens. Manchmal erscheinen mehr Zeilen — eine Überziehung des Vormonats, Geld von Ersparnissen, im Voraus zurückgelegtes Geld; leere Zeilen blendet der Block aus.
+Unter dem Strich steht der „Plan“: wie viel für den Januar schon da ist, das durchschnittliche Monatseinkommen und wie viel Ihre Ziele pro Monat verlangen, mit dem Prozentsatz des Einkommens. Manchmal erscheinen mehr Zeilen — eine Überziehung des Vormonats, Geld von Ersparnissen, im Voraus zurückgelegtes Geld; leere Zeilen blendet der Block aus.
 
-Die Karte lässt sich in beide Richtungen wischen, auch vorwärts: Geld für den Dezember können Sie schon im November verteilen.
+Die Karte lässt sich in beide Richtungen wischen, auch vorwärts: Geld für den Januar können Sie schon im Dezember verteilen.
 
-[Der Block „Vermögen“ im Bild des Bildschirms „Überblick“]
+[Der Block „Nettovermögen“ im Bild des Bildschirms „Überblick“]
 
-#### Vermögen
+#### Nettovermögen
 
 Alles, was Sie besitzen, minus Schulden — und wie es sich verändert hat.
 
 *So funktioniert es:*
-Groß — Ihr Vermögen heute: auf dem Bild 12.209,72 €. Rechts — wie viel es im Zeitraum gewachsen ist (+4.343,99 € über 6 Monate), darunter — eine Linie nach Monaten und eine Aufschlüsselung: „Vermögen“ (alle Konten im Plus) und „Schulden“ (Kreditkarten und Kredite).
+Groß — Ihr Nettovermögen heute: auf dem Bild 12.209,72 €. Rechts — wie viel es im Zeitraum gewachsen ist (+4.343,99 € über 6 Monate), darunter — eine Linie nach Monaten und eine Aufschlüsselung: „Vermögenswerte“ (alle Konten im Plus) und „Schulden“ (Kreditkarten und Kredite).
 
 Im „⋮“ des Blocks: der Zeitraum — 6 Monate, 12 Monate, dieses Jahr oder gesamte Zeit — und „Konten in anderen Währungen“: Solche Konten erscheinen als eigene Zeilen in ihrer Währung, ohne Umrechnung und außerhalb der Gesamtsumme.
 
@@ -1523,7 +1646,7 @@ Wie viel Prozent Ihres Einkommens Sie für Ihr künftiges Ich zurücklegen — �
 *So funktioniert es:*
 Die Regel ist alt und einfach: Von jedem Gehalt zahlen Sie zuerst sich selbst und erst dann allen anderen. Die Norm sind 10 % des Einkommens.
 
-Auf dem Bild sind im November 11,2 % zurückgelegt — 34,00 € über der Norm. Liegt es unter der Norm, steht unter dem Prozentsatz „fehlt“, mit einem Betrag.
+Auf dem Bild sind im Dezember 11,2 % zurückgelegt — 34,00 € über der Norm. Liegt es unter der Norm, steht unter dem Prozentsatz „fehlt“, mit einem Betrag.
 
 Welche Kategorien als zurückgelegt zählen, wählen Sie selbst: „Einstellungen → Budget → Zahl dir selbst“. Meist sind es Ersparnisse: „Notgroschen“, „Investitionen“. Ist keine gewählt, gibt es keinen Block.
 
@@ -1551,7 +1674,7 @@ Ein genauer Blick mit den Modi und dem Menü — [unten](#overview-heatmap).
 
 #### Meine Tags
 
-Bis zu vier Tags: wie viel unter ihnen ausgegeben wurde, über welche Laufzeit und wie viele Buchungen.
+Bis zu vier Tags: der Saldo jedes Tags – Ausgaben mit Minus, Einnahmen mit Plus –, über welche Laufzeit und wie viele Buchungen.
 
 *So funktioniert es:*
 Ein Tag mit „Abrechnung“ zeigt rechts, wie viel bis zum Ausgleich einzusammeln oder zurückzugeben ist: Auf dem Bild zeigt „#halbe-halbe“ „einsammeln 43,00 €“: Ein Kauf bei „dm“ wurde mit einem Freund geteilt, und er hat die Hälfte schon zurückgezahlt. Tippen Sie auf einen Tag, um seine Seite zu öffnen. „Alle Tags ›“ unten im Block — die ganze Liste.
@@ -1575,7 +1698,7 @@ Groß — die Ausgaben seit dem 1.: 1.620,99 €. Rechts — die Abweichung vom 
 
 Der lebendigste Block im „Überblick“: ein ganzer Monat auf einer Karte. Lassen Sie den Blick darüber gleiten — und Sie sehen, welche Tage teuer waren und welche ganz ohne Ausgaben vergingen.
 
-[Der Block „Kalender“: Chips Ausgaben, Einnahmen, Geplant, das Raster des November, heute — Tag 10, „3 Tage ohne Ausgaben“]
+[Der Block „Kalender“: Chips Ausgaben, Einnahmen, Geplant, das Raster des Dezember, heute — Tag 10, „3 Tage ohne Ausgaben“]
 
 (E)
 #### Modi
@@ -1626,7 +1749,7 @@ Eine leere Zelle in der Vergangenheit ist ein Tag ohne Ausgaben. War das Einzige
 
 Von unten fährt ein Blatt herauf: Datum und Summe des Tages im Kopf, darunter jede Buchung. Ein aufgeteilter Betrag wird in Teilen gezeigt: auf dem Bild „dm“ — 61 € für Lebensmittel und 25 € für Putzmittel.
 
-[Tagesblatt für den 10. November: Summe −43,00 €, zwei Teile des Kaufs bei „dm“, die Erstattung von Andreas]
+[Tagesblatt für den 10. Dezember: Summe −43,00 €, zwei Teile des Kaufs bei „dm“, die Erstattung von Andreas]
 
 So öffnen Sie es: Suchen Sie im „Überblick“ den „Kalender“ und tippen Sie auf die Zahl des gewünschten Tages — auf dem Bild oben ist es der 10., umrandet als „heute“ (G). Das Blatt zeigt, was der Kalender einfärbt: im Modus „Ausgaben“ die Ausgaben des Tages, in „Einnahmen“ das eingehende Geld. Um beides auf einmal zu sehen, schalten Sie im Menü des Kalenders (F) „Ganzer Tag im Tagesblatt“ ein. Zum Schließen wischen Sie das Blatt nach unten oder tippen daneben.
 
@@ -1682,7 +1805,7 @@ Da Ihre Ausgaben schon vom letzten Gehalt bezahlt sind, braucht dieser Monat das
 
 1. Erfassen Sie das Gehalt wie gewohnt: „+ Buchung“ → „Eingehend“, Empfänger, Betrag.
 2. Tippen Sie auf das Feld „Kategorie“. Das Blatt „Wohin mit der Einnahme“ öffnet sich.
-3. Wählen Sie „Einnahmen für Dezember“ — den nächsten Monat — statt „Einnahmen für November“. Speichern.
+3. Wählen Sie „Einnahmen für Januar“ — den nächsten Monat — statt „Einnahmen für Dezember“. Speichern.
 
 Das Datum der Buchung bleibt das echte — der Tag, an dem das Geld ankam. Es ändert sich nur der Budgetmonat, in dem es erscheint. Ein schon erfasstes Gehalt verschieben Sie genauso: öffnen und die Kategorie ändern.
 
@@ -1693,7 +1816,7 @@ Mit dem, das Sie noch nicht auf Umschläge verteilt haben. Das Verschieben verri
 ##### Wie sich das Budget ändert
 
 - **Dieser Monat** lebt von dem, was vorher kam. Das neue Gehalt landet nicht mehr in seinem „nicht verteilt“.
-- **Der nächste Monat** bekommt sein Geld im Voraus. Blättern Sie auf dem Bildschirm „Budget“ mit dem Pfeil „›“ vorwärts — das Gehalt liegt schon in seinem „nicht verteilt“, und Sie können die Umschläge vor dem 1. füllen. Im „Überblick“ im „Monatsbudget“ unter dem Strich — die Zeile „Budget Dezember“.
+- **Der nächste Monat** bekommt sein Geld im Voraus. Blättern Sie auf dem Bildschirm „Budget“ mit dem Pfeil „›“ vorwärts — das Gehalt liegt schon in seinem „nicht verteilt“, und Sie können die Umschläge vor dem 1. füllen. Im „Überblick“ im „Monatsbudget“ unter dem Strich — die Zeile „Budget Januar“.
 - **Am 1.** ist der ganze Monat schon bezahlt. Geld wird einmal verteilt, zu Monatsbeginn, statt in Stücken nach jeder Zahlung. „Verteilung wie im Vormonat“ in der automatischen Verteilung erledigt das mit einem Tippen.
 - **Ziele „% Einkomm.“** vom Einkommen des Monats stehen ab dem ersten Tag fest: Das Einkommen des Monats kam im Vormonat.
 - **Berichte** („Einnahmen und Ausgaben“, „Zahl dir selbst“) zählen ein solches Gehalt in dem Monat, für den es bestimmt ist.
@@ -1778,7 +1901,7 @@ Geld ist gekommen — oben erschien „nicht verteilt“. Verteilen Sie es auf d
 
 ##### Vor dem Kauf prüfen
 
-„Kann ich mir neue Turnschuhe leisten?“ — schauen Sie auf den Betrag neben „Kleidung & Schuhe“.
+„Kann ich mir neue Turnschuhe leisten?“ — schauen Sie auf den Betrag neben „Kleidung“.
 
 ##### Das Rot beseitigen
 
@@ -1818,9 +1941,9 @@ Tippen Sie auf ein Bild, um es groß zu öffnen.
 5. **Gruppe** — ein Regal ähnlicher Umschläge.
 
    *So funktioniert es:*
-   „Feste Ausgaben“, „Alltägliche Ausgaben“… Rechts — wie viel in allen Umschlägen der Gruppe liegt. Tippen auf den Namen klappt die Gruppe weg. Lange drücken öffnet ein Menü: umbenennen, eine Kategorie oder eine neue Gruppe hinzufügen, löschen.
+   „Fixkosten“, „Alltag“… Rechts — wie viel in allen Umschlägen der Gruppe liegt. Tippen auf den Namen klappt die Gruppe weg. Lange drücken öffnet ein Menü: umbenennen, eine Kategorie oder eine neue Gruppe hinzufügen, löschen.
 
-   Schalten Sie im Menü „⋮“ „Prozent vom Einkommen“ ein — und unter dem Betrag der Gruppe sehen Sie, wie viel Prozent des Monatseinkommens Sie in alle ihre Umschläge zusammen gelegt haben. Sie sehen sofort, dass „Feste Ausgaben“ etwa das halbe Gehalt nehmen und „Alltägliche Ausgaben“ ein Drittel bekommen. Der Prozentsatz zählt alle Umschläge der Gruppe, auch wenn die Gruppe zugeklappt ist oder ein Filter einige verbirgt.
+   Schalten Sie im Menü „⋮“ „Prozent vom Einkommen“ ein — und unter dem Betrag der Gruppe sehen Sie, wie viel Prozent des Monatseinkommens Sie in alle ihre Umschläge zusammen gelegt haben. Sie sehen sofort, dass „Fixkosten“ etwa das halbe Gehalt nehmen und „Alltag“ ein Drittel bekommen. Der Prozentsatz zählt alle Umschläge der Gruppe, auch wenn die Gruppe zugeklappt ist oder ein Filter einige verbirgt.
 
 6. **⊕ neben einer Gruppe** — ein neuer Umschlag in dieser Gruppe.
 
@@ -1844,7 +1967,7 @@ Tippen Sie auf ein Bild, um es groß zu öffnen.
    1. Tippen Sie auf den Betrag rechts.
    2. Ein Fenster mit Tastatur öffnet sich. Es zeigt nicht den Stand, sondern wie viel Sie diesen Monat schon in diesen Umschlag gelegt haben.
    3. Tippen Sie den neuen Betrag — die erste Ziffer ersetzt den alten. Lieber dazulegen? Tippen Sie „+“, dann 35 und „=“.
-   4. Hat der Umschlag ein Ziel? Tippen Sie auf „Bis zum Ziel: …“ — der nötige Betrag füllt sich von selbst.
+   4. Hat der Umschlag ein Ziel? Tippen Sie auf „Betrag auf …“ — der nötige Betrag füllt sich von selbst.
    5. Tippen Sie auf „Fertig“.
 
    Das Geld kommt aus „nicht verteilt“ oben — es sinkt um genau denselben Betrag.
@@ -1854,7 +1977,7 @@ Tippen Sie auf ein Bild, um es groß zu öffnen.
    1. Tippen Sie auf den roten Betrag.
    2. Das Blatt „Überzogen: Lebensmittel“ öffnet sich mit zwei Punkten. „Budget ändern“ öffnet die Betragstastatur dieses Umschlags, um ihn aus „nicht verteilt“ aufzufüllen. „Aus anderer Kategorie decken“ schiebt Geld aus anderen Umschlägen herüber; dazu unten mehr.
    3. Tippen Sie auf „Aus anderer Kategorie decken“. Oben — „Zu decken: 35 €“, darunter — „Woher das Geld nehmen“: Die erste Zeile ist „Nicht verteilt“, dann jeder Umschlag, in dem Geld ist, mit seinem Stand.
-   4. Jede Zeile hat eine Taste „… nehmen“: Die App hat schon ausgerechnet, wie viel sich dort nehmen lässt. Tippen Sie bei einem Umschlag, auf den Sie verzichten können. Zum Beispiel „Freizeit & Hobbys“.
+   4. Jede Zeile hat eine Taste „… nehmen“: Die App hat schon ausgerechnet, wie viel sich dort nehmen lässt. Tippen Sie bei einem Umschlag, auf den Sie verzichten können. Zum Beispiel „Freizeit“.
    5. Eine Tastatur mit diesem Betrag öffnet sich. Einverstanden — tippen Sie auf „… nehmen“. Weniger nehmen? Tippen Sie einen eigenen Betrag.
    6. Ein Umschlag reichte nicht? Nehmen Sie den Rest aus dem nächsten. Ist das Minus beseitigt, sagt das Blatt „Überziehung gedeckt!“.
 
@@ -1949,7 +2072,7 @@ Wie viel Prozent des Monatseinkommens Sie in jeden Umschlag gelegt haben.
 *So funktioniert es:*
 Neben dem Betrag erscheint eine Marke wie „12 %“: Die Miete frisst 40 % des Einkommens, Lebensmittel 15 %. Jede Gruppe zeigt unter ihrem Betrag ihren Gesamtprozentsatz über alle ihre Umschläge. Ausgaben ändern den Prozentsatz nicht — nur was Sie zurücklegen und das Einkommen des Monats selbst.
 
-**Wovon der Prozentsatz gerechnet wird.** Nicht von allem Geld, das Sie verteilen, sondern von der Zeile „Budget November“ in der Karte „Monatsbudget“ im „Überblick“: das Einkommen, das diesem Monat zugeordnet ist. „Rest aus Oktober“ gehört nicht dazu. Verteilen Sie auch den Rest des Vormonats, fallen die Prozente höher aus als in Wirklichkeit, und zusammen können sie über 100 % gehen. Wie viel vom Verteilten Einkommen dieses Monats ist und wie viel Rest, zeigt dieselbe Karte ([„Überblick“](#overview-blocks)).
+**Wovon der Prozentsatz gerechnet wird.** Nicht von allem Geld, das Sie verteilen, sondern von der Zeile „Budget Dezember“ in der Karte „Monatsbudget“ im „Überblick“: das Einkommen, das diesem Monat zugeordnet ist. „Rest aus November“ gehört nicht dazu. Verteilen Sie auch den Rest des Vormonats, fallen die Prozente höher aus als in Wirklichkeit, und zusammen können sie über 100 % gehen. Wie viel vom Verteilten Einkommen dieses Monats ist und wie viel Rest, zeigt dieselbe Karte ([„Überblick“](#overview-blocks)).
 
 **Direkt nach der Installation:** aus. **Siehe auch:** die automatische Verteilung „Nach Prozent“ — tippen Sie auf „nicht verteilt“.
 
@@ -1983,7 +2106,7 @@ In der Zeile gibt es keine Tasten „Bearbeiten“ und „Löschen“. Stattdess
 | Nach rechts wischen | Links erscheint eine rote Taste „Löschen“. Ein leerer Umschlag, ohne einen einzigen Kauf, wird nach der Frage „Kategorie löschen?“ gelöscht. Gab es Ausgaben, sagt die App „Löschen nicht möglich — es gibt Buchungen“ und bietet „Ausblenden“ an: Der Umschlag verschwindet aus der Liste, seine Geschichte bleibt. Einen ausgeblendeten zurückholen — Menü „⋮“ → „Ausgeblendete Kategorien“. |
 | Lange auf eine Gruppe drücken | Das Menü der Gruppe: umbenennen, eine Kategorie oder eine neue Gruppe hinzufügen, die Gruppe löschen. |
 
-Umschläge der Gruppe „Kartenzahlungen“ lassen sich nicht wischen: Sie verwaltet die Kreditkarte selbst, und das Geld darin wird automatisch zurückgelegt.
+Umschläge der Gruppe „Kreditkartenrückzahlungen“ lassen sich nicht wischen: Sie verwaltet die Kreditkarte selbst, und das Geld darin wird automatisch zurückgelegt.
 
 ## Ziele {#goals}
 
@@ -1997,7 +2120,7 @@ Ein Umschlag beantwortet „wie viel liegt hier“. Ein Ziel beantwortet „wie 
 
 **„Essen kostet 400 € im Monat“** — ein Ziel „Pro Monat“ für „Lebensmittel“. Jeden Monat erinnert die App daran, diese 400 € zurückzulegen.
 
-**„Urlaub im März, ich brauche 2.000 €“** — ein Ziel „Bis Datum“. Die App verteilt den Betrag selbst auf die Monate: so viel im November, so viel im Dezember.
+**„Urlaub im April, ich brauche 2.000 €“** — ein Ziel „Bis Datum“. Die App verteilt den Betrag selbst auf die Monate: so viel im Dezember, so viel im Januar.
 
 **„Im Notgroschen sollen 4.000 € liegen“** — ein Ziel „Bestand“. Geben Sie einen Teil aus, bittet die App, ihn zurückzulegen.
 
@@ -2005,9 +2128,9 @@ Das Ziel selbst bewegt kein Geld: Es rechnet nur. Das Geld legen Sie in den Umsc
 
 ### Was wo auf dem Bildschirm steht {#goals-screen}
 
-Der Bildschirm „Ziele“ öffnet sich aus dem „Budget“: „⋮“ → „Ziele“. Er enthält alle Kategorien mit ihren Zielen für den gewählten Monat. Das Bild zeigt den November im Demo-Budget: fünf Ziele der fünf Arten.
+Der Bildschirm „Ziele“ öffnet sich aus dem „Budget“: „⋮“ → „Ziele“. Er enthält alle Kategorien mit ihren Zielen für den gewählten Monat. Das Bild zeigt den Dezember im Demo-Budget: fünf Ziele der fünf Arten.
 
-[Bildschirm Ziele: Monat November 2026, Übersicht Gesamt 5 Ziele, Monatskosten 2.543,53, Es fehlt 1.609,53; Kategoriegruppen; Lebensmittel — pro Monat 400, Erreicht; Geschenke — Liste 175; Reisen — bis zum Datum 2.000; Notgroschen — Bestand 4.000; Investitionen — % Einkomm. 280]
+[Bildschirm Ziele: Monat November 2026, Übersicht Gesamt 5 Ziele, Ziele im Monat 2.543,53, Es fehlt 1.609,53; Kategoriegruppen; Lebensmittel — pro Monat 400, Erreicht; Geschenke — Liste 175; Reisen — bis zum Datum 2.000; Notgroschen — Bestand 4.000; Investitionen — % Einkomm. 280]
 
 (1)
 **Monat** — die Pfeile „‹ ›“ blättern durch die Monate, Tippen auf den Namen öffnet eine Monatsauswahl. Die Ziele werden für diesen Monat berechnet. Verlassen Sie den aktuellen, erscheint unten eine Taste „Heute“.
@@ -2016,7 +2139,7 @@ Der Bildschirm „Ziele“ öffnet sich aus dem „Budget“: „⋮“ → „Z
 **Das Menü „⋮“** — welche Kategorien gezeigt werden, Fortschrittsbalken, Hinweise — [unten](#goals-menu).
 
 (3)
-**Übersicht** — „Gesamt“ ist, wie viele Ziele es gibt. „Monatskosten“ ist, wie viel alle Ziele diesen Monat brauchen. „Es fehlt“ ist, wie viel noch nicht hineingelegt wurde.
+**Übersicht** — „Gesamt“ ist, wie viele Ziele es gibt. „Ziele im Monat“ ist, wie viel alle Ziele diesen Monat brauchen. „Es fehlt“ ist, wie viel noch nicht hineingelegt wurde.
 
 (4)
 **Gruppe** — dieselben Gruppen wie im „Budget“. Unter dem Namen — wie viele Ziele die Gruppe hat und wie viel ihnen fehlt, oder „alles gedeckt“. Tippen klappt die Gruppe zu.
@@ -2030,7 +2153,7 @@ Der Bildschirm „Ziele“ öffnet sich aus dem „Budget“: „⋮“ → „Z
 *So funktioniert es:*
 Die erste Zeile: der Name der Kategorie, die Art des Ziels („pro Monat“, „bis zum Datum“, „Bestand“, „% Einkomm.“, „Liste“) und der Zielbetrag. Die zweite: ein Balken — wie viel erledigt ist — und der Zustand: eine grüne Fahne und „Erreicht“, oder eine Fahne und „noch …“ — wie viel hinzuzufügen ist. Die dritte: die Bedingung des Ziels in Worten und der erledigte Prozentsatz.
 
-Auf dem Bild ist „Lebensmittel“ erreicht: Im November liegen schon 400 € im Umschlag. Und „Reisen & Urlaub“ fehlen diesen Monat 100 € — so viel ist pro Monat nötig, um bis März 2.000 € zu erreichen.
+Auf dem Bild ist „Lebensmittel“ erreicht: Im Dezember liegen schon 400 € im Umschlag. Und „Urlaub“ fehlen diesen Monat 100 € — so viel ist pro Monat nötig, um bis April 2.000 € zu erreichen.
 
 #### Das Menü „⋮“ {#goals-menu}
 
@@ -2083,7 +2206,7 @@ Die Art des Ziels ist die Regel, nach der die App „wie viel diesen Monat nöti
 **Wie es gerechnet wird** — jeden Monat ist derselbe Betrag zurückzulegen. Das Ziel schaut darauf, wie viel Sie **diesen Monat** in den Umschlag gelegt haben, nicht darauf, wie viel noch darin ist.
 
 *So funktioniert es:*
-„Lebensmittel“, 400 € im Monat. Im November 400 € hineingelegt — das Ziel ist „Erreicht“, auch wenn die Hälfte schon ausgegeben ist. Genau dafür ist dieses Geld da. 270 € hineingelegt — „noch 130 €“.
+„Lebensmittel“, 400 € im Monat. Im Dezember 400 € hineingelegt — das Ziel ist „Erreicht“, auch wenn die Hälfte schon ausgegeben ist. Genau dafür ist dieses Geld da. 270 € hineingelegt — „noch 130 €“.
 
 Für Lebensmittel, Internet, Transport, Abos.
 
@@ -2094,7 +2217,7 @@ Für Lebensmittel, Internet, Transport, Abos.
 **Wie es gerechnet wird** — was vom ganzen Betrag noch fehlt, wird durch die verbleibenden Monate geteilt, diesen mitgezählt. Das ergibt den Beitrag des Monats.
 
 *So funktioniert es:*
-„Reisen & Urlaub“, 2.000 € bis März. Zu Beginn des November liegen 750 € im Umschlag, also fehlen 1.250 €. Bis März, den November mitgezählt, sind es fünf Monate — 250 € im Monat. Im November sind schon 150 € zurückgelegt — das Ziel sagt „noch 100 €“.
+„Urlaub“, 2.000 € bis April. Zu Beginn des Dezember liegen 750 € im Umschlag, also fehlen 1.250 €. Bis April, den Dezember mitgezählt, sind es fünf Monate — 250 € im Monat. Im Dezember sind schon 150 € zurückgelegt — das Ziel sagt „noch 100 €“.
 
 Fällt ein Monat aus, verteilt sich der Fehlbetrag auf die übrigen, und der Beitrag wächst von selbst. Legen Sie mehr hinein, werden die nächsten Beiträge kleiner.
 
@@ -2113,9 +2236,9 @@ Für einen Notgroschen, eine Hausapotheke, eine Reserve für Autoreparaturen.
 
 #### „% Einkomm.“ — einen Prozentsatz des Einkommens zurücklegen {#goals-percent}
 
-[Blatt Ziel ändern: Zieltyp % Einkomm., Prozent vom Einkommen 10 %, Vom Einkommen dieses Monats gewählt, Vom Durchschnittseinkommen; Einkommen November 2.800, Ziel für den Monat 280]
+[Blatt Ziel ändern: Zieltyp % Einkomm., Prozent vom Einkommen 10 %, Vom Einkommen dieses Monats gewählt, Vom Durchschnittseinkommen; Einkommen Dezember 2.800, Ziel für den Monat 280]
 
-**Wie es gerechnet wird** — das Ziel des Monats ist Ihr Prozentsatz vom Einkommen. Die App zeigt den Betrag direkt im Blatt: „Einkommen November: 2.800,00 € · Ziel für den Monat: 280,00 €“.
+**Wie es gerechnet wird** — das Ziel des Monats ist Ihr Prozentsatz vom Einkommen. Die App zeigt den Betrag direkt im Blatt: „Einkommen Dezember: 2.800,00 € · Ziel für den Monat: 280,00 €“.
 
 **„Vom Einkommen dieses Monats“** — gerechnet vom Geld, das **schon eingegangen** ist. Der erste Teil des Gehalts kam — ein Ziel; der zweite kam — das Ziel ist gewachsen. Solange im Monat kein Einkommen da ist, ist das Ziel null und gilt als erfüllt. **Standardmäßig:** diese Variante.
 
@@ -2127,13 +2250,13 @@ Für einen Notgroschen, eine Hausapotheke, eine Reserve für Autoreparaturen.
 
 Ein Ziel aus Zeilen: Schreiben Sie auf, wofür das Geld der Kategorie diesen Monat geht — und der Zielbetrag rechnet sich selbst. Jeder Monat hat seine eigene Liste.
 
-[Blatt Ziel ändern: Zieltyp Liste, Liste für November: Mamas Geburtstag 100, Torte 40 — gebucht 43, Kollegin 35 — gebucht 24 · 2 Buchungen; Zeile hinzufügen; Ziel für November 175]
+[Blatt Ziel ändern: Zieltyp Liste, Liste für Dezember: Mamas Geburtstag 100, Torte 40 — gebucht 43, Kollegin 35 — gebucht 24 · 2 Buchungen; Zeile hinzufügen; Ziel für Dezember 175]
 
-[Seite der Kategorie Geschenke & Feiertage: Karte Ziel — 175 pro Monat, nach Liste; Diesen Monat noch 105 verteilen; Zeilen der Liste]
+[Seite der Kategorie Geschenke: Karte Ziel — 175 pro Monat, nach Liste; Diesen Monat noch 105 verteilen; Zeilen der Liste]
 
 [Blatt Listenzeile: Kollegin, Geplanter Betrag 35; Erfasst 24 von 35, Auf 24 verringern; zwei Buchungen — 20 und 4; Buchung erfassen; Löschen, Speichern]
 
-**Zeilen** — wählen Sie unter „Zieltyp“ „Liste“, und die Zeilen des Monats erscheinen direkt im Blatt. „⊕ Zeile hinzufügen“ — ein Name und ein Betrag. Unten — „Ziel für November“: die Summe aller Zeilen. Solange es keine Zeilen gibt, ist „Speichern“ grau.
+**Zeilen** — wählen Sie unter „Zieltyp“ „Liste“, und die Zeilen des Monats erscheinen direkt im Blatt. „⊕ Zeile hinzufügen“ — ein Name und ein Betrag. Unten — „Ziel für Dezember“: die Summe aller Zeilen. Solange es keine Zeilen gibt, ist „Speichern“ grau.
 
 **Auf der Seite der Kategorie** — die Zeilen leben in der Karte „Ziel“ unter dem Balken. Dort arbeiten Sie mit ihnen: Tippen auf eine Zeile bearbeitet sie, nach links wischen — „Erfassen“, nach rechts wischen — „Löschen“ (mit „Rückgängig“ in der Meldung unten).
 
@@ -2142,15 +2265,15 @@ Ein Ziel aus Zeilen: Schreiben Sie auf, wofür das Geld der Kategorie diesen Mon
 *So funktioniert es:*
 Eine Zeile lässt sich erneut erfassen: Ein Kauf besteht oft aus mehreren Zahlungen — Reifen, dann Montage. Das Formular setzt den Rest des Plans ein, unter der Zeile stehen die Summe aller Buchungen und ihre Anzahl. Im Blatt der Zeile gibt es einen Link zu jeder Buchung und „Buchung erfassen“; die Schaltfläche „Auf … verringern“ setzt den Plan auf den erfassten Betrag. In einen anderen Monat lässt sich eine erfasste Zeile nicht verschieben.
 
-**In einen anderen Monat verschieben** — lange auf eine Zeile drücken schaltet die Auswahl ein. Haken Sie die gewünschten an; unten — ihre Summe und „⋮“: „Nach Dezember verschieben“, „In einen anderen Monat verschieben…“, „Löschen“.
+**In einen anderen Monat verschieben** — lange auf eine Zeile drücken schaltet die Auswahl ein. Haken Sie die gewünschten an; unten — ihre Summe und „⋮“: „Nach Januar verschieben“, „In einen anderen Monat verschieben…“, „Löschen“.
 
-**Ein neuer Monat** — die Liste ist leer: „Die Liste für Dezember ist leer“ und eine Taste „Zeilen aus November übernehmen · Betrag“: Die Zeilen des Vormonats werden kopiert (ohne die Markierung „gebucht“), und der Vormonat ändert sich nicht.
+**Ein neuer Monat** — die Liste ist leer: „Die Liste für Januar ist leer“ und eine Taste „Zeilen aus Dezember übernehmen · Betrag“: Die Zeilen des Vormonats werden kopiert (ohne die Markierung „gebucht“), und der Vormonat ändert sich nicht.
 
 ### Die Karte „Ziel“ auf der Seite der Kategorie {#goals-card}
 
 Tippen Sie im „Budget“ auf eine Kategorie — [ihre Seite](#category) öffnet sich. Ihre Karte „Ziel“ zeigt das Ziel für den Monat der Seite und sagt, wie viel hinein muss.
 
-[Seite der Kategorie Reisen & Urlaub: Übersicht, Karte Ziel — 2.000 bis März ansparen, Diesen Monat noch 100 verteilen, Umschalter Nach Betrag / Nach Termin, Pro Monat zurücklegen 400, Schieberegler, Ansparen bis Monat Februar 2027, 1 Mon. vor der Frist, Als Zieldatum setzen]
+[Seite der Kategorie Urlaub: Übersicht, Karte Ziel — 2.000 bis April ansparen, Diesen Monat noch 100 verteilen, Umschalter Nach Betrag / Nach Termin, Pro Monat zurücklegen 400, Schieberegler, Ansparen bis Monat März 2027, 1 Mon. vor der Frist, Als Zieldatum setzen]
 
 **Kopf** — die Beschreibung des Ziels und ein Stift zum Bearbeiten. Darunter — ein Balken und „Diesen Monat noch … verteilen“ oder „Das Monatsziel ist erreicht“.
 
@@ -2159,7 +2282,7 @@ Tippen Sie im „Budget“ auf eine Kategorie — [ihre Seite](#category) öffne
 *So funktioniert es:*
 Die Schätzung speichert nichts: Verlassen Sie die Seite, ist alles wie vorher. Gefällt das neue Datum? Tippen Sie auf „Als Zieldatum setzen: …“, und das Ziel übernimmt es.
 
-Auf dem Bild: Mit 400 € im Monat ist das Urlaubsgeld im Februar bereit — einen Monat vor der Frist.
+Auf dem Bild: Mit 400 € im Monat ist das Urlaubsgeld im März bereit — einen Monat vor der Frist.
 
 **Kein Ziel** — die Karte hat eine einzige Taste, „Ziel hinzufügen“. Gibt es eine geplante Zahlung, erscheint daneben ein Vorschlag „Aus der geplanten Zahlung: …“.
 
@@ -2167,15 +2290,15 @@ Auf dem Bild: Mit 400 € im Monat ist das Urlaubsgeld im Februar bereit — ein
 
 Das Gehalt ist da — verteilen Sie es mit einer Taste auf alle Ziele. „Budget“ → „⋮“ → „Auf Ziele verteilen“.
 
-[Fenster Auf Ziele verteilen: 230 auf 3 Kategorien — Geschenke & Feiertage +105, Reisen & Urlaub +100, Notgroschen +25; bleibt 0,00; Abbrechen, Verteilen]
+[Fenster Auf Ziele verteilen: 230 auf 3 Kategorien — Geschenke +105, Urlaub +100, Notgroschen +25; bleibt 0,00; Abbrechen, Verteilen]
 
 **Was es tut** — nimmt Geld aus „nicht verteilt“ und legt es in die Umschläge, deren Zielen diesen Monat etwas fehlt. Zuerst zeigt es den Plan — wie viel in welchen Umschlag geht; „Verteilen“ führt ihn aus, „Abbrechen“ ändert nichts.
 
-**Wenn es nicht für alles reicht** — die Ziele werden der Reihe nach gedeckt, von oben nach unten, so wie die Kategorien im „Budget“ angeordnet sind, und das letzte bekommt den Rest. Auf dem Bild reichten 230 € für „Geschenke & Feiertage“ und „Reisen & Urlaub“ vollständig, „Notgroschen“ bekam 25 € von 1.124,53 €. Halten Sie Wichtiges weiter oben — die Anordnen starten Sie im „Budget“: „⋮“ → „Anordnen starten“.
+**Wenn es nicht für alles reicht** — die Ziele werden der Reihe nach gedeckt, von oben nach unten, so wie die Kategorien im „Budget“ angeordnet sind, und das letzte bekommt den Rest. Auf dem Bild reichten 230 € für „Geschenke“ und „Urlaub“ vollständig, „Notgroschen“ bekam 25 € von 1.124,53 €. Halten Sie Wichtiges weiter oben — die Anordnen starten Sie im „Budget“: „⋮“ → „Anordnen starten“.
 
 **Wenn es nichts zu verteilen gibt** — „nicht verteilt“ ist leer — die App sagt es. Keine Ziele — sie sagt, wo man sie festlegt. Alle Ziele schon erfüllt — sie zeigt für jedes, wie viel zurückgelegt ist und wie viel nötig ist.
 
-**Dasselbe in der automatischen Verteilung** — tippen Sie im Kopf von „Budget“ auf „nicht verteilt“ — der Modus „Unterfinanziert“ tut dasselbe. Und der Betragsrechner einer Kategorie im „Budget“ hat eine Taste „Bis zum Ziel: …“ — sie trägt genau das Fehlende ein.
+**Dasselbe in der automatischen Verteilung** — tippen Sie im Kopf von „Budget“ auf „nicht verteilt“ — der Modus „Unterfinanziert“ tut dasselbe. Und der Betragsrechner einer Kategorie im „Budget“ hat eine Taste „Betrag auf …“ — sie trägt genau das Fehlende ein.
 
 ### Wo Ziele noch erscheinen {#goals-elsewhere}
 
@@ -2225,7 +2348,7 @@ Die Seite lässt sich scrollen: oben die Übersicht, dann die Karten „Ziel“,
 
 3. **Monat** — „‹ ›“ blättern durch die Monate: vergangene und künftige, ohne Grenze. Einzelheiten — [unten](#category-months).
 
-4. **„Aus …“** — wie viel aus dem Vormonat im Umschlag übrig war.
+4. **„Übertrag aus …“** — wie viel aus dem Vormonat im Umschlag übrig war.
 
 5. **„Geplant für …“** — wie viel Sie diesen Monat in diesen Umschlag gelegt haben. Klein unter dem Betrag — wie viel Prozent des Monatseinkommens das ist. Tippen auf den Betrag öffnet den Rechner — denselben wie bei einer Zeile im „Budget“.
 
@@ -2251,11 +2374,11 @@ Die Seite lässt sich scrollen: oben die Übersicht, dann die Karten „Ziel“,
 
 Die vier Zeilen der Übersicht ergeben eine Formel:
 
-**„Aus …“** + **„Geplant“** − **„Ausgegeben“** = **„Verfügbar“**
+**„Übertrag aus …“** + **„Geplant“** − **„Ausgegeben“** = **„Verfügbar“**
 
 ##### Ein Plus wird in den nächsten Monat übertragen, ein Minus nicht
 
-Nicht alles ausgegeben? Der Rest bleibt im Umschlag und erscheint im nächsten Monat in der Zeile „Aus …“. Mehr ausgegeben, als da war? In diesem Monat ist „Verfügbar“ rot. Beim Monatswechsel wird das Minus auf null gesetzt: Im nächsten Monat ist „Aus …“ 0.
+Nicht alles ausgegeben? Der Rest bleibt im Umschlag und erscheint im nächsten Monat in der Zeile „Übertrag aus …“. Mehr ausgegeben, als da war? In diesem Monat ist „Verfügbar“ rot. Beim Monatswechsel wird das Minus auf null gesetzt: Im nächsten Monat ist „Übertrag aus …“ 0.
 
 *So funktioniert es:*
 Wohin das zurückgesetzte Minus geht, hängt davon ab, wie Sie bezahlt haben. Bar oder mit Debitkarte verringert es „nicht verteilt“ des nächsten Monats. Mit Kreditkarte ist es zur Kartenschuld geworden. Mehr im Artikel [„Budget“](#budget).
@@ -2276,9 +2399,9 @@ Schreiben Sie, was in diese Kategorie gehört, worauf Sie sparen, was Sie verein
 
 Wie viel aus dieser Kategorie üblicherweise abgeht. Gezählt werden die 12 vollen Monate vor diesem; der aktuelle zählt nicht, weil er noch nicht vorbei ist. Ausgaben nach Erstattungen.
 
-[Karte Ausgabentrends der Kategorie Große Anschaffungen: Durchschnitt in einem aktiven Monat 480, Durchschnittliche Monatsausgaben 96, Ausgegeben im Vormonat 0]
+[Karte Ausgabentrends der Kategorie Große Anschaffungen: Durchschnitt in einem aktiven Monat 480, Monatsdurchschnitt 96, Ausgegeben im Vormonat 0]
 
-**„Durchschnittliche Monatsausgaben“** — wie viel im Schnitt pro Monat abgeht, Monate ohne Ausgaben mitgezählt. So viel lohnt es sich jeden Monat zurückzulegen, damit der Umschlag nicht ins Minus geht.
+**„Monatsdurchschnitt“** — wie viel im Schnitt pro Monat abgeht, Monate ohne Ausgaben mitgezählt. So viel lohnt es sich jeden Monat zurückzulegen, damit der Umschlag nicht ins Minus geht.
 
 **„Durchschnitt in einem aktiven Monat“** — der Schnitt nur über Monate mit Ausgaben. Erscheint, wenn nicht jeden Monat Ausgaben waren: Auf dem Bild hat „Große Anschaffungen“ 480 € in einem Monat mit Kauf und 96 € im Schnitt über alle Monate.
 
@@ -2341,9 +2464,9 @@ Gibt es Buchungen, sagt die App „Löschen nicht möglich — es gibt Buchungen
 
 #### Umbenennen und in eine andere Gruppe verschieben {#category-edit}
 
-[Blatt Kategorie bearbeiten: Name Lebensmittel, Gruppe Alltägliche Ausgaben, Tasten Löschen und Speichern]
+[Blatt Kategorie bearbeiten: Name Lebensmittel, Gruppe Alltag, Tasten Löschen und Speichern]
 
-[Blatt Gruppe: Feste Ausgaben, Alltägliche Ausgaben, Gelegentliche Ausgaben, Ersparnisse]
+[Blatt Gruppe: Fixkosten, Alltag, Seltene Ausgaben, Ersparnisse]
 
 (E)
 ##### „Name“
@@ -2356,7 +2479,7 @@ Der neue Name der Kategorie. Buchungen, Ziel und Geld bleiben bei ihr.
 Tippen öffnet die Liste der Gruppen. Wählen Sie eine andere und tippen Sie auf „Speichern“: Die Kategorie zieht mit Geld und Geschichte ans Ende dieser Gruppe.
 
 *So funktioniert es:*
-Kategorien der Gruppe „Kartenzahlungen“ haben dieses Feld nicht: Ihre Gruppe verwaltet die App.
+Kategorien der Gruppe „Kreditkartenrückzahlungen“ haben dieses Feld nicht: Ihre Gruppe verwaltet die App.
 
 (G)
 ##### „Löschen“
@@ -2371,6 +2494,17 @@ Dasselbe wie „Kategorie löschen“ im Menü.
 4. „Speichern“.
 
 Dasselbe geht direkt im „Budget“: die Zeile der Kategorie nach links wischen → „Bearbeiten“.
+
+#### Zwei Kategorien zusammenlegen {#category-merge}
+
+Einen eigenen Befehl gibt es nicht: Buchungen verschieben, dann die leere Kategorie löschen.
+
+1. „Umsätze“ → „⋮“ → „Filter“ → „Kategorie“ — die Kategorie wählen, aus der Sie verschieben. „Anwenden“.
+2. „⋮“ → „Buchungen auswählen“, dann „Alle“.
+3. „⋮“ neben der Summe unten → „Kategorie“ — wählen, wohin.
+4. Die alte Kategorie öffnen: „⋮“ → „Kategorie löschen“.
+
+**Kommen die Kategorien aus einem Import**, steht bei ihnen in vergangenen Monaten „Geplant“. Das bleibt bei der alten Kategorie: nach dem Löschen geht dieses Geld zurück zu „nicht verteilt“, und die neue zeigt in diesen Monaten eine Überschreitung. Darum besser schon beim Import zusammenlegen — im Blatt „Kategorien“ für beide Kategorien der Datei dieselbe wählen.
 
 ### Auf dem Tablet {#category-tablet}
 
@@ -2552,9 +2686,9 @@ So kann ein einziges Belegfoto von 300 KB in den Sicherungen fast 6 MB belegen, 
 Ein Kauf — mehrere Kategorien. Im Formular ist das „Betrag aufteilen“ in der Kategorieliste; in der Karte der Buchung stehen die Teile unter der Überschrift „Aufteilung“.
 
 *So funktioniert es:*
-Bei „dm“ auf dem Bild haben Sie 86 € in einer Zahlung bezahlt, aber Essen und Putzmittel gekauft. Hätten Sie alles in „Lebensmittel“ erfasst, wäre der Umschlag für Lebensmittel um 25 € zu viel geschrumpft, und „Haushaltsbedarf“ wäre unberührt geblieben — und das Budget finge an zu lügen.
+Bei „dm“ auf dem Bild haben Sie 86 € in einer Zahlung bezahlt, aber Essen und Putzmittel gekauft. Hätten Sie alles in „Lebensmittel“ erfasst, wäre der Umschlag für Lebensmittel um 25 € zu viel geschrumpft, und „Haushalt“ wäre unberührt geblieben — und das Budget finge an zu lügen.
 
-Deshalb wird der Betrag aufgeteilt: 61 € auf „Lebensmittel“, 25 € auf „Haushaltsbedarf“. In der Liste hat eine solche Buchung einen Chip pro Teil, und ihre Karte einen Abschnitt „Aufteilung“. Aufteilen können Sie den Betrag im Buchungsformular bei der Wahl der Kategorie.
+Deshalb wird der Betrag aufgeteilt: 61 € auf „Lebensmittel“, 25 € auf „Haushalt“. In der Liste hat eine solche Buchung einen Chip pro Teil, und ihre Karte einen Abschnitt „Aufteilung“. Aufteilen können Sie den Betrag im Buchungsformular bei der Wahl der Kategorie.
 
 ##### Bargeld an der Kasse ist auch eine Aufteilung
 
@@ -2673,7 +2807,7 @@ Die Karte der Buchung fährt von unten herauf: alles, was Sie darüber erfasst h
 [Karte der Buchung „REWE“: Betrag, Empfänger, Kategorie, Konto, Datum, elektronischer Beleg, Notiz, Tag „Datsche“, Belegfoto, Tasten „Wiederholen“, „Ändern“, „Geplante Zahlung anlegen“]
 **Ein Kauf mit Beleg und Foto.**
 
-[Karte einer Aufteilung bei „dm“: Teile der Aufteilung — Lebensmittel 61 € und Haushaltsbedarf 25 €]
+[Karte einer Aufteilung bei „dm“: Teile der Aufteilung — Lebensmittel 61 € und Haushalt 25 €]
 **Ein aufgeteilter Betrag.** Unten — die Teile der Aufteilung.
 
 - **Groß oben** — der Betrag mit Vorzeichen: Minus ist eine Ausgabe, Plus eine Einnahme.
@@ -2693,7 +2827,7 @@ Ein aufgeteilter Betrag und eine Überweisung haben nur „Ändern“: Die App w
 
 ## Berichte {#reports}
 
-Zehn Berichte: wohin Ihr Geld geht, wie sich die Ausgaben ändern, woher das Einkommen kommt und ob Ihr Vermögen wächst.
+Zehn Berichte: wohin Ihr Geld geht, wie sich die Ausgaben ändern, woher das Einkommen kommt und ob Ihr Nettovermögen wächst.
 
 *Der Reiter „Berichte“ unten auf dem Bildschirm*
 
@@ -2701,7 +2835,7 @@ Zehn Berichte: wohin Ihr Geld geht, wie sich die Ausgaben ändern, woher das Ein
 
 Ein Bericht auf einmal auf dem Bildschirm. Oben steht, welcher Bericht für welchen Zeitraum, darunter der Bericht selbst. Die App merkt sich Bericht und Zeitraum: Öffnen Sie den „Ausgabentrend“ für sechs Monate, öffnet sich beim nächsten Mal genau das.
 
-[Bericht Wohin das Geld ging für September — November: Ring, Summe 5.893, Liste der Kategorien]
+[Bericht Wohin das Geld ging für Oktober — Dezember: Ring, Summe 5.893, Liste der Kategorien]
 
 1. **Name des Berichts** — tippen Sie darauf, um die Liste aller Berichte zu öffnen (Bild unten).
 
@@ -2710,7 +2844,7 @@ Ein Bericht auf einmal auf dem Bildschirm. Oben steht, welcher Bericht für welc
    *So funktioniert es:*
    Schalten Sie die Kategorie „Miete“ aus — sie verschwindet aus den Ausgabenberichten, und das Bild Ihrer Alltagsausgaben wird klarer. Filter werden für jedes Budget gespeichert.
 
-3. **Zeitraum** — die Pfeile „‹ ›“ schieben das Fenster einen Monat zurück oder vor, und Tippen auf die Beschriftung öffnet die Zeitraumauswahl: ein Monat, 3, 6, 12 Monate, seit Jahresbeginn oder ein eigener Bereich.
+3. **Zeitraum** — die Pfeile „‹ ›“ schieben das Fenster einen Monat zurück oder vor, und Tippen auf die Beschriftung öffnet die Zeitraumauswahl: ein Monat, 3, 6, 12 Monate, seit Jahresbeginn oder ein eigener Bereich. Der Chip legt die Länge fest, die Monatsschaltfläche die Lage: Monat und Jahr bis heute haben eine Schaltfläche; bei 3, 6 und 12 Monaten zieht die Wahl einer Grenze die andere mit; zwei freie Daten gibt es nur beim eigenen Zeitraum.
 
    *So funktioniert es:*
    Vom aktuellen Monat weggegangen? Daneben erscheint „Heute“, um zurückzukehren. Jeder Bericht hat seinen eigenen Zeitraum: Ausgaben schaut man gern nach Monaten an, den Trend nach Jahren.
@@ -2721,7 +2855,7 @@ Ein Bericht auf einmal auf dem Bildschirm. Oben steht, welcher Bericht für welc
 
 Das Menü „⋮“ im Kopf: „Hinweise“ des Reiters und „Hilfe-Center“ — es öffnet auf der Website den Artikel zum Bericht, der gerade zu sehen ist.
 
-[Blatt zur Berichtsauswahl: Abschnitte Ausgaben, Geldbewegungen, Vermögen]
+[Blatt zur Berichtsauswahl: Abschnitte Ausgaben, Geldbewegungen, Nettovermögen]
 **Einen Bericht wählen.** Drei Abschnitte — nach der Frage, die der Bericht beantwortet.
 
 [Blatt Berichtsfilter: Zeitraum, Kategorien, Konten, Tags]
@@ -2763,7 +2897,7 @@ Alltagsausgaben ohne Miete und Nebenkosten sehen? Entfernen Sie sie im Filter �
 
 Steigen oder sinken Ihre Ausgaben — nach Monaten, mit Durchschnitt und Trendlinie.
 
-[Ausgabentrend Juni — November: Balken nach Monaten, Verlauf, Trend- und Durchschnittslinie, Summe des Zeitraums 11.590,28]
+[Ausgabentrend Juli — Dezember: Balken nach Monaten, Verlauf, Trend- und Durchschnittslinie, Summe des Zeitraums 11.590,28]
 
 (•)
 #### Oben
@@ -2802,7 +2936,7 @@ Jetzt geht es im Bericht nur um die Nebenkosten: im Schnitt 97,27 € im Monat, 
 
 #### Top-Empfänger {#reports-r-payees}
 
-Dasselbe wie „Wohin das Geld ging“, aber nach Empfängern: wem Sie am meisten zahlen.
+Dasselbe wie „Wohin das Geld ging“, aber nach Empfängern: wem Sie am meisten zahlen — oder von wem das Geld kommt.
 
 [Top-Empfänger: Ring, Vermieter 3.600, REWE, IKEA, Edeka]
 
@@ -2812,15 +2946,25 @@ Dasselbe wie „Wohin das Geld ging“, aber nach Empfängern: wem Sie am meiste
 Ring, Blasen oder Kacheln — dieser Bericht behält seine eigene Wahl.
 
 (•)
+#### Ausgaben und Einnahmen
+
+Die Chips „Ausgaben“ und „Einnahmen“ stehen links neben den Ansichts-Icons. „Einnahmen“ zeigt, wer Ihnen im Zeitraum wie viel gezahlt hat. Als Einnahme zählt nur Geld, das als Einnahme erfasst ist: eine Erstattung ist keine Einnahme. Ein Empfänger mit beidem steht in beiden Listen. Der Bericht merkt sich Ihre Wahl.
+
+(•)
+#### Gesamt im Zeitraum
+
+Bei Blasen und Kacheln steht die Summe in der ersten Zeile der Liste, beim Ring in seiner Mitte.
+
+(•)
 #### Tippen
 
-Eine Zeile oder ein Stück öffnet die Seite des Empfängers: alle Ausgaben bei ihm, nach Kategorien und nach Monaten (Artikel [„Empfänger und Tags“](#payees-tags)).
+Eine Zeile oder ein Stück öffnet die Seite des Empfängers: alle Ausgaben bei ihm oder alle Einnahmen von ihm, nach Kategorien und nach Monaten (Artikel [„Empfänger und Tags“](#payees-tags)).
 
 #### Abweichung {#reports-r-deviation}
 
 Wo Sie diesen Monat mehr oder weniger ausgeben als üblich — auf einen Blick. Verglichen wird mit Ihren 12 Monaten vor dem Zeitraum: Der laufende Monat wird mit denselben Tagen früherer Monate verglichen, vom 1. bis zum heutigen Tag, ein Zeitraum von mehreren Monaten mit einem üblichen Monat mal ihrer Anzahl.
 
-[Abweichung für November: Kacheln nach Kategorien, die Farbe zeigt mehr oder weniger als üblich]
+[Abweichung für Dezember: Kacheln nach Kategorien, die Farbe zeigt mehr oder weniger als üblich]
 
 (•)
 #### Kacheln
@@ -2830,7 +2974,7 @@ Die Größe einer Kachel ist, wie viel ausgegeben wurde, ihre Farbe, wie viel me
 (•)
 #### „Üblich“
 
-Die Mitte Ihrer früheren Monate im Jahr: Ein ungewöhnlich teurer Monat verschiebt sie nicht. Für den aktuellen Monat — „üblich bis zu diesem Tag“: Der 10. November wird mit denselben Tagen früherer Monate verglichen.
+Die Mitte Ihrer früheren Monate im Jahr: Ein ungewöhnlich teurer Monat verschiebt sie nicht. Für den aktuellen Monat — „üblich bis zu diesem Tag“: Der 10. Dezember wird mit denselben Tagen früherer Monate verglichen.
 
 (•)
 #### Die Zusammenfassung in Worten
@@ -2928,15 +3072,15 @@ Das Alter am Ende des Zeitraums — dieselbe Zahl wie im „Überblick“.
 
 Sie sehen, ob Ihr Puffer wächst. Eine steigende Linie heißt, Sie entfernen sich immer weiter von „von Gehalt zu Gehalt“. Was die Zahl bedeutet und wie sie berechnet wird — im Artikel [„Überblick“](#overview), Abschnitt „Alter des Geldes im Detail“.
 
-### Vermögen {#reports-capital}
+### Nettovermögen {#reports-capital}
 
 Alles, was Sie besitzen, und alles, was Sie schulden.
 
-#### Vermögen {#reports-r-networth}
+#### Nettovermögen {#reports-r-networth}
 
 Die Summe aller Konten minus Schulden — und wie sie sich verändert hat.
 
-[Vermögen: 12.209,72 am Ende des Zeitraums, eine Linie nach Monaten, eine Tabelle nach Monaten mit Pfeilen]
+[Nettovermögen: 12.209,72 am Ende des Zeitraums, eine Linie nach Monaten, eine Tabelle nach Monaten mit Pfeilen]
 
 (•)
 #### Was dazugehört
@@ -2946,7 +3090,7 @@ Alle Konten in der Hauptwährung — im Budget und außerhalb (Sparkonto, Festge
 (•)
 #### Die Tabelle
 
-Das Vermögen am Ende jedes Monats, mit einem Pfeil — nach oben oder unten.
+Das Nettovermögen am Ende jedes Monats, mit einem Pfeil — nach oben oder unten.
 
 #### Kartenschulden {#reports-r-carddebt}
 
@@ -2958,6 +3102,8 @@ Wie viel Sie auf Kreditkarten schulden — und ob die Schuld wächst.
 #### Die Zahl oben
 
 Die Schuld aller Kreditkarten am Ende des Zeitraums und wie sehr sie im Zeitraum gewachsen oder geschrumpft ist.
+
+Ein Guthaben auf einer Karte verringert die Schuld auf einer anderen nicht: Das Geld auf der Karte gehört Ihnen, und der Bank schulden Sie weiterhin. Das Guthaben sehen Sie im Bericht [Nettovermögen](#reports-r-networth) unter „Vermögenswerte“.
 
 (•)
 #### Wann Sie ihn sehen
@@ -3020,11 +3166,11 @@ Tippen Sie auf ein Bild, um es groß zu öffnen.
 6. **„Kreditkarten“** — ein eigener Abschnitt für Kreditkarten. Die rote Summe ist, wie viel Sie der Bank schulden. Für jede Kreditkarte legt die App auf dem Bildschirm „Budget“ selbst eine besondere Kategorie an — lassen Sie sie, wie sie ist.
 
    *So funktioniert es:*
-   Ausgaben mit der Kreditkarte verkleinern Umschläge genauso wie Ausgaben mit der Debitkarte. Das Geld für die Rückzahlung legt die App aber selbst zurück — in die Gruppe „Kartenzahlungen“ auf dem Bildschirm „Budget“. Die Zahlung der Kreditkarte ist eine Überweisung von der Debitkarte auf die Kreditkarte.
+   Ausgaben mit der Kreditkarte verkleinern Umschläge genauso wie Ausgaben mit der Debitkarte. Das Geld für die Rückzahlung legt die App aber selbst zurück — in die Gruppe „Kreditkartenrückzahlungen“ auf dem Bildschirm „Budget“. Die Zahlung der Kreditkarte ist eine Überweisung von der Debitkarte auf die Kreditkarte.
 
-   **Die besondere Kategorie.** Legen Sie ein Konto der Art „Kreditkarte“ an, erzeugt die App in der Gruppe „Kartenzahlungen“ auf dem Bildschirm „Budget“ eine Kategorie mit dem Namen der Karte. Unter ihrem Namen steht „Kartenschuld …“. Darin legt die App Geld für die Zahlung zurück: 35 € mit der Kreditkarte ausgegeben — 35 € sind aus dem Umschlag des Kaufs hierher gewandert.
+   **Die besondere Kategorie.** Legen Sie ein Konto der Art „Kreditkarte“ an, erzeugt die App in der Gruppe „Kreditkartenrückzahlungen“ auf dem Bildschirm „Budget“ eine Kategorie mit dem Namen der Karte. Unter ihrem Namen steht „Kartenschuld …“. Darin legt die App Geld für die Zahlung zurück: 35 € mit der Kreditkarte ausgegeben — 35 € sind aus dem Umschlag des Kaufs hierher gewandert.
 
-   **Lassen Sie diese Kategorie, wie sie ist** — die App lässt Sie ohnehin nicht heran: Sie lässt sich nicht umbenennen, löschen oder in eine andere Gruppe verschieben, und in die Gruppe „Kartenzahlungen“ können Sie keine eigene Kategorie aufnehmen. Mit ihr zählt die App die Schuld genau dieser Karte. Benennen Sie die Karte auf dem Bildschirm „Konten“ um — die Kategorie benennt sich mit um. Ändern Sie die Art der Karte — die Kategorie verschwindet, und ihr Geld geht zurück nach „nicht verteilt“.
+   **Lassen Sie diese Kategorie, wie sie ist** — die App lässt Sie ohnehin nicht heran: Sie lässt sich nicht umbenennen, löschen oder in eine andere Gruppe verschieben, und in die Gruppe „Kreditkartenrückzahlungen“ können Sie keine eigene Kategorie aufnehmen. Mit ihr zählt die App die Schuld genau dieser Karte. Benennen Sie die Karte auf dem Bildschirm „Konten“ um — die Kategorie benennt sich mit um. Ändern Sie die Art der Karte — die Kategorie verschwindet, und ihr Geld geht zurück nach „nicht verteilt“.
 
    Eines gehört aber Ihnen: **die Schuld, die die Karte schon vor Beginn der Buchführung hatte**. Dafür legt die App kein Geld zurück — um sie zu tilgen, legen Sie Geld in diese Kategorie wie in jeden Umschlag, nach und nach oder auf einmal.
 
@@ -3050,7 +3196,7 @@ Ein neues Konto landet von selbst in seinem Abschnitt, nach Art: „Bargeld“ u
 
 Ein neues Konto und wie die Liste angezeigt wird.
 
-[Menü „⋮“ des Bildschirms „Konten“: Konto hinzufügen, Kontostände, Anordnen starten, Ausgeblendete Konten, Hinweise, Hilfe-Center]
+[Menü „⋮“ des Bildschirms „Konten“: Konto hinzufügen, Saldo nach Buchungen, Anordnen starten, Ausgeblendete Konten, Hinweise, Hilfe-Center]
 
 (F)
 #### Konto hinzufügen
@@ -3065,12 +3211,12 @@ Eine neue Karte, ein Portemonnaie oder ein Festgeld.
 5. Speichern. Der Betrag wird zum Anfangssaldo. Bei Bargeld und Bankkonto geht er direkt nach „nicht verteilt“ auf dem Bildschirm „Budget“ — verteilen Sie ihn auf die Umschläge.
 
 (G)
-#### Kontostände
+#### Saldo nach Buchungen
 
 Den Stand nach jeder Buchung zeigen — für alle Konten auf einmal.
 
 *So funktioniert es:*
-Dasselbe wie „Kontostand“ im Menü eines einzelnen Kontos, nur für alle. **Direkt nach der Installation:** aus.
+Dasselbe wie „Saldo nach jeder Buchung“ im Menü eines einzelnen Kontos, nur für alle. **Direkt nach der Installation:** aus.
 
 (H)
 #### Anordnen starten
@@ -3113,7 +3259,7 @@ Eine Kontozeile hat keine Tasten. Tippen, lange drücken oder seitlich wischen.
 
 Eine Kontozeile hat kein eigenes „⋮“, um dem Namen keinen Platz wegzunehmen. Das Menü öffnet sich durch langes Drücken genau dort, wo Ihr Finger ist. Dieselben Punkte stehen im „⋮“ auf der Seite des Kontos.
 
-[Menü des Kontos bei langem Drücken: Saldoabgleich, Kontostand, Konto ausblenden, Konto bearbeiten, Konto löschen]
+[Menü des Kontos bei langem Drücken: Saldoabgleich, Saldo nach jeder Buchung, Konto ausblenden, Konto bearbeiten, Konto löschen]
 
 (A)
 #### Saldoabgleich
@@ -3130,12 +3276,12 @@ Prüfen, dass App und Bank dasselbe zeigen.
 Buchungen mit Schloss gelten als geprüft: Ihre Bearbeitung fragt nach, damit Abgeglichenes nicht versehentlich verrutscht.
 
 (B)
-#### Kontostand
+#### Saldo nach jeder Buchung
 
 Unter jeder Buchung dieses Kontos zeigen, wie viel danach auf dem Konto war.
 
 *So funktioniert es:*
-Praktisch, um zu finden, wo sich der Stand vom Kontoauszug getrennt hat: Gehen Sie die Buchungen durch und vergleichen Sie die Stände Zeile für Zeile. Er schaltet sich nur für dieses Konto ein; für alle auf einmal — „Kontostände“ im Menü „⋮“.
+Praktisch, um zu finden, wo sich der Stand vom Kontoauszug getrennt hat: Gehen Sie die Buchungen durch und vergleichen Sie die Stände Zeile für Zeile. Er schaltet sich nur für dieses Konto ein; für alle auf einmal — „Saldo nach Buchungen“ im Menü „⋮“.
 
 (C)
 #### Konto ausblenden
@@ -3181,7 +3327,7 @@ Betrag, Kategorie und Konto. Empfänger, Notiz und alles andere sind freiwillig.
 
 ##### Nicht nur von Hand
 
-Die Kamera über dem „+“ liest den QR-Code des Belegs, das Mikrofon einen Satz wie „Kaffee 6 Freizeit & Hobbys“. Beide Tasten öffnen dasselbe Formular, schon ausgefüllt.
+Die Kamera über dem „+“ liest den QR-Code des Belegs, das Mikrofon einen Satz wie „Kaffee 6 Freizeit“. Beide Tasten öffnen dasselbe Formular, schon ausgefüllt.
 
 ### Was wo auf dem Bildschirm steht {#entry-screen}
 
@@ -3234,7 +3380,7 @@ Tippen Sie 120, dann „+“, dann 35 und „=“ — der Betrag wird 155. „+�
 Wie Sie den Nachkommateil tippen, entscheiden Sie.
 
 *So funktioniert es:*
-**Mit Komma** — wie ein Taschenrechner: 12, Komma, 50 ist 12,50. Während Sie die Cent tippen, ist die Kommataste hervorgehoben.
+**Mit Dezimaltrennzeichen** — wie ein Taschenrechner: 12, Komma, 50 ist 12,50. Während Sie die Cent tippen, ist die Kommataste hervorgehoben.
 
 **Ab Cent** — wie am Kartenterminal: 1250 ist 12,50. Statt eines Kommas hat die Tastatur eine Taste „00“: „3“, „00“, „00“ ist 300,00.
 
@@ -3342,19 +3488,21 @@ Der Einkauf bei „REWE“ aus dem Artikel „Umsätze“: mit Tag, elektronisch
 
 Bargeld abgehoben, eine Kreditkarte beglichen, Geld aufs Festgeld gelegt — das ist keine Ausgabe, das ist Geld, das wandert. Erfassen Sie solche Buchungen als Überweisungen, sonst zählt das Budget sie als Ausgaben.
 
-[Eine Überweisung über 300, erfasst als Abgang vom Girokonto: Ausgehend, Überweisung: Visa, Konto Girokonto, rotes Leuchten]
+[Eine Überweisung über 300, erfasst als Abgang vom Girokonto: Ausgehend, Wohin: Visa, Konto Girokonto, rotes Leuchten]
 **Weg 1.** Abgang vom Girokonto: „Ausgehend“.
 
-[Dieselbe Überweisung über 300, erfasst als Eingang auf der Visa: Eingehend, Überweisung: Girokonto, Konto Visa, grünes Leuchten]
+[Dieselbe Überweisung über 300, erfasst als Eingang auf der Visa: Eingehend, Woher: Girokonto, Konto Visa, grünes Leuchten]
 **Weg 2.** Eingang auf der Visa: „Eingehend“.
 
 (E)
-#### Wohin — im Feld „Empfänger“
+#### Das andere Konto — im Feld „Empfänger“
 
-Wählen Sie ein Konto im Abschnitt „Überweisungen“. Der Kopf des Formulars wird grau.
+Tippen Sie auf „Empfänger“ und wählen Sie ein Konto im Abschnitt „Überweisungen“. Das Feld heißt dann „Wohin“ oder „Woher“ — je nach Schalter oben —, und der Kopf des Formulars wird grau.
 
 *So funktioniert es:*
 Das Bild zeigt die Zahlung einer Kreditkarte: 300 € vom „Girokonto“ auf die „Visa“. In der Liste erscheinen zwei Zeilen: ein Minus auf dem Girokonto und ein Plus auf der Kreditkarte.
+
+Anders überlegt? Das ✕ im Feld hebt die Überweisung auf: Feld und Kategorie werden geleert, und die Buchung wird zur Ausgabe oder Einnahme — je nachdem, was oben gewählt ist: „Ausgehend“ oder „Eingehend“.
 
 (F)
 #### „Keine Kategorie nötig“
@@ -3370,7 +3518,7 @@ Die Ausnahme ist eine Überweisung zwischen einem Budgetkonto und einem außerha
 Die Richtung gilt aus Sicht des Kontos im Feld „Konto“.
 
 *So funktioniert es:*
-**„Ausgehend“** — das Geld verlässt dieses Konto in Richtung des Kontos im Feld „Empfänger“. Hinter dem Betrag leuchtet sanft ein roter Kreis. **„Eingehend“** — das Geld kommt auf diesem Konto vom Konto in „Empfänger“ an. Der Kreis ist grün. Der Kopf einer Überweisung ist in beiden Fällen grau.
+**„Ausgehend“** — das Geld verlässt dieses Konto in Richtung des Kontos im Feld „Wohin“. Hinter dem Betrag leuchtet sanft ein roter Kreis. **„Eingehend“** — das Geld kommt auf diesem Konto vom Konto im Feld „Woher“ an. Der Kreis ist grün. Der Kopf einer Überweisung ist in beiden Fällen grau.
 
 (!)
 #### Eine Überweisung — zwei Wege, sie zu erfassen
@@ -3378,8 +3526,8 @@ Die Richtung gilt aus Sicht des Kontos im Feld „Konto“.
 Eine Zahlung über 300 € vom „Girokonto“ auf die „Visa“ lässt sich von beiden Seiten erfassen. Das Ergebnis ist dasselbe.
 
 *So funktioniert es:*
-1. **Abgang vom Girokonto** (linkes Bild): „Konto“ — Girokonto, „Empfänger“ — „Überweisung: Visa“, „Ausgehend“, rotes Leuchten.
-2. **Eingang auf der Kreditkarte** (rechtes Bild): „Konto“ — Visa, „Empfänger“ — „Überweisung: Girokonto“, „Eingehend“, grünes Leuchten.
+1. **Abgang vom Girokonto** (linkes Bild): „Konto“ — Girokonto, „Wohin“ — Visa, „Ausgehend“, rotes Leuchten.
+2. **Eingang auf der Kreditkarte** (rechtes Bild): „Konto“ — Visa, „Woher“ — Girokonto, „Eingehend“, grünes Leuchten.
 
 In beiden Fällen erscheinen dieselben zwei Zeilen in der Liste: −300 auf dem Girokonto und +300 auf der Visa, beide mit dem Überweisungssymbol. Wählen Sie, was bequemer ist: Gleichen Sie den Auszug des Girokontos ab — erfassen Sie es als Abgang vom Girokonto; meldet die App Ihrer Bank „Kartenzahlung eingegangen“ — erfassen Sie es als Eingang auf der Karte. Von der Seite eines Kontos öffnet sich das Formular von selbst mit diesem Konto.
 
@@ -3395,9 +3543,9 @@ Unter dem Empfänger erscheinen Felder: „Gutschrift“ — wie viel auf dem zw
 
 ### Ein aufgeteilter Betrag {#entry-split}
 
-Ein Kauf — mehrere Umschläge: Bei „dm“ haben Sie Essen für 61 € und Putzmittel für 25 € gekauft. Erfassen Sie es als eine Buchung, aber in zwei Kategorien — dann schrumpfen beide Umschläge ehrlich.
+Sie kaufen bei dm Lebensmittel für 61 € und Reinigungsmittel für 25 €. Erfassen Sie den Einkauf als eine Buchung und teilen Sie den Betrag auf zwei Kategorien auf. So werden 61 € vom Umschlag für Lebensmittel und 25 € vom Umschlag für Reinigungsmittel abgezogen.
 
-[Aufteilung dm 86: Aufteilung, Gesamt, Lebensmittel 61, Haushaltsbedarf 25, Teil hinzufügen]
+[Aufteilung dm 86: Aufteilung, Gesamt, Lebensmittel 61, Haushalt 25, Teil hinzufügen]
 
 (I)
 #### „Aufteilung“
@@ -3488,7 +3636,7 @@ Der Umschlag „Lebensmittel“ wird aufgefüllt, „nicht verteilt“ nicht.
 - „Nicht verteilt“ ändert sich nicht: Sie haben es nicht verdient, Sie haben Ihr eigenes Geld zurückbekommen.
 - Auf den Seiten von Kategorie und Geschäft zählen die Ausgaben nach Erstattungen.
 - Im Kalender des Bildschirms „Überblick“ ist ein Tag nur mit Erstattungen mit einem leeren Ring markiert.
-- Auf eine Kreditkarte erstattet? Die Schuld der Karte sinkt, und mit ihr der für die Zahlung zurückgelegte Betrag in „Kartenzahlungen“.
+- Auf eine Kreditkarte erstattet? Die Schuld der Karte sinkt, und mit ihr der für die Zahlung zurückgelegte Betrag in „Kreditkartenrückzahlungen“.
 
 (R)
 #### Was, wenn man es als Einkommen erfasst
@@ -3559,7 +3707,7 @@ Die Mikrofontaste ist grün, über „+ Buchung“ im „Überblick“, in „Um
 
 ### Das erste Mal {#voice-first}
 
-[Blatt der Spracheingabe: Mikrofon, Sagen Sie den Betrag und Ihre eigenen Namen: Kategorie, Geschäft, Konto; Zum Beispiel: „70 Lebensmittel“; Das Erkannte landet im Formular — dort können Sie es prüfen und korrigieren; Tasten Abbrechen und Sprechen]
+[Blatt der Spracheingabe: Mikrofon, Nennen Sie den Betrag und die Bezeichnungen für Kategorie, Geschäft und Konto aus Ihrem Budget; Zum Beispiel: „70 Lebensmittel“; Das Erkannte landet im Formular — dort können Sie es prüfen und korrigieren; Tasten Abbrechen und Sprechen]
 
 1. **Was sagen** — den Betrag und Ihre eigenen Namen: Kategorie, Geschäft, Konto.
 
@@ -3637,7 +3785,7 @@ Eine Überweisung zwischen Konten und ein aufgeteilter Betrag: Sie brauchen beid
 | Auf dem Blatt | Was passiert ist |
 |---|---|
 | „Nichts verstanden — bitte noch einmal“ | Das Telefon hat kein einziges Wort erkannt. Sprechen Sie näher am Mikrofon und tippen Sie auf „Erneut versuchen“. |
-| „Weder Betrag noch einen Ihrer Namen erkannt“ | Der Satz wurde erkannt, enthält aber keine Zahl und keinen bekannten Namen. Das Formular öffnet sich nicht — schauen Sie auf das Beispiel und tippen Sie auf „Erneut versuchen“. |
+| „Kein Betrag und kein Kategorie-, Geschäfts- oder Kontoname erkannt“ | Der Satz wurde erkannt, enthält aber keine Zahl und keinen bekannten Namen. Das Formular öffnet sich nicht — schauen Sie auf das Beispiel und tippen Sie auf „Erneut versuchen“. |
 | „Kein Zugriff auf das Mikrofon oder die Erkennung ist nicht verfügbar.“ | Die App hat keinen Zugriff auf das Mikrofon, oder das Telefon hat keine Spracherkennung. Prüfen Sie die Berechtigungen der App in den Einstellungen des Telefons. |
 
 Wurde nichts erkannt, wird das Beispiel auf dem Blatt eine Stufe einfacher. Wurde ein Name erkannt, aber kein Betrag, bleibt das Beispiel gleich: Wahrscheinlich wurde der Satz einfach abgeschnitten.
@@ -3715,7 +3863,7 @@ Beim ersten Beleg aus einem neuen Geschäft trägt die App nur Betrag und Datum 
 
 [Blatt Empfänger über dem Formular: Suche, Überweisungen, Empfänger]
 
-[Das Formular nach der Wahl: 713,00, Empfänger REWE, Kategorie Lebensmittel, Konto leer, Datum 9. November, elektronischer Beleg mit Link zum Beleg]
+[Das Formular nach der Wahl: 713,00, Empfänger REWE, Kategorie Lebensmittel, Konto leer, Datum 9. Dezember, elektronischer Beleg mit Link zum Beleg]
 
 1. Suchen Sie das Geschäft in der Liste oder tippen Sie einen neuen Namen.
 2. Die Kategorie füllt sich von selbst, wenn Sie bei diesem Empfänger schon eingekauft haben.
@@ -3767,6 +3915,93 @@ Wir brauchen nur den QR-Code, den Betrag und das Datum. Die letzten Ziffern Ihre
 *Wann es nicht geht:*
 Enthält der QR-Code des Belegs nur einen Link auf eine Website — ohne Betrag und ohne Datum —, liegen die Daten auf dieser Website. Die App geht nicht dorthin: Sie verspricht, ohne Server und ohne Registrierung zu arbeiten. Solche Belege bleiben ohne Scanner, aber ihren Code können Sie immer im Feld „Elektronischer Beleg (URL oder Code)“ speichern.
 
+## Kontoauszug importieren {#statement}
+
+Ein Kontoauszug als Datei — CSV, XLSX oder OFX — ergänzt das Budget um Vergessenes und markiert, was schon erfasst ist. Neues landet im „Eingang“ und wartet auf die Zuordnung.
+
+*Kontobildschirm → „⋮“ → „Import und Export“ → „Kontoauszug importieren“ oder „Einstellungen“ → „Import und Export“ → „Kontoauszug importieren“*
+
+### Wozu {#statement-why}
+
+Am bequemsten erfasst man eine Buchung sofort, an der Kasse. Aber manches geht unter: ein Abo, eine Gebühr, ein Kaffee mit Karte. Einmal pro Woche oder Monat findet der Kontoauszug das Vergessene und zeigt, wo Ihr Betrag und der der Bank auseinandergehen.
+
+Die App erfasst nichts an Ihnen vorbei. Neue Buchungen landen ohne Kategorie im „Eingang“, und Sie ordnen sie mit einem Formular zu.
+
+### Wo es losgeht {#statement-where}
+
+- Auf dem Kontobildschirm: „⋮“ → „Import und Export“ → „Kontoauszug importieren“, direkt unter „Saldoabgleich“. Der Auszug landet in diesem Konto.
+- „Einstellungen“ → Bereich „Daten“ → „Import und Export“ → „Kontoauszug importieren“. Zuerst fragt die App nach dem „Konto für den Kontoauszug“.
+
+Der Kontoauszug braucht den „Eingang“: Dort landen neue Buchungen. Ist er aus, fragt die App „„Eingang“ einschalten?“. Ohne ihn lässt sich der Auszug nicht importieren. Mehr zum „Eingang“ — im Artikel [„Buchungsformular“](#entry-inbox).
+
+### Welche Dateien {#statement-files}
+
+| Datei | Was nötig ist |
+|---|---|
+| CSV | Einmal die Spalten festlegen — [unten](#statement-columns). |
+| XLSX | Wie CSV. |
+| OFX, QFX | Nichts: In der Datei ist alles beschriftet. |
+
+Fast jede Bank gibt den Auszug als Datei aus: Suchen Sie im Online-Banking oder in der App der Bank nach *Kontoauszug*, *Export* oder *Herunterladen*, Format CSV oder Excel.
+
+*Warum kein PDF:*
+Ein PDF ist ein Seitenbild für Menschen: Spalten hat es nicht, und jede Bank gestaltet es anders. Zuverlässig lesen lässt es sich nicht, und ein falscher Betrag ist schlimmer als gar kein Import. Gibt Ihre Bank nur PDF, suchen Sie im Online-Banking nach einem Export als CSV oder Excel — oft gibt es ihn, nur tiefer im Menü.
+
+### Spalten {#statement-columns}
+
+CSV und XLSX sind einfache Tabellen, und jede Bank benennt die Spalten anders. Deshalb fragt die App für jedes Konto einmal, was wo steht — auf dem Bildschirm „Spalten des Kontoauszugs“.
+
+1. Oben — eine Buchung aus der Datei, so wie die App sie sieht. Mit den Pfeilen „‹ ›“ blättern Sie: Prüfen Sie zwei, drei Buchungen.
+2. Darunter — die Felder: Datum, Betrag, Beschreibung. Jedem ist eine Spalte der Datei zugeordnet, zum Beispiel „Spalte 3“, daneben ihr Wert in dieser Buchung.
+3. Falsch — tippen Sie auf das Feld und wählen Sie eine andere Spalte. Für eine Spalte, die die Datei nicht hat — „Leer — nicht aus der Datei“.
+4. „Die Spalten werden für dieses Konto gespeichert“: Beim nächsten Mal erscheint dieser Bildschirm nicht.
+
+Banken schreiben den Betrag auf drei Arten — wählen Sie Ihre:
+
+| Art | So sieht es in der Datei aus |
+|---|---|
+| „Eine Spalte mit Vorzeichen“ | −250,00 ist ein Ausgang, 1.000,00 ein Eingang. |
+| „Eingang und Ausgang — zwei Spalten“ | Eingänge in einer Spalte, Ausgänge in einer anderen. |
+| „Ohne Vorzeichen — Ausgang oder Eingang per Wort“ | Der Betrag hat kein Minus, daneben steht ein Wort: *Soll* und *Haben*, *Lastschrift* und *Gutschrift*. Unter „Eingang ist“ haken Sie die Wörter für Eingänge an — alles andere ist Ausgang. |
+
+Das Datum erkennt die App selbst. Sind Tag und Monat vertauscht, korrigieren Sie die Reihenfolge unter „Format“. Seltsame Zeichen statt Text — ändern Sie die „Kodierung“.
+
+### Was die App zeigt {#statement-result}
+
+Vor dem Import teilt der Bildschirm „Kontoauszug“ die Datei in Gruppen. Noch ist nichts gespeichert.
+
+| Gruppe | Was das ist |
+|---|---|
+| „Neu — nach „Eingang““ | Diese Buchungen fehlen im Budget. Sie landen im „Eingang“. |
+| „Bereits erfasst“ | Ihre Buchung mit gleichem Betrag und nahem Datum wurde gefunden. Die App markiert sie als von der Bank bestätigt. Eine neue entsteht nicht. |
+| „Betrag weicht ab“ | Die Buchung wurde gefunden, aber der Betrag ist anders. Beträge ändern sich nie von selbst. „Auf … ändern“ übernimmt den Betrag der Bank. „Meinen behalten“ lässt Ihren stehen und setzt das Schloss — danach rühren Auszüge diese Buchung nicht mehr an. Eine abgeglichene Buchung ändert ein Auszug nie. |
+| „Früher importiert“ | Diese Zeilen des Auszugs wurden schon importiert. Sie werden übersprungen. |
+
+Unten — „Importieren“.
+
+*Datumsabgleich:*
+Die Bank bucht einen Tag oder zwei später, als Sie erfasst haben. Dieselbe Buchung heißt also: gleiches Konto, gleicher Betrag und ein Datum in der Nähe. Wie nah, wählen Sie unter „Datumsabgleich“: „am selben Tag“, ±1, ±3 (Standard) oder ±5 Tage. Die Regel schreibt die App in Worten direkt über die Liste „Bereits erfasst“.
+
+### Zuordnen {#statement-sort}
+
+Neue Buchungen warten im „Eingang“ mit der Markierung „Zuordnen“. Zugeordnet wird im selben Formular wie bei der Eingabe: Kategorie, Empfänger und Konto prüfen, „Speichern“ tippen — die nächste öffnet sich.
+
+- **Der Banktext** (*KARTENZAHLUNG… SHOP 1234*) kommt in die „Notiz“: Oft steht darin eine Filial- oder Terminalnummer, als Empfänger taugt er nicht.
+- **Empfänger.** Haben Sie denselben Banktext schon einmal zugeordnet, setzt die App denselben Empfänger ein. Wenn nicht — wählen Sie ihn beim Zuordnen, und beim nächsten Mal kommt er von selbst.
+- **Kategorie** kommt vom Empfänger — die, die er am häufigsten hat.
+
+### Erneut importieren {#statement-again}
+
+Importieren Sie überlappende Auszüge ohne Angst vor Doppelten: Jede Zeile des Auszugs wird gemerkt, und der zweite Import überspringt sie. Auch Ihre anderen Geräte wissen das — die Zeilennummer reist mit der Synchronisierung.
+
+Nach dem Import ist ein guter Moment für den [Saldoabgleich](#accounts-reconcile): Der Saldo in der App und bei der Bank sollte übereinstimmen.
+
+### Hat Ihre Bank eine API? {#statement-api}
+
+Manche Banken geben den Auszug nicht als Datei, sondern direkt heraus — über eine offene API mit persönlichem Token. Dann lassen sich Buchungen ohne Dateien importieren, mit einem Tipp.
+
+Kann Ihre Bank das, schreiben Sie uns ihren Namen und einen Link zur API-Dokumentation: an support@envelopesbudget.org oder im „Telegram-Chat“ („Einstellungen“, Bereich „Hilfe & Kontakt“). Je mehr Menschen nach einer Bank fragen, desto eher kommt sie.
+
 ## Widgets und Verknüpfungen {#widgets}
 
 Tasten zum Erfassen eines Kaufs direkt auf dem Startbildschirm: Sprache, neue Buchung, Beleg-Scanner. Ein Tippen — und Sie sind im Formular, ohne die App zu öffnen und bis zum „+“ zu suchen.
@@ -3781,7 +4016,7 @@ Käufe werden erfasst, solange man sich an sie erinnert: an der Kasse, auf dem W
 
 | Widget | Größe | Was es tut |
 |---|---|---|
-| „Sprache“ | 1 Feld | Eine grüne Taste mit Mikrofon — [Spracheingabe](#voice). |
+| „Spracheingabe“ | 1 Feld | Eine grüne Taste mit Mikrofon — [Spracheingabe](#voice). |
 | „Buchung“ | 1 Feld | Eine Taste mit „+“ in der Farbe von „+ Buchung“ — eine neue Buchung. |
 | „Beleg“ | 1 Feld | Eine violette Taste mit QR-Code — [der Beleg-Scanner](#receipt). |
 | „Tasten in einer Spalte“ | 1 × 2 Felder | Alle drei Tasten untereinander. |
@@ -3800,14 +4035,14 @@ Das einzelne Widget „Beleg“ bekommt jeder. In den Widgets mit drei Tasten er
 3. Suchen Sie „Mein Budget“ und das gewünschte Widget.
 4. Ziehen Sie es auf den Startbildschirm.
 
-Die Namen der Menüs hängen vom Telefon ab: Bei manchen stehen „Widgets“ im Menü des Startbildschirms, bei anderen in einer eigenen Liste. Die Widgets „Sprache“, „Buchung“ und „Beleg“ belegen ein Feld, wie ein App-Symbol.
+Die Namen der Menüs hängen vom Telefon ab: Bei manchen stehen „Widgets“ im Menü des Startbildschirms, bei anderen in einer eigenen Liste. Die Widgets „Spracheingabe“, „Buchung“ und „Beleg“ belegen ein Feld, wie ein App-Symbol.
 
 ### Verknüpfungen {#widgets-shortcuts}
 
 Eine Verknüpfung ist dieselbe Aktion wie ein normales Symbol: Der Launcher zeichnet sie wie App-Symbole, und sie steht auf jedem Telefon in einer Reihe mit ihnen.
 
 1. Drücken Sie lange auf das Symbol „Mein Budget“.
-2. „Sprache“ und „Buchung“ erscheinen — tippen Sie darauf, um sofort zu öffnen.
+2. „Spracheingabe“ und „Buchung“ erscheinen — tippen Sie darauf, um sofort zu öffnen.
 3. Oder ziehen Sie eine Verknüpfung auf den Startbildschirm — sie bleibt dort als Symbol.
 
 Für Belege gibt es keine Verknüpfung: Eine Verknüpfung lässt sich dort nicht ausblenden, wo die App die Belege des Landes nicht kennt. Für Belege nehmen Sie das Widget „Beleg“.
@@ -3816,7 +4051,7 @@ Für Belege gibt es keine Verknüpfung: Eine Verknüpfung lässt sich dort nicht
 
 | Sie tippen | Was passiert |
 |---|---|
-| „Sprache“ | Die App öffnet sich im „Überblick“, darüber das Blatt der Spracheingabe. |
+| „Spracheingabe“ | Die App öffnet sich im „Überblick“, darüber das Blatt der Spracheingabe. |
 | „Buchung“ | „Überblick“, darüber das Formular für eine neue Buchung. |
 | „Beleg“ | „Überblick“, darüber die Kamera des Scanners. |
 
@@ -3928,7 +4163,7 @@ Ausgaben zählen nach Erstattungen. Zahlt Ihnen der Empfänger überwiegend Geld
 Wofür das Geld an diesen Empfänger ging. Erscheint ab zwei Kategorien.
 
 *So funktioniert es:*
-Auf dem Bild hat Netflix zwei Kategorien: Internet zu Hause in „Telefon & Internet“ und das Abo in „Abonnements“.
+Auf dem Bild hat Netflix zwei Kategorien: Internet zu Hause in „Kommunikation“ und das Abo in „Abonnements“.
 
 (I)
 #### Buchungen
@@ -3941,7 +4176,7 @@ Markierungen über den Kategorien: „#Datsche“, „#Urlaub“, „#halbe-halb
 
 [Reiter Tags: halbe-halbe — einsammeln 43, 43 gesammelt von 86; Datsche — 118,26, zwei Buchungen]
 
-7. **Tag** — der Name, die Summe über die ganze Laufzeit des Tags, die Laufzeit selbst und die Zahl der Buchungen. Bei einem Tag mit „Abrechnung“ steht rechts, wie viel einzusammeln oder zurückzugeben ist.
+7. **Tag** — der Name, der Saldo über die ganze Laufzeit des Tags (Ausgaben mit Minus, Einnahmen mit Plus), die Laufzeit selbst und die Zahl der Buchungen. Bei einem Tag mit „Abrechnung“ steht rechts, wie viel einzusammeln oder zurückzugeben ist.
 
    *So funktioniert es:*
    Die Reihenfolge: zuerst Tags mit offener Abrechnung, dann nach der jüngsten Buchung, Tags ohne Buchungen am Ende. Ausgeblendete Tags stehen gesammelt in einem eigenen Block „Ausgeblendete Tags“ ganz unten.
@@ -3956,7 +4191,7 @@ Lupe und „⋮“ im Kopf gibt es auch auf diesem Reiter: Tag-Suche nach Namen,
 
 Alles, was unter einem Tag lief — wie viel, wofür und wann. Hier wird auch die „Abrechnung“ eingerichtet.
 
-[Seite des Tags halbe-halbe: 10. November, 2 Buchungen, einsammeln 43, 50 % ausgeglichen, Ausgegeben 86, Erhalten 43, Nach Kategorien, Buchungen]
+[Seite des Tags halbe-halbe: 10. Dezember, 2 Buchungen, einsammeln 43, 50 % ausgeglichen, Ausgegeben 86, Erhalten 43, Nach Kategorien, Buchungen]
 
 (J)
 #### Laufzeit und Buchungen
@@ -4004,7 +4239,7 @@ Der neue Name erscheint auf allen Buchungen mit dem Tag. Einen schon vergebenen 
 (P)
 #### In „Meine Tags“ zeigen
 
-Den Tag in den Block „Meine Tags“ im „Überblick“ aufnehmen. Es gibt vier Plätze; sind sie belegt, ist der Punkt grau und sagt, warum: „„Meine Tags“ hat schon 4“.
+Den Tag in den Block „Meine Tags“ im „Überblick“ aufnehmen. Es gibt vier Plätze; sind sie belegt, ist der Punkt grau und sagt, warum: „Unter „Meine Tags“ sind bereits 4 Tags gespeichert“.
 
 (Q)
 #### Abrechnung
@@ -4173,12 +4408,12 @@ Die Taste hat nur eine normale Buchung: Ein aufgeteilter Betrag und eine Überwe
 
 Am Termin beginnt die Zahlung auf Bestätigung zu warten. Sie wird nicht von selbst erfasst: Die Miete wurde vielleicht einen Tag später bezahlt, und die Nebenkosten kommen jeden Monat mit einem anderen Betrag. Sie entscheiden.
 
-[Banner im Überblick: Geplante Zahlungen: 2 warten auf Bestätigung]
-Oben im „Überblick“ erscheint ein Banner: „Geplante Zahlungen: 2 warten auf Bestätigung“. Tippen Sie darauf, um den Bildschirm zur Bestätigung zu öffnen.
+[Banner im Überblick: Geplante Zahlungen zur Bestätigung: 2]
+Oben im „Überblick“ erscheint ein Banner: „Geplante Zahlungen zur Bestätigung: 2“. Tippen Sie darauf, um den Bildschirm zur Bestätigung zu öffnen.
 
 [Bildschirm zur Bestätigung: Karten Arbeitgeber +1.400 und Vermieter −1.200, jeweils mit Buchungsdatum und Pfeilen, Überspringen, Ändern, Bestätigen]
 
-[Dieselbe Karte mit um einen Tag verschobenem Datum: Marken verschoben und zurückgesetzt]
+[Dieselbe Karte mit um einen Tag verschobenem Datum: Marken verschoben und Zurücksetzen]
 
 (A)
 ##### Karte der Zahlung
@@ -4188,7 +4423,7 @@ Wer, wie viel, Kategorie, Konto und Häufigkeit. Der älteste Termin oben.
 (B)
 ##### Buchungsdatum
 
-Es beginnt beim Termin. „‹ ›“ verschieben es einen Tag früher oder später, und Tippen auf das Datum öffnet einen Kalender — einen Monat in jede Richtung. Ist es verschoben, erscheinen daneben „verschoben“ und „zurückgesetzt“ (zweites Bild); „zurückgesetzt“ bringt den Termin zurück.
+Es beginnt beim Termin. „‹ ›“ verschieben es einen Tag früher oder später, und Tippen auf das Datum öffnet einen Kalender — einen Monat in jede Richtung. Ist es verschoben, erscheinen daneben „verschoben“ und „Zurücksetzen“ (zweites Bild); „Zurücksetzen“ bringt den Termin zurück.
 
 (C)
 ##### „Bestätigen“
@@ -4232,7 +4467,7 @@ Das Gehalt ist am Tag seiner Ankunft erfasst. Der Termin ist geschlossen: An sei
 
 Der Termin ist schon vorbei — die Zahlung wartet auf dem Bildschirm zur Bestätigung.
 
-1. Tippen Sie im „Überblick“ auf das Banner „Geplante Zahlungen: … warten auf Bestätigung“.
+1. Tippen Sie im „Überblick“ auf das Banner „Geplante Zahlungen zur Bestätigung: …“.
 2. Tippen Sie in der Karte der Zahlung auf „›“ — das Buchungsdatum rückt einen Tag später. Tippen auf das Datum selbst öffnet einen Kalender.
 3. „Bestätigen“.
 
@@ -4269,6 +4504,35 @@ Die App erinnert mit einer Benachrichtigung an einen Termin: „Heute: …“, �
 **„Ziele“** — hat eine Kategorie eine geplante Zahlung, schlägt die Zielkarte „Aus der geplanten Zahlung: …“ vor. Mehr im Artikel [„Ziele“](#goals-new).
 
 **Wochenübersicht** — ist sie an, enthält sie die kommenden geplanten Zahlungen. Mehr in [„Einstellungen“ → „Erinnerungen“](#settings-reminders).
+
+## Wochenbericht {#weekly}
+
+Einmal pro Woche eine Zusammenfassung als Benachrichtigung — und beim Antippen ein Bericht: was kam und ging, wofür am meisten, große Ausgaben, geplante Zahlungen und was nächste Woche ansteht.
+
+*die Benachrichtigung „Wochenüberblick“ oder „Einstellungen“ → „Erinnerungen“ → „Letzter Bericht“*
+
+### Einschalten {#weekly-on}
+
+„Einstellungen“ → „Erinnerungen“ → Abschnitt „Wochenüberblick“ → „Überblick senden“. Die Zusammenfassung kommt am letzten Tag der Woche zur dort gewählten Uhrzeit. Welcher Tag der letzte ist, bestimmt der Wochenbeginn: eine Woche ab Montag endet am Sonntag.
+
+### Was drinsteht {#weekly-inside}
+
+- „Wochenbilanz“ — was hereinkam, was ausgegeben wurde und was netto bleibt.
+- „Wohin das Geld ging“ — die Kategorien der Woche, jede mit ihrem Anteil an den Ausgaben.
+- „Größte Ausgaben“ — die größten Käufe der Woche.
+- „Geplante Zahlungen der Woche“ — welche geplanten Zahlungen gebucht sind und welche nicht.
+- „Budget jetzt“ — wie viel nicht verteilt ist, wo überzogen wurde und was knapp wird.
+- Nächste Woche — geplante Ausgaben und Ziele mit Termin.
+
+Die Zeilen öffnen nichts: Es ist ein Bericht, kein Bildschirm zum Bearbeiten.
+
+### Mit der Vorwoche {#weekly-compare}
+
+Unter dem Titel steht „Im Vergleich zur Vorwoche“. Bei Ausgaben und Kategorien steht, um wie viel mehr oder weniger, auch farbig: mehr rötlich, weniger grünlich. Bei Einnahmen und netto steht der Betrag der Vorwoche.
+
+### Ohne Benachrichtigung {#weekly-last}
+
+Benachrichtigung weggewischt oder die Zusammenfassung ist aus? „Einstellungen“ → „Erinnerungen“ → „Letzter Bericht“ öffnet die letzte abgeschlossene Woche.
 
 ## Bildschirme und Geräte {#devices}
 
@@ -4378,6 +4642,8 @@ Das Budget lebt auf Ihrem Telefon. Dieser Abschnitt der Einstellungen beantworte
 1. [Eine Cloud verbinden](#sync-auth) — Google Drive, Dropbox oder WebDAV (Nextcloud, ownCloud, pCloud, Ihr eigener Server).
 2. [Ein Passwort festlegen](#sync-password), wenn niemand sonst Ihre Daten in der Cloud lesen können soll. Schreiben Sie es auf.
 3. Das war's. Synchronisierung und Sicherungen laufen ab dann von selbst: bei jedem Öffnen der App.
+
+**Ohne Cloud bleiben die Sicherungen auf demselben Telefon.** Sicherungen macht die App auch ohne Cloud, sie liegen aber im Speicher des Telefons — neben dem Budget. Geht das Telefon verloren, sind Budget, Sicherungen und Belegfotos weg. Für die volle Nutzung der App und sichere Sicherungen brauchen Sie eine Cloud.
 
 ### Anmeldung: eine Cloud verbinden {#sync-auth}
 
@@ -4498,7 +4764,11 @@ Unsicher? Machen Sie zuerst eine Sicherung: „Sicherungen“ → „Jetzt Siche
 
 **„Fotos aus der Cloud nicht entschlüsselt: N“** — die Daten sind angekommen, die Fotos nicht: Sie sind mit einem Passwort verschlüsselt, das hier nicht gesetzt oder ein anderes ist. Setzen Sie dasselbe Passwort wie auf dem anderen Gerät — die Fotos kommen mit der nächsten Synchronisierung.
 
-**„Konflikt“** — derselbe Eintrag wurde auf zwei Geräten geändert. Die Karte zeigt, worin sich die Fassungen unterscheiden: „Behalten“ behält die Fassung dieses Geräts, „Übernehmen“ nimmt die der Cloud.
+**„Fotos nicht in die Cloud gesendet: N“** — die Synchronisierung ist durch, aber ein Teil der Fotos und PDFs ist nicht angekommen. Die App versucht es bei der nächsten Synchronisierung erneut; bis dahin sind diese Dateien nur auf diesem Gerät.
+
+**„Fotos und PDFs nur auf diesem Gerät: N“** — im Überblick, wenn eine Cloud verbunden ist, aber „Fotos synchronisieren“ und „Auto-Sicherung in die Cloud von diesem Gerät“ aus sind. Diese Dateien liegen weder in der Cloud noch in einer Cloud-Sicherung. „Fotos synchronisieren“ sendet sie sofort. „Verstanden“ zeigt eine letzte Warnung; nach dem zweiten „Verstanden“ erinnert die App nicht mehr daran.
+
+**„Konflikt“** — derselbe Eintrag wurde auf zwei Geräten geändert. Die Karte zeigt, worin sich die Fassungen unterscheiden, und zwei Tasten: „Geräteversion behalten“ und „Cloud-Version verwenden“.
 
 **„Nicht übernommene Zeilen aus der Cloud: N“** — die Synchronisierung lief durch, die übrigen Daten kamen an, aber einige Zeilen aus der Cloud ließen sich nicht übernehmen. In der App lässt sich das nicht beheben: Schicken Sie uns das Ereignisprotokoll — „Einstellungen → Über die App → Ereignisprotokoll“.
 
@@ -4572,7 +4842,7 @@ Vor dem Wiederherstellen macht die App eine gewöhnliche manuelle Sicherung dess
 
 Eine Sicherung stellt man wieder her, um die letzten Änderungen loszuwerden: das falsche Konto gelöscht, die falsche Datei importiert. Aber das Wiederherstellen ändert das Budget nur auf diesem Telefon. In der Cloud bleibt das Budget mit genau diesen Änderungen, und die Synchronisierung führt Telefon und Cloud zusammen, wobei die neuere Änderung gewinnt: Alles, was Sie loswerden wollten, käme binnen einer halben Minute aus der Cloud zurück.
 
-Deshalb fragt die App bei verbundener Cloud direkt nach dem Wiederherstellen „Cloud durch diese Sicherung ersetzen?“.
+Deshalb fragt die App bei verbundener Cloud direkt nach dem Wiederherstellen „Budgetdaten in der Cloud durch diese Sicherung ersetzen?“.
 
 - „Ersetzen“ — die Cloud bekommt das wiederhergestellte Budget. Die jetzige Cloud-Datei legt die App neben die Sicherungen: Überlegen Sie es sich anders, lässt sie sich wiederherstellen.
 - „Cloud behalten“ — die Cloud bleibt, wie sie ist, und die nächste Synchronisierung holt ihre Daten zurück. Passt, wenn Sie die Sicherung nur zum Nachsehen wiederhergestellt haben.
@@ -4681,9 +4951,9 @@ Ein neues Telefon, eine Neuinstallation oder ein zweites Gerät. Das Budget lieg
 *So funktioniert es:*
 Keine Liste, oder Ihr Budget fehlt darin? Tippen Sie auf „Namen von Hand eingeben“ und geben Sie den Namen genau so ein, wie er auf dem ersten Gerät heißt: Der Name des Budgets ist die Adresse seines Ordners in der Cloud. Groß- und Kleinschreibung spielt keine Rolle. Der Name steht auf dem ersten Gerät im Kopf des Bildschirms „Überblick“.
 
-Hat dieses Gerät schon Daten, fragt die App nach: „Daten durch die Cloud-Kopie ersetzen?“: Alles, was nicht in der Cloud ist, geht verloren.
+Hat dieses Gerät schon Daten, fragt die App nach: „Budgetdaten auf diesem Gerät durch die Cloud-Kopie ersetzen?“: Alles, was nicht in der Cloud ist, geht verloren.
 
-**Passwort** — ist auf dem ersten Gerät ein Passwort gesetzt, setzen Sie hier dasselbe. Ohne es stoppt die Synchronisierung, und Belegfotos kommen an, lassen sich aber nicht öffnen.
+**Passwort** — ist auf dem ersten Gerät ein Passwort gesetzt, setzen Sie hier dasselbe. Ohne es lässt sich das Budget nicht aus der Cloud laden, und die Synchronisierung stoppt.
 
 ### Lokale Übertragung: ohne Cloud {#sync-local}
 
@@ -4734,7 +5004,7 @@ Alles, was sich wiederholt: regelmäßige Zahlungen und Erinnerungen.
 
 **Ausgaben des Tages** — „An Ausgaben erinnern“ — abends, wenn Sie heute nichts erfasst haben. Haben Sie, schweigt sie. **Direkt nach der Installation:** aus, um 21:00.
 
-**Wochenüberblick** — „Überblick senden“ — am letzten Tag der Woche: wie viel und wofür am meisten ausgegeben wurde, welche Kategorien zur Neige gehen, welche geplanten Zahlungen anstehen. **Direkt nach der Installation:** aus.
+**Wochenüberblick** — „Überblick senden“ — am letzten Tag der Woche: wie viel und wofür am meisten ausgegeben wurde, welche Kategorien zur Neige gehen, welche geplanten Zahlungen anstehen. Tippen Sie auf die Benachrichtigung, um den Wochenbericht zu öffnen: Wochenbilanz, wohin das Geld ging, größte Ausgaben, geplante Zahlungen, Budget jetzt und nächste Woche; die Ausgaben werden mit der Vorwoche verglichen. Die Zeile „Letzter Bericht“ öffnet den Bericht der letzten Woche auch ohne Benachrichtigung. **Direkt nach der Installation:** aus.
 
 **Alle Erinnerungen** — „Genaue Zeit erlauben“. Die Zeile erscheint nur, solange Android der App keine genaue Zeit gewährt (meist ab Android 14): Ohne diese Berechtigung kann sich eine Erinnerung um Stunden verspäten. Ein Tippen öffnet die Einstellungen von Android, in denen die Berechtigung erteilt wird. Ist sie erteilt, verschwindet der Abschnitt: Erinnerungen kommen genau zur gewählten Zeit.
 
@@ -4748,6 +5018,12 @@ Die Listen des Budgets und der Datenaustausch mit anderen Programmen.
 
 **Empfänger und Tags** — Listen, die sich beim Erfassen von Buchungen von selbst aufbauen. Alles darüber — im Artikel [„Empfänger und Tags“](#payees-tags).
 
+**Eingang** — an der Kasse nur der Betrag; Konto und Kategorie wählen Sie später. Wie es funktioniert — im Artikel [„Buchungsformular“](#entry). **Direkt nach der Installation:** aus.
+
+#### Der Bildschirm „Import und Export“ {#settings-import-export}
+
+Ein eigener Bildschirm mit zwei Abschnitten — „Export“ und „Import“.
+
 **CSV-Export** — alle Buchungen des aktuellen Budgets als Tabellendatei — zum Öffnen in Excel oder Google Tabellen.
 
 *Mehr:*
@@ -4755,9 +5031,9 @@ Die Datei enthält alles, was eine Buchung hat: Datum, Konto, Empfänger, Katego
 
 Die Spaltennamen sind englisch (`date`, `amount`, `tags`…) und hängen nicht von der Sprache der App ab: So brechen Formeln und Pivot-Tabellen nicht, wenn Sie die Sprache wechseln. Die Zahlen in der Datei sind immer echt, auch wenn „Beträge ausblenden“ an ist. Das Feldtrennzeichen folgt dem Zahlenformat, damit sich die Tabelle in Spalten öffnet und nicht in einer Zeile.
 
-**Import aus YNAB** — ein Budget aus YNAB 4 (eine .y4backup-Datei) oder aus dem Web-YNAB (ein .zip-Export) umziehen: Konten, Kategorien und die ganze Geschichte. Nach dem Import zeigt ein Wörterbuch, wie jeder YNAB-Begriff hier heißt.
+**Import aus CSV, QIF und Family-13-Sicherung** — die Geschichte aus einer anderen App in ein neues Budget holen: Wallet (BudgetBakers), Family 13, Quicken, GnuCash — oder die Datei aus „CSV-Export“ dieser App. Schritt für Schritt, mit Bildern — [„Umzug aus einer anderen App“](#migrate).
 
-**Eingang** — an der Kasse nur der Betrag; Konto und Kategorie wählen Sie später. Wie es funktioniert — im Artikel [„Buchungsformular“](#entry). **Direkt nach der Installation:** aus.
+**Import aus YNAB** — ein Budget aus YNAB 4 (eine .y4backup-Datei) oder aus dem Web-YNAB (ein .zip-Export) umziehen: Konten, Kategorien und die ganze Geschichte. Nach dem Import zeigt ein Wörterbuch, wie jeder YNAB-Begriff hier heißt.
 
 ### Synchronisierung {#settings-s-sync}
 
@@ -4836,7 +5112,7 @@ Zwei Bildschirme: Sprache mit Formaten, und das ganze Aussehen der App.
 
 **Betragsformat** — Trennzeichen für Tausender und Dezimalstellen, auf welcher Seite das Währungssymbol steht. Standardmäßig — wie in der gewählten Sprache üblich: „1.234.567,89 €“.
 
-**Betragseingabe** — „Mit Komma“ oder „Ab Cent, wie am Kartenterminal“ (1-2-5-0 bedeutet 12,50). **Direkt nach der Installation:** mit Komma.
+**Betragseingabe** — „Mit Dezimaltrennzeichen“ oder „Ab Cent, wie am Kartenterminal“ (1-2-5-0 bedeutet 12,50). **Direkt nach der Installation:** mit Komma.
 
 **Ziffernblock für Beträge** — „Für die rechte Hand“ — Ziffern rechts, Rechenarten links; „Für die linke Hand“ — umgekehrt. **Direkt nach der Installation:** für die rechte Hand.
 
@@ -4934,4 +5210,4 @@ Eine Zeile, und dahinter ein Bildschirm mit Version, Dokumenten und Wartungspunk
 **Alle Daten zurücksetzen** — alle Konten, Kategorien, Buchungen, geplanten Zahlungen und Ziele löschen. Die App fragt nach: „Alle Daten zurücksetzen?“. Das lässt sich nicht rückgängig machen.
 
 *Mehr:*
-Ist die Synchronisierung verbunden, kommen die Daten bei der nächsten Synchronisierung aus der Cloud zurück. Um sie endgültig zu löschen, trennen Sie die Cloud oder löschen Sie die Synchronisierungsdatei darin. Machen Sie vor dem Zurücksetzen eine Kopie unter „Sicherungen“.
+Ist die Synchronisierung verbunden, kommen die Daten bei der nächsten Synchronisierung aus der Cloud zurück. Damit sie nicht zurückkommen, trennen Sie die Cloud oder löschen Sie die Synchronisierungsdatei darin. Das Trennen löscht nichts: Daten und Sicherungen bleiben in der Cloud. Machen Sie vor dem Zurücksetzen eine Kopie unter „Sicherungen“.

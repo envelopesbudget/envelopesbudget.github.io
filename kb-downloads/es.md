@@ -30,7 +30,7 @@ Es más fácil apuntar una compra en la caja que acordarse de ella por la noche.
 
 ##### Por voz
 
-«Mercadona 70 Comestibles desde cuenta Cuenta corriente», y el formulario queda rellenado. Más en [«Entrada por voz»](#voice).
+«Mercadona 70 Supermercado desde cuenta Cuenta corriente», y el formulario queda rellenado. Más en [«Entrada por voz»](#voice).
 
 ##### Desde un recibo
 
@@ -86,7 +86,7 @@ El método de los sobres en diez minutos: por dónde entra el dinero, cómo repa
 
 ### Sobres: la idea principal {#start-idea}
 
-Imagina que sacaste la nómina en efectivo y la repartiste en sobres: «Comestibles», «Suministros», «Vacaciones». Cuando compras comida, coges dinero solo de ese sobre. Un sobre vacío significa que para eso ya no hay dinero. La app hace exactamente esto, solo que sin papel.
+Imagina que sacaste la nómina en efectivo y la repartiste en sobres: «Supermercado», «Suministros», «Vacaciones». Cuando compras comida, coges dinero solo de ese sobre. Un sobre vacío significa que para eso ya no hay dinero. La app hace exactamente esto, solo que sin papel.
 
 (1)
 ##### El dinero en tus cuentas
@@ -103,7 +103,7 @@ Efectivo: 200 €
 (3)
 ##### Los sobres de las categorías
 
-Comestibles: 550 €
+Supermercado: 550 €
 
 Suministros: 170 €
 
@@ -112,7 +112,7 @@ Suministros: 170 €
 (4)
 ##### Gastos
 
-Compraste pan: el sobre «Comestibles» adelgazó
+Compraste pan: el sobre «Supermercado» adelgazó
 
 Cada euro de tus cuentas está en un solo sitio: o en algún sobre, o en «sin asignar». Así ves en cualquier momento qué puedes permitirte todavía y qué no. El primer objetivo es dejar «sin asignar» en cero: entonces **cada euro tiene un trabajo**. No es el final del camino, sino el primer paso; adónde te lleva el método después está [al final del artículo](#start-ladder).
 
@@ -139,7 +139,7 @@ Es mitad de mes y en la cuenta corriente hay 1.400 €. Quieres unos auriculares
 *Cómo funciona:*
 **La cuenta de gastos** ve 1.400 € y dice: «adelante». Pero en una semana toca el alquiler, 800 €, además de los suministros y la comida hasta la nómina. Los auriculares están comprados, y para el alquiler falta.
 
-**Los sobres** ven los mismos 1.400 €, pero repartidos: «Alquiler», 800 €; «Suministros», 170 €; «Comestibles», 260 €; «Ocio y aficiones», 170 €. Para los auriculares hay 170 € libres. ¿Los quieres ya? Decide de qué sobre salen los 110 € que faltan. La decisión la tomas tú, y la tomas antes de comprar, no después.
+**Los sobres** ven los mismos 1.400 €, pero repartidos: «Alquiler», 800 €; «Suministros», 170 €; «Supermercado», 260 €; «Ocio», 170 €. Para los auriculares hay 170 € libres. ¿Los quieres ya? Decide de qué sobre salen los 110 € que faltan. La decisión la tomas tú, y la tomas antes de comprar, no después.
 
 (?)
 #### Entonces, ¿aquí no hay cuenta de gastos?
@@ -164,14 +164,14 @@ Gira el teléfono de lado: la pantalla «Plan» se convierte en una tabla, y los
 [Plan en horizontal: columnas Categoría, Planificado, Gastado, Disponible; Suministros 100, −92,74, 29,44]
 El teléfono de lado: el mismo «Plan» como tabla. En la vista normal, «Disponible» es el importe a la derecha de la categoría, y «… de … gastado» es la línea bajo la barra.
 
-1. **«Planificado»**: cuánto pusiste en el sobre este mes. Es una decisión: «100 € para suministros en noviembre».
+1. **«Planificado»**: cuánto pusiste en el sobre este mes. Es una decisión: «100 € para suministros en diciembre».
 
 2. **«Gastado»**: cuánto ha salido ya del sobre, es decir, todos los gastos de esta categoría en el mes, con signo menos. El reembolso de un artículo devuelto reduce este número.
 
 3. **«Disponible»**: cuánto puedes gastar todavía. Lo que pasó del mes anterior + planificado − gastado.
 
    *Cómo funciona:*
-   En la captura, «Suministros» tiene planificado 100 y gastado 92,74: parecería que quedan 7,26. Pero hay disponibles 29,44: 22,18 € no se gastaron en octubre y pasaron a noviembre. Así es como se acumula un sobre.
+   En la captura, «Suministros» tiene planificado 100 y gastado 92,74: parecería que quedan 7,26. Pero hay disponibles 29,44: 22,18 € no se gastaron en noviembre y pasaron a diciembre. Así es como se acumula un sobre.
 
    El chip verde significa que en el sobre hay dinero; el cero gris, que está vacío; el rojo, que está en negativo: gastaste más de lo que había.
 
@@ -185,7 +185,7 @@ Cómo se ve en pantalla y qué tocar está en el artículo [«Plan»](#budget). 
 La nómina no entra sola en un sobre: va a «sin asignar», y la repartes tú.
 
 *Cómo funciona:*
-En el formulario de la transacción, un ingreso se apunta por defecto a «Ingreso para noviembre», es decir, al «sin asignar» de este mes. También puedes elegir «Ingreso para diciembre»: mira la sección [«La edad del dinero en detalle»](#overview) del artículo «Resumen».
+En el formulario de la transacción, un ingreso se apunta por defecto a «Ingreso para diciembre», es decir, al «sin asignar» de este mes. También puedes elegir «Ingreso para enero»: mira la sección [«La edad del dinero en detalle»](#overview) del artículo «Resumen».
 
 (↺)
 #### Un reembolso vuelve al sobre
@@ -240,12 +240,12 @@ La tarjeta de crédito es la parte menos familiar del método de los sobres. Hay
 (1)
 #### La compra
 
-Compraste comida con la tarjeta de crédito por 35 €: el sobre «Comestibles» adelgazó 35 €, como siempre.
+Compraste comida con la tarjeta de crédito por 35 €: el sobre «Supermercado» adelgazó 35 €, como siempre.
 
 (2)
 #### El dinero para el pago se aparta solo
 
-La app pasa esos 35 € al grupo «Pagos de tarjetas», a la categoría de tu tarjeta de crédito.
+La app pasa esos 35 € al grupo «Pagos de deuda de tarjetas de crédito», a la categoría de tu tarjeta de crédito.
 
 *Cómo funciona:*
 Así, para la fecha del pago el dinero para saldarla ya está apartado, y no lo gastarás sin querer. No tienes que apartar nada tú.
@@ -398,10 +398,10 @@ Inventa un nombre tuyo: «Familiar», «Personal». Si dejas el campo vacío, el
 (•)
 #### Paso 3. Dónde está tu dinero
 
-Añade todos los lugares donde tienes dinero, con el saldo de hoy: la cartera, las tarjetas de todos tus bancos, una tarjeta de crédito, los ahorros.
+Añade todos los lugares donde tienes dinero, con el saldo de hoy: la cartera, las cuentas de todos tus bancos, una tarjeta de crédito, los ahorros.
 
 *Cómo funciona:*
-Si falta aunque sea una tarjeta, el presupuesto no cuadrará con lo que de verdad tienes. Toca «+» junto a una plantilla adecuada: se abre la hoja de cuenta nueva con el tipo ya elegido. El saldo de la cuenta va directamente a «sin asignar»: en la captura, dos cuentas aportaron 1.900 €. Más sobre las cuentas en el artículo [«Cuentas»](#accounts).
+Si falta aunque sea una cuenta, el presupuesto no cuadrará con lo que de verdad tienes. Toca «+» junto a una plantilla adecuada: se abre la hoja de cuenta nueva con el tipo ya elegido. El saldo de la cuenta va directamente a «sin asignar»: en la captura, dos cuentas aportaron 1.900 €. Más sobre las cuentas en el artículo [«Cuentas»](#accounts).
 
 [Paso 4. Tus categorías]
 
@@ -444,8 +444,8 @@ Arriba en «Resumen» aparece una tarjeta con una lista. Contiene lo que el pres
 
 [Resumen con la tarjeta Primeros pasos: 3 de 6, Dinero asignado desplegado, 1.900 sin asignar, botón Ir al presupuesto]
 
-1. **Efectivo en la cartera**: la cartera como cuenta aparte. El efectivo es lo primero que se pierde de vista: sin su propia cuenta, el presupuesto se aleja del dinero que tienes en la mano desde la primera compra. ¿No usas efectivo? «No uso efectivo».
-2. **Tarjetas de todos los bancos**: todas las tarjetas y cuentas están añadidas. Si las añadiste en el asistente, el punto ya está marcado.
+1. **Efectivo en la cartera**: la cartera como cuenta aparte. El efectivo es lo primero que se pierde de vista: sin su propia cuenta, el presupuesto se aleja del dinero que tienes en la mano desde la primera compra. ¿No tienes efectivo? «No tengo efectivo».
+2. **Tus cuentas bancarias**: cada cuenta bancaria está añadida una sola vez. Si varias tarjetas están vinculadas a la misma cuenta, comparten su saldo. Si las añadiste en el asistente, el punto ya está marcado.
 3. **Categorías a tu medida**: la lista de categorías está ajustada. Si pasaste por el paso de categorías, está marcado. El botón abre la misma pantalla que en el asistente. Una categoría que ya tiene transacciones no se borra con la cruz, sino que se oculta: las transacciones se quedan donde están.
 4. **Dinero asignado**: «sin asignar» ha llegado a cero. Hasta entonces, el punto muestra cuánto queda y lleva a «Plan».
 5. **Primera transacción**: apuntaste tu primera compra y el presupuesto cobró vida. El botón abre el formulario.
@@ -464,7 +464,7 @@ El primero sin terminar, o el que tocaste. Dice qué hacer y por qué.
 (3)
 #### El botón principal es una puerta
 
-Lleva directamente adonde se hace el punto: el formulario de la cuenta, «Plan», el formulario de la transacción, el inicio de sesión en la nube. A veces hay un segundo botón al lado, que es tu respuesta: «No uso efectivo», «Ya están todas», «Dejar como está».
+Lleva directamente adonde se hace el punto: el formulario de la cuenta, «Plan», el formulario de la transacción, el inicio de sesión en la nube. A veces hay un segundo botón al lado, que es tu respuesta: «No tengo efectivo», «Ya están todas las cuentas», «Dejar como está».
 
 (⋮)
 #### Ocultar la lista
@@ -483,6 +483,129 @@ Si vienes de YNAB, la lista es otra: cuadrar los saldos de las cuentas con el ba
 3. **Un sobre se puso rojo: pasa dinero** desde otro. Es normal: el primer mes siempre muestra lo que subestimaste.
 4. **Una vez a la semana, cuadra tus cuentas** con el banco: menú de la cuenta, «Conciliación del saldo» (artículo [«Cuentas»](#accounts)).
 5. **A fin de mes, mira «Resumen»**: «Adónde fue el dinero», «Gastos del mes». El mes siguiente asignarás con experiencia.
+
+## Venir de otra app {#migrate}
+
+Llévate tu historial: cuentas, categorías, transferencias y todas las operaciones — desde Wallet, Family 13, Quicken, GnuCash y YNAB. Cómo preparar el presupuesto, pasarlo paso a paso y qué hacer si tu app no está en la lista.
+
+*«Ajustes» → «Datos» → «Importar y exportar»*
+
+### Qué se puede pasar {#migrate-formats}
+
+| Desde | Qué archivo |
+|---|---|
+| Wallet (BudgetBakers) | Exportación CSV. Al exportar, marca «Include account transfers»: si no, las transferencias entre cuentas no llegarán. Este archivo no trae los saldos de las cuentas: los introduces tú. |
+| Family 13 | Copia de seguridad, archivo `.fbf`. Las cuentas ocultas siguen ocultas. Las copias de Family 12 y anteriores no se leen. |
+| Quicken, GnuCash, Moneydance y otros | Archivo QIF. QIF no tiene moneda: las cuentas tendrán la moneda del presupuesto. |
+| YNAB 4 y YNAB web | Con su propia opción — [más abajo](#migrate-ynab). |
+| Esta app | El archivo de «Exportar a CSV»: todo como estaba, con transferencias, divisiones y etiquetas. |
+
+Un extracto bancario es otra cosa: completa el historial de una cuenta, no pasa un presupuesto. Más en [Importar extracto](#statement).
+
+### Una categoría es un sobre {#migrate-envelopes}
+
+La mayoría de las apps de finanzas cuentan adónde **se fue** el dinero. Pueden tener cien categorías y no pasa nada: sirven para el informe. Aquí una categoría es un sobre: en él se aparta dinero **por adelantado** para los gastos. Cada mes repartes tus ingresos entre los sobres. Cien sobres son cien decisiones cada mes.
+
+Por eso, prepara el presupuesto antes de pasarlo:
+
+- **Con 15–25 sobres suele bastar.** Piensa en para qué apartas dinero, no en cómo quieres ver los gastos en un informe.
+- **Varias categorías del archivo pueden ir a un sobre.** *Cafetería*, *Restaurantes* y *Café para llevar* son, casi seguro, un solo sobre, *Comer fuera*. Se juntan en el paso «Categorías» — [más abajo](#migrate-how).
+- **Conserva la app anterior un mes o dos.** Compara con ella los saldos y busca allí operaciones antiguas si algo no cuadra.
+
+Si el paso quedó enredado, empieza de cero: un presupuesto nuevo, los saldos actuales de las cuentas y solo operaciones nuevas. El historial se queda en la app anterior.
+
+### Paso a paso {#migrate-how}
+
+#### 1. «Importar y exportar»
+
+«Ajustes» → sección «Datos» → «Importar y exportar».
+
+[Pantalla Importar y exportar: Exportar a CSV, Importar desde CSV, QIF y copia de Family 13, Importar desde YNAB, Centro de ayuda]
+
+(1)
+**«Importar desde CSV, QIF y copia de Family 13»** — Wallet, Family 13, QIF y el archivo de esta app. Tócala y elige el archivo. La app reconoce sola qué archivo es.
+
+(2)
+**«Importar desde YNAB»** — YNAB 4 y YNAB web, [más abajo](#migrate-ynab).
+
+(3)
+**«Centro de ayuda»** — este artículo.
+
+#### 2. «Qué hay en el archivo»
+
+La app lee el archivo y muestra qué contiene. Todavía no se guarda nada.
+
+[Hoja Qué hay en el archivo: cuentas, operaciones, meses de presupuesto, nota sobre los sobres con enlace Centro de ayuda, cuentas con su tipo]
+
+(1)
+**Resumen** — cuántas cuentas y operaciones, y de qué fechas.
+
+(2)
+**«Centro de ayuda»** — justo la sección [«Una categoría es un sobre»](#migrate-envelopes). El enlace aparece con archivos de otras apps.
+
+(3)
+**Cuentas** — cada una con el tipo que propuso la app. Si no es el correcto, elige otro: «Efectivo», «Cuenta bancaria», «Tarjeta de crédito», etc. Un archivo de Wallet no trae saldos: toca una cuenta e introduce su saldo actual. El saldo que no indiques será igual a la suma de las operaciones del archivo.
+
+Debajo aparece lo que el archivo no tiene. Toca «Siguiente». Si el presupuesto abierto no está vacío, la app propone crear uno nuevo: el paso va solo a un presupuesto nuevo.
+
+#### 3. «Tus categorías»
+
+Arma los grupos y categorías del presupuesto nuevo: los propios sobres.
+
+[Pantalla Tus categorías: grupos de gastos, categorías con cruces, Añadir categoría, botón Siguiente]
+
+La app propone su lista por defecto. Toca una categoría para renombrarla, quita la que sobra con la cruz, o un grupo entero. «Añadir categoría» está en cada grupo; un grupo nuevo, abajo del todo. Luego toca «Siguiente».
+
+#### 4. «Categorías»: adónde van las operaciones
+
+Aquí cada categoría del archivo recibe su sobre.
+
+[Hoja Categorías: categorías del archivo y bajo cada una la categoría del presupuesto, Editar grupos y categorías, botón Importar]
+
+(1)
+**Categoría del archivo** — a la izquierda el nombre del archivo; debajo, adónde irán sus operaciones. A la derecha, el total y el número de operaciones. «Regalos · nueva» significa que no tienes esa categoría y la app la creará. Toca la fila para elegir otra categoría.
+
+(2)
+**«Editar grupos y categorías»** — vuelve al paso «Tus categorías».
+
+(3)
+**«Importar»** — cuando todas las filas estén repartidas. En los meses pasados «Planificado» será igual a lo gastado; el mes actual lo repartes tú.
+
+Para juntar varias categorías del archivo en un sobre, elige para ellas la misma categoría.
+
+#### 5. Elegir categoría
+
+Tocar una fila abre el selector de categoría. La búsqueda ya trae el nombre del archivo.
+
+[Selector de categoría: búsqueda con el nombre del archivo, categorías parecidas encontradas, debajo Crear en el grupo y la lista de grupos]
+
+(1)
+**Búsqueda** — el nombre de la categoría del archivo. Las categorías parecidas del presupuesto están en la lista. Borra o añade letras para encontrar otra.
+
+(2)
+**«Crear «Regalos» en el grupo»** — si esa categoría no existe, créala directamente en el grupo adecuado.
+
+Si el archivo tiene más de dos niveles (Family, QIF), los sobrantes pasan al nombre de la categoría separados por `·`. Conviene llevarlos a tus categorías desde el principio: después habría que moverlos con un filtro.
+
+### Desde YNAB {#migrate-ynab}
+
+«Importar desde YNAB» pasa un presupuesto de YNAB 4 (archivo `.y4backup`) o de YNAB web (exportación `.zip`): cuentas, categorías, el plan por meses y todo el historial. Las categorías de YNAB ya son sobres, no hay nada que repartir. Tras importar, la app muestra un glosario: cómo se llama aquí cada palabra de YNAB.
+
+También puedes empezar desde YNAB en el asistente del primer inicio, con la puerta «Vengo de YNAB»; detalles en [«Primeros pasos»](#first-steps).
+
+### Qué no vendrá {#migrate-missing}
+
+Estos archivos no traen objetivos, pagos programados ni fotos de tickets. Las cuentas de inversión de QIF se omiten. De una copia de Family no pasan el plan del presupuesto, los objetivos ni los pagos programados. Una comisión retenida en una transferencia de Family llega como operación aparte sin categoría, y un cambio de saldo, como ajuste de conciliación.
+
+### ¿Tu app no está? {#migrate-send}
+
+¿Quieres venir de una app cuyo formato no está en la lista? Envíanos una exportación de prueba. Qué necesitamos:
+
+- el archivo tal como lo da tu app, y el nombre de la app;
+- mejor un presupuesto de prueba que el real: un par de cuentas, ingresos, una transferencia entre tus cuentas, una compra dividida y, si tienes, una cuenta en otra moneda;
+- un par de líneas sobre dónde está cada cosa en tu app.
+
+Escribe a support@envelopesbudget.org o al grupo t.me/Envelopes_My_Budget. Y prepárate para ser un poco tester: te enviaremos una versión que ya lee tu formato y te pediremos probarla con datos reales.
 
 ## Un presupuesto en varios dispositivos {#scenario-devices}
 
@@ -596,7 +719,7 @@ Una familia con dinero común: los dos pagan, los dos apuntan, los dos ven cuán
 
 ### Para quién {#scenario-together-who}
 
-El dinero es común: las nóminas se juntan, y el alquiler, la comida y las vacaciones salen del bote común. Cada uno paga con su tarjeta o en efectivo, pero los sobres son compartidos: los dos ven «Comestibles», y quien llega primero al límite es quien ve el rojo.
+El dinero es común: las nóminas se juntan, y el alquiler, la comida y las vacaciones salen del bote común. Cada uno paga con su tarjeta o en efectivo, pero los sobres son compartidos: los dos ven «Supermercado», y quien llega primero al límite es quien ve el rojo.
 
 Si además cada uno tiene dinero personal que el otro no debe ver, mira el escenario [«Pareja: gastos comunes y dinero personal»](#scenario-couple).
 
@@ -640,7 +763,7 @@ Acordad quién asigna. Antes de empezar, abre la app y dale un par de segundos p
 
 ##### Lo que ven los dos
 
-«Sin asignar», el saldo de cada sobre, «Sobregasto» y «Se está acabando» en «Resumen» son comunes. Si «Comestibles» se pone amarillo, lo ven los dos, y habláis de los mismos números.
+«Sin asignar», el saldo de cada sobre, «Sobregasto» y «Se está acabando» en «Resumen» son comunes. Si «Supermercado» se pone amarillo, lo ven los dos, y habláis de los mismos números.
 
 ### Pagos programados {#scenario-together-scheduled}
 
@@ -715,7 +838,7 @@ Cada uno tiene su presupuesto en su teléfono: su propia nube o ninguna nube. Ca
 3. En el campo «Etiquetas», crea una etiqueta «común» y ponla en cada compra de ese tipo.
 4. En «Resumen», en el bloque «Mis etiquetas» → «⋮» → «Elegir etiquetas…», marca «común» y pon el periodo «Total de este mes».
 
-*Por qué una categoría y no «Comestibles» y «Suministros»:*
+*Por qué una categoría y no «Supermercado» y «Suministros»:*
 Tu presupuesto personal responde a la pregunta «cuánto gasto yo». Tu parte de la casa común es una sola partida, como el alquiler: «Familia». Si quieres ver adónde va el dinero común, abre la pantalla de la etiqueta «común»: tiene «Por categoría». En ese caso pon los gastos comunes en las categorías normales, y la etiqueta los reunirá.
 
 ### Fin de mes: quién debe a quién {#scenario-couple-month}
@@ -756,7 +879,7 @@ Cada teléfono tiene dos presupuestos: el propio y el común, «Nuestra casa». 
 
 El intercambio va en los dos sentidos: Pablo recibe los cambios de Lucía, y los suyos van a Lucía, tanto las transacciones como las fotos de los recibos. Da igual quién envía y quién recibe.
 
-**«Parece que es otro presupuesto»: toca «Cancelar».** Si uno de los dos tiene abierto su presupuesto propio en lugar de «Nuestra casa», los dos presupuestos no comparten ni cuentas ni transacciones, y la app pregunta antes de combinar. «Continuar de todos modos» volcaría los gastos personales en el presupuesto común, y ya no habría forma de separarlos.
+**«Parece que es otro presupuesto»: toca «Cancelar».** Si uno de los dos tiene abierto su presupuesto propio en lugar de «Nuestra casa», los dos presupuestos no comparten ni cuentas ni transacciones, y la app pregunta antes de combinar. «Combinar con el presupuesto abierto» volcaría los gastos personales en el presupuesto común, y ya no habría forma de separarlos.
 
 *¿Y si los presupuestos se combinaron?:*
 A mano no se pueden separar, pero se pueden devolver los dos a una copia de seguridad automática: la app las hace sola, cada 5 días por defecto. El intercambio va en los dos sentidos, así que se estropean dos presupuestos: el personal de Pablo (le entró «Nuestra casa») y «Nuestra casa» de Lucía (le entraron los gastos personales de Pablo). Cada uno arregla el suyo en su teléfono.
@@ -820,13 +943,13 @@ Apunta cada cobro no en este mes, sino en el **siguiente**. Así, el día 1 todo
 
 1. «+ Transacción» → «+ Entrada»; beneficiario: el cliente; el importe.
 2. Toca el campo «Categoría»: se abre «Dónde poner el ingreso».
-3. Elige «Ingreso para diciembre» en lugar de «Ingreso para noviembre». Guarda.
+3. Elige «Ingreso para enero» en lugar de «Ingreso para diciembre». Guarda.
 
 La fecha de la transacción sigue siendo la real. Solo cambia el mes del presupuesto en que aparece el dinero.
 
 ##### Por dónde empezar
 
-El primer mes tendrás que gastar lo que tienes y a la vez ahorrar para el siguiente. Empieza con un cobro que todavía no hayas asignado. Hasta que tengas para un mes por delante, pon al menos una parte en el mes siguiente: la app muestra cuánto hay ya en «Presupuesto del mes» de «Resumen», la línea «Presupuesto de diciembre».
+El primer mes tendrás que gastar lo que tienes y a la vez ahorrar para el siguiente. Empieza con un cobro que todavía no hayas asignado. Hasta que tengas para un mes por delante, pon al menos una parte en el mes siguiente: la app muestra cuánto hay ya en «Presupuesto del mes» de «Resumen», la línea «Presupuesto de enero».
 
 El objetivo es una «Edad del dinero» de 30 días o más: significa que gastas el dinero del mes anterior. Más en el artículo [«Resumen»](#overview-age-month).
 
@@ -901,7 +1024,7 @@ Mientras el pago no está confirmado, no está en el presupuesto: los sobres no 
 
 | Dónde | Qué te dice |
 |---|---|
-| «Resumen» → «Presupuesto del mes» | «Ingreso medio al mes» en 12 meses y «Presupuesto de diciembre»: cuánto tienes ya para el mes siguiente. |
+| «Resumen» → «Presupuesto del mes» | «Ingreso medio al mes» en 12 meses y «Presupuesto de enero»: cuánto tienes ya para el mes siguiente. |
 | «Resumen» → «Edad del dinero» | 30 días o más: vives del dinero del mes anterior. |
 | «Resumen» → «Gastos del mes» | Si ahora mismo gastas más de lo habitual. |
 | «Informes» → «Ingresos y gastos» | Una tabla mes a mes: ingresos por fuente (cada cliente tiene su fila), gastos por grupo y «Tasa de ahorro». Ves tanto la estacionalidad como quién paga cuánto. |
@@ -946,7 +1069,7 @@ Mientras el dinero no está repartido, parece mucho. Repartido en sobres, dice l
 ##### Por orden
 
 1. Abre «Plan». Arriba está «sin asignar»: ese dinero todavía no tiene trabajo.
-2. Primero llena los sobres sin los que no llegas a la siguiente nómina: alquiler, suministros, «Comestibles», ir al trabajo, medicinas, la cuota mínima del préstamo.
+2. Primero llena los sobres sin los que no llegas a la siguiente nómina: alquiler, suministros, «Supermercado», ir al trabajo, medicinas, la cuota mínima del préstamo.
 3. Luego todo lo demás, hasta que «sin asignar» llegue a cero.
 4. ¿No alcanza para todo? Algunos sobres se quedan vacíos. No es un error, sino una respuesta honesta: este mes no hay dinero para eso.
 
@@ -967,7 +1090,7 @@ Crea pagos programados para el alquiler, los suministros, el teléfono: «Ajuste
 
 ##### «≈ … al día»
 
-Toca una categoría en «Plan»: se abre su pantalla. Bajo «Disponible» está cuánto puedes gastar cada día hasta fin de mes sin quedarte en negativo. Con 140 € en «Comestibles» y diez días de mes por delante: «≈ 14 € al día». Más en el artículo [«Pantalla de la categoría»](#category-screen).
+Toca una categoría en «Plan»: se abre su pantalla. Bajo «Disponible» está cuánto puedes gastar cada día hasta fin de mes sin quedarte en negativo. Con 140 € en «Supermercado» y diez días de mes por delante: «≈ 14 € al día». Más en el artículo [«Pantalla de la categoría»](#category-screen).
 
 ##### «Se está acabando» en «Resumen»
 
@@ -1021,15 +1144,15 @@ El seguro, los regalos y el arreglo de los zapatos dejan de destrozar el mes si 
 (3)
 ##### Dinero con un mes de adelanto
 
-Cada mes, deja un poco de más. Cuando hayas ahorrado un mes entero, apunta tu nómina para el mes siguiente: «Categoría» → «Ingreso para diciembre». A partir de ahí cada mes está pagado por adelantado, y el día de cobro ya no importa.
+Cada mes, deja un poco de más. Cuando hayas ahorrado un mes entero, apunta tu nómina para el mes siguiente: «Categoría» → «Ingreso para enero». A partir de ahí cada mes está pagado por adelantado, y el día de cobro ya no importa.
 
-Cuánto tienes ya para el mes siguiente: «Presupuesto del mes» en «Resumen», la línea «Presupuesto de diciembre». Cómo va: «Edad del dinero»; 30 días o más significa que saliste de la rueda. Más en el artículo [«Resumen»](#overview-age-month) y en el artículo [«Cómo funciona el presupuesto»](#start-ladder).
+Cuánto tienes ya para el mes siguiente: «Presupuesto del mes» en «Resumen», la línea «Presupuesto de enero». Cómo va: «Edad del dinero»; 30 días o más significa que saliste de la rueda. Más en el artículo [«Resumen»](#overview-age-month) y en el artículo [«Cómo funciona el presupuesto»](#start-ladder).
 
 ## Tarjetas de crédito y deudas {#scenario-credit}
 
 Una tarjeta de crédito, un préstamo del coche, una deuda que tenías antes de la app. Cómo configurarlas, cómo pagar para que el presupuesto no mienta y cómo ver bajar la deuda.
 
-*«Cuentas», «Plan» → «Pagos de tarjetas», «Informes» → «Deuda de tarjetas» y «Patrimonio»*
+*«Cuentas», «Plan» → «Pagos de deuda de tarjetas de crédito», «Informes» → «Deuda de tarjetas» y «Patrimonio»*
 
 ### Tarjeta de crédito {#scenario-credit-card}
 
@@ -1040,13 +1163,13 @@ Hay una sola regla: una compra con tarjeta de crédito gasta dinero del sobre ig
 1. «Cuentas» → «⋮» → «Añadir una cuenta».
 2. Tipo: «Tarjeta de crédito». Nombre: como llames a la tarjeta.
 3. Importe: cuánto debes al banco ahora mismo. Escríbelo y toca «±» para que sea negativo.
-4. Guarda. La tarjeta va a la sección «Tarjetas de crédito», y en «Plan» aparece una categoría con el mismo nombre en el grupo «Pagos de tarjetas».
+4. Guarda. La tarjeta va a la sección «Tarjetas de crédito», y en «Plan» aparece una categoría con el mismo nombre en el grupo «Pagos de deuda de tarjetas de crédito».
 
 No toques esa categoría: la app la usa para contar la deuda de esta tarjeta en concreto. Más en el artículo [«Cuentas»](#accounts-screen).
 
 ##### Una compra
 
-Apúntala como siempre: cuenta: la tarjeta de crédito; categoría: lo que compraste. Compraste comida por 35 €: «Comestibles» adelgazó 35 €, y esos mismos 35 € pasaron a la categoría de la tarjeta de crédito para el pago. No tienes que apartar nada tú.
+Apúntala como siempre: cuenta: la tarjeta de crédito; categoría: lo que compraste. Compraste comida por 35 €: «Supermercado» adelgazó 35 €, y esos mismos 35 € pasaron a la categoría de la tarjeta de crédito para el pago. No tienes que apartar nada tú.
 
 ### Una deuda de antes de empezar {#scenario-credit-old-debt}
 
@@ -1120,7 +1243,7 @@ Crea un pago programado como transferencia: «Ajustes» → «Pagos programados�
 | Dónde | Qué te dice |
 |---|---|
 | «Cuentas» | Las secciones «Tarjetas de crédito» y «Deudas»: cuánto debes ahora mismo. |
-| «Plan» → «Pagos de tarjetas» | Cuánto hay apartado para saldar cada tarjeta. |
+| «Plan» → «Pagos de deuda de tarjetas de crédito» | Cuánto hay apartado para saldar cada tarjeta. |
 | «Informes» → «Deuda de tarjetas» | La deuda de todas las tarjetas de crédito mes a mes: si baja o sube. Disponible si tienes una tarjeta de crédito. |
 | «Informes» → «Patrimonio» | Todo lo que tienes menos todas las deudas. Cada cuota del préstamo sube la línea. |
 
@@ -1134,9 +1257,9 @@ Un portátil, una reforma, un coche, la entrada de un piso. Cómo apartar un poc
 
 ### Un sobre solo para la compra {#scenario-saving-envelope}
 
-El dinero del portátil mezclado con el dinero para vivir es el primero que se gasta. Un sobre aparte lo protege: mientras está en «Portátil», no aparece en «Comestibles».
+El dinero del portátil mezclado con el dinero para vivir es el primero que se gasta. Un sobre aparte lo protege: mientras está en «Portátil», no aparece en «Supermercado».
 
-1. En «Plan», busca el grupo donde están «Compras grandes» y «Viajes y vacaciones».
+1. En «Plan», busca el grupo donde están «Compras grandes» y «Vacaciones».
 2. Toca «⊕» junto a su nombre: una categoría nueva. Ponle el nombre de la compra: «Portátil».
 3. O ahorra en la categoría ya hecha «Compras grandes», si la compra es solo una.
 
@@ -1208,11 +1331,11 @@ Pagaste el alojamiento de los cuatro, un amigo pagó la cena, la gasolina va a m
 
 ### Antes del viaje {#scenario-trip-before}
 
-Ahorra en «Viajes y vacaciones» con un objetivo «Para una fecha»: el importe es lo que piensas gastar, el mes es cuando te vas. La app calcula la aportación mensual. Más en el escenario [«Ahorrar para algo grande»](#scenario-saving-goal).
+Ahorra en «Vacaciones» con un objetivo «Para una fecha»: el importe es lo que piensas gastar, el mes es cuando te vas. La app calcula la aportación mensual. Más en el escenario [«Ahorrar para algo grande»](#scenario-saving-goal).
 
 ### Una etiqueta para el viaje {#scenario-trip-tag}
 
-Los gastos del viaje caen en distintas categorías: «Comestibles», «Transporte», «Viajes y vacaciones». Una etiqueta los reúne.
+Los gastos del viaje caen en distintas categorías: «Supermercado», «Transporte», «Vacaciones». Una etiqueta los reúne.
 
 1. En la primera compra del viaje, abre «Adicional» → «Etiquetas» → escribe un nombre, por ejemplo «Suiza», → «Crear etiqueta «…»».
 2. Pon esta etiqueta en cada compra del viaje.
@@ -1228,8 +1351,8 @@ Pagaste el alojamiento de los cuatro: 800 €. Tu parte son 200 €, y los otros
 
 1. Apunta la compra de 800 €, cuenta: tu tarjeta; etiqueta: «Suiza».
 2. «Categoría» → «Dividir el importe».
-3. La primera parte es «Viajes y vacaciones», 200 €: tu parte.
-4. La segunda parte también es «Viajes y vacaciones», 600 €, y en ella «+ etiqueta» → una etiqueta nueva, «Suiza: los amigos devuelven».
+3. La primera parte es «Vacaciones», 200 €: tu parte.
+4. La segunda parte también es «Vacaciones», 600 €, y en ella «+ etiqueta» → una etiqueta nueva, «Suiza: los amigos devuelven».
 5. Abre la pantalla de la etiqueta «Suiza: los amigos devuelven» → «⋮» → «Liquidación».
 
 Ahora la pantalla de la etiqueta dice «cobrar 600 €»: eso es lo que te deben. Más sobre la división de importes en el artículo [«Formulario de la transacción»](#entry-split).
@@ -1240,7 +1363,7 @@ Ahora la pantalla de la etiqueta dice «cobrar 600 €»: eso es lo que te deben
 ### Un amigo te devolvió el dinero {#scenario-trip-paid-back}
 
 1. «+ Transacción» → «+ Entrada». Beneficiario: el amigo; importe: lo que te devolvió; cuenta: adonde llegó el dinero.
-2. «Categoría» → «A una categoría de gastos…» → «Viajes y vacaciones». No es un ingreso: es tu dinero que vuelve al sobre.
+2. «Categoría» → «A una categoría de gastos…» → «Vacaciones». No es un ingreso: es tu dinero que vuelve al sobre.
 3. Etiquetas: «Suiza» y «Suiza: los amigos devuelven».
 
 Cuando los tres te hayan devuelto el dinero, la pantalla de la etiqueta «Suiza: los amigos devuelven» dirá «Saldado», en verde. Y en «Suiza», «Neto» será 600 € menor que «Gastado»: del alojamiento queda justo tu parte. Más en el artículo [«Formulario de la transacción»](#entry-refund).
@@ -1249,7 +1372,7 @@ Cuando los tres te hayan devuelto el dinero, la pantalla de la etiqueta «Suiza:
 
 Un amigo pagó la cena, y tu parte son 50 €. Todavía no ha salido dinero de tu tarjeta: no hay nada que apuntar.
 
-Cuando le devuelvas el dinero al amigo, apúntalo entonces: un gasto; beneficiario: el amigo; categoría: «Viajes y vacaciones»; etiqueta: «Suiza». Hasta que pagues, lleva la deuda en la cabeza o en una nota: la app no sigue las carteras ajenas.
+Cuando le devuelvas el dinero al amigo, apúntalo entonces: un gasto; beneficiario: el amigo; categoría: «Vacaciones»; etiqueta: «Suiza». Hasta que pagues, lleva la deuda en la cabeza o en una nota: la app no sigue las carteras ajenas.
 
 ### En el extranjero {#scenario-trip-abroad}
 
@@ -1264,9 +1387,9 @@ Crea una cuenta «Efectivo CHF»: «Cuentas» → «⋮» → «Añadir una cuen
 ##### Cambiar y gastar el efectivo
 
 1. Cambiaste dinero: apunta una transferencia de tu tarjeta a «Efectivo CHF». Bajo el beneficiario aparecen «Se abonará» y «Tipo de cambio»: cuántos francos recibiste.
-2. La cuenta está fuera del presupuesto, así que la app pide una categoría: «Viajes y vacaciones». El dinero salió del sobre en el momento del cambio.
+2. La cuenta está fuera del presupuesto, así que la app pide una categoría: «Vacaciones». El dinero salió del sobre en el momento del cambio.
 3. Apunta los gastos en efectivo en francos en la cuenta «Efectivo CHF», sin categoría: el sobre ya pagó. Pon la etiqueta «Suiza» como siempre.
-4. ¿Te sobraron francos y los volviste a cambiar? Una transferencia de «Efectivo CHF» a tu tarjeta, «Categoría» → «A una categoría de gastos…» → «Viajes y vacaciones». El dinero vuelve al sobre.
+4. ¿Te sobraron francos y los volviste a cambiar? Una transferencia de «Efectivo CHF» a tu tarjeta, «Categoría» → «A una categoría de gastos…» → «Vacaciones». El dinero vuelve al sobre.
 
 Más sobre las monedas en el escenario [«Varias monedas y casos especiales»](#scenario-currencies).
 
@@ -1274,7 +1397,7 @@ Más sobre las monedas en el escenario [«Varias monedas y casos especiales»](#
 
 - La pantalla de la etiqueta «Suiza»: «Neto» es lo que te costó el viaje después de todas las devoluciones, «Por categoría» muestra adónde fue el dinero. Útil cuando ahorres para el siguiente. Los gastos en francos van en una línea aparte: no hay conversión a ningún tipo de cambio, y el cambio en sí es una transferencia, así que no está en «Gastado».
 - ¿Ya no necesitas la etiqueta en la selección? «⋮» de la etiqueta → «Ocultar de la selección». Se queda en las transacciones.
-- ¿Quedó dinero en «Viajes y vacaciones»? Déjalo hasta las próximas vacaciones: lo que sobra pasa de mes en mes.
+- ¿Quedó dinero en «Vacaciones»? Déjalo hasta las próximas vacaciones: lo que sobra pasa de mes en mes.
 
 ## Varias monedas y casos especiales {#scenario-currencies}
 
@@ -1337,7 +1460,7 @@ El número de decimales se elige una vez: cuando la cuenta ya tiene transaccione
 
 ### Monedas sin céntimos {#scenario-currencies-no-cents}
 
-El yen, el won y el dong no tienen subunidades, pero la app muestra igualmente «,00». Es solo la presentación: escribe números enteros como siempre. Con la introducción «Con coma», 1500 son 1.500, no 15,00. Cómo se escriben los importes: «Ajustes» → «Idioma y formatos» → «Introducción del importe».
+El yen, el won y el dong no tienen subunidades, pero la app muestra igualmente «,00». Es solo la presentación: escribe números enteros como siempre. Con la introducción «Con separador decimal», 1500 son 1.500, no 15,00. Cómo se escriben los importes: «Ajustes» → «Idioma y formatos» → «Introducción del importe».
 
 ### Cómo se escriben los importes {#scenario-currencies-format}
 
@@ -1400,7 +1523,7 @@ Toca cualquier captura para abrirla a pantalla completa.
    *Cómo funciona:*
    El rótulo cambia con el número:
 
-   - **«Sin asignar»**: hay dinero para repartir. En la captura son 300 €: llegó una nómina, y los sobres de noviembre ya están llenos.
+   - **«Sin asignar»**: hay dinero para repartir. En la captura son 300 €: llegó una nómina, y los sobres de diciembre ya están llenos.
    - **«Todo asignado»**, en verde: cada euro tiene un trabajo. Ese es el objetivo.
    - **«Asignado de más»**, en rojo: se puso en los sobres más de lo que hay en las cuentas. Saca lo que sobra de alguna categoría en la pantalla «Plan».
 
@@ -1435,7 +1558,7 @@ Para quitar un bloque, recuperarlo o subirlo: «⋮» → «Widgets» ([más aba
 Las cinco últimas entradas: fecha, beneficiario, importe, categoría y nota. Útil para comprobar que todo lo de ayer está apuntado.
 
 *Cómo funciona:*
-Los ingresos llevan el signo «+»; los gastos, «−». Un importe dividido («Alcampo» en la captura) lleva al lado el icono de horquilla, y sus categorías van separadas por puntos. En la captura hay dos entradas de dinero: una nómina y 43 € de Andrés: un amigo devolvió su mitad de «Alcampo». No es un ingreso, sino un reembolso a «Comestibles» (cómo apuntarlo, en el artículo [«Formulario de la transacción»](#entry)).
+Los ingresos llevan el signo «+»; los gastos, «−». Un importe dividido («Alcampo» en la captura) lleva al lado el icono de horquilla, y sus categorías van separadas por puntos. En la captura hay dos entradas de dinero: una nómina y 43 € de Andrés: un amigo devolvió su mitad de «Alcampo». No es un ingreso, sino un reembolso a «Supermercado» (cómo apuntarlo, en el artículo [«Formulario de la transacción»](#entry)).
 
 Aquí las filas no se pueden tocar. Para corregir una transacción, abre [«Actividad»](#transactions).
 
@@ -1447,7 +1570,7 @@ Los sobres que necesitan atención ahora mismo. Toca una fila para abrir la pant
 
 *Cómo funciona:*
 - **«Sobregasto»**, en rojo: la categoría está en negativo: gastaste más de lo que apartaste. Un icono de cartera significa un negativo con tu propio dinero; se lo llevará el «sin asignar» del mes siguiente. Un icono de tarjeta y el amarillo significan un negativo con tarjeta de crédito: se convirtió en deuda de la tarjeta en lugar de comerse tu dinero. Para quitar un negativo: en la pantalla [«Plan»](#budget).
-- **«Se está acabando»**, en amarillo: el sobre todavía tiene dinero suficiente, pero gastas más deprisa de lo que avanza el mes. La app reparte el plan del mes por igual entre los días y deja un margen del 15 %. En la captura, hoy es 10 de noviembre, y en «Comestibles» se ha gastado más de lo que tocaba a esta fecha, incluso con el margen.
+- **«Se está acabando»**, en amarillo: el sobre todavía tiene dinero suficiente, pero gastas más deprisa de lo que avanza el mes. La app reparte el plan del mes por igual entre los días y deja un margen del 15 %. En la captura, hoy es 10 de diciembre, y en «Supermercado» se ha gastado más de lo que tocaba a esta fecha, incluso con el margen.
 - **«Todo bajo control»**: ni negativos ni avisos. El bloque muestra esto en lugar de quedarse vacío.
 
 Las categorías con exactamente cero no aparecen aquí: el plan se cumplió al céntimo.
@@ -1459,7 +1582,7 @@ Las categorías con exactamente cero no aparecen aquí: el plan se cumplió al c
 Las cinco categorías más caras del mes: importe, porcentaje de todos los gastos y una barra de esa misma longitud.
 
 *Cómo funciona:*
-En la captura, «Alquiler» es el 76 % de los gastos de noviembre: el alquiler se paga el día 1, de una vez, mientras que los demás gastos se acumulan día a día. A fin de mes los porcentajes se equilibran.
+En la captura, «Alquiler» es el 76 % de los gastos de diciembre: el alquiler se paga el día 1, de una vez, mientras que los demás gastos se acumulan día a día. A fin de mes los porcentajes se equilibran.
 
 Desliza la tarjeta a la derecha con el dedo para ver el mes anterior, a la izquierda para el siguiente. Para volver al mes actual, el chip «Hoy», que aparece en la cabecera de la tarjeta cuando te has movido a otro mes.
 
@@ -1470,7 +1593,7 @@ Desliza la tarjeta a la derecha con el dedo para ver el mes anterior, a la izqui
 Los pagos programados más cercanos y los objetivos a los que les falta dinero: hasta seis filas, por fecha.
 
 *Cómo funciona:*
-Un pago programado lleva un icono de calendario; un objetivo, una bandera. En la captura hay dos objetivos: a «Fondo de emergencia» le faltan 1.124,53 € para fin de noviembre; a «Viajes y vacaciones», 100 €. El importe en amarillo es cuánto falta por poner.
+Un pago programado lleva un icono de calendario; un objetivo, una bandera. En la captura hay dos objetivos: a «Fondo de emergencia» le faltan 1.124,53 € para fin de diciembre; a «Vacaciones», 100 €. El importe en amarillo es cuánto falta por poner.
 
 Las filas no se pueden tocar: para poner dinero en una categoría, la pantalla [«Plan»](#budget); los pagos programados, «Ajustes → Planificación».
 
@@ -1483,14 +1606,14 @@ De dónde sale el número «Sin asignar»: una escalera desde lo que quedó del 
 *Cómo funciona:*
 Se lee de arriba abajo, como un recibo:
 
-- **Remanente de octubre**: cuánto no se asignó el mes anterior.
-- **Presupuesto de noviembre**: los ingresos de este mes: en la captura, dos nóminas de 1.400 € cada una.
-- **Asignado en noviembre**: cuánto se ha repartido ya entre los sobres.
+- **Remanente de noviembre**: cuánto no se asignó el mes anterior.
+- **Presupuesto de diciembre**: los ingresos de este mes: en la captura, dos nóminas de 1.400 € cada una.
+- **Asignado en diciembre**: cuánto se ha repartido ya entre los sobres.
 - **Sin asignar**: el total, el mismo número que el chip de arriba de la pantalla.
 
-Bajo la línea está la «Previsión»: cuánto hay ya para diciembre, el ingreso medio al mes y cuánto piden tus objetivos al mes, con el porcentaje de los ingresos. A veces aparecen más filas: el sobregasto del mes anterior, dinero de los ahorros, dinero apartado por adelantado; el bloque oculta las filas vacías.
+Bajo la línea está la «Previsión»: cuánto hay ya para enero, el ingreso medio al mes y cuánto piden tus objetivos al mes, con el porcentaje de los ingresos. A veces aparecen más filas: el sobregasto del mes anterior, dinero de los ahorros, dinero apartado por adelantado; el bloque oculta las filas vacías.
 
-La tarjeta se desliza en los dos sentidos, también hacia delante: puedes asignar dinero para diciembre ya en noviembre.
+La tarjeta se desliza en los dos sentidos, también hacia delante: puedes asignar dinero para enero ya en diciembre.
 
 [El bloque «Patrimonio» en la captura de «Resumen»]
 
@@ -1523,7 +1646,7 @@ Qué porcentaje de tus ingresos apartas para tu yo del futuro: en un mes, en tre
 *Cómo funciona:*
 La regla es antigua y sencilla: de cada nómina, págate primero a ti, y solo después a todos los demás. Lo normal es un 10 % de los ingresos.
 
-En la captura, en noviembre está apartado el 11,2 %: 34,00 € por encima de lo normal. Si está por debajo, bajo el porcentaje pone «falta», con un importe.
+En la captura, en diciembre está apartado el 11,2 %: 34,00 € por encima de lo normal. Si está por debajo, bajo el porcentaje pone «falta», con un importe.
 
 Qué categorías cuentan como «ahorrado» lo eliges tú: «Ajustes → Presupuesto → Págate a ti mismo». Normalmente son los ahorros: «Fondo de emergencia», «Inversiones». Si no hay ninguna elegida, no hay bloque.
 
@@ -1575,7 +1698,7 @@ En letra grande, los gastos desde el día 1: 1.620,99 €. A la derecha, la dife
 
 El bloque más vivo de «Resumen»: un mes entero en una tarjeta. Pásale la vista, y ves qué días fueron caros y cuáles pasaron sin ningún gasto.
 
-[El bloque «Calendario»: chips Gastos, Ingresos, Programados, la cuadrícula de noviembre, hoy, el día 10, «3 días sin gastos»]
+[El bloque «Calendario»: chips Gastos, Ingresos, Programados, la cuadrícula de diciembre, hoy, el día 10, «3 días sin gastos»]
 
 (E)
 #### Modos
@@ -1626,7 +1749,7 @@ Una celda vacía en el pasado es un día sin gastos. Si lo único de ese día fu
 
 Una hoja sube desde abajo: la fecha y el total del día en la cabecera, y debajo cada transacción. Un importe dividido se muestra por partes: en la captura, «Alcampo»: 61 € de comida y 25 € de productos de limpieza.
 
-[Hoja del día 10 de noviembre: total −43,00 €, dos partes de la compra en «Alcampo», el reembolso de Andrés]
+[Hoja del día 10 de diciembre: total −43,00 €, dos partes de la compra en «Alcampo», el reembolso de Andrés]
 
 Cómo abrirla: en «Resumen», busca el «Calendario» y toca el número del día que quieras; en la captura de arriba es el 10, rodeado como «hoy» (G). La hoja muestra lo que colorea el calendario: en el modo «Gastos», los gastos del día; en «Ingresos», el dinero que entró. Para ver las dos cosas a la vez, activa «Día completo en la hoja del día» en el menú del calendario (F). Para cerrar la hoja, deslízala hacia abajo o toca fuera de ella.
 
@@ -1682,7 +1805,7 @@ Como tus gastos ya los paga la última nómina, este mes no necesita la actual. 
 
 1. Apunta la nómina como siempre: «+ Transacción» → «+ Entrada», beneficiario, importe.
 2. Toca el campo «Categoría». Se abre la hoja «Dónde poner el ingreso».
-3. Elige «Ingreso para diciembre», el mes siguiente, en lugar de «Ingreso para noviembre». Guarda.
+3. Elige «Ingreso para enero», el mes siguiente, en lugar de «Ingreso para diciembre». Guarda.
 
 La fecha de la transacción sigue siendo la real, el día en que llegó el dinero. Solo cambia el mes del presupuesto en que aparece. Una nómina ya apuntada se pasa igual: ábrela y cambia la categoría.
 
@@ -1693,7 +1816,7 @@ Con la que todavía no has repartido entre los sobres. Pasarla reduce el «sin a
 ##### Cómo cambia el presupuesto
 
 - **Este mes** vive de lo que entró antes. La nueva nómina ya no cae en su «sin asignar».
-- **El mes siguiente** recibe su dinero por adelantado. En la pantalla «Plan», avanza con la flecha «›»: la nómina ya está en su «sin asignar», y puedes llenar los sobres antes del día 1. En «Resumen», en «Presupuesto del mes» bajo la línea, la fila «Presupuesto de diciembre».
+- **El mes siguiente** recibe su dinero por adelantado. En la pantalla «Plan», avanza con la flecha «›»: la nómina ya está en su «sin asignar», y puedes llenar los sobres antes del día 1. En «Resumen», en «Presupuesto del mes» bajo la línea, la fila «Presupuesto de enero».
 - **El día 1** todo el mes ya está pagado. El dinero se asigna una vez, a principios de mes, en lugar de a trozos después de cada cobro. «Asignación del mes pasado» en la asignación automática lo hace con un toque.
 - **Los objetivos «% ingreso»** basados en los ingresos del mes se conocen desde el primer día: los ingresos del mes llegaron el mes anterior.
 - **Los informes** («Ingresos y gastos», «Págate a ti mismo») cuentan esa nómina en el mes al que está destinada.
@@ -1768,7 +1891,7 @@ Tus sobres. Aquí decides cuánto dinero apartar para la comida, el alquiler y t
 
 ### Para qué esta pantalla {#budget-why}
 
-Imagina un montón de sobres con los rótulos «Comestibles», «Alquiler», «Suministros». El día de cobro repartes el dinero entre ellos. Cuando gastas, lo sacas del sobre correspondiente. Un sobre vacío: ya no hay dinero para eso este mes, salvo que pases un poco desde otro.
+Imagina un montón de sobres con los rótulos «Supermercado», «Alquiler», «Suministros». El día de cobro repartes el dinero entre ellos. Cuando gastas, lo sacas del sobre correspondiente. Un sobre vacío: ya no hay dinero para eso este mes, salvo que pases un poco desde otro.
 
 La pantalla «Plan» es ese montón de sobres. Cada fila es un sobre (en la app se llama categoría), y el importe de la derecha es cuánto hay en él ahora. Hay una regla principal: reparte todo tu dinero entre los sobres hasta que arriba aparezca «Todo asignado».
 
@@ -1778,7 +1901,7 @@ Entró dinero: arriba apareció «sin asignar». Repártelo entre los sobres.
 
 ##### Mirar antes de comprar
 
-«¿Me puedo permitir unas zapatillas nuevas?»: mira el importe junto a «Ropa y calzado».
+«¿Me puedo permitir unas zapatillas nuevas?»: mira el importe junto a «Ropa».
 
 ##### Quitar el rojo
 
@@ -1818,9 +1941,9 @@ Toca cualquier captura para abrirla a pantalla completa.
 5. **Grupo**: un estante de sobres parecidos.
 
    *Cómo funciona:*
-   «Gastos fijos», «Gastos diarios»… A la derecha, cuánto hay en todos los sobres de este grupo. Toca el nombre para plegar el grupo y quitarlo de en medio. Mantén pulsado para un menú: renombrar, añadir una categoría o un grupo nuevo, eliminar.
+   «Gastos fijos», «Día a día»… A la derecha, cuánto hay en todos los sobres de este grupo. Toca el nombre para plegar el grupo y quitarlo de en medio. Mantén pulsado para un menú: renombrar, añadir una categoría o un grupo nuevo, eliminar.
 
-   Activa «Porcentaje del ingreso» en el menú «⋮», y bajo el importe del grupo verás qué porcentaje de los ingresos del mes pusiste en todos sus sobres juntos. Se ve enseguida que «Gastos fijos» se llevan, por ejemplo, la mitad de la nómina, y «Gastos diarios», un tercio. El porcentaje cuenta todos los sobres del grupo, aunque el grupo esté plegado o algunos sobres los oculte un filtro.
+   Activa «Porcentaje del ingreso» en el menú «⋮», y bajo el importe del grupo verás qué porcentaje de los ingresos del mes pusiste en todos sus sobres juntos. Se ve enseguida que «Gastos fijos» se llevan, por ejemplo, la mitad de la nómina, y «Día a día», un tercio. El porcentaje cuenta todos los sobres del grupo, aunque el grupo esté plegado o algunos sobres los oculte un filtro.
 
 6. **⊕ junto a un grupo**: un sobre nuevo en este grupo.
 
@@ -1844,7 +1967,7 @@ Toca cualquier captura para abrirla a pantalla completa.
    1. Toca el importe de la derecha.
    2. Se abre un diálogo con un teclado. No muestra el saldo, sino cuánto apartaste ya en este sobre este mes.
    3. Escribe el importe nuevo: la primera cifra sustituye a la anterior. ¿Quieres sumar en lugar de sustituir? Toca «+», escribe 35 y «=».
-   4. ¿El sobre tiene un objetivo? Toca «Hasta el objetivo: …»: el importe necesario se rellena solo.
+   4. ¿El sobre tiene un objetivo? Toca «Fijar el importe en …»: el importe necesario se rellena solo.
    5. Toca «Listo».
 
    El dinero sale de «sin asignar», arriba: baja exactamente en la misma cantidad.
@@ -1852,9 +1975,9 @@ Toca cualquier captura para abrirla a pantalla completa.
    #### Cómo quitar un negativo rojo
 
    1. Toca el importe rojo.
-   2. Se abre la hoja «Sobregasto: Comestibles» con dos puntos. «Cambiar el presupuesto» abre el teclado del importe de este sobre, para completarlo desde «sin asignar». «Cubrir desde otra categoría» pasa dinero desde otros sobres; de eso, más abajo.
+   2. Se abre la hoja «Sobregasto: Supermercado» con dos puntos. «Cambiar el presupuesto» abre el teclado del importe de este sobre, para completarlo desde «sin asignar». «Cubrir desde otra categoría» pasa dinero desde otros sobres; de eso, más abajo.
    3. Toca «Cubrir desde otra categoría». Arriba, «Por cubrir: 35 €»; debajo, «De dónde tomar el dinero»: la primera fila es «Sin asignar», luego cada sobre que tiene dinero, con el saldo de cada uno.
-   4. Cada fila tiene un botón «Tomar …»: la app ya calculó cuánto se puede tomar de ahí. Tócalo junto a un sobre del que puedas prescindir. Por ejemplo, «Ocio y aficiones».
+   4. Cada fila tiene un botón «Tomar …»: la app ya calculó cuánto se puede tomar de ahí. Tócalo junto a un sobre del que puedas prescindir. Por ejemplo, «Ocio».
    5. Se abre un teclado con ese importe. ¿Estás de acuerdo? Toca «Tomar …». ¿Quieres tomar menos? Escribe tu importe.
    6. ¿Un sobre no bastó? Toma el resto del siguiente. Cuando el negativo queda cubierto, la hoja dice «¡Sobregasto cubierto!».
 
@@ -1872,7 +1995,7 @@ Toca cualquier captura para abrirla a pantalla completa.
     *Cómo funciona:*
     «92,74 € de 100,00 € gastado» en «Suministros»: apartaste 100 €, gastaste 92,74 €. Entonces, ¿por qué a la derecha pone 29,44 y no 7,26? Porque el sobre también tenía dinero de meses anteriores: el saldo pasa con el sobre.
 
-    Por lo mismo, «Comestibles» tiene una línea roja, «133,28 € gastado por encima de 400,00 €», mientras que el importe de la derecha es verde: el plan del mes se superó, pero la reserva de meses anteriores cubrió el exceso. El sobre está en positivo, todo bien.
+    Por lo mismo, «Supermercado» tiene una línea roja, «133,28 € gastado por encima de 400,00 €», mientras que el importe de la derecha es verde: el plan del mes se superó, pero la reserva de meses anteriores cubrió el exceso. El sobre está en positivo, todo bien.
 
 11. **Bandera del objetivo**: «Alcanzado» o «faltan …».
 
@@ -1949,7 +2072,7 @@ Qué porcentaje de los ingresos del mes apartas en cada sobre.
 *Cómo funciona:*
 Junto al importe aparece una etiqueta como «12 %»: el alquiler se come el 40 % de los ingresos; la comida, el 15 %. Cada grupo muestra bajo su importe su propio porcentaje total, de todos sus sobres. Los gastos no cambian el porcentaje: solo lo que apartas y los propios ingresos del mes.
 
-**De qué se cuenta el porcentaje.** No de todo el dinero que repartes, sino de la línea «Presupuesto de noviembre» de la tarjeta «Presupuesto del mes» de «Resumen»: los ingresos asignados a este mes. «Remanente de octubre» no forma parte de ella. Si repartes también lo que quedó del mes anterior, los porcentajes salen más altos de lo que son, y juntos pueden pasar del 100 %. Cuánto de lo asignado son ingresos de este mes y cuánto es lo que quedó lo ves en la misma tarjeta ([«Resumen»](#overview-blocks)).
+**De qué se cuenta el porcentaje.** No de todo el dinero que repartes, sino de la línea «Presupuesto de diciembre» de la tarjeta «Presupuesto del mes» de «Resumen»: los ingresos asignados a este mes. «Remanente de noviembre» no forma parte de ella. Si repartes también lo que quedó del mes anterior, los porcentajes salen más altos de lo que son, y juntos pueden pasar del 100 %. Cuánto de lo asignado son ingresos de este mes y cuánto es lo que quedó lo ves en la misma tarjeta ([«Resumen»](#overview-blocks)).
 
 **Recién instalada la app:** desactivado. **Ver también:** la asignación automática «Por porcentaje»: toca «sin asignar».
 
@@ -1983,7 +2106,7 @@ En la fila no hay botones de «editar» ni de «eliminar». En su lugar, desliza
 | Deslizar a la derecha | A la izquierda aparece un botón rojo «Eliminar». Un sobre vacío, sin ninguna compra, se elimina tras la pregunta «¿Eliminar la categoría?». Si hubo gastos, la app dice «No se puede eliminar: hay transacciones» y ofrece «Ocultar»: el sobre desaparece de la lista, y su historial se queda. Para recuperar uno oculto: el menú «⋮» → «Categorías ocultas». |
 | Mantener pulsado un grupo | El menú del grupo: renombrar, añadir una categoría o un grupo nuevo, eliminar el grupo. |
 
-Los sobres del grupo «Pagos de tarjetas» no se pueden deslizar: los gestiona la propia tarjeta de crédito, y el dinero se aparta en ellos automáticamente.
+Los sobres del grupo «Pagos de deuda de tarjetas de crédito» no se pueden deslizar: los gestiona la propia tarjeta de crédito, y el dinero se aparta en ellos automáticamente.
 
 ## Objetivos {#goals}
 
@@ -1995,9 +2118,9 @@ Cuánto dinero necesita cada sobre, y cuánto falta por poner este mes.
 
 Un sobre responde a «cuánto hay aquí». Un objetivo responde a «cuánto debería haber aquí». La app compara las dos cosas y te dice cuánto falta por poner.
 
-**«La comida se lleva 400 € al mes»**: un objetivo «Al mes» en «Comestibles». Cada mes la app te recuerda apartar esos 400 €.
+**«La comida se lleva 400 € al mes»**: un objetivo «Al mes» en «Supermercado». Cada mes la app te recuerda apartar esos 400 €.
 
-**«Vacaciones en marzo, necesito 2.000 €»**: un objetivo «Para una fecha». La app reparte sola el importe entre los meses: tanto en noviembre, tanto en diciembre.
+**«Vacaciones en abril, necesito 2.000 €»**: un objetivo «Para una fecha». La app reparte sola el importe entre los meses: tanto en diciembre, tanto en enero.
 
 **«El fondo de emergencia debe tener 4.000 €»**: un objetivo «Saldo». Gastas una parte, y la app te pide reponerla.
 
@@ -2005,9 +2128,9 @@ El objetivo en sí no mueve dinero: solo cuenta. El dinero lo pones tú en el so
 
 ### Qué hay en la pantalla {#goals-screen}
 
-La pantalla «Objetivos» se abre desde «Plan»: «⋮» → «Objetivos». Tiene todas las categorías con sus objetivos del mes elegido. La captura muestra noviembre en el presupuesto demo: cinco objetivos de cinco tipos.
+La pantalla «Objetivos» se abre desde «Plan»: «⋮» → «Objetivos». Tiene todas las categorías con sus objetivos del mes elegido. La captura muestra diciembre en el presupuesto demo: cinco objetivos de cinco tipos.
 
-[Pantalla Objetivos: mes noviembre de 2026, resumen Total 5 objetivos, Coste mensual 2.543,53, Falta 1.609,53; grupos de categorías; Comestibles: al mes 400, Alcanzado; Regalos: lista 175; Viajes: para una fecha 2.000; Fondo de emergencia: saldo 4.000; Inversiones: % ingreso 280]
+[Pantalla Objetivos: mes noviembre de 2026, resumen Total 5 objetivos, Objetivos del mes 2.543,53, Falta 1.609,53; grupos de categorías; Supermercado: al mes 400, Alcanzado; Regalos: lista 175; Viajes: para una fecha 2.000; Fondo de emergencia: saldo 4.000; Inversiones: % ingreso 280]
 
 (1)
 **Mes**: las flechas «‹ ›» pasan los meses; tocar el nombre abre un selector de meses. Los objetivos se calculan para este mes. Si sales del mes actual, abajo aparece un botón «Hoy».
@@ -2016,7 +2139,7 @@ La pantalla «Objetivos» se abre desde «Plan»: «⋮» → «Objetivos». Tie
 **El menú «⋮»**: qué categorías mostrar, barras de progreso, consejos; [más abajo](#goals-menu).
 
 (3)
-**Resumen**: «Total» es cuántos objetivos hay. «Coste mensual» es cuánto necesitan todos los objetivos este mes. «Falta» es cuánto no se ha puesto todavía.
+**Resumen**: «Total» es cuántos objetivos hay. «Objetivos del mes» es cuánto necesitan todos los objetivos este mes. «Falta» es cuánto no se ha puesto todavía.
 
 (4)
 **Grupo**: los mismos grupos que en «Plan». Bajo el nombre, cuántos objetivos tiene el grupo y cuánto les falta, o «todo cubierto». Al tocarlo, el grupo se pliega.
@@ -2030,7 +2153,7 @@ La pantalla «Objetivos» se abre desde «Plan»: «⋮» → «Objetivos». Tie
 *Cómo funciona:*
 La primera línea: el nombre de la categoría, el tipo de objetivo («al mes», «para una fecha», «saldo», «% ingreso», «lista») y el importe del objetivo. La segunda: una barra, cuánto está hecho, y el estado: una bandera verde y «Alcanzado», o una bandera y «faltan …», cuánto añadir. La tercera: la condición del objetivo en palabras y el porcentaje hecho.
 
-En la captura, «Comestibles» está alcanzado: ya hay 400 € apartados en el sobre en noviembre. Y a «Viajes y vacaciones» le faltan 100 € este mes: eso es lo que hace falta al mes para llegar a 2.000 € en marzo.
+En la captura, «Supermercado» está alcanzado: ya hay 400 € apartados en el sobre en diciembre. Y a «Vacaciones» le faltan 100 € este mes: eso es lo que hace falta al mes para llegar a 2.000 € en abril.
 
 #### El menú «⋮» {#goals-menu}
 
@@ -2083,7 +2206,7 @@ El tipo de objetivo es la regla con la que la app calcula «cuánto hace falta e
 **Cómo se calcula**: cada mes hay que apartar la misma cantidad. El objetivo mira cuánto pusiste en el sobre **este mes**, no cuánto queda en él.
 
 *Cómo funciona:*
-«Comestibles», 400 € al mes. Pones 400 € para noviembre: el objetivo está «Alcanzado», aunque ya se haya gastado la mitad. Para gastarlo es precisamente ese dinero. Pones 270 €: «faltan 130 €».
+«Supermercado», 400 € al mes. Pones 400 € para diciembre: el objetivo está «Alcanzado», aunque ya se haya gastado la mitad. Para gastarlo es precisamente ese dinero. Pones 270 €: «faltan 130 €».
 
 Para la comida, internet, el transporte, las suscripciones.
 
@@ -2094,7 +2217,7 @@ Para la comida, internet, el transporte, las suscripciones.
 **Cómo se calcula**: lo que todavía falta del importe total se divide entre los meses que quedan, contando este. Eso da la aportación del mes.
 
 *Cómo funciona:*
-«Viajes y vacaciones», 2.000 € para marzo. A principios de noviembre el sobre tiene 750 €, así que faltan 1.250 €. Hasta marzo, contando noviembre, hay cinco meses: 250 € al mes. En noviembre ya hay 150 € apartados: el objetivo dice «faltan 100 €».
+«Vacaciones», 2.000 € para abril. A principios de diciembre el sobre tiene 750 €, así que faltan 1.250 €. Hasta abril, contando diciembre, hay cinco meses: 250 € al mes. En diciembre ya hay 150 € apartados: el objetivo dice «faltan 100 €».
 
 Si te saltas un mes, lo que falta se reparte entre los que quedan, así que la aportación crece sola. Si pones más, las siguientes bajan.
 
@@ -2113,9 +2236,9 @@ Para un fondo de emergencia, un botiquín, una reserva para reparar el coche.
 
 #### «% ingreso»: apartar un porcentaje de los ingresos {#goals-percent}
 
-[Hoja Editar el objetivo: Tipo de objetivo % ingreso, Porcentaje del ingreso 10 %, elegido Del ingreso de este mes, Del ingreso medio; Ingreso de noviembre 2.800, Objetivo del mes 280]
+[Hoja Editar el objetivo: Tipo de objetivo % ingreso, Porcentaje del ingreso 10 %, elegido Del ingreso de este mes, Del ingreso medio; Ingreso de diciembre 2.800, Objetivo del mes 280]
 
-**Cómo se calcula**: el objetivo del mes es tu porcentaje de los ingresos. La app muestra el importe directamente en la hoja: «Ingreso de noviembre: 2.800,00 €» y «Objetivo del mes: 280,00 €».
+**Cómo se calcula**: el objetivo del mes es tu porcentaje de los ingresos. La app muestra el importe directamente en la hoja: «Ingreso de diciembre: 2.800,00 €» y «Objetivo del mes: 280,00 €».
 
 **«Del ingreso de este mes»**: se calcula con el dinero que **ya ha llegado**. Llegó la primera parte de la nómina: un objetivo; llegó la segunda: el objetivo creció. Mientras en el mes no hay ingresos, el objetivo es cero y cuenta como cumplido. **Por defecto:** está elegida esta opción.
 
@@ -2127,13 +2250,13 @@ Para un fondo de emergencia, un botiquín, una reserva para reparar el coche.
 
 Un objetivo hecho de líneas: apunta a qué irá el dinero de la categoría este mes, y el importe del objetivo se suma solo. Cada mes tiene su propia lista.
 
-[Hoja Editar el objetivo: Tipo de objetivo Lista, Lista de noviembre: Cumpleaños de mamá 100, Tarta 40 — registrado 43, Compañera 35 — registrado 24 · 2 transacciones; Añadir línea; Objetivo de noviembre 175]
+[Hoja Editar el objetivo: Tipo de objetivo Lista, Lista de diciembre: Cumpleaños de mamá 100, Tarta 40 — registrado 43, Compañera 35 — registrado 24 · 2 transacciones; Añadir línea; Objetivo de diciembre 175]
 
-[Pantalla de la categoría Regalos y fiestas: tarjeta Objetivo — 175 al mes, según la lista; Asignar 105 más; líneas de la lista]
+[Pantalla de la categoría Regalos: tarjeta Objetivo — 175 al mes, según la lista; Asignar 105 más; líneas de la lista]
 
 [Hoja Línea de la lista: Compañera, Importe previsto 35; Registrado 24 de 35, Reducir a 24; dos transacciones — 20 y 4; Registrar transacción; Eliminar, Guardar]
 
-**Líneas**: elige «Lista» en «Tipo de objetivo», y las líneas del mes aparecen directamente en la hoja. «⊕ Añadir línea»: un nombre y un importe. Abajo, «Objetivo de noviembre»: el total de todas las líneas. Mientras no haya líneas, «Guardar» está en gris.
+**Líneas**: elige «Lista» en «Tipo de objetivo», y las líneas del mes aparecen directamente en la hoja. «⊕ Añadir línea»: un nombre y un importe. Abajo, «Objetivo de diciembre»: el total de todas las líneas. Mientras no haya líneas, «Guardar» está en gris.
 
 **En la pantalla de la categoría**: las líneas viven en la tarjeta «Objetivo», bajo la barra. Ahí se trabaja con ellas: toca una línea para editarla, desliza a la izquierda: «Registrar»; a la derecha: «Eliminar» (con «Deshacer» en el mensaje de abajo).
 
@@ -2142,15 +2265,15 @@ Un objetivo hecho de líneas: apunta a qué irá el dinero de la categoría este
 *Cómo funciona:*
 Una línea se puede registrar otra vez: una compra a veces son varios pagos — los neumáticos y luego el montaje. El formulario propone lo que queda del previsto, y la línea muestra el total de los registros y cuántos son. Su hoja tiene un enlace a cada transacción y «Registrar transacción»; el botón «Reducir a …» iguala el previsto a lo registrado. Una línea registrada no se puede pasar a otro mes.
 
-**Pasar a otro mes**: mantén pulsada una línea para activar la selección. Marca las que quieras; abajo, su total y «⋮»: «Pasar a diciembre», «Pasar a otro mes…», «Eliminar».
+**Pasar a otro mes**: mantén pulsada una línea para activar la selección. Marca las que quieras; abajo, su total y «⋮»: «Pasar a enero», «Pasar a otro mes…», «Eliminar».
 
-**Un mes nuevo**: la lista está vacía: «La lista de diciembre está vacía» y un botón «Copiar las líneas de noviembre · importe»: las líneas del mes anterior se copian (sin las marcas de «registrado»), y el mes anterior no cambia.
+**Un mes nuevo**: la lista está vacía: «La lista de enero está vacía» y un botón «Copiar las líneas de diciembre · importe»: las líneas del mes anterior se copian (sin las marcas de «registrado»), y el mes anterior no cambia.
 
 ### La tarjeta «Objetivo» en la pantalla de la categoría {#goals-card}
 
 Toca una categoría en «Plan»: se abre [su pantalla](#category). Su tarjeta «Objetivo» muestra el objetivo del mes de la pantalla y te dice cuánto poner.
 
-[Pantalla de la categoría Viajes y vacaciones: resumen, tarjeta Objetivo — Ahorrar 2.000 para marzo, Asignar 100 más este mes, selector Por importe / Por fecha, Apartar al mes 400, control deslizante, Ahorrar para el mes Febrero de 2027, 1 mes antes del plazo, Usar como fecha del objetivo]
+[Pantalla de la categoría Vacaciones: resumen, tarjeta Objetivo — Ahorrar 2.000 para abril, Asignar 100 más este mes, selector Por importe / Por fecha, Apartar al mes 400, control deslizante, Ahorrar para el mes Marzo de 2027, 1 mes antes del plazo, Usar como fecha del objetivo]
 
 **Cabecera**: la descripción del objetivo y un lápiz para editarlo. Debajo, una barra y «Asignar … más este mes» o «El objetivo del mes está cubierto».
 
@@ -2159,7 +2282,7 @@ Toca una categoría en «Plan»: se abre [su pantalla](#category). Su tarjeta «
 *Cómo funciona:*
 El cálculo no guarda nada: sales de la pantalla y todo queda como estaba. ¿Te gusta la nueva fecha? Toca «Usar como fecha del objetivo: …», y el objetivo la adopta.
 
-En la captura: poniendo 400 € al mes, el dinero de las vacaciones está listo en febrero, un mes antes del plazo.
+En la captura: poniendo 400 € al mes, el dinero de las vacaciones está listo en marzo, un mes antes del plazo.
 
 **Sin objetivo**: la tarjeta tiene un solo botón, «Añadir un objetivo». Si hay un pago programado, a su lado aparece la sugerencia «Del pago programado: …».
 
@@ -2167,15 +2290,15 @@ En la captura: poniendo 400 € al mes, el dinero de las vacaciones está listo 
 
 Llegó la nómina: repártela entre todos los objetivos con un botón. «Plan» → «⋮» → «Asignar a los objetivos».
 
-[Diálogo ¿Asignar a los objetivos?: 230 a 3 categorías — Regalos y fiestas +105, Viajes y vacaciones +100, Fondo de emergencia +25; Quedará sin asignar: 0,00; Cancelar, Asignar]
+[Diálogo ¿Asignar a los objetivos?: 230 a 3 categorías — Regalos +105, Vacaciones +100, Fondo de emergencia +25; Quedará sin asignar: 0,00; Cancelar, Asignar]
 
 **Qué hace**: toma dinero de «sin asignar» y lo pone en los sobres cuyos objetivos tienen algo pendiente este mes. Primero muestra el plan, cuánto va a cada sobre; «Asignar» lo hace, «Cancelar» no cambia nada.
 
-**Si no alcanza para todo**: los objetivos se cubren por orden, de arriba abajo, según están colocadas las categorías en «Plan», y el último recibe lo que queda. En la captura, 230 € alcanzaron para «Regalos y fiestas» y «Viajes y vacaciones» enteros, mientras que «Fondo de emergencia» recibió 25 € de 1.124,53 €. Pon más arriba lo importante: el orden se cambia en «Plan»: «⋮» → «Empezar a reordenar».
+**Si no alcanza para todo**: los objetivos se cubren por orden, de arriba abajo, según están colocadas las categorías en «Plan», y el último recibe lo que queda. En la captura, 230 € alcanzaron para «Regalos» y «Vacaciones» enteros, mientras que «Fondo de emergencia» recibió 25 € de 1.124,53 €. Pon más arriba lo importante: el orden se cambia en «Plan»: «⋮» → «Empezar a reordenar».
 
 **Si no hay nada que asignar**: «sin asignar» está vacío, y la app lo dice. No hay objetivos: te dice dónde fijarlos. Todos los objetivos ya se cumplen: muestra para cada uno cuánto hay apartado y cuánto hace falta.
 
-**Lo mismo en la asignación automática**: toca «sin asignar» en la cabecera de «Plan»: el modo «Sin cubrir» hace lo mismo. Y la calculadora del importe de la categoría en «Plan» tiene un botón «Hasta el objetivo: …»: rellena exactamente lo que falta.
+**Lo mismo en la asignación automática**: toca «sin asignar» en la cabecera de «Plan»: el modo «Sin cubrir» hace lo mismo. Y la calculadora del importe de la categoría en «Plan» tiene un botón «Fijar el importe en …»: rellena exactamente lo que falta.
 
 ### Dónde más aparecen los objetivos {#goals-elsewhere}
 
@@ -2217,7 +2340,7 @@ Todas las transacciones del mes de esta categoría, por días. Toca cualquiera p
 
 La pantalla se desplaza: arriba el resumen, luego las tarjetas «Objetivo», «Nota» y «Tendencias de gasto», y debajo las transacciones del mes. Toca una captura para abrirla a pantalla completa.
 
-[Pantalla de la categoría Comestibles: el mes con flechas; resumen: Desde octubre, Planificado, Gastado, Disponible y ≈ al día; tarjeta Objetivo: Apartar 400,00 al mes, El objetivo del mes está cubierto; Nota; Tendencias de gasto; Transacciones del mes por días: Alcampo, Carrefour, Mercadona; botón Transacción]
+[Pantalla de la categoría Supermercado: el mes con flechas; resumen: Desde octubre, Planificado, Gastado, Disponible y ≈ al día; tarjeta Objetivo: Apartar 400,00 al mes, El objetivo del mes está cubierto; Nota; Tendencias de gasto; Transacciones del mes por días: Alcampo, Carrefour, Mercadona; botón Transacción]
 
 1. **Nombre**: el nombre de la categoría. Se cambia en el menú «⋮».
 
@@ -2225,7 +2348,7 @@ La pantalla se desplaza: arriba el resumen, luego las tarjetas «Objetivo», «N
 
 3. **Mes**: «‹ ›» pasan los meses, pasados y futuros, sin límite. Los detalles, [más abajo](#category-months).
 
-4. **«Desde …»**: cuánto quedaba en el sobre del mes anterior.
+4. **«Saldo arrastrado de …»**: cuánto quedaba en el sobre del mes anterior.
 
 5. **«Planificado para …»**: cuánto apartaste en este sobre este mes. En letra pequeña bajo el importe, qué porcentaje de los ingresos del mes es. Toca el importe para abrir la calculadora, la misma que en una fila de «Plan».
 
@@ -2251,11 +2374,11 @@ La pantalla se desplaza: arriba el resumen, luego las tarjetas «Objetivo», «N
 
 Las cuatro filas del resumen forman una sola fórmula:
 
-**«Desde …»** + **«Planificado»** − **«Gastado»** = **«Disponible»**
+**«Saldo arrastrado de …»** + **«Planificado»** − **«Gastado»** = **«Disponible»**
 
 ##### Lo que sobra pasa al mes siguiente, lo negativo no
 
-¿No lo gastaste todo? El resto se queda en el sobre y aparece el mes siguiente en la fila «Desde …». ¿Gastaste más de lo que había? Este mes «Disponible» está en rojo. Al cambiar el mes, el negativo vuelve a cero: el mes siguiente «Desde …» será 0.
+¿No lo gastaste todo? El resto se queda en el sobre y aparece el mes siguiente en la fila «Saldo arrastrado de …». ¿Gastaste más de lo que había? Este mes «Disponible» está en rojo. Al cambiar el mes, el negativo vuelve a cero: el mes siguiente «Saldo arrastrado de …» será 0.
 
 *Cómo funciona:*
 Adónde va el negativo borrado depende de cómo pagaste. Con efectivo o tarjeta de débito, reduce el «sin asignar» del mes siguiente. Con tarjeta de crédito, se convirtió en deuda de la tarjeta. Más en el artículo [«Plan»](#budget).
@@ -2276,9 +2399,9 @@ Escribe qué va en esta categoría, para qué ahorras, qué acordasteis: cualqui
 
 Cuánto sale normalmente de esta categoría. Cuenta los 12 meses completos anteriores a este; el mes actual no entra porque todavía no ha terminado. Los gastos se cuentan después de los reembolsos.
 
-[Tarjeta Tendencias de gasto de la categoría Compras grandes: Media en un mes activo 480, Gasto mensual medio 96, Gastado el mes anterior 0]
+[Tarjeta Tendencias de gasto de la categoría Compras grandes: Media en un mes activo 480, Media mensual 96, Gastado el mes anterior 0]
 
-**«Gasto mensual medio»**: cuánto sale de media al mes, contando también los meses sin gastos. Eso es lo que conviene apartar cada mes para que el sobre no quede en negativo.
+**«Media mensual»**: cuánto sale de media al mes, contando también los meses sin gastos. Eso es lo que conviene apartar cada mes para que el sobre no quede en negativo.
 
 **«Media en un mes activo»**: la media solo de los meses con gastos. Aparece cuando no hubo gastos todos los meses: en la captura, «Compras grandes» tiene 480 € en un mes con compra, y 96 € de media contando todos los meses.
 
@@ -2341,9 +2464,9 @@ Si hay transacciones, la app dice «No se puede eliminar: hay transacciones» y 
 
 #### Renombrar y pasar a otro grupo {#category-edit}
 
-[Hoja Editar la categoría: Nombre Comestibles, Grupo Gastos diarios, botones Eliminar y Guardar]
+[Hoja Editar la categoría: Nombre Supermercado, Grupo Día a día, botones Eliminar y Guardar]
 
-[Hoja Grupo: Gastos fijos, Gastos diarios, Gastos ocasionales, Ahorros]
+[Hoja Grupo: Gastos fijos, Día a día, Ocasionales, Ahorros]
 
 (E)
 ##### «Nombre»
@@ -2356,7 +2479,7 @@ El nombre nuevo de la categoría. Las transacciones, el objetivo y el dinero se 
 Tócalo para abrir la lista de grupos. Elige otro y toca «Guardar»: la categoría pasa al final de ese grupo con su dinero y su historial.
 
 *Cómo funciona:*
-Las categorías del grupo «Pagos de tarjetas» no tienen este campo: su grupo lo gestiona la app.
+Las categorías del grupo «Pagos de deuda de tarjetas de crédito» no tienen este campo: su grupo lo gestiona la app.
 
 (G)
 ##### «Eliminar»
@@ -2371,6 +2494,17 @@ Lo mismo que «Eliminar la categoría» del menú.
 4. «Guardar».
 
 Lo mismo se puede hacer directamente en «Plan»: desliza la fila de la categoría a la izquierda → «Editar».
+
+#### Unir dos categorías en una {#category-merge}
+
+No hay un comando propio: se mueven las transacciones y se elimina la categoría vacía.
+
+1. «Actividad» → «⋮» → «Filtro» → «Categoría» — elige la categoría de la que mueves. «Aplicar».
+2. «⋮» → «Seleccionar transacciones», luego «Todas».
+3. «⋮» junto al total abajo → «Categoría» — elige adónde llevarlas.
+4. Abre la categoría vieja: «⋮» → «Eliminar la categoría».
+
+**Si las categorías vienen de una importación**, en los meses pasados tienen «Planificado». Se queda en la categoría vieja: al eliminarla, ese dinero vuelve a «sin asignar», y la nueva muestra sobregasto en esos meses. Por eso conviene unirlas durante la importación — en la hoja «Categorías» elige la misma categoría para las dos del archivo.
 
 ### En una tableta {#category-tablet}
 
@@ -2455,7 +2589,7 @@ Toca cualquier captura para abrirla a pantalla completa.
 7. **Categoría**: de qué sobre salió el dinero.
 
    *Cómo funciona:*
-   Una categoría es un sobre de la pantalla «Plan». Una compra en Mercadona con la categoría «Comestibles» adelgaza el sobre de la comida: así sabe el presupuesto cuánto te queda para comer.
+   Una categoría es un sobre de la pantalla «Plan». Una compra en Mercadona con la categoría «Supermercado» adelgaza el sobre de la comida: así sabe el presupuesto cuánto te queda para comer.
 
    ¿El recibo era de comida y de productos de limpieza? Puedes dividir el importe: cada parte va a su sobre, y la fila muestra un chip para cada parte. Y en una nómina, en lugar de categoría pone «Disponible este mes»: el dinero llegó y espera que lo repartas entre los sobres.
 
@@ -2552,26 +2686,26 @@ Así, una sola foto de un recibo de 300 KB puede ocupar casi 6 MB en copias, y c
 Una compra, varias categorías. En el formulario es «Dividir el importe» en la lista de categorías; en la ficha de la transacción, las partes van bajo el título «División».
 
 *Cómo funciona:*
-En «Alcampo», en la captura, pagaste 86 € de una vez, pero compraste comida y productos de limpieza. Si lo apuntaras todo en «Comestibles», el sobre de la comida adelgazaría 25 € de más, mientras que «Artículos del hogar» se quedaría intacto, y el presupuesto empezaría a mentir.
+En «Alcampo», en la captura, pagaste 86 € de una vez, pero compraste comida y productos de limpieza. Si lo apuntaras todo en «Supermercado», el sobre de la comida adelgazaría 25 € de más, mientras que «Hogar» se quedaría intacto, y el presupuesto empezaría a mentir.
 
-Por eso el importe se divide: 61 € a «Comestibles», 25 € a «Artículos del hogar». En la lista, esa transacción tiene un chip para cada parte, y su ficha tiene una sección «División». El importe se puede dividir en el formulario de la transacción, al elegir la categoría.
+Por eso el importe se divide: 61 € a «Supermercado», 25 € a «Hogar». En la lista, esa transacción tiene un chip para cada parte, y su ficha tiene una sección «División». El importe se puede dividir en el formulario de la transacción, al elegir la categoría.
 
 ##### Sacar efectivo en la caja también es una división
 
 Pagas 100 € con tarjeta en la tienda y pides al cajero 30 € en efectivo. El banco muestra un solo cargo de 100 €, pero en realidad pasaron dos cosas: 70 € se fueron en comida, y 30 € simplemente pasaron de tu tarjeta a tu cartera.
 
 1. Apunta una transacción de 100 € desde la cuenta «Cuenta corriente» y divide el importe.
-2. La primera parte: 70 €, categoría «Comestibles».
+2. La primera parte: 70 €, categoría «Supermercado».
 3. La segunda parte: 30 €: en la selección de categoría, baja hasta la sección «Transferencias» y elige «Transferencia: Efectivo».
 
-La lista muestra un chip «Transferencia: Efectivo», la cuenta «Efectivo» sube 30 €, y el sobre de la comida adelgaza exactamente 70 €. Si lo apuntas todo en «Comestibles», el presupuesto pensará que comiste 30 € más, mientras tu cartera muestra menos de lo que tiene de verdad.
+La lista muestra un chip «Transferencia: Efectivo», la cuenta «Efectivo» sube 30 €, y el sobre de la comida adelgaza exactamente 70 €. Si lo apuntas todo en «Supermercado», el presupuesto pensará que comiste 30 € más, mientras tu cartera muestra menos de lo que tiene de verdad.
 
 #### Una línea de almohadillas: etiquetas
 
 Tus marcas por encima de las categorías: «#casa de campo», «#a medias», «#vacaciones». Una transacción puede tener todas las que quieras.
 
 *Cómo funciona:*
-Una categoría responde a «en qué gasté», y una etiqueta a «para qué». La leche y el pan de «Mercadona» son «Comestibles», pero se compraron para la casa de campo. Etiquétalos «#casa de campo», y luego verás de un vistazo cuánto costó el verano en la casa de campo, aunque el dinero fuera a comida, gasolina y material de obra.
+Una categoría responde a «en qué gasté», y una etiqueta a «para qué». La leche y el pan de «Mercadona» son «Supermercado», pero se compraron para la casa de campo. Etiquétalos «#casa de campo», y luego verás de un vistazo cuánto costó el verano en la casa de campo, aunque el dinero fuera a comida, gasolina y material de obra.
 
 «Carrefour», en la captura, tiene dos etiquetas a la vez: comida para la casa de campo, y pagada a medias con un amigo. Una transacción puede tener todas las etiquetas que quieras.
 
@@ -2673,7 +2807,7 @@ La ficha de la transacción sube desde abajo: todo lo que apuntaste de ella, en 
 [Ficha de la transacción de «Mercadona»: importe, beneficiario, categoría, cuenta, fecha, recibo electrónico, nota, etiqueta «casa de campo», foto del recibo, botones «Repetir», «Editar», «Crear un pago programado»]
 **Una compra con recibo y foto.**
 
-[Ficha de la división de «Alcampo»: partes de la división, Comestibles 61 € y Artículos del hogar 25 €]
+[Ficha de la división de «Alcampo»: partes de la división, Supermercado 61 € y Hogar 25 €]
 **Un importe dividido.** Abajo, las partes de la división.
 
 - **Grande, arriba**: el importe con signo: menos es un gasto, más es un ingreso.
@@ -2701,7 +2835,7 @@ Diez informes: adónde va tu dinero, cómo cambian los gastos, de dónde vienen 
 
 Un informe en pantalla cada vez. Arriba, qué informe y de qué periodo; debajo, el propio informe. La app recuerda el informe y el periodo: abre «Tendencia del gasto» de seis meses, y la próxima vez se abre eso.
 
-[Informe Adónde fue el dinero de septiembre a noviembre: anillo, total 5.893, lista de categorías]
+[Informe Adónde fue el dinero de octubre a diciembre: anillo, total 5.893, lista de categorías]
 
 1. **Nombre del informe**: tócalo para abrir la lista de todos los informes (captura de abajo).
 
@@ -2710,7 +2844,7 @@ Un informe en pantalla cada vez. Arriba, qué informe y de qué periodo; debajo,
    *Cómo funciona:*
    Quita la categoría «Alquiler»: desaparece de los informes de gastos, y la imagen de tu gasto diario se ve más clara. Los filtros se recuerdan para cada presupuesto.
 
-3. **Periodo**: las flechas «‹ ›» mueven la ventana un mes atrás o adelante, y tocar el rótulo abre la elección del periodo: un mes, 3, 6, 12 meses, desde principios de año o tu propio intervalo.
+3. **Periodo**: las flechas «‹ ›» mueven la ventana un mes atrás o adelante, y tocar el rótulo abre la elección del periodo: un mes, 3, 6, 12 meses, desde principios de año o tu propio intervalo. El chip fija la duración y el botón del mes, la posición: un mes y el año en curso tienen un solo botón; con 3, 6 y 12 meses, elegir un extremo ajusta el otro; dos fechas libres solo con un rango propio.
 
    *Cómo funciona:*
    ¿Te alejaste del mes actual? A su lado aparece «Hoy», para volver. Cada informe tiene su propio periodo: los gastos se ven bien por meses, y la tendencia, por años.
@@ -2735,10 +2869,10 @@ Adónde va el dinero y cómo cambia eso.
 
 Los gastos del periodo por categorías: el informe principal de «adónde se fue todo». Tres vistas de lo mismo: elige la que te resulte más clara.
 
-[Burbujas: Alquiler 3.600, 61 %, Comestibles 886,98, 15 %]
+[Burbujas: Alquiler 3.600, 61 %, Supermercado 886,98, 15 %]
 **Burbujas.** El área de una burbuja es el importe.
 
-[Mosaicos: Alquiler, Comestibles, Compras grandes]
+[Mosaicos: Alquiler, Supermercado, Compras grandes]
 **Mosaicos.** El área de un mosaico es el importe.
 
 (•)
@@ -2763,7 +2897,7 @@ Los gastos menos los reembolsos, sin las transferencias entre tus propias cuenta
 
 Si tus gastos suben o bajan: por meses, con la media y una línea de tendencia.
 
-[Tendencia del gasto de junio a noviembre: barras por meses, evolución, líneas de tendencia y de media, Total del periodo 11.590,28]
+[Tendencia del gasto de julio a diciembre: barras por meses, evolución, líneas de tendencia y de media, Total del periodo 11.590,28]
 
 (•)
 #### Arriba
@@ -2802,7 +2936,7 @@ Ahora el informe es solo de los suministros: 97,27 € al mes de media, las fact
 
 #### Principales beneficiarios {#reports-r-payees}
 
-Lo mismo que «Adónde fue el dinero», pero por beneficiarios: a quién pagas más.
+Lo mismo que «Adónde fue el dinero», pero por beneficiarios: a quién pagas más — o de quién viene el dinero.
 
 [Principales beneficiarios: anillo, Casero 3.600, Mercadona, IKEA, Carrefour]
 
@@ -2812,15 +2946,25 @@ Lo mismo que «Adónde fue el dinero», pero por beneficiarios: a quién pagas m
 Anillo, burbujas o mosaicos: este informe guarda su propia elección.
 
 (•)
+#### Gastos e ingresos
+
+Los chips «Gastos» e «Ingresos» están a la izquierda de los iconos de vista. «Ingresos» muestra quién te pagó y cuánto en el periodo. Solo cuenta el dinero registrado como ingreso: un reembolso no es un ingreso. Un beneficiario con ambos aparece en las dos listas. El informe recuerda tu elección.
+
+(•)
+#### Total del periodo
+
+En burbujas y mosaicos el total es la primera fila de la lista; en el anillo, su centro.
+
+(•)
 #### Al tocar
 
-Una fila o un sector abre la pantalla del beneficiario: todos los gastos con él, por categorías y por meses (artículo [«Beneficiarios y etiquetas»](#payees-tags)).
+Una fila o un sector abre la pantalla del beneficiario: todos los gastos con él o todo el dinero recibido de él, por categorías y por meses (artículo [«Beneficiarios y etiquetas»](#payees-tags)).
 
 #### Desviación {#reports-r-deviation}
 
 Dónde gastas este mes más o menos de lo habitual, de un vistazo. La comparación es con tus 12 meses anteriores al periodo: el mes en curso se compara con los mismos días de los meses anteriores, del día 1 a la fecha de hoy, y un periodo de varios meses con un mes habitual multiplicado por su número.
 
-[Desviación de noviembre: mosaicos por categorías, el color muestra más o menos de lo habitual]
+[Desviación de diciembre: mosaicos por categorías, el color muestra más o menos de lo habitual]
 
 (•)
 #### Mosaicos
@@ -2830,7 +2974,7 @@ El tamaño de un mosaico es cuánto se gastó; su color, cuánto más (rojizo) o
 (•)
 #### «Lo habitual»
 
-El punto medio de tus meses anteriores del año: un mes inusualmente caro no lo mueve. Para el mes actual, «lo habitual a esta fecha»: 10 de noviembre se compara con los mismos días de los meses anteriores.
+El punto medio de tus meses anteriores del año: un mes inusualmente caro no lo mueve. Para el mes actual, «lo habitual a esta fecha»: 10 de diciembre se compara con los mismos días de los meses anteriores.
 
 (•)
 #### El resumen en palabras
@@ -2959,6 +3103,8 @@ Cuánto debes en las tarjetas de crédito, y si la deuda crece.
 
 La deuda de todas las tarjetas de crédito al final del periodo y cuánto creció o bajó en el periodo.
 
+Un saldo a favor en una tarjeta no reduce la deuda de otra: el dinero de la tarjeta es suyo y al banco le sigue debiendo. El saldo a favor aparece en el informe [Patrimonio](#reports-r-networth), entre los activos.
+
 (•)
 #### Cuándo lo ves
 
@@ -3020,11 +3166,11 @@ Toca cualquier captura para abrirla a pantalla completa.
 6. **«Tarjetas de crédito»**: una sección aparte para las tarjetas de crédito. El total en rojo es lo que debes al banco. Para cada tarjeta de crédito, la app crea sola una categoría especial en la pantalla «Plan»: no la toques.
 
    *Cómo funciona:*
-   Los gastos con tarjeta de crédito adelgazan los sobres igual que los de una tarjeta de débito. Pero el dinero para pagarla lo aparta la app sola, en el grupo «Pagos de tarjetas» de la pantalla «Plan». El pago de una tarjeta de crédito es una transferencia de tu tarjeta de débito a la de crédito.
+   Los gastos con tarjeta de crédito adelgazan los sobres igual que los de una tarjeta de débito. Pero el dinero para pagarla lo aparta la app sola, en el grupo «Pagos de deuda de tarjetas de crédito» de la pantalla «Plan». El pago de una tarjeta de crédito es una transferencia de tu tarjeta de débito a la de crédito.
 
-   **La categoría especial.** Cuando creas una cuenta del tipo «Tarjeta de crédito», la app crea una categoría con el mismo nombre que la tarjeta en el grupo «Pagos de tarjetas» de la pantalla «Plan». Bajo su nombre pone «Deuda de tarjeta …». La app aparta ahí el dinero para el pago: gastaste 35 € con la tarjeta de crédito, y 35 € pasaron aquí desde el sobre de la compra.
+   **La categoría especial.** Cuando creas una cuenta del tipo «Tarjeta de crédito», la app crea una categoría con el mismo nombre que la tarjeta en el grupo «Pagos de deuda de tarjetas de crédito» de la pantalla «Plan». Bajo su nombre pone «Deuda de tarjeta …». La app aparta ahí el dinero para el pago: gastaste 35 € con la tarjeta de crédito, y 35 € pasaron aquí desde el sobre de la compra.
 
-   **No toques esta categoría**, y de todos modos la app no te deja: no se puede renombrar, eliminar ni pasar a otro grupo, y no puedes añadir una categoría tuya al grupo «Pagos de tarjetas». La app la usa para contar la deuda de esta tarjeta en concreto. Renombra la tarjeta en la pantalla «Cuentas», y la categoría se renombra sola. Cambia la tarjeta a otro tipo, y la categoría desaparece, y su dinero vuelve a «sin asignar».
+   **No toques esta categoría**, y de todos modos la app no te deja: no se puede renombrar, eliminar ni pasar a otro grupo, y no puedes añadir una categoría tuya al grupo «Pagos de deuda de tarjetas de crédito». La app la usa para contar la deuda de esta tarjeta en concreto. Renombra la tarjeta en la pantalla «Cuentas», y la categoría se renombra sola. Cambia la tarjeta a otro tipo, y la categoría desaparece, y su dinero vuelve a «sin asignar».
 
    Una cosa en ella sigue siendo tuya: **la deuda que tenía la tarjeta antes de empezar a llevar las cuentas**. La app no aparta dinero para ella: para saldarla, pones dinero en esta categoría como en cualquier sobre, poco a poco o de una vez.
 
@@ -3181,7 +3327,7 @@ Importe, categoría y cuenta. El beneficiario, la nota y todo lo demás son opci
 
 ##### No solo a mano
 
-La cámara encima del «+» lee el código QR del recibo; el micrófono, una frase como «café 6 Ocio y aficiones». Los dos botones abren este mismo formulario, ya rellenado.
+La cámara encima del «+» lee el código QR del recibo; el micrófono, una frase como «café 6 Ocio». Los dos botones abren este mismo formulario, ya rellenado.
 
 ### Qué hay en la pantalla {#entry-screen}
 
@@ -3229,12 +3375,12 @@ Un recibo para dos, dos compras con una misma tarjeta: calcula en el propio camp
 Escribe 120, toca «+», escribe 35 y toca «=»: el importe pasa a ser 155. Funcionan «+», «−», «×» y «÷». La operación elegida queda resaltada mientras escribes el segundo número.
 
 (,)
-#### Con coma o desde los céntimos
+#### Con separador decimal o desde los céntimos
 
 Cómo escribir la parte decimal lo eliges tú.
 
 *Cómo funciona:*
-**Con coma**: como una calculadora: 12, coma, 50 son 12,50. Mientras escribes los céntimos, la tecla de la coma está resaltada.
+**Con separador decimal**: como una calculadora: 12, coma, 50 son 12,50. Mientras escribes los céntimos, la tecla de la coma está resaltada.
 
 **Desde los céntimos**: como un datáfono: 1250 son 12,50. En lugar de la coma, el teclado tiene una tecla «00»: «3», «00», «00» son 300,00.
 
@@ -3342,19 +3488,21 @@ La compra en «Mercadona» del artículo «Actividad»: con una etiqueta, un rec
 
 Sacaste efectivo, pagaste una tarjeta de crédito, pasaste dinero a un depósito: no es un gasto, es dinero que se mueve. Apunta estas transacciones como transferencias; si no, el presupuesto las contará como gastos.
 
-[Una transferencia de 300 apuntada como salida de la Cuenta corriente: Salida, Transferencia: Visa, cuenta Cuenta corriente, brillo rojo]
+[Una transferencia de 300 apuntada como salida de la Cuenta corriente: Salida, Hacia: Visa, cuenta Cuenta corriente, brillo rojo]
 **Manera 1.** Sale de la Cuenta corriente: «− Salida».
 
-[La misma transferencia de 300 apuntada como llegada a la Visa: Entrada, Transferencia: Cuenta corriente, cuenta Visa, brillo verde]
+[La misma transferencia de 300 apuntada como llegada a la Visa: Entrada, Desde: Cuenta corriente, cuenta Visa, brillo verde]
 **Manera 2.** Llega a la Visa: «+ Entrada».
 
 (E)
-#### Adónde, en el campo «Beneficiario»
+#### La otra cuenta, en el campo «Beneficiario»
 
-Elige una cuenta en la sección «Transferencias». La cabecera del formulario se vuelve gris.
+Toca «Beneficiario» y elige una cuenta en la sección «Transferencias». El campo pasa a llamarse «Hacia» o «Desde», según el selector de arriba, y la cabecera del formulario se vuelve gris.
 
 *Cómo funciona:*
 La captura muestra el pago de una tarjeta de crédito: 300 € de «Cuenta corriente» a «Visa». En la lista aparecen dos filas: un menos en la cuenta corriente y un más en la tarjeta de crédito.
+
+¿Cambiaste de idea? La ✕ del campo quita la transferencia: el campo y la categoría se vacían, y la transacción pasa a ser un gasto o un ingreso según lo elegido arriba: «Salida» o «Entrada».
 
 (F)
 #### «No hace falta categoría»
@@ -3370,7 +3518,7 @@ La excepción es una transferencia entre una cuenta del presupuesto y una de fue
 La dirección es desde el punto de vista de la cuenta del campo «Cuenta».
 
 *Cómo funciona:*
-**«− Salida»**: el dinero sale de esta cuenta hacia la cuenta del campo «Beneficiario». Detrás del importe brilla suavemente un círculo rojo. **«+ Entrada»**: el dinero llega a esta cuenta desde la de «Beneficiario». El círculo es verde. La cabecera de una transferencia es gris en los dos casos.
+**«− Salida»**: el dinero sale de esta cuenta hacia la cuenta del campo «Hacia». Detrás del importe brilla suavemente un círculo rojo. **«+ Entrada»**: el dinero llega a esta cuenta desde la cuenta del campo «Desde». El círculo es verde. La cabecera de una transferencia es gris en los dos casos.
 
 (!)
 #### Una transferencia, dos maneras de apuntarla
@@ -3378,8 +3526,8 @@ La dirección es desde el punto de vista de la cuenta del campo «Cuenta».
 Un pago de 300 € de «Cuenta corriente» a «Visa» se puede apuntar desde cualquiera de los dos lados. El resultado es el mismo.
 
 *Cómo funciona:*
-1. **Sale de la cuenta corriente** (captura de la izquierda): «Cuenta», Cuenta corriente; «Beneficiario», «Transferencia: Visa»; «− Salida»; brillo rojo.
-2. **Llega a la tarjeta de crédito** (captura de la derecha): «Cuenta», Visa; «Beneficiario», «Transferencia: Cuenta corriente»; «+ Entrada»; brillo verde.
+1. **Sale de la cuenta corriente** (captura de la izquierda): «Cuenta», Cuenta corriente; «Hacia», Visa; «− Salida»; brillo rojo.
+2. **Llega a la tarjeta de crédito** (captura de la derecha): «Cuenta», Visa; «Desde», Cuenta corriente; «+ Entrada»; brillo verde.
 
 En los dos casos aparecen en la lista las mismas dos filas: −300 en Cuenta corriente y +300 en Visa, las dos con el icono de transferencia. Elige lo que te resulte más cómodo: si cuadras el extracto de la cuenta corriente, apúntala como salida de la cuenta corriente; si la app de tu banco dice «pago de la tarjeta recibido», apúntala como llegada a la tarjeta. Desde la pantalla de una cuenta, el formulario se abre solo con esa cuenta.
 
@@ -3395,9 +3543,9 @@ Bajo el beneficiario aparecen unos campos: «Se abonará», cuánto llega a la s
 
 ### Un importe dividido {#entry-split}
 
-Una compra, varios sobres: en «Alcampo» compraste comida por 61 € y productos de limpieza por 25 €. Apúntala como una sola transacción, pero en dos categorías: así los dos sobres adelgazan con honestidad.
+En Alcampo compras comida por 61 € y productos de limpieza por 25 €. Registra una sola transacción y reparte el importe entre las dos categorías. Del sobre de alimentación se descuentan 61 € y del de limpieza, 25 €.
 
-[División de Alcampo 86: División, Total, Comestibles 61, Artículos del hogar 25, Añadir una parte]
+[División de Alcampo 86: División, Total, Supermercado 61, Hogar 25, Añadir una parte]
 
 (I)
 #### «División»
@@ -3410,7 +3558,7 @@ Aparece en lugar del campo «Categoría» cuando eliges «Dividir el importe». 
 Su propia categoría, importe y nota. Toca la categoría o el importe: solo cambia esta parte.
 
 *Cómo funciona:*
-Una parte también puede ser una transferencia: pediste efectivo en la caja: 70 € a «Comestibles» y 30 € como «Transferencia: Efectivo». Un ejemplo con números, en el artículo [«Actividad»](#transactions).
+Una parte también puede ser una transferencia: pediste efectivo en la caja: 70 € a «Supermercado» y 30 € como «Transferencia: Efectivo». Un ejemplo con números, en el artículo [«Actividad»](#transactions).
 
 (K)
 #### «+ etiqueta»
@@ -3464,7 +3612,7 @@ Devolviste leche caducada, devolviste una chaqueta que no te quedaba bien: el di
 [Hoja Dónde poner el ingreso: Ingreso para noviembre, Ingreso para diciembre, A una categoría de gastos]
 **Paso 3.** El campo «Categoría» tiene «Ingreso para noviembre»: tócalo y elige «A una categoría de gastos…».
 
-[Un reembolso de 3,00 de Mercadona: Entrada, categoría Comestibles, cuenta Cuenta corriente, nota Devolución: leche caducada]
+[Un reembolso de 3,00 de Mercadona: Entrada, categoría Supermercado, cuenta Cuenta corriente, nota Devolución: leche caducada]
 **Listo.** «+ Entrada», la tienda, la categoría de la compra.
 
 (P)
@@ -3475,20 +3623,20 @@ Un reembolso es dinero que vino de la tienda de vuelta a la categoría de la que
 *Cómo funciona:*
 1. «+ Transacción» → «+ Entrada».
 2. El importe del reembolso. Beneficiario: la misma tienda. Cuenta: adonde se devolvió el dinero, normalmente la misma tarjeta.
-3. Por costumbre, la app pone «Ingreso para noviembre» en «Categoría» (captura de la izquierda). Toca el campo «Categoría» → «A una categoría de gastos…» → elige la categoría con la que compraste: «Comestibles».
+3. Por costumbre, la app pone «Ingreso para noviembre» en «Categoría» (captura de la izquierda). Toca el campo «Categoría» → «A una categoría de gastos…» → elige la categoría con la que compraste: «Supermercado».
 4. La nota, si quieres: «Devolución: leche caducada». Guarda.
 
 (Q)
 #### Qué cambia
 
-El sobre «Comestibles» se completa; «sin asignar», no.
+El sobre «Supermercado» se completa; «sin asignar», no.
 
 *Cómo funciona:*
-- En la pantalla «Plan», «Comestibles» muestra el «gastado» 3 € menor, y el saldo crece en la misma cantidad.
+- En la pantalla «Plan», «Supermercado» muestra el «gastado» 3 € menor, y el saldo crece en la misma cantidad.
 - «Sin asignar» no cambia: no lo ganaste, recuperaste tu propio dinero.
 - En las pantallas de la categoría y de la tienda, los gastos se cuentan después de los reembolsos.
 - En el calendario de «Resumen», un día con solo reembolsos se marca con un anillo vacío.
-- ¿El reembolso fue a una tarjeta de crédito? La deuda de la tarjeta baja, y con ella lo apartado para pagarla en «Pagos de tarjetas».
+- ¿El reembolso fue a una tarjeta de crédito? La deuda de la tarjeta baja, y con ella lo apartado para pagarla en «Pagos de deuda de tarjetas de crédito».
 
 (R)
 #### ¿Y si lo apuntas como ingreso?
@@ -3496,7 +3644,7 @@ El sobre «Comestibles» se completa; «sin asignar», no.
 El presupuesto mentirá dos veces.
 
 *Cómo funciona:*
-«Ingreso para noviembre» suma 3 € a «sin asignar» como si los hubieras ganado, mientras «Comestibles» se queda con una compra que en realidad no existió. El informe «Ingresos y gastos» muestra ingresos y gastos mayores de lo que son.
+«Ingreso para noviembre» suma 3 € a «sin asignar» como si los hubieras ganado, mientras «Supermercado» se queda con una compra que en realidad no existió. El informe «Ingresos y gastos» muestra ingresos y gastos mayores de lo que son.
 
 (S)
 #### ¿Por qué no eliminar la compra?
@@ -3545,7 +3693,7 @@ Una chuleta corta de gestos y botones.
 
 ## Entrada por voz {#voice}
 
-Di la compra en una frase, «Mercadona 70 Comestibles», y la app abre el formulario ya rellenado. Revísalo y guarda.
+Di la compra en una frase, «Mercadona 70 Supermercado», y la app abre el formulario ya rellenado. Revísalo y guarda.
 
 *el botón verde del micrófono encima de «+ Transacción»*
 
@@ -3559,7 +3707,7 @@ El botón del micrófono es verde y está encima de «+ Transacción» en «Resu
 
 ### La primera vez {#voice-first}
 
-[Hoja de entrada por voz: micrófono, Di el importe y tus propios nombres: categoría, tienda, cuenta; Por ejemplo: «70 Comestibles»; Lo reconocido irá al formulario: allí puedes revisarlo y corregirlo; botones Cancelar y Hablar]
+[Hoja de entrada por voz: micrófono, Di el importe y los nombres de la categoría, la tienda y la cuenta tal como figuran en tu presupuesto; Por ejemplo: «70 Supermercado»; Lo reconocido irá al formulario: allí puedes revisarlo y corregirlo; botones Cancelar y Hablar]
 
 1. **Qué decir**: el importe y tus propios nombres: categoría, tienda, cuenta.
 
@@ -3579,16 +3727,16 @@ Los pasos con el presupuesto demo:
 
 | Frase | Qué se rellena |
 |---|---|
-| «70 Comestibles» | El importe y la categoría. |
-| «Mercadona 70 Comestibles» | Además, el beneficiario. |
-| «Mercadona 70 Comestibles nota Detergente y papel» | Además, una nota: todo lo que va después de la palabra «nota». |
-| «Mercadona 70 Comestibles desde cuenta Cuenta corriente» | Además, la cuenta con la que pagaste. |
+| «70 Supermercado» | El importe y la categoría. |
+| «Mercadona 70 Supermercado» | Además, el beneficiario. |
+| «Mercadona 70 Supermercado nota Detergente y papel» | Además, una nota: todo lo que va después de la palabra «nota». |
+| «Mercadona 70 Supermercado desde cuenta Cuenta corriente» | Además, la cuenta con la que pagaste. |
 | «transferencia 100 desde cuenta Cuenta corriente a cuenta Visa» | Una transferencia entre cuentas. |
 | «ingreso 1400 Empresa a cuenta Cuenta corriente» | Un ingreso y la cuenta a la que fue el dinero. |
 
-[Formulario Añadir transacción después de la frase «Mercadona 70 Comestibles desde cuenta Cuenta corriente»: Salida, 70,00, Beneficiario Mercadona, Categoría Comestibles, Cuenta Cuenta corriente, Fecha]
+[Formulario Añadir transacción después de la frase «Mercadona 70 Supermercado desde cuenta Cuenta corriente»: Salida, 70,00, Beneficiario Mercadona, Categoría Supermercado, Cuenta Cuenta corriente, Fecha]
 
-La captura muestra el formulario después de la frase «Mercadona 70 Comestibles desde cuenta Cuenta corriente». La fecha es la de hoy. Revísalo y toca «Listo» y luego «Guardar».
+La captura muestra el formulario después de la frase «Mercadona 70 Supermercado desde cuenta Cuenta corriente». La fecha es la de hoy. Revísalo y toca «Listo» y luego «Guardar».
 
 ##### Palabras que la app entiende
 
@@ -3607,7 +3755,7 @@ La app busca en la frase **tus** nombres: beneficiarios, categorías y cuentas d
 
 ##### El beneficiario trae consigo la categoría
 
-Una vez reconocido el beneficiario, la categoría y la nota se rellenan a partir de sus transacciones anteriores, como si lo hubieras elegido a mano en el formulario. Basta con decir «Mercadona 70»: la categoría «Comestibles» se rellena sola.
+Una vez reconocido el beneficiario, la categoría y la nota se rellenan a partir de sus transacciones anteriores, como si lo hubieras elegido a mano en el formulario. Basta con decir «Mercadona 70»: la categoría «Supermercado» se rellena sola.
 
 ##### Cuántas palabras hacen falta
 
@@ -3637,7 +3785,7 @@ Una transferencia entre cuentas y un importe dividido: necesitan las dos cuentas
 | En la hoja | Qué pasó |
 |---|---|
 | «No he entendido nada: inténtalo de nuevo» | El teléfono no reconoció ni una palabra. Habla más cerca del micrófono y toca «Reintentar». |
-| «No reconocí ni el importe ni ninguno de tus nombres» | La frase se reconoció, pero no tiene ningún número ni ningún nombre conocido. El formulario no se abre: mira el ejemplo y toca «Reintentar». |
+| «No se ha reconocido ningún importe ni nombre de categoría, tienda o cuenta» | La frase se reconoció, pero no tiene ningún número ni ningún nombre conocido. El formulario no se abre: mira el ejemplo y toca «Reintentar». |
 | «Sin acceso al micrófono o el reconocimiento no está disponible…» | La app no tiene el micrófono, o el teléfono no tiene reconocimiento de voz. Comprueba los permisos de la app en los ajustes del teléfono. |
 
 Si no se reconoció nada, el ejemplo de la hoja se vuelve un paso más sencillo. Si se reconoció un nombre pero no el importe, el ejemplo sigue igual: lo más probable es que la frase se cortara.
@@ -3715,7 +3863,7 @@ Con el primer recibo de una tienda nueva, la app rellena solo el importe y la fe
 
 [Hoja del beneficiario sobre el formulario: búsqueda, transferencias, beneficiarios]
 
-[El formulario después de elegir: 713,00, Beneficiario Mercadona, Categoría Comestibles, Cuenta vacía, Fecha 9 de noviembre, Recibo electrónico con un enlace al recibo]
+[El formulario después de elegir: 713,00, Beneficiario Mercadona, Categoría Supermercado, Cuenta vacía, Fecha 9 de diciembre, Recibo electrónico con un enlace al recibo]
 
 1. Busca la tienda en la lista o escribe un nombre nuevo.
 2. La categoría se rellena sola si ya compraste antes a este beneficiario.
@@ -3766,6 +3914,93 @@ Solo necesitamos el código QR, el importe y la fecha. Los últimos dígitos de 
 
 *Cuándo no funcionará:*
 Si el código QR del recibo solo trae un enlace a una web, sin importe ni fecha, los datos están en esa web. La app no va allí: promete funcionar sin servidor y sin registro. Esos recibos se quedan sin escáner, pero su código siempre se puede guardar en el campo «Recibo electrónico (URL o código)».
+
+## Importar extracto {#statement}
+
+Un extracto bancario en archivo — CSV, XLSX u OFX — completa el presupuesto con lo que olvidaste registrar y marca lo que ya está registrado. Lo nuevo llega a la «Bandeja» y espera a que lo ordenes.
+
+*pantalla de la cuenta → «⋮» → «Importar y exportar» → «Importar extracto» o «Ajustes» → «Importar y exportar» → «Importar extracto»*
+
+### Para qué {#statement-why}
+
+Lo más cómodo es registrar una transacción en el momento, en la caja. Pero algo se escapa: una suscripción, una comisión, un café con tarjeta. Una vez a la semana o al mes, el extracto del banco encuentra lo olvidado y muestra dónde tu importe y el del banco no coinciden.
+
+La app no registra nada a tus espaldas. Las transacciones nuevas llegan a la «Bandeja» sin categoría, y tú las ordenas con un solo formulario.
+
+### Dónde empezar {#statement-where}
+
+- En la pantalla de una cuenta: «⋮» → «Importar y exportar» → «Importar extracto», justo debajo de «Conciliación del saldo». El extracto va a esta cuenta.
+- «Ajustes» → sección «Datos» → «Importar y exportar» → «Importar extracto». Primero la app pregunta la «Cuenta del extracto».
+
+El extracto necesita la «Bandeja»: allí llegan las transacciones nuevas. Si está desactivada, la app pregunta «¿Activar «Bandeja»?». Sin ella el extracto no se puede importar. Más sobre la «Bandeja» — en el artículo [«Formulario de la transacción»](#entry-inbox).
+
+### Qué archivos {#statement-files}
+
+| Archivo | Qué hace falta |
+|---|---|
+| CSV | Indicar las columnas una vez — [más abajo](#statement-columns). |
+| XLSX | Igual que CSV. |
+| OFX, QFX | Nada: en el archivo todo está etiquetado. |
+
+Casi todos los bancos dan el extracto en archivo: en la web o la app del banco busca *Extracto*, *Exportar* o *Descargar*, en formato CSV o Excel.
+
+*Por qué no PDF:*
+Un PDF es la imagen de una página para una persona: no tiene columnas, y cada banco lo compone a su manera. No se puede leer de forma fiable, y un importe erróneo es peor que no importar. Si tu banco solo da PDF, busca en su web una exportación a CSV o Excel — a menudo existe, solo que más adentro del menú.
+
+### Columnas {#statement-columns}
+
+CSV y XLSX son tablas simples, y cada banco llama a sus columnas a su manera. Por eso, para cada cuenta la app pregunta una vez qué hay dónde, en la pantalla «Columnas del extracto».
+
+1. Arriba — una transacción del archivo, tal como la verá la app. Las flechas «‹ ›» pasan las transacciones: revisa dos o tres.
+2. Debajo — los campos: fecha, importe, descripción. Cada uno tiene elegida una columna del archivo, por ejemplo «Columna 3», y al lado su valor en esta transacción.
+3. No es la correcta — toca el campo y elige otra columna. Para una columna que el archivo no tiene — «Vacío — no tomar del archivo».
+4. «Las columnas se recordarán para esta cuenta»: la próxima vez esta pantalla no aparecerá.
+
+Los bancos escriben el importe de tres maneras — elige la tuya:
+
+| Manera | Cómo se ve en el archivo |
+|---|---|
+| «Una columna con signo» | −250,00 es un gasto, 1.000,00 un ingreso. |
+| «Entradas y salidas en dos columnas» | Los ingresos en una columna, los gastos en otra. |
+| «Sin signo: la dirección se indica con una palabra» | El importe no lleva menos, y al lado hay una palabra: *cargo* y *abono*, *débito* y *crédito*. En «Palabras que indican una entrada» marca las palabras de ingreso — todo lo demás será gasto. |
+
+La fecha la reconoce la app sola. Si el día y el mes se cruzaron, corrige el orden en «Formato». Símbolos raros en lugar de texto — cambia la «Codificación».
+
+### Qué muestra la app {#statement-result}
+
+Antes de importar, la pantalla «Extracto» reparte el archivo en partes. Todavía no se guarda nada.
+
+| Parte | Qué es |
+|---|---|
+| «Nuevas — a «Bandeja»» | Estas transacciones no están en el presupuesto. Irán a la «Bandeja». |
+| «Ya registradas» | Se encontró tu transacción con el mismo importe y una fecha cercana. La app la marca como confirmada por el banco. No se añade otra. |
+| «El importe no coincide» | Se encontró la transacción, pero el importe es otro. Los importes nunca cambian solos. «Corregir a …» pone el importe del banco. «Mantener la mía» deja el tuyo y pone el candado: después, los extractos ya no tocan esa transacción. Un extracto nunca cambia una transacción conciliada. |
+| «Importadas antes» | Estas filas del extracto ya se importaron. Se omiten. |
+
+Abajo — «Importar».
+
+*Coincidencia de fecha:*
+El banco asienta una transacción uno o dos días después de que la registraras. Así que la misma transacción es la misma cuenta, el mismo importe y una fecha cercana. Cuán cercana se elige en «Coincidencia de fecha»: «el mismo día», ±1, ±3 (por defecto) o ±5 días. La app escribe la regla con palabras justo encima de la lista «Ya registradas».
+
+### Ordenar {#statement-sort}
+
+Las transacciones nuevas esperan en la «Bandeja» con la marca «Ordenar». Se ordenan en el mismo formulario que al registrar: revisa la categoría, el beneficiario y la cuenta, toca «Guardar» — se abre la siguiente.
+
+- **El texto del banco** (*PAGO CON TARJETA… TIENDA 1234*) va a la «Nota»: suele llevar un número de tienda o de terminal, y no conviene que sea el beneficiario.
+- **Beneficiario.** Si ya ordenaste el mismo texto del banco, la app pone el mismo beneficiario. Si no — elígelo al ordenar, y la próxima vez se pondrá solo.
+- **La categoría** se pone según el beneficiario — la que más usas.
+
+### Importar de nuevo {#statement-again}
+
+Importa extractos que se solapen sin miedo a duplicados: cada fila del extracto se recuerda, y la segunda importación la omite. Tus otros dispositivos también lo saben — el número de fila viaja con la sincronización.
+
+Después de importar es buen momento para una [conciliación del saldo](#accounts-reconcile): el saldo en la app y en el banco debe coincidir.
+
+### ¿Tu banco tiene API? {#statement-api}
+
+Algunos bancos dan el extracto no en archivo, sino directamente — mediante una API abierta con un token personal. Entonces las transacciones se importan sin archivos, con un solo botón.
+
+Si tu banco lo permite, escríbenos su nombre y un enlace a la documentación de la API: a support@envelopesbudget.org o en el «Chat de Telegram» («Ajustes», sección «Ayuda y contacto»). Cuantas más personas pidan un banco, antes llegará.
 
 ## Widgets y accesos directos {#widgets}
 
@@ -3928,7 +4163,7 @@ Los gastos se cuentan después de los reembolsos. Si el beneficiario sobre todo 
 A qué fue el dinero de este beneficiario. Aparece cuando hay dos categorías o más.
 
 *Cómo funciona:*
-En la captura, Netflix tiene dos categorías: el internet de casa en «Teléfono e internet» y la suscripción en «Suscripciones».
+En la captura, Netflix tiene dos categorías: el internet de casa en «Telefonía» y la suscripción en «Suscripciones».
 
 (I)
 #### Transacciones
@@ -3956,7 +4191,7 @@ La lupa y «⋮» de la cabecera también están en esta pestaña: buscar una et
 
 Todo lo que pasó bajo una etiqueta: cuánto, en qué y cuándo. Aquí también se configura la «Liquidación».
 
-[Pantalla de la etiqueta a medias: 10 de noviembre, 2 transacciones, cobrar 43, 50 % saldado, Gastado 86, Recibido 43, Por categoría, transacciones]
+[Pantalla de la etiqueta a medias: 10 de diciembre, 2 transacciones, cobrar 43, 50 % saldado, Gastado 86, Recibido 43, Por categoría, transacciones]
 
 (J)
 #### Plazo y transacciones
@@ -4004,7 +4239,7 @@ El nombre nuevo aparece en todas las transacciones con la etiqueta. La app no ac
 (P)
 #### Mostrar en «Mis etiquetas»
 
-Añade la etiqueta al bloque «Mis etiquetas» de «Resumen». Hay cuatro sitios; cuando están llenos, el punto está en gris y dice por qué: «Mis etiquetas ya tiene 4».
+Añade la etiqueta al bloque «Mis etiquetas» de «Resumen». Hay cuatro sitios; cuando están llenos, el punto está en gris y dice por qué: «Ya tienes 4 etiquetas en «Mis etiquetas»».
 
 (Q)
 #### Liquidación
@@ -4178,7 +4413,7 @@ Arriba en «Resumen» aparece un aviso: «Pagos programados: 2 esperando confirm
 
 [Pantalla de confirmación: tarjetas Empresa +1.400 y Casero −1.200, cada una con su fecha de registro y flechas, Omitir, Editar, Confirmar]
 
-[La misma tarjeta con la fecha movida un día: rótulos desplazado y restablecer]
+[La misma tarjeta con la fecha movida un día: rótulos desplazado y Restablecer]
 
 (A)
 ##### La tarjeta del pago
@@ -4188,7 +4423,7 @@ Quién, cuánto, categoría, cuenta y frecuencia. El vencimiento más antiguo, a
 (B)
 ##### Fecha de registro
 
-Empieza siendo la fecha de vencimiento. «‹ ›» la mueven un día antes o después, y tocar la fecha abre un calendario: un mes hacia cada lado. Una vez movida, junto a ella aparecen «desplazado» y «restablecer» (segunda captura); «restablecer» devuelve la fecha de vencimiento.
+Empieza siendo la fecha de vencimiento. «‹ ›» la mueven un día antes o después, y tocar la fecha abre un calendario: un mes hacia cada lado. Una vez movida, junto a ella aparecen «desplazado» y «Restablecer» (segunda captura); «Restablecer» devuelve la fecha de vencimiento.
 
 (C)
 ##### «Confirmar»
@@ -4269,6 +4504,35 @@ La app te recuerda un vencimiento con una notificación: «Hoy: …», «Mañana
 **«Objetivos»**: si una categoría tiene un pago programado, la tarjeta del objetivo sugiere «Del pago programado: …». Más en el artículo [«Objetivos»](#goals-new).
 
 **Resumen semanal**: si está activado, incluye los próximos pagos programados. Más en [«Ajustes» → «Recordatorios»](#settings-reminders).
+
+## Informe de la semana {#weekly}
+
+Una vez por semana, un resumen como notificación — y al tocarlo, un informe: qué entró y salió, en qué se fue lo más, compras grandes, pagos programados y qué viene la próxima semana.
+
+*la notificación «Resumen semanal» o «Ajustes» → «Recordatorios» → «Último informe»*
+
+### Activarlo {#weekly-on}
+
+«Ajustes» → «Recordatorios» → sección «Resumen semanal» → «Enviar un resumen». El resumen llega el último día de la semana, a la hora elegida ahí. Qué día es el último lo decide el inicio de semana: una semana que empieza el lunes termina el domingo.
+
+### Qué contiene {#weekly-inside}
+
+- «Total de la semana» — qué entró, qué se gastó y el neto.
+- «Adónde fue el dinero» — las categorías de la semana, cada una con su parte del gasto.
+- «Gastos grandes» — las compras más grandes de la semana.
+- «Pagos programados de la semana» — qué pagos programados se registraron y cuáles no.
+- «Presupuesto ahora» — cuánto queda sin asignar, dónde hubo sobregasto y qué se está acabando.
+- La próxima semana — gastos previstos y objetivos con fecha.
+
+Las filas no abren nada: es un informe, no una pantalla para editar.
+
+### Frente a la semana pasada {#weekly-compare}
+
+Bajo el título: «En comparación con la semana pasada». Gastos y categorías dicen cuánto más o menos, también con color: más en rojizo, menos en verdoso. Ingresos y neto muestran el importe de la semana pasada.
+
+### Sin notificación {#weekly-last}
+
+¿Descartaste la notificación o el resumen está apagado? «Ajustes» → «Recordatorios» → «Último informe» abre la última semana terminada.
 
 ## Pantallas y dispositivos {#devices}
 
@@ -4378,6 +4642,8 @@ El presupuesto vive en tu teléfono. Esta sección de los ajustes responde a tre
 1. [Conecta una nube](#sync-auth): Google Drive, Dropbox o WebDAV (Nextcloud, ownCloud, pCloud, tu propio servidor).
 2. [Pon una contraseña](#sync-password) si no quieres que nadie más pueda leer tus datos en la nube. Apúntala.
 3. Ya está. La sincronización y las copias funcionan solas a partir de ahí: cada vez que abres la app.
+
+**Sin nube, las copias se quedan en el mismo teléfono.** La aplicación hace copias también sin nube, pero las guarda en la memoria del teléfono, junto al presupuesto. Si pierdes el teléfono, pierdes el presupuesto, las copias y las fotos de los recibos. Para usar la aplicación por completo y conservar las copias, necesitas una nube.
 
 ### Autorización: conectar una nube {#sync-auth}
 
@@ -4498,7 +4764,11 @@ Los cambios de otro dispositivo que todavía no habían llegado a este quedan so
 
 **«Fotos de la nube sin descifrar: N»**: los datos llegaron, pero las fotos no: están cifradas con una contraseña que aquí no está puesta o es distinta. Pon la misma contraseña que en el otro dispositivo: las fotos llegan en la siguiente sincronización.
 
-**«Conflicto»**: el mismo registro se cambió en dos dispositivos. La tarjeta muestra en qué se diferencian las versiones: «Conservar» se queda con la versión de este dispositivo; «Tomar», con la de la nube.
+**«Fotos no enviadas a la nube: N»**: la sincronización terminó, pero parte de las fotos y PDF no se envió. La aplicación lo intenta de nuevo en la próxima sincronización; hasta entonces esos archivos solo están en este dispositivo.
+
+**«Fotos y PDF solo en este dispositivo: N»**: en Resumen, cuando hay una nube conectada pero «Sincronizar fotos» y «Copia automática a la nube desde este dispositivo» están desactivados. Esos archivos no están ni en la nube ni en una copia en la nube. «Sincronizar fotos» los envía al momento. «Entendido» muestra un último aviso; tras el segundo «Entendido» la aplicación no volverá a recordarlo.
+
+**«Conflicto»**: el mismo registro se cambió en dos dispositivos. La tarjeta muestra en qué se diferencian las versiones y dos botones: «Conservar la versión local» y «Usar la versión de la nube».
 
 **«Filas de la nube no aceptadas: N»**: la sincronización se hizo y el resto de los datos llegó, pero algunas filas de la nube no se pudieron aplicar. Esto no se arregla desde la app: envíanos el registro de eventos («Ajustes → Acerca de → Registro de eventos»).
 
@@ -4572,7 +4842,7 @@ Antes de restaurar, la app hace una copia manual normal de lo que tienes ahora; 
 
 Una copia se restaura para deshacerse de los últimos cambios: borraste la cuenta equivocada, importaste el archivo equivocado. Pero la restauración cambia el presupuesto solo en este teléfono. En la nube queda el presupuesto con esos mismos cambios, y la sincronización junta el teléfono y la nube, y gana el cambio más reciente: todo lo que querías quitar volvería de la nube en medio minuto.
 
-Por eso, si hay una nube conectada, justo después de restaurar la app pregunta «¿Reemplazar la nube con esta copia?».
+Por eso, si hay una nube conectada, justo después de restaurar la app pregunta «¿Reemplazar los datos del presupuesto en la nube con esta copia de seguridad?».
 
 - «Reemplazar»: la nube recibe el presupuesto restaurado. La app guarda el archivo actual de la nube junto a las copias: si cambias de idea, se puede restaurar.
 - «Mantener la nube»: la nube queda como está y la próxima sincronización trae sus datos de vuelta. Sirve si restauraste la copia solo para mirar.
@@ -4681,9 +4951,9 @@ Un teléfono nuevo, una reinstalación o un segundo dispositivo. El presupuesto 
 *Cómo funciona:*
 ¿No hay lista, o tu presupuesto no está en ella? Toca «Escribir el nombre a mano» y escribe el nombre exactamente como se llama en el primer dispositivo: el nombre del presupuesto es la dirección de su carpeta en la nube. Las mayúsculas no importan. El nombre se ve en la cabecera de «Resumen» del primer dispositivo.
 
-Si este dispositivo ya tiene datos, la app vuelve a preguntar: «¿Reemplazar los datos por los de la nube?»: todo lo que no está en la nube se pierde.
+Si este dispositivo ya tiene datos, la app vuelve a preguntar: «¿Reemplazar los datos del presupuesto en este dispositivo con la copia de la nube?»: todo lo que no está en la nube se pierde.
 
-**Contraseña**: si en el primer dispositivo hay una contraseña puesta, pon aquí la misma. Sin ella, la sincronización se para, y las fotos de los recibos llegan pero no se abren.
+**Contraseña**: si en el primer dispositivo hay una contraseña puesta, pon aquí la misma. Sin ella, el presupuesto no se carga desde la nube y la sincronización se para.
 
 ### Transferencia local: sin nube {#sync-local}
 
@@ -4748,6 +5018,12 @@ Las listas del presupuesto y el intercambio de datos con otros programas.
 
 **Beneficiarios y Etiquetas**: listas que se llenan solas a medida que apuntas transacciones. Todo sobre ellas, en el artículo [«Beneficiarios y etiquetas»](#payees-tags).
 
+**Bandeja**: en la caja, solo el importe; la cuenta y la categoría las eliges después. Cómo funciona, en el artículo [«Formulario de la transacción»](#entry). **Recién instalada la app:** desactivado.
+
+#### La pantalla «Importar y exportar» {#settings-import-export}
+
+Una pantalla propia con dos secciones: «Exportar» e «Importar».
+
 **Exportar a CSV**: todas las transacciones del presupuesto actual como archivo de hoja de cálculo, para abrir en Excel o en Google Sheets.
 
 *Más:*
@@ -4755,9 +5031,9 @@ El archivo tiene todo lo que tiene una transacción: fecha, cuenta, beneficiario
 
 Los nombres de las columnas están en inglés (`date`, `amount`, `tags`…) y no dependen del idioma de la app: así las fórmulas y las tablas dinámicas no se rompen si cambias de idioma. Los números del archivo son siempre los reales, aunque «Ocultar importes» esté activado. El separador de campos sigue el formato de los números, para que la tabla se abra en columnas y no en una sola línea.
 
-**Importar desde YNAB**: traer un presupuesto de YNAB 4 (un archivo .y4backup) o de YNAB web (una exportación .zip): cuentas, categorías y todo el historial. Después de importar, un glosario muestra cómo se llama aquí cada término de YNAB.
+**Importar desde CSV, QIF y copia de Family 13** — pasar a un presupuesto nuevo el historial de otra app: Wallet (BudgetBakers), Family 13, Quicken, GnuCash, o el archivo de «Exportar a CSV» de esta app. Paso a paso, con capturas: [«Venir de otra app»](#migrate).
 
-**Bandeja**: en la caja, solo el importe; la cuenta y la categoría las eliges después. Cómo funciona, en el artículo [«Formulario de la transacción»](#entry). **Recién instalada la app:** desactivado.
+**Importar desde YNAB**: traer un presupuesto de YNAB 4 (un archivo .y4backup) o de YNAB web (una exportación .zip): cuentas, categorías y todo el historial. Después de importar, un glosario muestra cómo se llama aquí cada término de YNAB.
 
 ### Sincronización {#settings-s-sync}
 
@@ -4836,7 +5112,7 @@ Dos pantallas: el idioma con los formatos, y todo el aspecto de la app.
 
 **Formato de importes**: los separadores de miles y de decimales, a qué lado va el símbolo de la moneda. Por defecto, como es habitual en el idioma elegido: «1.234.567,89 €».
 
-**Introducción del importe**: «Con coma» o «Desde los céntimos, como un datáfono» (1-2-5-0 significa 12,50). **Recién instalada la app:** con coma.
+**Introducción del importe**: «Con separador decimal» o «Desde los céntimos, como un datáfono» (1-2-5-0 significa 12,50). **Recién instalada la app:** con coma.
 
 **Teclado del importe**: «Para la mano derecha»: las cifras a la derecha y los operadores a la izquierda; «Para la mano izquierda», al revés. **Recién instalada la app:** para la mano derecha.
 
@@ -4934,4 +5210,4 @@ Una fila, y detrás una pantalla con la versión, los documentos y los puntos de
 **Restablecer todos los datos**: eliminar todas las cuentas, categorías, transacciones, pagos programados y objetivos. La app vuelve a preguntar: «¿Restablecer todos los datos?». No se puede deshacer.
 
 *Más:*
-Si la sincronización está conectada, los datos vuelven desde la nube en la siguiente sincronización. Para eliminarlos del todo, desconecta la nube o borra en ella el archivo de sincronización. Antes de restablecer, haz una copia en «Copias de seguridad».
+Si la sincronización está conectada, los datos vuelven desde la nube en la siguiente sincronización. Para que no vuelvan, desconecta la nube o borra en ella el archivo de sincronización. Desconectar no borra nada: los datos y las copias siguen en la nube. Antes de restablecer, haz una copia en «Copias de seguridad».

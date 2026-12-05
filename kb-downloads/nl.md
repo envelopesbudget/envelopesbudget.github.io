@@ -86,7 +86,7 @@ De enveloppenmethode in tien minuten: waar het geld binnenkomt, hoe je het verde
 
 ### Enveloppen: het grote idee {#start-idea}
 
-Stel je voor dat je je salaris contant opneemt en verdeelt over enveloppen: “Boodschappen”, “Nutsvoorzieningen”, “Vakantie”. Als je boodschappen doet, pak je alleen geld uit die envelop. Een lege envelop betekent: daar is geen geld meer voor. De app doet precies dit, alleen zonder papier.
+Stel je voor dat je je salaris contant opneemt en verdeelt over enveloppen: “Boodschappen”, “Energie”, “Vakantie”. Als je boodschappen doet, pak je alleen geld uit die envelop. Een lege envelop betekent: daar is geen geld meer voor. De app doet precies dit, alleen zonder papier.
 
 (1)
 ##### Geld op je rekeningen
@@ -105,7 +105,7 @@ Contant — € 200
 
 Boodschappen — € 550
 
-Nutsvoorzieningen — € 170
+Energie — € 170
 
 …enzovoort, tot het op 0 staat
 
@@ -139,7 +139,7 @@ Het is half de maand en er staat € 1.400 op de betaalrekening. Je wilt een kop
 *Hoe het werkt:*
 **Uitgaven bijhouden** ziet € 1.400 en zegt: “ga je gang”. Maar over een week moet de huur betaald worden — € 800, plus nutsvoorzieningen en boodschappen tot de salarisdag. De koptelefoon is gekocht, en de huur schiet tekort.
 
-**Enveloppen** zien dezelfde € 1.400, maar verdeeld: “Huur” — € 800, “Nutsvoorzieningen” — € 170, “Boodschappen” — € 260, “Uitgaan en hobby's” — € 170. Er is € 170 vrij voor een koptelefoon. Wil je hem nu kopen? Beslis dan uit welke envelop de ontbrekende € 110 komt. Jij neemt de beslissing, en je neemt hem vóór het kopen, niet erna.
+**Enveloppen** zien dezelfde € 1.400, maar verdeeld: “Huur” — € 800, “Energie” — € 170, “Boodschappen” — € 260, “Vrije tijd” — € 170. Er is € 170 vrij voor een koptelefoon. Wil je hem nu kopen? Beslis dan uit welke envelop de ontbrekende € 110 komt. Jij neemt de beslissing, en je neemt hem vóór het kopen, niet erna.
 
 (?)
 #### Dus wordt er hier ook bijgehouden?
@@ -161,17 +161,17 @@ In de spiegel kijken is nuttig: je ziet waar je vandaan komt. Maar alleen het st
 
 Draai je telefoon op zijn kant — het scherm “Budget” wordt een tabel, en de drie getallen van de envelop staan gewoon in de kolomkoppen.
 
-[Budget liggend: kolommen Categorie, Gepland, Uitgegeven, Beschikbaar; Nutsvoorzieningen 100, −92,74, 29,44]
+[Budget liggend: kolommen Categorie, Gepland, Uitgegeven, Beschikbaar; Energie 100, −92,74, 29,44]
 Telefoon op zijn kant: hetzelfde “Budget” als tabel. In de gewone weergave is “Beschikbaar” het bedrag rechts van de categorie, en “… van … uitgegeven” de regel onder de balk.
 
-1. **“Gepland”** — hoeveel je deze maand in de envelop stopt. Het is een beslissing: “€ 100 voor nutsvoorzieningen in november”.
+1. **“Gepland”** — hoeveel je deze maand in de envelop stopt. Het is een beslissing: “€ 100 voor nutsvoorzieningen in december”.
 
 2. **“Uitgegeven”** — hoeveel er al uit de envelop is gegaan: alle uitgaven in deze categorie deze maand, met een minteken. Een terugbetaling voor een geretourneerd artikel maakt dit getal kleiner.
 
 3. **“Beschikbaar”** — hoeveel je nog kunt uitgeven: overgedragen van vorige maand + gepland − uitgegeven.
 
    *Hoe het werkt:*
-   Op de schermafbeelding staat bij “Nutsvoorzieningen” gepland 100, uitgegeven 92,74 — dus je zou denken dat er 7,26 over is. Maar er is 29,44 beschikbaar: € 22,18 werd in oktober niet uitgegeven en ging mee naar november. Zo groeit een envelop.
+   Op de schermafbeelding staat bij “Energie” gepland 100, uitgegeven 92,74 — dus je zou denken dat er 7,26 over is. Maar er is 29,44 beschikbaar: € 22,18 werd in november niet uitgegeven en ging mee naar december. Zo groeit een envelop.
 
    Een groene chip betekent dat er geld in de envelop zit, een grijze nul dat hij leeg is, en rood een min: je gaf meer uit dan er was.
 
@@ -185,7 +185,7 @@ Hoe het er op het scherm uitziet en waar je op tikt, staat in het artikel [“Bu
 Je salaris komt niet vanzelf in een envelop terecht: het gaat naar “niet toegewezen”, en jij verdeelt het.
 
 *Hoe het werkt:*
-In het transactieformulier wordt inkomen standaard geboekt op “Inkomsten voor november” — dus bij het “niet toegewezen” van deze maand. Je kunt ook “Inkomsten voor december” kiezen — zie het onderdeel [“Leeftijd van het geld in detail”](#overview) van het artikel “Overzicht”.
+In het transactieformulier wordt inkomen standaard geboekt op “Inkomsten voor december” — dus bij het “niet toegewezen” van deze maand. Je kunt ook “Inkomsten voor januari” kiezen — zie het onderdeel [“Leeftijd van het geld in detail”](#overview) van het artikel “Overzicht”.
 
 (↺)
 #### Een terugbetaling gaat terug naar de envelop
@@ -245,7 +245,7 @@ Je kocht voor € 35 boodschappen met de creditcard — de envelop “Boodschapp
 (2)
 #### Geld voor de aflossing zet zichzelf opzij
 
-De app schuift deze € 35 naar de groep “Kaartbetalingen”, naar de categorie van je creditcard.
+De app schuift deze € 35 naar de groep “Creditcardaflossingen”, naar de categorie van je creditcard.
 
 *Hoe het werkt:*
 Zo ligt het geld voor het aflossen op de betaaldatum al apart, en kun je het niet per ongeluk uitgeven. Zelf hoef je niets opzij te zetten.
@@ -398,10 +398,10 @@ Bedenk een eigen naam: “Gezin”, “Persoonlijk”. Laat je het veld leeg, da
 (•)
 #### Stap 3. Waar je geld staat
 
-Voeg elke plek toe waar je geld hebt, met het saldo van vandaag: je portemonnee, passen bij elke bank, een creditcard, spaargeld.
+Voeg elke plek toe waar je geld hebt, met het saldo van vandaag: je portemonnee, rekeningen bij elke bank, een creditcard, spaargeld.
 
 *Hoe het werkt:*
-Laat je ook maar één pas weg, dan klopt het budget niet met wat je echt hebt. Tik op “+” naast een passend sjabloon — het blad voor een nieuwe rekening opent met het type al gekozen. Het saldo van de rekening gaat meteen naar “niet toegewezen” — op de schermafbeelding brachten twee rekeningen € 1.900 binnen. Meer over rekeningen in het artikel [“Saldo's”](#accounts).
+Laat je ook maar één rekening weg, dan klopt het budget niet met wat je echt hebt. Tik op “+” naast een passend sjabloon — het blad voor een nieuwe rekening opent met het type al gekozen. Het saldo van de rekening gaat meteen naar “niet toegewezen” — op de schermafbeelding brachten twee rekeningen € 1.900 binnen. Meer over rekeningen in het artikel [“Saldo's”](#accounts).
 
 [Stap 4. Je categorieën]
 
@@ -445,7 +445,7 @@ Bovenaan “Overzicht” verschijnt een lijstkaart. Daarin staat wat het budget 
 [Overzicht met de kaart Eerste stappen: 3 van 6, Geld toegewezen uitgeklapt, 1.900 niet toegewezen, knop Naar budget]
 
 1. **Contant geld in je portemonnee** — Je portemonnee als aparte rekening. Contant geld raakt als eerste zoek: zonder eigen rekening loopt het budget al bij de allereerste aankoop weg van het geld in je handen. Geen contant geld? — “Geen contant geld”.
-2. **Kaarten van alle banken** — Alle passen en rekeningen zijn toegevoegd. Deed je dat in de wizard, dan is het punt al afgevinkt.
+2. **Je bankrekeningen** — Elke bankrekening is één keer toegevoegd. Passen die aan dezelfde rekening zijn gekoppeld, delen het saldo. Deed je dat in de wizard, dan is het punt al afgevinkt.
 3. **Categorieën op maat** — De categorielijst is aangepast. Ging je door de stap met categorieën — dan is hij afgevinkt. De knop opent hetzelfde scherm als in de wizard. Een categorie die al transacties heeft, wordt door het kruisje niet verwijderd maar verborgen: de transacties blijven waar ze zijn.
 4. **Geld toegewezen** — “Niet toegewezen” staat op nul. Tot die tijd toont het punt hoeveel er nog over is en brengt het je naar “Budget”.
 5. **Eerste transactie** — Je hebt je eerste aankoop vastgelegd — het budget is tot leven gekomen. De knop opent het formulier.
@@ -464,7 +464,7 @@ Het eerste onafgeronde — of het punt waarop je tikte. Het zegt wat je moet doe
 (3)
 #### De hoofdknop is een deur
 
-Hij brengt je rechtstreeks naar waar het punt gedaan wordt: het rekeningformulier, “Budget”, het transactieformulier, inloggen bij de cloud. Soms staat er een tweede naast — jouw antwoord: “Geen contant geld”, “Allemaal toegevoegd”, “Zo laten”.
+Hij brengt je rechtstreeks naar waar het punt gedaan wordt: het rekeningformulier, “Budget”, het transactieformulier, inloggen bij de cloud. Soms staat er een tweede naast — jouw antwoord: “Geen contant geld”, “Alle rekeningen toegevoegd”, “Zo laten”.
 
 (⋮)
 #### De lijst verbergen
@@ -483,6 +483,129 @@ Stapte je over van YNAB, dan is de lijst anders: rekeningsaldi afstemmen met de 
 3. **Een envelop werd rood — schuif geld over** uit een andere. Dat is normaal: de eerste maand laat altijd zien wat je onderschatte.
 4. **Stem één keer per week je rekeningen af** met de bank — menu van de rekening, “Saldo afstemmen” (artikel [“Saldo's”](#accounts)).
 5. **Kijk aan het eind van de maand naar “Overzicht”**: “Waar het geld heen ging”, “Uitgaven deze maand”. Volgende maand wijs je toe op basis van ervaring.
+
+## Overstappen van een andere app {#migrate}
+
+Neem je geschiedenis mee: rekeningen, categorieën, overboekingen en alle transacties — uit Wallet, Family 13, Quicken, GnuCash en YNAB. Hoe je het budget voorbereidt, stap voor stap overzet en wat je doet als je app niet in de lijst staat.
+
+*“Instellingen” → “Gegevens” → “Importeren en exporteren”*
+
+### Wat je kunt overzetten {#migrate-formats}
+
+| Waarvandaan | Welk bestand |
+|---|---|
+| Wallet (BudgetBakers) | CSV-export. Vink bij het exporteren “Include account transfers” aan — anders komen overboekingen tussen rekeningen niet mee. Dit bestand heeft geen rekeningsaldi: die vul je zelf in. |
+| Family 13 | Back-up, een `.fbf`-bestand. Verborgen rekeningen blijven verborgen. Back-ups van Family 12 en ouder zijn niet te lezen. |
+| Quicken, GnuCash, Moneydance en andere | QIF-bestand. QIF kent geen valuta — rekeningen krijgen de valuta van het budget. |
+| YNAB 4 en web-YNAB | Met een eigen optie — [verderop](#migrate-ynab). |
+| Deze app | Het bestand uit “Exporteren naar CSV”: alles zoals het was, met overboekingen, splitsingen en tags. |
+
+Een bankafschrift is iets anders: het vult de geschiedenis van één rekening aan en zet geen budget over. Zie [Afschrift importeren](#statement).
+
+### Een categorie is een envelop {#migrate-envelopes}
+
+De meeste geldapps houden bij waar het geld **naartoe ging**. Ze hebben soms honderd categorieën, en dat is geen probleem: die zijn er voor het rapport. Hier is een categorie een envelop: je zet er **vooraf** geld in opzij voor uitgaven. Elke maand verdeel je je inkomen over de enveloppen. Honderd enveloppen zijn honderd beslissingen per maand.
+
+Bereid het budget daarom voor de overstap voor:
+
+- **15–25 enveloppen zijn meestal genoeg.** Denk aan waarvoor je geld opzijzet, niet aan hoe je uitgaven in een rapport wilt zien.
+- **Meerdere categorieën uit het bestand kunnen in één envelop.** *Café*, *Restaurants* en *Koffie onderweg* zijn vrijwel zeker één envelop, *Uit eten*. Samenvoegen doe je in de stap “Categorieën” — [verderop](#migrate-how).
+- **Houd de oude app nog een maand of twee.** Vergelijk er de saldi mee en zoek er oude transacties in als iets niet klopt.
+
+Is de overstap rommelig geworden, begin dan opnieuw: een nieuw budget, de huidige rekeningsaldi — en alleen nieuwe transacties. De geschiedenis blijft in de oude app.
+
+### Stap voor stap {#migrate-how}
+
+#### 1. “Importeren en exporteren”
+
+“Instellingen” → onderdeel “Gegevens” → “Importeren en exporteren”.
+
+[Scherm Importeren en exporteren: Exporteren naar CSV, Importeren uit CSV, QIF en Family 13-back-up, Importeren uit YNAB, Kennisbank]
+
+(1)
+**“Importeren uit CSV, QIF en Family 13-back-up”** — Wallet, Family 13, QIF en het bestand van deze app. Tik erop en kies het bestand. De app herkent zelf wat voor bestand het is.
+
+(2)
+**“Importeren uit YNAB”** — YNAB 4 en web-YNAB, [verderop](#migrate-ynab).
+
+(3)
+**“Kennisbank”** — dit artikel.
+
+#### 2. “Wat er in het bestand zit”
+
+De app leest het bestand en laat zien wat erin zit. Er is nog niets opgeslagen.
+
+[Blad Wat er in het bestand zit: rekeningen, transacties, budgetmaanden, toelichting over enveloppen met link Kennisbank, rekeningen met hun type]
+
+(1)
+**Overzicht** — hoeveel rekeningen en transacties, en van welke data.
+
+(2)
+**“Kennisbank”** — precies het onderdeel [“Een categorie is een envelop”](#migrate-envelopes). De link staat er bij bestanden uit andere apps.
+
+(3)
+**Rekeningen** — elk met het type dat de app voorstelt. Klopt het niet, kies dan een ander: “Contant”, “Bankrekening”, “Creditcard” enzovoort. Een Wallet-bestand heeft geen saldi: tik op een rekening en vul het huidige saldo in. Een saldo dat je niet invult, is gelijk aan de som van de transacties in het bestand.
+
+Daaronder staat wat het bestand niet heeft. Tik op “Volgende”. Is het geopende budget niet leeg, dan stelt de app voor een nieuw te maken: een overstap komt alleen in een nieuw budget.
+
+#### 3. “Je categorieën”
+
+Stel de groepen en categorieën van het nieuwe budget samen — de enveloppen zelf.
+
+[Scherm Je categorieën: uitgavengroepen, categorieën met kruisjes, Categorie toevoegen, knop Volgende]
+
+De app stelt zijn standaardlijst voor. Tik op een categorie om haar te hernoemen, haal een overbodige weg met het kruisje — of een hele groep. “Categorie toevoegen” staat in elke groep, een nieuwe groep onderaan. Tik daarna op “Volgende”.
+
+#### 4. “Categorieën”: waar de transacties heen gaan
+
+Hier krijgt elke categorie uit het bestand haar envelop.
+
+[Blad Categorieën: categorieën uit het bestand en onder elk de budgetcategorie, Groepen en categorieën bewerken, knop Importeren]
+
+(1)
+**Categorie uit het bestand** — links de naam uit het bestand, eronder waar haar transacties heen gaan. Rechts het totaal en het aantal transacties. “Cadeaus · nieuw” betekent: die categorie heb je niet, de app maakt haar aan. Tik op de regel om een andere categorie te kiezen.
+
+(2)
+**“Groepen en categorieën bewerken”** — terug naar de stap “Je categorieën”.
+
+(3)
+**“Importeren”** — als alle regels verdeeld zijn. In voorbije maanden wordt “Gepland” gelijk aan het uitgegeven bedrag; de huidige maand verdeel je zelf.
+
+Om meerdere categorieën uit het bestand in één envelop te zetten, kies je voor allemaal dezelfde categorie.
+
+#### 5. Categorie kiezen
+
+Tikken op een regel opent de categoriekeuze. In het zoekveld staat al de naam uit het bestand.
+
+[Categoriekeuze: zoekveld met de naam uit het bestand, gevonden vergelijkbare categorieën, daaronder aanmaken in groep en de lijst met groepen]
+
+(1)
+**Zoeken** — de categorienaam uit het bestand. Vergelijkbare budgetcategorieën staan in de lijst. Wis of vul letters aan om een andere te vinden.
+
+(2)
+**““Cadeaus” aanmaken in groep”** — bestaat die categorie niet, maak haar dan meteen in de juiste groep aan.
+
+Heeft het bestand meer dan twee niveaus (Family, QIF), dan komen de extra niveaus met `·` in de categorienaam. Die breng je het best meteen onder bij je eigen categorieën: later moet je ze via een filter verplaatsen.
+
+### Uit YNAB {#migrate-ynab}
+
+“Importeren uit YNAB” zet een budget over uit YNAB 4 (bestand `.y4backup`) of uit web-YNAB (export `.zip`): rekeningen, categorieën, het plan per maand en de hele geschiedenis. YNAB-categorieën zijn al enveloppen, er valt niets te verdelen. Na de import toont de app een woordenlijstje: hoe elk YNAB-woord hier heet.
+
+Je kunt ook met YNAB beginnen in de wizard bij de eerste start — de deur “Ik stap over van YNAB”; meer in [“Eerste stappen”](#first-steps).
+
+### Wat niet meekomt {#migrate-missing}
+
+Deze bestanden hebben geen doelen, geplande betalingen of bonfoto’s. QIF-beleggingsrekeningen worden overgeslagen. Uit een Family-back-up komen geen budgetplan, doelen en geplande betalingen mee. Kosten die bij een overboeking in Family zijn ingehouden, worden een aparte transactie zonder categorie, en een saldowijziging een afstemmingscorrectie.
+
+### Jouw app ontbreekt? {#migrate-send}
+
+Wil je overstappen van een app waarvan het formaat niet in de lijst staat? Stuur ons een proefexport. Wat we nodig hebben:
+
+- het bestand precies zoals je app het geeft, en de naam van de app;
+- liever een testbudget dan het echte: een paar rekeningen, inkomen, een overboeking tussen je eigen rekeningen, een gesplitste aankoop en, als je die hebt, een rekening in een andere valuta;
+- een paar regels over waar wat staat in je app.
+
+Schrijf naar support@envelopesbudget.org of in de groep t.me/Envelopes_My_Budget. En wees bereid een beetje tester te zijn: we sturen een versie die je formaat al leest en vragen je die met echte gegevens te controleren.
 
 ## Eén budget op meerdere apparaten {#scenario-devices}
 
@@ -715,7 +838,7 @@ Ieder heeft een eigen budget op de eigen telefoon: een eigen cloud of helemaal g
 3. Maak in het veld “Tags” een tag “samen” aan en zet hem op elke zulke aankoop.
 4. Op “Overzicht”, in het blok “Mijn tags” → “⋮” → “Tags kiezen…”, vink je “samen” aan en zet je de periode op “Totaal van deze maand”.
 
-*Waarom één categorie en niet “Boodschappen” en “Nutsvoorzieningen”:*
+*Waarom één categorie en niet “Boodschappen” en “Energie”:*
 Je eigen budget beantwoordt de vraag “hoeveel geef ik uit”. Jouw deel van het gezamenlijke huis is één post, zoals huur: “Gezin”. Wil je zien waar het gedeelde geld heen gaat, open dan het scherm van de tag “samen”: daar staat “Per categorie”. Zet gedeelde uitgaven dan in de gewone categorieën, en de tag brengt ze samen.
 
 ### Eind van de maand: wie is wie wat schuldig {#scenario-couple-month}
@@ -756,7 +879,7 @@ Elke telefoon heeft twee budgetten: je eigen en het gedeelde “Ons huis”. Ied
 
 De uitwisseling gaat beide kanten op: Daan krijgt de wijzigingen van Sanne, en zijn wijzigingen gaan naar Sanne — transacties en bonfoto's. Het maakt niet uit wie van jullie verstuurt en wie ontvangt.
 
-**“Dit lijkt een ander budget” — tik op “Annuleren”.** Heeft een van jullie het eigen budget open in plaats van “Ons huis”, dan delen de twee budgetten geen rekeningen of transacties, en vraagt de app vóór het samenvoegen. “Toch doorgaan” zou persoonlijke uitgaven in het gedeelde budget gieten, en ze weer scheiden kan niet.
+**“Dit lijkt een ander budget” — tik op “Annuleren”.** Heeft een van jullie het eigen budget open in plaats van “Ons huis”, dan delen de twee budgetten geen rekeningen of transacties, en vraagt de app vóór het samenvoegen. “Samenvoegen met het geopende budget” zou persoonlijke uitgaven in het gedeelde budget gieten, en ze weer scheiden kan niet.
 
 *En als de budgetten toch zijn samengevoegd?:*
 Met de hand scheiden lukt niet, maar je kunt beide terugzetten naar een automatische back-up — die maakt de app zelf, standaard elke 5 dagen. De uitwisseling gaat beide kanten op, dus twee budgetten zijn bedorven: het eigen budget van Daan (daar kwam “Ons huis” in) en het “Ons huis” van Sanne (daar kwamen de persoonlijke uitgaven van Daan in). Ieder herstelt het eigen budget op de eigen telefoon.
@@ -820,13 +943,13 @@ Leg elke betaling niet vast voor deze maand maar voor de **volgende**. Dan is op
 
 1. “+ Transactie” → “+ Inkomend”, begunstigde — de klant, bedrag.
 2. Tik op het veld “Categorie” — “Waar de inkomsten heen gaan” opent.
-3. Kies “Inkomsten voor december”, niet “Inkomsten voor november”. Opslaan.
+3. Kies “Inkomsten voor januari”, niet “Inkomsten voor december”. Opslaan.
 
 De datum van de transactie blijft de echte. Alleen de budgetmaand waarin het geld verschijnt, verandert.
 
 ##### Waar beginnen
 
-De eerste maand moet je zowel uitgeven wat je hebt als sparen voor de volgende. Begin met een betaling die je nog niet hebt toegewezen. Tot je genoeg hebt voor een maand vooruit, zet je er in elk geval een deel van in de volgende maand: hoeveel er al staat, toont de app in “Maandbudget” op “Overzicht” — de regel “Budget van december”.
+De eerste maand moet je zowel uitgeven wat je hebt als sparen voor de volgende. Begin met een betaling die je nog niet hebt toegewezen. Tot je genoeg hebt voor een maand vooruit, zet je er in elk geval een deel van in de volgende maand: hoeveel er al staat, toont de app in “Maandbudget” op “Overzicht” — de regel “Budget van januari”.
 
 Het doel is een “Leeftijd van het geld” van 30 dagen of meer: dan geef je het geld van vorige maand uit. Meer in het artikel [“Overzicht”](#overview-age-month).
 
@@ -874,7 +997,7 @@ Elke betaling met de hand verdelen wordt vermoeiend. Automatisch toewijzen “Op
 Vanaf dan: geld binnengekomen — tik op “niet toegewezen” → “Op percentage”. De app verdeelt precies wat op dat moment niet toegewezen is.
 
 *Waarom percentages en geen bedragen:*
-Met een onregelmatig inkomen is een vast bedrag de ene maand onmogelijk en de volgende lachwekkend. Een percentage stijgt en daalt mee met je inkomen. Afronden — de chips “Naar geheel”, “Naar 10”, “Naar 100” op hetzelfde blad.
+Met een onregelmatig inkomen is een vast bedrag de ene maand onmogelijk en de volgende lachwekkend. Een percentage stijgt en daalt mee met je inkomen. Afronden — de chips “Hele eenheden”, “Naar 10”, “Naar 100” op hetzelfde blad.
 
 ### Klanten en projecten {#scenario-freelance-clients}
 
@@ -901,7 +1024,7 @@ Zolang de betaling niet bevestigd is, staat ze niet in het budget: enveloppen wo
 
 | Waar | Wat het je vertelt |
 |---|---|
-| “Overzicht” → “Maandbudget” | “Gemiddeld inkomen per maand” over 12 maanden en “Budget van december” — hoeveel je al hebt voor volgende maand. |
+| “Overzicht” → “Maandbudget” | “Gemiddeld inkomen per maand” over 12 maanden en “Budget van januari” — hoeveel je al hebt voor volgende maand. |
 | “Overzicht” → “Leeftijd van het geld” | 30 dagen of meer — je leeft van het geld van vorige maand. |
 | “Overzicht” → “Uitgaven deze maand” | Of je nu meer uitgeeft dan normaal. |
 | “Rapporten” → “Inkomsten en uitgaven” | Een tabel per maand: inkomen per bron — elke klant heeft een eigen regel —, uitgaven per groep en “Spaarquote”. Je ziet zowel de seizoenen als wie hoeveel betaalt. |
@@ -1021,15 +1144,15 @@ Verzekering, cadeaus en schoenreparaties gooien de maand niet meer om als je er 
 (3)
 ##### Geld een maand vooruit
 
-Laat elke maand een beetje extra staan. Heb je een hele maand gespaard, leg je salaris dan vast voor volgende maand: “Categorie” → “Inkomsten voor december”. Vanaf dan is elke maand vooraf betaald, en doet de salarisdag er niet meer toe.
+Laat elke maand een beetje extra staan. Heb je een hele maand gespaard, leg je salaris dan vast voor volgende maand: “Categorie” → “Inkomsten voor januari”. Vanaf dan is elke maand vooraf betaald, en doet de salarisdag er niet meer toe.
 
-Hoeveel je al hebt voor volgende maand — “Maandbudget” op “Overzicht”, de regel “Budget van december”. Hoe het gaat — “Leeftijd van het geld”: 30 dagen of meer betekent dat je uit de ratrace bent. Meer in het artikel [“Overzicht”](#overview-age-month) en in het artikel [“Hoe het budget werkt”](#start-ladder).
+Hoeveel je al hebt voor volgende maand — “Maandbudget” op “Overzicht”, de regel “Budget van januari”. Hoe het gaat — “Leeftijd van het geld”: 30 dagen of meer betekent dat je uit de ratrace bent. Meer in het artikel [“Overzicht”](#overview-age-month) en in het artikel [“Hoe het budget werkt”](#start-ladder).
 
 ## Creditcards en schulden {#scenario-credit}
 
 Een creditcard, een autolening, een schuld van vóór de app. Hoe je ze instelt, hoe je betaalt zodat het budget niet liegt, en hoe je de schuld ziet krimpen.
 
-*“Saldo's”, “Budget” → “Kaartbetalingen”, “Rapporten” → “Kaartschuld” en “Vermogen”*
+*“Saldo's”, “Budget” → “Creditcardaflossingen”, “Rapporten” → “Kaartschuld” en “Vermogen”*
 
 ### Creditcard {#scenario-credit-card}
 
@@ -1040,7 +1163,7 @@ Er is één regel: een aankoop met de creditcard besteedt envelopgeld precies zo
 1. “Saldo's” → “⋮” → “Rekening toevoegen”.
 2. Type — “Creditcard”. Naam — hoe je de kaart noemt.
 3. Bedrag — hoeveel je de bank nu schuldig bent. Typ het en tik op “±” om het negatief te maken.
-4. Opslaan. De kaart gaat naar het onderdeel “CREDITCARDS”, en op “Budget” verschijnt in de groep “Kaartbetalingen” een categorie met dezelfde naam.
+4. Opslaan. De kaart gaat naar het onderdeel “CREDITCARDS”, en op “Budget” verschijnt in de groep “Creditcardaflossingen” een categorie met dezelfde naam.
 
 Laat die categorie met rust: de app telt er de schuld van precies deze kaart mee. Meer in het artikel [“Saldo's”](#accounts-screen).
 
@@ -1120,7 +1243,7 @@ Maak een geplande betaling als overboeking: “Instellingen” → “Geplande b
 | Waar | Wat het je vertelt |
 |---|---|
 | “Saldo's” | De onderdelen “CREDITCARDS” en “Schulden” — hoeveel je nu schuldig bent. |
-| “Budget” → “Kaartbetalingen” | Hoeveel er opzij staat om elke kaart af te lossen. |
+| “Budget” → “Creditcardaflossingen” | Hoeveel er opzij staat om elke kaart af te lossen. |
 | “Rapporten” → “Kaartschuld” | De schuld op alle creditcards maand na maand: krimpt of groeit ze. Beschikbaar als je een creditcard hebt. |
 | “Rapporten” → “Vermogen” | Alles wat je bezit min alle schulden. Elke aflossing duwt de lijn omhoog. |
 
@@ -1136,7 +1259,7 @@ Een laptop, een verbouwing, een auto, een aanbetaling voor een huis. Hoe je beet
 
 Geld voor een laptop dat tussen het leefgeld zit, gaat als eerste op. Een aparte envelop beschermt het: zolang het in “Laptop” staat, verschijnt het niet in “Boodschappen”.
 
-1. Zoek op “Budget” de groep waar “Grote aankopen” en “Reizen en vakantie” in staan.
+1. Zoek op “Budget” de groep waar “Grote aankopen” en “Vakantie” in staan.
 2. Tik op “⊕” naast de naam — een nieuwe categorie. Noem haar naar de aankoop: “Laptop”.
 3. Of spaar in het kant-en-klare “Grote aankopen” als er maar één aankoop is.
 
@@ -1208,11 +1331,11 @@ Jij betaalde het onderdak voor vier, een vriend betaalde het diner, benzine gaat
 
 ### Vóór de reis {#scenario-trip-before}
 
-Spaar in “Reizen en vakantie” met een doel “Tegen datum”: het bedrag is wat je verwacht uit te geven, de maand is wanneer je gaat. De app rekent de maandelijkse inleg uit. Meer in het scenario [“Sparen voor iets groots”](#scenario-saving-goal).
+Spaar in “Vakantie” met een doel “Tegen datum”: het bedrag is wat je verwacht uit te geven, de maand is wanneer je gaat. De app rekent de maandelijkse inleg uit. Meer in het scenario [“Sparen voor iets groots”](#scenario-saving-goal).
 
 ### Een tag voor de reis {#scenario-trip-tag}
 
-Reisuitgaven komen in verschillende categorieën terecht — “Boodschappen”, “Vervoer”, “Reizen en vakantie”. Een tag brengt ze samen.
+Reisuitgaven komen in verschillende categorieën terecht — “Boodschappen”, “Vervoer”, “Vakantie”. Een tag brengt ze samen.
 
 1. Open bij de allereerste aankoop van de reis “Aanvullend” → “Tags” → typ een naam, bijvoorbeeld “Zwitserland”, → “Tag “…” aanmaken”.
 2. Zet deze tag op elke aankoop van de reis.
@@ -1228,8 +1351,8 @@ Je betaalde het onderdak voor vier: € 800. Jouw deel is € 200, de andere €
 
 1. Leg de aankoop van € 800 vast, rekening — je pas, tag — “Zwitserland”.
 2. “Categorie” → “Bedrag splitsen”.
-3. Het eerste deel is “Reizen en vakantie”, € 200: dat is jouw deel.
-4. Het tweede deel is ook “Reizen en vakantie”, € 600, met daarop “+ tag” → een nieuwe tag “Zwitserland: vrienden betalen terug”.
+3. Het eerste deel is “Vakantie”, € 200: dat is jouw deel.
+4. Het tweede deel is ook “Vakantie”, € 600, met daarop “+ tag” → een nieuwe tag “Zwitserland: vrienden betalen terug”.
 5. Open het scherm van de tag “Zwitserland: vrienden betalen terug” → “⋮” → “Verrekening”.
 
 Nu staat op het tagscherm “nog te innen € 600”: zoveel krijg je nog. Meer over gesplitste bedragen in het artikel [“Transactieformulier”](#entry-split).
@@ -1240,7 +1363,7 @@ Nu staat op het tagscherm “nog te innen € 600”: zoveel krijg je nog. Meer 
 ### Een vriend betaalde terug {#scenario-trip-paid-back}
 
 1. “+ Transactie” → “+ Inkomend”. Begunstigde — de vriend, bedrag — hoeveel hij terugbetaalde, rekening — waar het geld binnenkwam.
-2. “Categorie” → “Naar een uitgavecategorie…” → “Reizen en vakantie”. Dit is geen inkomen — het is je eigen geld dat terug in de envelop komt.
+2. “Categorie” → “Naar een uitgavecategorie…” → “Vakantie”. Dit is geen inkomen — het is je eigen geld dat terug in de envelop komt.
 3. Tags — “Zwitserland” en “Zwitserland: vrienden betalen terug”.
 
 Als alle drie hebben terugbetaald, staat op het scherm van de tag “Zwitserland: vrienden betalen terug” groen “Verrekend”. En bij “Zwitserland” is “Netto” € 600 lager dan “Uitgegeven” — voor het onderdak blijft precies jouw deel over. Meer in het artikel [“Transactieformulier”](#entry-refund).
@@ -1249,7 +1372,7 @@ Als alle drie hebben terugbetaald, staat op het scherm van de tag “Zwitserland
 
 Een vriend betaalde het diner, en jouw deel is € 50. Er is nog geen geld van je pas gegaan — er valt niets vast te leggen.
 
-Als je de vriend terugbetaalt, leg het dan vast: een uitgave, begunstigde — de vriend, categorie — “Reizen en vakantie”, tag — “Zwitserland”. Tot je betaalt, houd je de schuld in je hoofd of in een notitie — de app houdt de portemonnee van anderen niet bij.
+Als je de vriend terugbetaalt, leg het dan vast: een uitgave, begunstigde — de vriend, categorie — “Vakantie”, tag — “Zwitserland”. Tot je betaalt, houd je de schuld in je hoofd of in een notitie — de app houdt de portemonnee van anderen niet bij.
 
 ### In het buitenland {#scenario-trip-abroad}
 
@@ -1264,9 +1387,9 @@ Maak een rekening “Contant CHF”: “Saldo's” → “⋮” → “Rekening
 ##### Contant geld wisselen en uitgeven
 
 1. Je wisselde geld — leg een overboeking vast van je pas naar “Contant CHF”. Onder de begunstigde verschijnen “Bijgeschreven” en “Koers”: hoeveel frank je kreeg.
-2. De rekening staat buiten het budget, dus de app vraagt om een categorie: “Reizen en vakantie”. Het geld verliet de envelop al bij het wisselen.
+2. De rekening staat buiten het budget, dus de app vraagt om een categorie: “Vakantie”. Het geld verliet de envelop al bij het wisselen.
 3. Leg contante uitgaven in frank vast op de rekening “Contant CHF” — geen categorie nodig, de envelop heeft al betaald. Zet zoals gewoonlijk de tag “Zwitserland” erop.
-4. Frank over en teruggewisseld? Een overboeking van “Contant CHF” naar je pas, “Categorie” → “Naar een uitgavecategorie…” → “Reizen en vakantie”. Het geld gaat terug naar de envelop.
+4. Frank over en teruggewisseld? Een overboeking van “Contant CHF” naar je pas, “Categorie” → “Naar een uitgavecategorie…” → “Vakantie”. Het geld gaat terug naar de envelop.
 
 Meer over valuta in het scenario [“Meerdere valuta en bijzondere gevallen”](#scenario-currencies).
 
@@ -1274,7 +1397,7 @@ Meer over valuta in het scenario [“Meerdere valuta en bijzondere gevallen”](
 
 - Het scherm van de tag “Zwitserland”: “Netto” is wat de reis je na alle terugbetalingen kostte, “Per categorie” toont waar het geld heen ging. Handig als je voor de volgende spaart. Uitgaven in frank staan op een aparte regel: er wordt niet omgerekend tegen een koers, en het wisselen zelf is een overboeking, dus het staat niet in “Uitgegeven”.
 - Heb je de tag niet meer nodig in de keuze? “⋮” van de tag → “Verbergen uit keuze”. Hij blijft op de transacties staan.
-- Geld over in “Reizen en vakantie”? Laat het staan tot de volgende vakantie: een plus gaat van maand naar maand mee.
+- Geld over in “Vakantie”? Laat het staan tot de volgende vakantie: een plus gaat van maand naar maand mee.
 
 ## Meerdere valuta en bijzondere gevallen {#scenario-currencies}
 
@@ -1337,7 +1460,7 @@ Het aantal decimalen kies je één keer: zodra de rekening transacties heeft, ze
 
 ### Valuta zonder centen {#scenario-currencies-no-cents}
 
-De yen, de won en de dong hebben geen kleinere eenheden, maar de app toont toch “,00”. Dat is alleen de weergave: typ hele getallen zoals gewoonlijk. Met invoer “Met komma” is 1500 gewoon 1.500, niet 15,00. Hoe bedragen worden ingevoerd — “Instellingen” → “Taal en notaties” → “Bedrag invoeren”.
+De yen, de won en de dong hebben geen kleinere eenheden, maar de app toont toch “,00”. Dat is alleen de weergave: typ hele getallen zoals gewoonlijk. Met invoer “Met decimaalteken” is 1500 gewoon 1.500, niet 15,00. Hoe bedragen worden ingevoerd — “Instellingen” → “Taal en notaties” → “Bedrag invoeren”.
 
 ### Hoe bedragen eruitzien {#scenario-currencies-format}
 
@@ -1400,7 +1523,7 @@ Tik op een schermafbeelding om haar schermvullend te openen.
    *Hoe het werkt:*
    Het opschrift verandert mee met het getal:
 
-   - **“Niet toegewezen”** — er is geld te verdelen. Op de schermafbeelding is het € 300: er kwam salaris binnen, en de enveloppen voor november zijn al gevuld.
+   - **“Niet toegewezen”** — er is geld te verdelen. Op de schermafbeelding is het € 300: er kwam salaris binnen, en de enveloppen voor december zijn al gevuld.
    - **“Alles toegewezen”**, in groen — elke euro heeft een taak. Dat is het doel.
    - **“Te veel toegewezen”**, in rood — er zit meer in de enveloppen dan er op de rekeningen staat. Haal het teveel uit een categorie op het scherm “Budget”.
 
@@ -1447,7 +1570,7 @@ Enveloppen die nu aandacht nodig hebben. Tik op een regel om het scherm van die 
 
 *Hoe het werkt:*
 - **“Overschrijding”**, in rood — de categorie staat in de min: je gaf meer uit dan je opzijzette. Een portemonnee-pictogram betekent een min uit je eigen geld; die gaat van het “niet toegewezen” van volgende maand af. Een kaartpictogram en geel betekenen een min op een creditcard: die werd kaartschuld in plaats van je geld op te eten. Een min wegwerken — op het scherm [“Budget”](#budget).
-- **“Raakt op”**, in geel — er zit nog genoeg geld in de envelop, maar je geeft sneller uit dan de maand verstrijkt. De app verdeelt het plan van de maand gelijk over de dagen en laat 15% marge. Op de schermafbeelding is het vandaag 10 november, en aan “Boodschappen” is meer uitgegeven dan tot deze datum hoorde, zelfs met de marge.
+- **“Raakt op”**, in geel — er zit nog genoeg geld in de envelop, maar je geeft sneller uit dan de maand verstrijkt. De app verdeelt het plan van de maand gelijk over de dagen en laat 15% marge. Op de schermafbeelding is het vandaag 10 december, en aan “Boodschappen” is meer uitgegeven dan tot deze datum hoorde, zelfs met de marge.
 - **“Alles onder controle”** — geen minnen, geen waarschuwingen. Het blok toont dit in plaats van leeg te blijven.
 
 Categorieën met precies nul over staan hier niet: het plan klopte tot op de cent.
@@ -1459,7 +1582,7 @@ Categorieën met precies nul over staan hier niet: het plan klopte tot op de cen
 De vijf duurste categorieën van de maand: bedrag, percentage van alle uitgaven en een balk van dezelfde lengte.
 
 *Hoe het werkt:*
-Op de schermafbeelding is “Huur” 76% van de uitgaven van november: huur wordt op de 1e in één keer betaald, terwijl andere uitgaven dag na dag oplopen. Tegen het eind van de maand trekken de percentages bij.
+Op de schermafbeelding is “Huur” 76% van de uitgaven van december: huur wordt op de 1e in één keer betaald, terwijl andere uitgaven dag na dag oplopen. Tegen het eind van de maand trekken de percentages bij.
 
 Veeg de kaart met je vinger naar rechts voor vorige maand, naar links voor de volgende. Terug naar de huidige maand — de chip “Vandaag”, die in de kop van de kaart verschijnt als je naar een andere maand ging.
 
@@ -1470,7 +1593,7 @@ Veeg de kaart met je vinger naar rechts voor vorige maand, naar links voor de vo
 De eerstvolgende geplande betalingen en doelen waar geld voor ontbreekt — tot zes regels, op datum.
 
 *Hoe het werkt:*
-Een geplande betaling heeft een kalenderpictogram, een doel een vlag. Er staan twee doelen op de schermafbeelding: “Noodpotje” komt tegen eind november € 1.124,53 tekort, “Reizen en vakantie” — € 100. Het gele bedrag is hoeveel er nog bij moet.
+Een geplande betaling heeft een kalenderpictogram, een doel een vlag. Er staan twee doelen op de schermafbeelding: “Noodpotje” komt tegen eind december € 1.124,53 tekort, “Vakantie” — € 100. Het gele bedrag is hoeveel er nog bij moet.
 
 De regels zijn niet aantikbaar: geld in een categorie stoppen — het scherm [“Budget”](#budget), geplande betalingen — “Instellingen → PLANNING”.
 
@@ -1483,14 +1606,14 @@ Waar het getal “Niet toegewezen” vandaan komt: een ladder van het saldo van 
 *Hoe het werkt:*
 Lees het van boven naar beneden, zoals een kassabon:
 
-- **Overgedragen uit oktober** — hoeveel er vorige maand niet was toegewezen.
-- **Budget van november** — het inkomen van deze maand: op de schermafbeelding twee salarissen van € 1.400.
-- **Toegewezen in november** — hoeveel er al over enveloppen is verdeeld.
+- **Overgedragen uit november** — hoeveel er vorige maand niet was toegewezen.
+- **Budget van december** — het inkomen van deze maand: op de schermafbeelding twee salarissen van € 1.400.
+- **Toegewezen in december** — hoeveel er al over enveloppen is verdeeld.
 - **Niet toegewezen** — het totaal, hetzelfde getal als op de chip bovenaan het scherm.
 
-Onder de streep staat het “Plan”: hoeveel er al klaarstaat voor december, het gemiddelde inkomen per maand en hoeveel je doelen per maand vragen, met het percentage van het inkomen. Soms verschijnen er meer regels — de overschrijding van vorige maand, geld van spaarrekeningen, vooruit opzijgezet geld; lege regels verbergt het blok.
+Onder de streep staat het “Plan”: hoeveel er al klaarstaat voor januari, het gemiddelde inkomen per maand en hoeveel je doelen per maand vragen, met het percentage van het inkomen. Soms verschijnen er meer regels — de overschrijding van vorige maand, geld van spaarrekeningen, vooruit opzijgezet geld; lege regels verbergt het blok.
 
-De kaart is in beide richtingen te vegen, ook vooruit: geld voor december kun je al in november toewijzen.
+De kaart is in beide richtingen te vegen, ook vooruit: geld voor januari kun je al in december toewijzen.
 
 [Het blok “Vermogen” op de schermafbeelding van “Overzicht”]
 
@@ -1523,7 +1646,7 @@ Welk percentage van je inkomen je opzijzet voor je toekomstige zelf — over een
 *Hoe het werkt:*
 De regel is oud en eenvoudig: betaal bij elk salaris eerst jezelf, en pas dan alle anderen. De norm is 10% van het inkomen.
 
-Op de schermafbeelding is in november 11,2% opzijgezet — € 34,00 boven de norm. Ligt het onder de norm, dan staat onder het percentage “tekort”, met een bedrag.
+Op de schermafbeelding is in december 11,2% opzijgezet — € 34,00 boven de norm. Ligt het onder de norm, dan staat onder het percentage “tekort”, met een bedrag.
 
 Welke categorieën als “gespaard” tellen, kies je zelf: “Instellingen → Budget → Betaal jezelf”. Meestal is dat spaargeld: “Noodpotje”, “Beleggingen”. Zonder keuze — geen blok.
 
@@ -1575,7 +1698,7 @@ In grote letters — de uitgaven sinds de 1e: € 1.620,99. Rechts — het versc
 
 Het levendigste blok op “Overzicht”: een hele maand op één kaart. Laat je ogen erover gaan — en je ziet welke dagen duur waren en welke helemaal zonder uitgaven voorbijgingen.
 
-[Het blok “Kalender”: chips Uitgaven, Inkomsten, Gepland, het raster van november, vandaag — dag 10, “3 dagen zonder uitgaven”]
+[Het blok “Kalender”: chips Uitgaven, Inkomsten, Gepland, het raster van december, vandaag — dag 10, “3 dagen zonder uitgaven”]
 
 (E)
 #### Modi
@@ -1600,11 +1723,11 @@ Drie puntjes in de kop van de kaart, rechts van de maand. Het stelt in wat er no
 Items in de modus “Uitgaven”:
 
 - **“Inkomsten als stippen”** — een dag waarop geld binnenkwam, krijgt een groene stip in zijn cel.
-- **“Hele dag in het dagblad”** — tik op een getal, en het dagblad toont niet alleen uitgaven maar ook het inkomen van die dag: als een ingeklapte regel onderaan; tik erop om hem uit te klappen. Uit — het blad toont alleen uitgaven.
+- **“De hele dag tonen in het dagoverzicht”** — tik op een getal, en het dagblad toont niet alleen uitgaven maar ook het inkomen van die dag: als een ingeklapte regel onderaan; tik erop om hem uit te klappen. Uit — het blad toont alleen uitgaven.
 
 In de modus “Gepland” zijn de items anders: toekomstige betalingen tonen als celvulling of als stip, en of het nummer van een dag met een gemiste betaling rood gemarkeerd wordt.
 
-**Direct na het installeren** staan “Inkomsten als stippen” en “Hele dag in het dagblad” uit.
+**Direct na het installeren** staan “Inkomsten als stippen” en “De hele dag tonen in het dagoverzicht” uit.
 
 (G)
 #### Vandaag
@@ -1626,9 +1749,9 @@ Een lege cel in het verleden is een dag zonder uitgaven. Was het enige die dag e
 
 Er schuift een blad van onderen omhoog: de datum en het dagtotaal in de kop, en daaronder elke transactie. Een gesplitst bedrag wordt in delen getoond: op de schermafbeelding “HEMA” — € 61 voor boodschappen en € 25 voor schoonmaakmiddelen.
 
-[Dagblad voor 10 november: totaal −€ 43,00, twee delen van de aankoop bij “HEMA”, de terugbetaling van Andries]
+[Dagblad voor 10 december: totaal −€ 43,00, twee delen van de aankoop bij “HEMA”, de terugbetaling van Andries]
 
-Zo open je het: zoek op “Overzicht” de “Kalender” en tik op het getal van de gewenste dag — op de schermafbeelding hierboven is dat de 10e, omlijnd als “vandaag” (G). Het blad toont wat de kalender kleurt: in de modus “Uitgaven” — de uitgaven van de dag, in “Inkomsten” — het binnenkomende geld. Om beide tegelijk te zien, zet je “Hele dag in het dagblad” aan in het menu van de kalender (F). Het blad sluit je door het omlaag te vegen of ernaast te tikken.
+Zo open je het: zoek op “Overzicht” de “Kalender” en tik op het getal van de gewenste dag — op de schermafbeelding hierboven is dat de 10e, omlijnd als “vandaag” (G). Het blad toont wat de kalender kleurt: in de modus “Uitgaven” — de uitgaven van de dag, in “Inkomsten” — het binnenkomende geld. Om beide tegelijk te zien, zet je “De hele dag tonen in het dagoverzicht” aan in het menu van de kalender (F). Het blad sluit je door het omlaag te vegen of ernaast te tikken.
 
 In de modus “Gepland” is het blad anders: wat niet is ingevoerd, wat wel, en wat nog komt. Veeg een vervaldatum naar links — “Invoeren”, naar rechts — “Verwijderen”.
 
@@ -1682,7 +1805,7 @@ Omdat je uitgaven al betaald worden uit het vorige salaris, heeft deze maand het
 
 1. Leg het salaris zoals gewoonlijk vast: “+ Transactie” → “+ Inkomend”, begunstigde, bedrag.
 2. Tik op het veld “Categorie”. Het blad “Waar de inkomsten heen gaan” opent.
-3. Kies “Inkomsten voor december” — volgende maand —, niet “Inkomsten voor november”. Opslaan.
+3. Kies “Inkomsten voor januari” — volgende maand —, niet “Inkomsten voor december”. Opslaan.
 
 De datum van de transactie blijft de echte — de dag waarop het geld binnenkwam. Alleen de budgetmaand waarin het verschijnt, verandert. Een al vastgelegd salaris verplaats je op dezelfde manier: open het en wijzig de categorie.
 
@@ -1693,7 +1816,7 @@ Met het salaris dat je nog niet over enveloppen hebt verdeeld. Het verplaatsen v
 ##### Hoe het budget verandert
 
 - **Deze maand** leeft van wat eerder binnenkwam. Het nieuwe salaris komt niet meer in haar “niet toegewezen”.
-- **Volgende maand** krijgt haar geld vooraf. Blader op het scherm “Budget” vooruit met de pijl “›” — het salaris staat al in haar “niet toegewezen”, en je kunt de enveloppen vóór de 1e vullen. Op “Overzicht”, in “Maandbudget” onder de streep — de regel “Budget van december”.
+- **Volgende maand** krijgt haar geld vooraf. Blader op het scherm “Budget” vooruit met de pijl “›” — het salaris staat al in haar “niet toegewezen”, en je kunt de enveloppen vóór de 1e vullen. Op “Overzicht”, in “Maandbudget” onder de streep — de regel “Budget van januari”.
 - **Op de 1e** is de hele maand al betaald. Geld wordt één keer toegewezen, aan het begin van de maand, in plaats van in stukjes na elke betaling. “Vorige maand toegewezen” in het automatisch toewijzen doet het met één tik.
 - **Doelen “% inkomen”** op basis van het inkomen van de maand zijn vanaf de eerste dag bekend: het inkomen van de maand kwam vorige maand binnen.
 - **Rapporten** (“Inkomsten en uitgaven”, “Betaal jezelf”) tellen zo'n salaris in de maand waarvoor het opzijgezet is.
@@ -1768,7 +1891,7 @@ Je enveloppen. Hier beslis je hoeveel geld je opzijzet voor eten, huur en al het
 
 ### Waarom dit scherm {#budget-why}
 
-Stel je een stapel enveloppen voor met “Boodschappen”, “Huur”, “Nutsvoorzieningen” erop. Op de salarisdag verdeel je geld over ze. Als je uitgeeft, haal je het uit de juiste envelop. Een envelop is leeg — er is deze maand geen geld meer voor, tenzij je wat overschuift uit een andere.
+Stel je een stapel enveloppen voor met “Boodschappen”, “Huur”, “Energie” erop. Op de salarisdag verdeel je geld over ze. Als je uitgeeft, haal je het uit de juiste envelop. Een envelop is leeg — er is deze maand geen geld meer voor, tenzij je wat overschuift uit een andere.
 
 Het scherm “Budget” is die stapel enveloppen. Elke regel is een envelop (in de app heet dat een categorie), en het bedrag rechts is hoeveel er nu in zit. Er is één hoofdregel: verdeel al je geld over enveloppen tot bovenaan “Alles toegewezen” verschijnt.
 
@@ -1778,7 +1901,7 @@ Er kwam geld binnen — bovenaan verscheen “niet toegewezen”. Verdeel het ov
 
 ##### Kijken vóór het kopen
 
-“Kan ik nieuwe sneakers betalen?” — kijk naar het bedrag naast “Kleding en schoenen”.
+“Kan ik nieuwe sneakers betalen?” — kijk naar het bedrag naast “Kleding”.
 
 ##### Het rood wegwerken
 
@@ -1818,9 +1941,9 @@ Tik op een schermafbeelding om haar schermvullend te openen.
 5. **Groep** — een plank met gelijksoortige enveloppen.
 
    *Hoe het werkt:*
-   “Vaste lasten”, “Dagelijkse uitgaven”… Rechts — hoeveel er in alle enveloppen van deze groep zit. Tik op de naam om de groep weg te klappen. Houd ingedrukt voor een menu: hernoemen, een categorie of een nieuwe groep toevoegen, verwijderen.
+   “Vaste lasten”, “Dagelijks”… Rechts — hoeveel er in alle enveloppen van deze groep zit. Tik op de naam om de groep weg te klappen. Houd ingedrukt voor een menu: hernoemen, een categorie of een nieuwe groep toevoegen, verwijderen.
 
-   Zet “Percentage van inkomen” aan in het menu “⋮” — en onder het bedrag van de groep zie je welk percentage van het maandinkomen je in al haar enveloppen samen stopte. Je ziet meteen dat “Vaste lasten” bijvoorbeeld de helft van je salaris nemen, en “Dagelijkse uitgaven” een derde. Het percentage telt elke envelop in de groep, ook als de groep is ingeklapt of sommige enveloppen door een filter verborgen zijn.
+   Zet “Percentage van inkomen” aan in het menu “⋮” — en onder het bedrag van de groep zie je welk percentage van het maandinkomen je in al haar enveloppen samen stopte. Je ziet meteen dat “Vaste lasten” bijvoorbeeld de helft van je salaris nemen, en “Dagelijks” een derde. Het percentage telt elke envelop in de groep, ook als de groep is ingeklapt of sommige enveloppen door een filter verborgen zijn.
 
 6. **⊕ naast een groep** — een nieuwe envelop in deze groep.
 
@@ -1844,7 +1967,7 @@ Tik op een schermafbeelding om haar schermvullend te openen.
    1. Tik op het bedrag rechts.
    2. Er opent een venster met een toetsenblok. Het toont niet het saldo, maar hoeveel je deze maand al in deze envelop opzijzette.
    3. Typ het nieuwe bedrag — het eerste cijfer vervangt het oude. Wil je liever iets bijtellen? Tik op “+”, typ 35 en “=”.
-   4. Heeft de envelop een doel? Tik op “Tot doel: …” — het benodigde bedrag vult zichzelf in.
+   4. Heeft de envelop een doel? Tik op “Bedrag instellen op …” — het benodigde bedrag vult zichzelf in.
    5. Tik op “Klaar”.
 
    Het geld komt uit “niet toegewezen” bovenaan — dat daalt met precies hetzelfde bedrag.
@@ -1854,14 +1977,14 @@ Tik op een schermafbeelding om haar schermvullend te openen.
    1. Tik op het rode bedrag.
    2. Het blad “Overschrijding: Boodschappen” opent met twee items. “Budget wijzigen” opent het toetsenblok van deze envelop, om haar aan te vullen uit “niet toegewezen”. “Dekken uit een andere categorie” schuift geld uit andere enveloppen; daarover hieronder meer.
    3. Tik op “Dekken uit een andere categorie”. Bovenaan — “Te dekken: € 35”, daaronder — “Waar haal je het geld vandaan”: de eerste regel is “Niet toegewezen”, dan elke envelop met geld, met het saldo van elk.
-   4. Elke regel heeft een knop “… nemen”: de app rekende al uit hoeveel daar weg kan. Tik erop naast een envelop die je kunt missen. Bijvoorbeeld “Uitgaan en hobby's”.
+   4. Elke regel heeft een knop “… nemen”: de app rekende al uit hoeveel daar weg kan. Tik erop naast een envelop die je kunt missen. Bijvoorbeeld “Vrije tijd”.
    5. Er opent een toetsenblok met dat bedrag. Akkoord — tik op “… nemen”. Wil je minder nemen? Typ je eigen bedrag.
    6. Was één envelop niet genoeg? Neem de rest uit de volgende. Als de min is weggewerkt, zegt het blad “Overschrijding gedekt!”.
 
 9. **Balk** — hoeveel van wat je opzijzette, is uitgegeven.
 
    *Hoe het werkt:*
-   Bij “Nutsvoorzieningen” op de schermafbeelding is de balk bijna vol: bijna alles wat voor de maand opzij stond, is op. Ga je over het einde, dan wordt de balk rood.
+   Bij “Energie” op de schermafbeelding is de balk bijna vol: bijna alles wat voor de maand opzij stond, is op. Ga je over het einde, dan wordt de balk rood.
 
    Heeft de envelop een doel, dan toont de balk niet meer de uitgaven maar hoe ver het doel gehaald is. Balken zet je uit in het menu “⋮”.
 
@@ -1870,7 +1993,7 @@ Tik op een schermafbeelding om haar schermvullend te openen.
 10. **“… van … uitgegeven”** — de uitgaven van deze maand tegenover wat je deze maand opzijzette.
 
     *Hoe het werkt:*
-    “€ 92,74 van € 100,00 uitgegeven” bij “Nutsvoorzieningen”: je zette € 100 opzij, gaf € 92,74 uit. Waarom staat er rechts dan 29,44 en niet 7,26? Omdat er in de envelop ook geld uit vorige maanden zat — het saldo reist met de envelop mee.
+    “€ 92,74 van € 100,00 uitgegeven” bij “Energie”: je zette € 100 opzij, gaf € 92,74 uit. Waarom staat er rechts dan 29,44 en niet 7,26? Omdat er in de envelop ook geld uit vorige maanden zat — het saldo reist met de envelop mee.
 
     Om dezelfde reden staat er bij “Boodschappen” een rode regel — “€ 133,28 uitgegeven boven € 400,00” — terwijl het bedrag rechts groen is: het plan van de maand is overschreden, maar de reserve uit vorige maanden dekte de overschrijding. De envelop staat in de plus, alles is in orde.
 
@@ -1949,7 +2072,7 @@ Welk percentage van het maandinkomen je in elke envelop opzijzet.
 *Hoe het werkt:*
 Naast het bedrag verschijnt een label als “12%”: huur slokt 40% van het inkomen op, boodschappen 15%. Elke groep toont onder haar bedrag haar eigen totaalpercentage, over al haar enveloppen. Uitgaven veranderen het percentage niet — alleen hoeveel je opzijzet en het maandinkomen zelf.
 
-**Waarvan het percentage berekend wordt.** Niet van al het geld dat je verdeelt, maar van de regel “Budget van november” in de kaart “Maandbudget” op “Overzicht”: het inkomen dat aan deze maand is toegekend. “Overgedragen uit oktober” hoort daar niet bij. Verdeel je ook het restant van vorige maand, dan vallen de percentages hoger uit dan ze werkelijk zijn, en samen kunnen ze boven 100% komen. Hoeveel van wat je toewees het inkomen van deze maand is en hoeveel het restant — dat zie je in dezelfde kaart ([“Overzicht”](#overview-blocks)).
+**Waarvan het percentage berekend wordt.** Niet van al het geld dat je verdeelt, maar van de regel “Budget van december” in de kaart “Maandbudget” op “Overzicht”: het inkomen dat aan deze maand is toegekend. “Overgedragen uit november” hoort daar niet bij. Verdeel je ook het restant van vorige maand, dan vallen de percentages hoger uit dan ze werkelijk zijn, en samen kunnen ze boven 100% komen. Hoeveel van wat je toewees het inkomen van deze maand is en hoeveel het restant — dat zie je in dezelfde kaart ([“Overzicht”](#overview-blocks)).
 
 **Direct na het installeren:** uit. **Zie ook:** automatisch toewijzen “Op percentage” — tik op “niet toegewezen”.
 
@@ -1983,7 +2106,7 @@ In de regel staan geen knoppen “bewerken” en “verwijderen”. In plaats da
 | Veeg naar rechts | Links verschijnt een rode knop “Verwijderen”. Een lege envelop, zonder één enkele aankoop, wordt verwijderd na de vraag “Categorie verwijderen?”. Waren er uitgaven, dan zegt de app “Verwijderen kan niet — er zijn transacties” en biedt “Verbergen” aan: de envelop verdwijnt uit de lijst, en haar geschiedenis blijft. Een verborgen envelop terughalen — het menu “⋮” → “Verborgen categorieën”. |
 | Houd een groep ingedrukt | Het groepsmenu: hernoemen, een categorie of een nieuwe groep toevoegen, de groep verwijderen. |
 
-Enveloppen in de groep “Kaartbetalingen” kun je niet vegen: de creditcard zelf beheert ze, en er wordt automatisch geld in opzijgezet.
+Enveloppen in de groep “Creditcardaflossingen” kun je niet vegen: de creditcard zelf beheert ze, en er wordt automatisch geld in opzijgezet.
 
 ## Doelen {#goals}
 
@@ -1997,7 +2120,7 @@ Een envelop beantwoordt “hoeveel zit hierin”. Een doel beantwoordt “hoevee
 
 **“Eten kost € 400 per maand”** — een doel “Maandelijks” op “Boodschappen”. Elke maand herinnert de app je eraan die € 400 opzij te zetten.
 
-**“Vakantie in maart, ik heb € 2.000 nodig”** — een doel “Tegen datum”. De app verdeelt het bedrag zelf over de maanden: zoveel in november, zoveel in december.
+**“Vakantie in april, ik heb € 2.000 nodig”** — een doel “Tegen datum”. De app verdeelt het bedrag zelf over de maanden: zoveel in december, zoveel in januari.
 
 **“In het noodpotje hoort € 4.000”** — een doel “Saldo”. Geef je er een deel van uit, dan vraagt de app het terug te zetten.
 
@@ -2005,9 +2128,9 @@ Het doel zelf verplaatst geen geld: het rekent alleen. Het geld stop jij in de e
 
 ### Wat waar staat op het scherm {#goals-screen}
 
-Het scherm “Doelen” open je vanuit “Budget”: “⋮” → “Doelen”. Daarop staan alle categorieën met hun doelen voor de gekozen maand. De schermafbeelding toont november in het demobudget: vijf doelen van vijf soorten.
+Het scherm “Doelen” open je vanuit “Budget”: “⋮” → “Doelen”. Daarop staan alle categorieën met hun doelen voor de gekozen maand. De schermafbeelding toont december in het demobudget: vijf doelen van vijf soorten.
 
-[Scherm Doelen: maand november 2026, overzicht Totaal 5 doelen, Maandkosten 2.543,53, Tekort 1.609,53; categoriegroepen; Boodschappen — per maand 400, Bereikt; Cadeaus — lijst 175; Reizen — tegen datum 2.000; Noodpotje — saldo 4.000; Beleggingen — % inkomen 280]
+[Scherm Doelen: maand november 2026, overzicht Totaal 5 doelen, Doelen deze maand 2.543,53, Tekort 1.609,53; categoriegroepen; Boodschappen — per maand 400, Bereikt; Cadeaus — lijst 175; Reizen — tegen datum 2.000; Noodpotje — saldo 4.000; Beleggingen — % inkomen 280]
 
 (1)
 **Maand** — de pijlen “‹ ›” bladeren door de maanden, tikken op de naam opent een maandkiezer. Doelen worden voor deze maand berekend. Verlaat je de huidige maand, dan verschijnt onderaan een knop “Vandaag”.
@@ -2016,7 +2139,7 @@ Het scherm “Doelen” open je vanuit “Budget”: “⋮” → “Doelen”.
 **Het menu “⋮”** — welke categorieën je toont, voortgangsbalken, tips — [hieronder](#goals-menu).
 
 (3)
-**Overzicht** — “Totaal” is hoeveel doelen er zijn. “Maandkosten” is hoeveel alle doelen deze maand nodig hebben. “Tekort” is hoeveel er nog niet in zit.
+**Overzicht** — “Totaal” is hoeveel doelen er zijn. “Doelen deze maand” is hoeveel alle doelen deze maand nodig hebben. “Tekort” is hoeveel er nog niet in zit.
 
 (4)
 **Groep** — dezelfde groepen als op “Budget”. Onder de naam — hoeveel doelen de groep heeft en hoeveel ze tekortkomen, of “alles gedekt”. Tikken klapt de groep in.
@@ -2030,7 +2153,7 @@ Het scherm “Doelen” open je vanuit “Budget”: “⋮” → “Doelen”.
 *Hoe het werkt:*
 De eerste regel: de naam van de categorie, de soort doel (“per maand”, “tegen datum”, “saldo”, “% inkomen”, “lijst”) en het doelbedrag. De tweede: een balk — hoeveel er gedaan is — en de toestand: een groene vlag en “Bereikt”, of een vlag en “nog …” — hoeveel er bij moet. De derde: de voorwaarde van het doel in woorden en het percentage dat gedaan is.
 
-Op de schermafbeelding is “Boodschappen” bereikt: er staat in november al € 400 in de envelop. En “Reizen en vakantie” komt deze maand € 100 tekort — zoveel is er per maand nodig om tegen maart op € 2.000 te komen.
+Op de schermafbeelding is “Boodschappen” bereikt: er staat in december al € 400 in de envelop. En “Vakantie” komt deze maand € 100 tekort — zoveel is er per maand nodig om tegen april op € 2.000 te komen.
 
 #### Het menu “⋮” {#goals-menu}
 
@@ -2083,7 +2206,7 @@ De soort doel is de regel waarmee de app uitrekent “hoeveel er deze maand nodi
 **Hoe het wordt berekend** — elke maand moet je hetzelfde bedrag opzijzetten. Het doel kijkt naar hoeveel je **deze maand** in de envelop stopte, niet naar hoeveel er nog in zit.
 
 *Hoe het werkt:*
-“Boodschappen”, € 400 per maand. Stop € 400 in voor november — het doel is “Bereikt”, ook als de helft al op is. Uitgeven is precies waarvoor dit geld dient. Stop € 270 in — “nog € 130”.
+“Boodschappen”, € 400 per maand. Stop € 400 in voor december — het doel is “Bereikt”, ook als de helft al op is. Uitgeven is precies waarvoor dit geld dient. Stop € 270 in — “nog € 130”.
 
 Voor boodschappen, internet, vervoer, abonnementen.
 
@@ -2094,7 +2217,7 @@ Voor boodschappen, internet, vervoer, abonnementen.
 **Hoe het wordt berekend** — wat er nog ontbreekt aan het hele bedrag, wordt gedeeld door de resterende maanden, deze meegeteld. Dat geeft de inleg van de maand.
 
 *Hoe het werkt:*
-“Reizen en vakantie”, € 2.000 tegen maart. Aan het begin van november zit er € 750 in de envelop, dus ontbreekt er € 1.250. Tot maart, november meegeteld, zijn er vijf maanden — € 250 per maand. In november is er al € 150 opzijgezet — het doel zegt “nog € 100”.
+“Vakantie”, € 2.000 tegen april. Aan het begin van december zit er € 750 in de envelop, dus ontbreekt er € 1.250. Tot april, december meegeteld, zijn er vijf maanden — € 250 per maand. In december is er al € 150 opzijgezet — het doel zegt “nog € 100”.
 
 Sla je een maand over, dan wordt het tekort over de resterende verdeeld, dus de inleg groeit vanzelf. Leg je meer in, dan worden de volgende inleggen kleiner.
 
@@ -2113,9 +2236,9 @@ Voor een noodfonds, een huisapotheek, een reserve voor autoreparaties.
 
 #### “% inkomen” — een percentage van het inkomen opzijzetten {#goals-percent}
 
-[Blad Doel bewerken: Soort doel % inkomen, Percentage van het inkomen 10%, Van het inkomen van deze maand gekozen, Van het gemiddelde inkomen; inkomen van november 2.800, doel voor de maand 280]
+[Blad Doel bewerken: Soort doel % inkomen, Percentage van het inkomen 10%, Van het inkomen van deze maand gekozen, Van het gemiddelde inkomen; inkomen van december 2.800, doel voor de maand 280]
 
-**Hoe het wordt berekend** — het doel van de maand is jouw percentage van het inkomen. De app toont het bedrag meteen in het blad: “Inkomen november 2026: € 2.800,00 · Doel voor de maand: € 280,00”.
+**Hoe het wordt berekend** — het doel van de maand is jouw percentage van het inkomen. De app toont het bedrag meteen in het blad: “Inkomen december 2026: € 2.800,00 · Doel voor de maand: € 280,00”.
 
 **“Van het inkomen van deze maand”** — berekend van geld dat **al binnen is**. Het eerste deel van je loon kwam binnen — één doel; het tweede kwam binnen — het doel groeide. Zolang er in de maand geen inkomen is, is het doel nul en geldt het als gehaald. **Standaard:** deze is gekozen.
 
@@ -2127,13 +2250,13 @@ Voor een noodfonds, een huisapotheek, een reserve voor autoreparaties.
 
 Een doel opgebouwd uit regels: schrijf op waar het geld van de categorie deze maand naartoe gaat — en het doelbedrag telt zichzelf op. Elke maand heeft een eigen lijst.
 
-[Blad Doel bewerken: Soort doel Lijst, Lijst voor november: Verjaardag van mama 100, Taart 40 — vastgelegd 43, Collega 35 — vastgelegd 24 · 2 transacties; Regel toevoegen; Doel voor november 175]
+[Blad Doel bewerken: Soort doel Lijst, Lijst voor december: Verjaardag van mama 100, Taart 40 — vastgelegd 43, Collega 35 — vastgelegd 24 · 2 transacties; Regel toevoegen; Doel voor december 175]
 
-[Categoriescherm Cadeaus en feestdagen: kaart Doel — 175 per maand, uit een lijst; nog 105 toewijzen; regels van de lijst]
+[Categoriescherm Cadeaus: kaart Doel — 175 per maand, uit een lijst; nog 105 toewijzen; regels van de lijst]
 
 [Blad Lijstregel: Collega, Gepland bedrag 35; Vastgelegd 24 van 35, Verlagen naar 24; twee transacties — 20 en 4; Transactie vastleggen; Verwijderen, Opslaan]
 
-**Regels** — kies “Lijst” in “Soort doel”, en de regels van de maand verschijnen meteen in het blad. “⊕ Regel toevoegen” — een naam en een bedrag. Onderaan — “Doel voor november”: het totaal van alle regels. Zolang er geen regels zijn, is “Opslaan” grijs.
+**Regels** — kies “Lijst” in “Soort doel”, en de regels van de maand verschijnen meteen in het blad. “⊕ Regel toevoegen” — een naam en een bedrag. Onderaan — “Doel voor december”: het totaal van alle regels. Zolang er geen regels zijn, is “Opslaan” grijs.
 
 **Op het categoriescherm** — de regels staan in de kaart “Doel” onder de balk. Daar werk je ermee: tik op een regel om hem te bewerken, veeg naar links — “Invoeren”, veeg naar rechts — “Verwijderen” (met “Ongedaan maken” in het bericht onderaan).
 
@@ -2142,15 +2265,15 @@ Een doel opgebouwd uit regels: schrijf op waar het geld van de categorie deze ma
 *Hoe het werkt:*
 Een regel kun je opnieuw vastleggen: één aankoop bestaat soms uit meerdere betalingen — banden, daarna montage. Het formulier vult in wat er van het plan over is, en onder de regel staan het totaal van alle boekingen en hun aantal. Zijn blad heeft een link naar elke transactie en “Transactie vastleggen”; de knop “Verlagen naar …” zet het plan op wat je hebt vastgelegd. Een vastgelegde regel kun je niet naar een andere maand verplaatsen.
 
-**Naar een andere maand verplaatsen** — houd een regel ingedrukt om selecteren aan te zetten. Vink de gewenste aan; onderaan — hun totaal en “⋮”: “Verplaatsen naar december”, “Naar een andere maand…”, “Verwijderen”.
+**Naar een andere maand verplaatsen** — houd een regel ingedrukt om selecteren aan te zetten. Vink de gewenste aan; onderaan — hun totaal en “⋮”: “Verplaatsen naar januari”, “Naar een andere maand…”, “Verwijderen”.
 
-**Een nieuwe maand** — de lijst is leeg: “De lijst voor december is leeg” en een knop “Regels van november overnemen · bedrag”: de regels van vorige maand worden gekopieerd (zonder de markeringen “vastgelegd”), en vorige maand verandert niet.
+**Een nieuwe maand** — de lijst is leeg: “De lijst voor januari is leeg” en een knop “Regels van december overnemen · bedrag”: de regels van vorige maand worden gekopieerd (zonder de markeringen “vastgelegd”), en vorige maand verandert niet.
 
 ### De kaart “Doel” op het categoriescherm {#goals-card}
 
 Tik op een categorie op “Budget” — [haar scherm](#category) opent. De kaart “Doel” toont het doel voor de maand van het scherm en zegt hoeveel je moet inleggen.
 
-[Categoriescherm Reizen en vakantie: overzicht, kaart Doel — 2.000 sparen tegen maart, Deze maand nog 100 toewijzen, schakelaar Op bedrag / Op datum, Per maand opzijzetten 400, schuifregelaar, Sparen tegen maand Februari 2027, 1 mnd. voor de deadline, Als doeldatum instellen]
+[Categoriescherm Vakantie: overzicht, kaart Doel — 2.000 sparen tegen april, Deze maand nog 100 toewijzen, schakelaar Op bedrag / Op datum, Per maand opzijzetten 400, schuifregelaar, Sparen tegen maand Maart 2027, 1 mnd. voor de deadline, Als doeldatum instellen]
 
 **Kop** — de omschrijving van het doel en een potlood om te bewerken. Daaronder — een balk en “Deze maand nog … toewijzen” of “Het doel van de maand is gehaald”.
 
@@ -2159,7 +2282,7 @@ Tik op een categorie op “Budget” — [haar scherm](#category) opent. De kaar
 *Hoe het werkt:*
 De schatting bewaart niets: verlaat het scherm, en alles is zoals het was. Bevalt de nieuwe datum? Tik op “Als doeldatum instellen: …”, en het doel neemt hem over.
 
-Op de schermafbeelding: met € 400 per maand is het vakantiegeld in februari klaar — een maand voor de deadline.
+Op de schermafbeelding: met € 400 per maand is het vakantiegeld in maart klaar — een maand voor de deadline.
 
 **Geen doel** — de kaart heeft één knop, “Doel toevoegen”. Is er een geplande betaling, dan verschijnt ernaast een voorstel “Uit de geplande betaling: …”.
 
@@ -2167,15 +2290,15 @@ Op de schermafbeelding: met € 400 per maand is het vakantiegeld in februari kl
 
 Je salaris is binnen — verdeel het met één knop over alle doelen. “Budget” → “⋮” → “Toewijzen aan doelen”.
 
-[Venster Toewijzen aan doelen: 230 naar 3 categorieën — Cadeaus en feestdagen +105, Reizen en vakantie +100, Noodpotje +25; blijft niet toegewezen 0,00; Annuleren, Toewijzen]
+[Venster Toewijzen aan doelen: 230 naar 3 categorieën — Cadeaus +105, Vakantie +100, Noodpotje +25; blijft niet toegewezen 0,00; Annuleren, Toewijzen]
 
 **Wat het doet** — neemt geld uit “niet toegewezen” en stopt het in de enveloppen waarvan het doel deze maand iets tekortkomt. Eerst toont het het plan — hoeveel naar welke envelop gaat; “Toewijzen” voert het uit, “Annuleren” verandert niets.
 
-**Als het niet voor alles genoeg is** — doelen worden op volgorde gedekt, van boven naar beneden, zoals de categorieën op “Budget” staan, en de laatste krijgt wat er over is. Op de schermafbeelding was € 230 genoeg voor “Cadeaus en feestdagen” en “Reizen en vakantie” in zijn geheel, terwijl “Noodpotje” € 25 van € 1.124,53 kreeg. Zet wat belangrijk is hoger — de volgorde wijzig je op “Budget”: “⋮” → “Herschikken starten”.
+**Als het niet voor alles genoeg is** — doelen worden op volgorde gedekt, van boven naar beneden, zoals de categorieën op “Budget” staan, en de laatste krijgt wat er over is. Op de schermafbeelding was € 230 genoeg voor “Cadeaus” en “Vakantie” in zijn geheel, terwijl “Noodpotje” € 25 van € 1.124,53 kreeg. Zet wat belangrijk is hoger — de volgorde wijzig je op “Budget”: “⋮” → “Herschikken starten”.
 
 **Als er niets toe te wijzen is** — “niet toegewezen” is leeg — de app zegt het. Geen doelen — hij zegt waar je ze instelt. Alle doelen zijn al gehaald — hij toont voor elk hoeveel er opzij staat en hoeveel er nodig is.
 
-**Hetzelfde in automatisch toewijzen** — tik in de kop van “Budget” op “niet toegewezen” — de modus “Te weinig” doet hetzelfde. En de rekenmachine voor het bedrag van een categorie op “Budget” heeft een knop “Tot doel: …” — die vult precies in wat ontbreekt.
+**Hetzelfde in automatisch toewijzen** — tik in de kop van “Budget” op “niet toegewezen” — de modus “Te weinig” doet hetzelfde. En de rekenmachine voor het bedrag van een categorie op “Budget” heeft een knop “Bedrag instellen op …” — die vult precies in wat ontbreekt.
 
 ### Waar doelen nog meer verschijnen {#goals-elsewhere}
 
@@ -2225,7 +2348,7 @@ Het scherm scrolt: bovenaan het overzicht, dan de kaarten “Doel”, “Notitie
 
 3. **Maand** — “‹ ›” bladeren door de maanden: verleden en toekomst, zonder grens. Details — [hieronder](#category-months).
 
-4. **“Vanaf …”** — hoeveel er van vorige maand in de envelop over was.
+4. **“Overgedragen uit …”** — hoeveel er van vorige maand in de envelop over was.
 
 5. **“Gepland voor …”** — hoeveel je deze maand in deze envelop opzijzette. In kleine letters onder het bedrag — welk percentage van het maandinkomen dat is. Tik op het bedrag om de rekenmachine te openen — dezelfde als bij een regel op “Budget”.
 
@@ -2251,11 +2374,11 @@ Het scherm scrolt: bovenaan het overzicht, dan de kaarten “Doel”, “Notitie
 
 De vier regels van het overzicht vormen samen één formule:
 
-**“Vanaf …”** + **“Gepland”** − **“Uitgegeven”** = **“Beschikbaar”**
+**“Overgedragen uit …”** + **“Gepland”** − **“Uitgegeven”** = **“Beschikbaar”**
 
 ##### Een plus gaat mee naar de volgende maand, een min niet
 
-Niet alles uitgegeven? De rest blijft in de envelop en verschijnt volgende maand in de regel “Vanaf …”. Meer uitgegeven dan er was? Deze maand is “Beschikbaar” rood. Als de maand omslaat, wordt de min op nul gezet: volgende maand is “Vanaf …” 0.
+Niet alles uitgegeven? De rest blijft in de envelop en verschijnt volgende maand in de regel “Overgedragen uit …”. Meer uitgegeven dan er was? Deze maand is “Beschikbaar” rood. Als de maand omslaat, wordt de min op nul gezet: volgende maand is “Overgedragen uit …” 0.
 
 *Hoe het werkt:*
 Waar de op nul gezette min heen gaat, hangt af van hoe je betaalde. Contant of met een betaalpas verkleint hij het “niet toegewezen” van volgende maand. Met een creditcard werd hij kaartschuld. Meer in het artikel [“Budget”](#budget).
@@ -2276,9 +2399,9 @@ Schrijf op wat in deze categorie hoort, waarvoor je spaart, wat je afsprak — a
 
 Hoeveel er gewoonlijk uit deze categorie gaat. Het telt de 12 volle maanden vóór deze; de huidige maand telt niet mee, want die is nog niet voorbij. Uitgaven zijn na terugbetalingen.
 
-[Kaart Uitgaventrends voor de categorie Grote aankopen: Gemiddelde in een actieve maand 480, Gemiddelde maandelijkse uitgaven 96, vorige maand uitgegeven 0]
+[Kaart Uitgaventrends voor de categorie Grote aankopen: Gemiddelde in een actieve maand 480, Maandgemiddelde 96, vorige maand uitgegeven 0]
 
-**“Gemiddelde maandelijkse uitgaven”** — hoeveel er gemiddeld per maand uitgaat, maanden zonder uitgaven meegeteld. Zoveel is het waard om elke maand opzij te zetten, zodat de envelop niet in de min gaat.
+**“Maandgemiddelde”** — hoeveel er gemiddeld per maand uitgaat, maanden zonder uitgaven meegeteld. Zoveel is het waard om elke maand opzij te zetten, zodat de envelop niet in de min gaat.
 
 **“Gemiddelde in een actieve maand”** — het gemiddelde alleen over maanden met uitgaven. Het verschijnt als er niet elke maand uitgaven waren: op de schermafbeelding heeft “Grote aankopen” € 480 in een maand met een aankoop, en gemiddeld € 96 over alle maanden.
 
@@ -2341,9 +2464,9 @@ Zijn er transacties, dan zegt de app “Verwijderen kan niet — er zijn transac
 
 #### Hernoemen en naar een andere groep verplaatsen {#category-edit}
 
-[Blad Categorie bewerken: Naam Boodschappen, Groep Dagelijkse uitgaven, knoppen Verwijderen en Opslaan]
+[Blad Categorie bewerken: Naam Boodschappen, Groep Dagelijks, knoppen Verwijderen en Opslaan]
 
-[Blad Groep: Vaste lasten, Dagelijkse uitgaven, Incidentele uitgaven, Sparen]
+[Blad Groep: Vaste lasten, Dagelijks, Incidenteel, Sparen]
 
 (E)
 ##### “Naam”
@@ -2356,7 +2479,7 @@ De nieuwe naam van de categorie. De transacties, het doel en het geld blijven bi
 Tik erop om de lijst met groepen te openen. Kies een andere en tik op “Opslaan”: de categorie verhuist naar het eind van die groep, samen met haar geld en geschiedenis.
 
 *Hoe het werkt:*
-Categorieën in de groep “Kaartbetalingen” hebben dit veld niet: hun groep beheert de app.
+Categorieën in de groep “Creditcardaflossingen” hebben dit veld niet: hun groep beheert de app.
 
 (G)
 ##### “Verwijderen”
@@ -2371,6 +2494,17 @@ Hetzelfde als “Categorie verwijderen” in het menu.
 4. “Opslaan”.
 
 Hetzelfde kan meteen op “Budget”: veeg de regel van de categorie naar links → “Bewerken”.
+
+#### Twee categorieën samenvoegen {#category-merge}
+
+Een aparte opdracht is er niet: verplaats de transacties en verwijder daarna de lege categorie.
+
+1. “Boekingen” → “⋮” → “Filter” → “Categorie” — kies de categorie waaruit je verplaatst. “Toepassen”.
+2. “⋮” → “Transacties selecteren”, dan “Alle”.
+3. “⋮” naast het totaal onderaan → “Categorie” — kies waarheen.
+4. Open de oude categorie: “⋮” → “Categorie verwijderen”.
+
+**Komen de categorieën uit een import**, dan staat er in voorbije maanden “Gepland”. Dat blijft bij de oude categorie: na het verwijderen gaat dat geld terug naar “niet toegewezen”, en de nieuwe toont in die maanden een overschrijding. Voeg daarom liever samen tijdens de import — kies op het blad “Categorieën” voor beide categorieën uit het bestand dezelfde.
 
 ### Op een tablet {#category-tablet}
 
@@ -2552,9 +2686,9 @@ Zo kan één bonfoto van 300 kB in back-ups bijna 6 MB innemen, en honderd van z
 Eén aankoop — meerdere categorieën. In het formulier is het “Bedrag splitsen” in de categorielijst; in de transactiekaart staan de delen onder het kopje “SPLITSING”.
 
 *Hoe het werkt:*
-Bij “HEMA” op de schermafbeelding betaalde je € 86 in één keer, maar je kocht zowel eten als schoonmaakmiddel. Zou je alles in “Boodschappen” vastleggen, dan zou de boodschappenenvelop € 25 te veel krimpen, terwijl “Huishoudelijke artikelen” onaangeroerd bleef — en het budget zou gaan liegen.
+Bij “HEMA” op de schermafbeelding betaalde je € 86 in één keer, maar je kocht zowel eten als schoonmaakmiddel. Zou je alles in “Boodschappen” vastleggen, dan zou de boodschappenenvelop € 25 te veel krimpen, terwijl “Huishouden” onaangeroerd bleef — en het budget zou gaan liegen.
 
-Daarom wordt het bedrag gesplitst: € 61 naar “Boodschappen”, € 25 naar “Huishoudelijke artikelen”. In de stroom heeft zo'n transactie een chip voor elk deel, en haar kaart een onderdeel “SPLITSING”. Het bedrag splits je in het transactieformulier bij het kiezen van de categorie.
+Daarom wordt het bedrag gesplitst: € 61 naar “Boodschappen”, € 25 naar “Huishouden”. In de stroom heeft zo'n transactie een chip voor elk deel, en haar kaart een onderdeel “SPLITSING”. Het bedrag splits je in het transactieformulier bij het kiezen van de categorie.
 
 ##### Geld pinnen aan de kassa is ook een splitsing
 
@@ -2673,7 +2807,7 @@ De transactiekaart schuift van onderen omhoog: alles wat je erover vastlegde, op
 [Transactiekaart “Albert Heijn”: bedrag, begunstigde, categorie, rekening, datum, e-bon, notitie, tag “huisje”, bonfoto, knoppen “Herhalen”, “Bewerken”, “Geplande betaling aanmaken”]
 **Een aankoop met een bon en een foto.**
 
-[Gesplitste kaart “HEMA”: delen van de splitsing — Boodschappen € 61 en Huishoudelijke artikelen € 25]
+[Gesplitste kaart “HEMA”: delen van de splitsing — Boodschappen € 61 en Huishouden € 25]
 **Een gesplitst bedrag.** Onderaan — de delen van de splitsing.
 
 - **Groot bovenaan** — het bedrag met teken: min is een uitgave, plus is inkomen.
@@ -2701,7 +2835,7 @@ Tien rapporten: waar je geld heen gaat, hoe uitgaven veranderen, waar het inkome
 
 Eén rapport tegelijk op het scherm. Bovenaan staat welk rapport en voor welke periode, daaronder het rapport zelf. De app onthoudt rapport en periode: open “Uitgaventrend” over zes maanden, en de volgende keer opent precies dat.
 
-[Rapport Waar het geld heen ging voor september — november: ring, totaal 5.893, lijst met categorieën]
+[Rapport Waar het geld heen ging voor oktober — december: ring, totaal 5.893, lijst met categorieën]
 
 1. **Naam van het rapport** — tik erop om de lijst met alle rapporten te openen (schermafbeelding hieronder).
 
@@ -2710,7 +2844,7 @@ Eén rapport tegelijk op het scherm. Bovenaan staat welk rapport en voor welke p
    *Hoe het werkt:*
    Zet de categorie “Huur” uit — ze verdwijnt uit de uitgavenrapporten, en het beeld van je dagelijkse uitgaven wordt helderder. Filters worden per budget onthouden.
 
-3. **Periode** — de pijlen “‹ ›” schuiven het venster een maand terug of vooruit, en tikken op het opschrift opent de periodekiezer: een maand, 3, 6, 12 maanden, het lopende jaar of een eigen bereik.
+3. **Periode** — de pijlen “‹ ›” schuiven het venster een maand terug of vooruit, en tikken op het opschrift opent de periodekiezer: een maand, 3, 6, 12 maanden, het lopende jaar of een eigen bereik. De chip bepaalt de lengte, de maandknop de plek: een maand en het lopende jaar hebben één knop; bij 3, 6 en 12 maanden schuift het kiezen van de ene grens de andere mee; twee vrije data alleen bij een eigen bereik.
 
    *Hoe het werkt:*
    Weg van de huidige maand? Ernaast verschijnt “Vandaag”, om terug te gaan. Elk rapport heeft een eigen periode: uitgaven bekijk je handig per maand, de trend per jaar.
@@ -2763,7 +2897,7 @@ Wil je de dagelijkse uitgaven zien zonder huur en nutsvoorzieningen? Haal ze weg
 
 Stijgen of dalen je uitgaven — per maand, met het gemiddelde en een trendlijn.
 
-[Uitgaventrend juni — november: staven per maand, verloop, trend- en gemiddeldelijnen, Totaal voor de periode 11.590,28]
+[Uitgaventrend juli — december: staven per maand, verloop, trend- en gemiddeldelijnen, Totaal voor de periode 11.590,28]
 
 (•)
 #### Bovenaan
@@ -2784,7 +2918,7 @@ Elke maand en hoe ver ze van het gemiddelde af ligt — in euro's en procenten. 
 
 De algemene trend vertelt het je niet: daarin zitten alle uitgaven samen, en groei in één categorie gaat verloren in de rest. Laat maar één categorie in het rapport.
 
-[Rapportfilters: Categorieën 1 van 18, Alles deselecteren, alleen Nutsvoorzieningen aangevinkt]
+[Rapportfilters: Categorieën 1 van 18, Alles deselecteren, alleen Energie aangevinkt]
 **Het filter.** Er blijft één categorie in het rapport.
 
 [Uitgaventrend alleen voor nutsvoorzieningen: € 97,27/mnd, dalend ≈ € 3,87/mnd, oktober −20% t.o.v. gemiddelde]
@@ -2794,7 +2928,7 @@ De algemene trend vertelt het je niet: daarin zitten alle uitgaven samen, en gro
 
 7. **“Alles deselecteren”** — haalt alle vinkjes in één keer weg, in plaats van één voor één.
 
-8. **De categorie die je nodig hebt** — vink “Nutsvoorzieningen” aan. Onder “Categorieën” staat nu “1 van 18”. Sluit het blad: veeg het omlaag of tik ernaast.
+8. **De categorie die je nodig hebt** — vink “Energie” aan. Onder “Categorieën” staat nu “1 van 18”. Sluit het blad: veeg het omlaag of tik ernaast.
 
 9. **Het getal op de trechter** — hoeveel filters er aanstaan. Zolang het brandt, toont het rapport niet alle uitgaven.
 
@@ -2802,7 +2936,7 @@ Nu gaat het rapport alleen over nutsvoorzieningen: gemiddeld € 97,27 per maand
 
 #### Belangrijkste begunstigden {#reports-r-payees}
 
-Hetzelfde als “Waar het geld heen ging”, maar per begunstigde: aan wie je het meest betaalt.
+Hetzelfde als “Waar het geld heen ging”, maar per begunstigde: aan wie je het meest betaalt — of van wie het geld komt.
 
 [Belangrijkste begunstigden: ring, Verhuurder 3.600, Albert Heijn, IKEA, Jumbo]
 
@@ -2812,15 +2946,25 @@ Hetzelfde als “Waar het geld heen ging”, maar per begunstigde: aan wie je he
 Ring, bellen of tegels — dit rapport houdt een eigen keuze bij.
 
 (•)
+#### Uitgaven en inkomsten
+
+De chips “Uitgaven” en “Inkomsten” staan links van de weergave-iconen. “Inkomsten” toont wie je in de periode betaalde en hoeveel. Alleen geld dat als inkomen is vastgelegd telt: een terugbetaling is geen inkomen. Een begunstigde met beide staat in beide lijsten. Het rapport onthoudt je keuze.
+
+(•)
+#### Totaal voor de periode
+
+Bij bellen en tegels staat het totaal in de eerste regel van de lijst, bij de ring in het midden.
+
+(•)
 #### Tikken
 
-Een regel of een stuk opent het scherm van de begunstigde: alle uitgaven met hem, per categorie en per maand (artikel [“Begunstigden en tags”](#payees-tags)).
+Een regel of een stuk opent het scherm van de begunstigde: alle uitgaven met hem of al het geld van hem, per categorie en per maand (artikel [“Begunstigden en tags”](#payees-tags)).
 
 #### Afwijking {#reports-r-deviation}
 
 Waar je deze maand meer of minder uitgeeft dan gewoonlijk — in één oogopslag. Vergeleken wordt met je 12 maanden vóór de periode: de lopende maand met dezelfde dagen van voorbije maanden, van de 1e tot vandaag, en een periode van meerdere maanden met een gewone maand maal hun aantal.
 
-[Afwijking voor november: tegels per categorie, de kleur toont meer of minder dan gewoonlijk]
+[Afwijking voor december: tegels per categorie, de kleur toont meer of minder dan gewoonlijk]
 
 (•)
 #### Tegels
@@ -2830,7 +2974,7 @@ De grootte van een tegel is hoeveel er werd uitgegeven, de kleur hoeveel meer (r
 (•)
 #### “Gewoonlijk”
 
-Het midden van je voorbije maanden over het jaar: één ongewoon dure maand verschuift het niet. Voor de huidige maand — “gewoonlijk tot deze datum”: 10 november wordt vergeleken met dezelfde dagen van voorbije maanden.
+Het midden van je voorbije maanden over het jaar: één ongewoon dure maand verschuift het niet. Voor de huidige maand — “gewoonlijk tot deze datum”: 10 december wordt vergeleken met dezelfde dagen van voorbije maanden.
 
 (•)
 #### De samenvatting in woorden
@@ -2959,6 +3103,8 @@ Hoeveel je op creditcards schuldig bent — en of de schuld groeit.
 
 De schuld op alle creditcards aan het eind van de periode en hoeveel ze in de periode groeide of kromp.
 
+Een tegoed op de ene kaart verlaagt de schuld op een andere niet: het geld op de kaart is van jou, en de bank ben je nog steeds iets verschuldigd. Het tegoed zie je in het rapport [Vermogen](#reports-r-networth) bij de bezittingen.
+
 (•)
 #### Wanneer je het ziet
 
@@ -3020,11 +3166,11 @@ Tik op een schermafbeelding om haar schermvullend te openen.
 6. **“CREDITCARDS”** — een apart onderdeel voor creditcards. Het rode totaal is hoeveel je de bank schuldig bent. Voor elke creditcard maakt de app zelf een speciale categorie op het scherm “Budget” — laat die met rust.
 
    *Hoe het werkt:*
-   Creditcarduitgaven maken enveloppen net zo kleiner als betaalpasuitgaven. Maar het geld om ze af te lossen zet de app zelf opzij — in de groep “Kaartbetalingen” op het scherm “Budget”. Een creditcardaflossing is een overboeking van je betaalpas naar de creditcard.
+   Creditcarduitgaven maken enveloppen net zo kleiner als betaalpasuitgaven. Maar het geld om ze af te lossen zet de app zelf opzij — in de groep “Creditcardaflossingen” op het scherm “Budget”. Een creditcardaflossing is een overboeking van je betaalpas naar de creditcard.
 
-   **De speciale categorie.** Maak je een rekening van het type “Creditcard” aan, dan maakt de app op het scherm “Budget”, in de groep “Kaartbetalingen”, een categorie met dezelfde naam als de kaart. Onder de naam staat “Kaartschuld …”. De app zet er geld in opzij voor de aflossing: € 35 uitgegeven met de creditcard — € 35 schoof hierheen uit de envelop van de aankoop.
+   **De speciale categorie.** Maak je een rekening van het type “Creditcard” aan, dan maakt de app op het scherm “Budget”, in de groep “Creditcardaflossingen”, een categorie met dezelfde naam als de kaart. Onder de naam staat “Kaartschuld …”. De app zet er geld in opzij voor de aflossing: € 35 uitgegeven met de creditcard — € 35 schoof hierheen uit de envelop van de aankoop.
 
-   **Laat deze categorie met rust** — de app laat je er sowieso niet aankomen: ze kan niet hernoemd, verwijderd of naar een andere groep verplaatst worden, en je kunt geen eigen categorie aan de groep “Kaartbetalingen” toevoegen. De app telt er de schuld van precies deze kaart mee. Hernoem de kaart op het scherm “Saldo's” — de categorie hernoemt zichzelf. Geef de kaart een ander type — de categorie verdwijnt, en haar geld gaat terug naar “niet toegewezen”.
+   **Laat deze categorie met rust** — de app laat je er sowieso niet aankomen: ze kan niet hernoemd, verwijderd of naar een andere groep verplaatst worden, en je kunt geen eigen categorie aan de groep “Creditcardaflossingen” toevoegen. De app telt er de schuld van precies deze kaart mee. Hernoem de kaart op het scherm “Saldo's” — de categorie hernoemt zichzelf. Geef de kaart een ander type — de categorie verdwijnt, en haar geld gaat terug naar “niet toegewezen”.
 
    Eén ding blijft van jou: **de schuld die de kaart had voordat je begon bij te houden**. Daarvoor zet de app geen geld opzij — om haar af te lossen, stop je geld in deze categorie zoals in elke envelop, beetje bij beetje of in één keer.
 
@@ -3234,7 +3380,7 @@ Typ 120, tik op “+”, typ 35 en tik op “=” — het bedrag wordt 155. “+
 Hoe je het deel na de komma typt, kies je zelf.
 
 *Hoe het werkt:*
-**Met komma** — zoals een rekenmachine: 12, komma, 50 is 12,50. Terwijl je de centen typt, is de kommatoets gemarkeerd.
+**Met decimaalteken** — zoals een rekenmachine: 12, komma, 50 is 12,50. Terwijl je de centen typt, is de kommatoets gemarkeerd.
 
 **Vanaf de centen** — zoals een betaalautomaat: 1250 is 12,50. In plaats van een komma heeft het toetsenblok dan een toets “00”: “3”, “00”, “00” is 300,00.
 
@@ -3342,19 +3488,21 @@ De aankoop bij “Albert Heijn” uit het artikel “Boekingen”: met een tag, 
 
 Contant geld opgenomen, een creditcard afgelost, geld naar een deposito gezet — dat is geen uitgave, het geld verplaatst zich alleen. Leg zulke transacties vast als overboekingen, anders telt het budget ze als uitgaven.
 
-[Een overboeking van 300 vastgelegd als vertrek van Betaalrekening: Uitgaand, Overboeking: Visa, rekening Betaalrekening, rode gloed]
+[Een overboeking van 300 vastgelegd als vertrek van Betaalrekening: Uitgaand, Naar: Visa, rekening Betaalrekening, rode gloed]
 **Manier 1.** Vertrek van Betaalrekening: “Uitgaand”.
 
-[Dezelfde overboeking van 300 vastgelegd als aankomst op de Visa: Inkomend, Overboeking: Betaalrekening, rekening Visa, groene gloed]
+[Dezelfde overboeking van 300 vastgelegd als aankomst op de Visa: Inkomend, Van: Betaalrekening, rekening Visa, groene gloed]
 **Manier 2.** Aankomst op de Visa: “Inkomend”.
 
 (E)
-#### Waarheen — in het veld “Begunstigde”
+#### De andere rekening — in het veld “Begunstigde”
 
-Kies een rekening in het onderdeel “Overboekingen”. De kop van het formulier wordt grijs.
+Tik op “Begunstigde” en kies een rekening in het onderdeel “Overboekingen”. Het veld heet dan “Naar” of “Van”, volgens de schakelaar bovenaan, en de kop van het formulier wordt grijs.
 
 *Hoe het werkt:*
 De schermafbeelding toont een creditcardaflossing: € 300 van “Betaalrekening” naar “Visa”. In de stroom verschijnen twee regels: een min op de betaalrekening en een plus op de creditcard.
+
+Toch anders? Het ✕ in het veld haalt de overboeking weg: veld en categorie worden leeggemaakt, en de transactie wordt een uitgave of een inkomst, afhankelijk van wat bovenaan gekozen is: “Uitgaand” of “Inkomend”.
 
 (F)
 #### “Geen categorie nodig”
@@ -3370,7 +3518,7 @@ De uitzondering is een overboeking tussen een budgetrekening en een rekening bui
 De richting is vanuit het standpunt van de rekening in het veld “Rekening”.
 
 *Hoe het werkt:*
-**“Uitgaand”** — het geld verlaat deze rekening naar de rekening in het veld “Begunstigde”. Achter het bedrag gloeit zacht een rode cirkel. **“Inkomend”** — het geld komt op deze rekening binnen van die in “Begunstigde”. De cirkel is groen. De kop van een overboeking is hoe dan ook grijs.
+**“Uitgaand”** — het geld verlaat deze rekening naar de rekening in het veld “Naar”. Achter het bedrag gloeit zacht een rode cirkel. **“Inkomend”** — het geld komt op deze rekening binnen van de rekening in het veld “Van”. De cirkel is groen. De kop van een overboeking is hoe dan ook grijs.
 
 (!)
 #### Eén overboeking — twee manieren om haar vast te leggen
@@ -3378,8 +3526,8 @@ De richting is vanuit het standpunt van de rekening in het veld “Rekening”.
 Een betaling van € 300 van “Betaalrekening” naar “Visa” kun je van beide kanten vastleggen. Het resultaat is hetzelfde.
 
 *Hoe het werkt:*
-1. **Vertrek van de betaalrekening** (linker schermafbeelding): “Rekening” — Betaalrekening, “Begunstigde” — “Overboeking: Visa”, “Uitgaand”, rode gloed.
-2. **Aankomst op de creditcard** (rechter schermafbeelding): “Rekening” — Visa, “Begunstigde” — “Overboeking: Betaalrekening”, “Inkomend”, groene gloed.
+1. **Vertrek van de betaalrekening** (linker schermafbeelding): “Rekening” — Betaalrekening, “Naar” — Visa, “Uitgaand”, rode gloed.
+2. **Aankomst op de creditcard** (rechter schermafbeelding): “Rekening” — Visa, “Van” — Betaalrekening, “Inkomend”, groene gloed.
 
 In beide gevallen verschijnen in de stroom dezelfde twee regels: −300 op Betaalrekening en +300 op Visa, beide met het overboekingspictogram. Kies wat je het handigst vindt: vergelijk je het afschrift van de betaalrekening — leg haar vast als vertrek van de betaalrekening; zegt de app van je bank “creditcardbetaling ontvangen” — leg haar vast als aankomst op de kaart. Vanaf een rekeningscherm opent het formulier vanzelf met die rekening.
 
@@ -3395,9 +3543,9 @@ Onder de begunstigde verschijnen velden: “Bijgeschreven” — hoeveel er op d
 
 ### Een gesplitst bedrag {#entry-split}
 
-Eén aankoop — meerdere enveloppen: bij “HEMA” kocht je voor € 61 eten en voor € 25 schoonmaakmiddel. Leg het vast als één transactie, maar in twee categorieën — dan krimpen beide enveloppen eerlijk.
+Bij HEMA koop je voor € 61 aan eten en voor € 25 aan schoonmaakmiddelen. Voer de aankoop in als één transactie en verdeel het bedrag over de twee categorieën. Zo gaat er € 61 uit je envelop voor eten en € 25 uit die voor schoonmaakmiddelen.
 
-[HEMA gesplitst 86: SPLITSING, Totaal, Boodschappen 61, Huishoudelijke artikelen 25, Deel toevoegen]
+[HEMA gesplitst 86: SPLITSING, Totaal, Boodschappen 61, Huishouden 25, Deel toevoegen]
 
 (I)
 #### “SPLITSING”
@@ -3488,7 +3636,7 @@ De envelop “Boodschappen” wordt aangevuld, “niet toegewezen” niet.
 - “Niet toegewezen” verandert niet: je verdiende het niet, je kreeg je eigen geld terug.
 - Op de schermen van categorie en winkel worden uitgaven na terugbetalingen geteld.
 - In de kalender van “Overzicht” wordt een dag met alleen terugbetalingen gemarkeerd met een lege ring.
-- Teruggestort op een creditcard? De schuld van de kaart daalt, en daarmee het bedrag dat in “Kaartbetalingen” voor de aflossing opzij staat.
+- Teruggestort op een creditcard? De schuld van de kaart daalt, en daarmee het bedrag dat in “Creditcardaflossingen” voor de aflossing opzij staat.
 
 (R)
 #### Wat als je het als inkomen vastlegt
@@ -3559,7 +3707,7 @@ De microfoonknop is groen, boven “+ Transactie” op “Overzicht”, in “Bo
 
 ### De eerste keer {#voice-first}
 
-[Blad voor invoer met je stem: microfoon, Zeg het bedrag en je eigen namen: categorie, winkel, rekening; Bijvoorbeeld: “70 Boodschappen”; Het herkende komt in het formulier — daar kun je het controleren en aanpassen; knoppen Annuleren en Spreken]
+[Blad voor invoer met je stem: microfoon, Noem het bedrag en de namen van de categorie, winkel en rekening zoals ze in je budget staan; Bijvoorbeeld: “70 Boodschappen”; Het herkende komt in het formulier — daar kun je het controleren en aanpassen; knoppen Annuleren en Spreken]
 
 1. **Wat je zegt** — het bedrag en je eigen namen: categorie, winkel, rekening.
 
@@ -3637,7 +3785,7 @@ Een overboeking tussen rekeningen en een gesplitst bedrag: die hebben beide reke
 | Op het blad | Wat er gebeurde |
 |---|---|
 | “Niets verstaan — probeer het opnieuw” | De telefoon herkende geen enkel woord. Spreek dichter bij de microfoon en tik op “Opnieuw proberen”. |
-| “Geen bedrag en geen van je namen herkend” | De zin werd herkend, maar er staat geen getal en geen bekende naam in. Het formulier opent niet — kijk naar het voorbeeld en tik op “Opnieuw proberen”. |
+| “Geen bedrag of naam van een categorie, winkel of rekening herkend” | De zin werd herkend, maar er staat geen getal en geen bekende naam in. Het formulier opent niet — kijk naar het voorbeeld en tik op “Opnieuw proberen”. |
 | “Geen toegang tot de microfoon, of herkenning is niet beschikbaar…” | De app kreeg de microfoon niet, of de telefoon heeft geen spraakherkenning. Controleer de machtigingen van de app in de instellingen van de telefoon. |
 
 Werd er niets herkend, dan wordt het voorbeeld op het blad een stap eenvoudiger. Werd een naam herkend maar het bedrag niet, dan blijft het voorbeeld hetzelfde: waarschijnlijk werd de zin gewoon afgekapt.
@@ -3717,7 +3865,7 @@ Bij de eerste bon van een nieuwe winkel vult de app alleen bedrag en datum in �
 
 [Blad Begunstigde over het formulier: zoeken, overboekingen, begunstigden]
 
-[Het formulier na de keuze: 713,00, Begunstigde Albert Heijn, Categorie Boodschappen, Rekening leeg, Datum 9 november, E-bon met een link naar de bon]
+[Het formulier na de keuze: 713,00, Begunstigde Albert Heijn, Categorie Boodschappen, Rekening leeg, Datum 9 december, E-bon met een link naar de bon]
 
 1. Zoek de winkel in de lijst of typ een nieuwe naam.
 2. De categorie vult zich zelf in als je al eerder bij deze begunstigde kocht.
@@ -3768,6 +3916,93 @@ We hebben alleen de QR-code, het bedrag en de datum nodig. De laatste cijfers va
 
 *Wanneer het niet werkt:*
 Staat er in de QR-code van de bon alleen een link naar een website — zonder bedrag en zonder datum —, dan staan de gegevens op die website. De app gaat daar niet heen: hij belooft te werken zonder server en zonder registratie. Zulke bonnen blijven zonder scanner, maar hun code kun je altijd bewaren in het veld “E-bon (URL of code)”.
+
+## Afschrift importeren {#statement}
+
+Een bankafschrift als bestand — CSV, XLSX of OFX — vult het budget aan met wat u vergat in te voeren en markeert wat al is ingevoerd. Nieuwe transacties komen in de “Inbox” en wachten tot u ze indeelt.
+
+*rekeningscherm → “⋮” → “Importeren en exporteren” → “Afschrift importeren” of “Instellingen” → “Importeren en exporteren” → “Afschrift importeren”*
+
+### Waarom {#statement-why}
+
+Het makkelijkst voert u een transactie meteen in, aan de kassa. Maar soms glipt er iets door: een abonnement, kosten, een koffie met de pas. Eens per week of per maand vindt het afschrift van de bank wat u vergat en laat het zien waar uw bedrag en dat van de bank verschillen.
+
+De app voert niets buiten u om in. Nieuwe transacties komen zonder categorie in de “Inbox”, en u deelt ze in met één formulier.
+
+### Waar begint u {#statement-where}
+
+- Op een rekeningscherm: “⋮” → “Importeren en exporteren” → “Afschrift importeren”, direct onder “Saldo afstemmen”. Het afschrift komt in deze rekening.
+- “Instellingen” → onderdeel “Gegevens” → “Importeren en exporteren” → “Afschrift importeren”. Eerst vraagt de app naar de “Rekening voor het afschrift”.
+
+Het afschrift heeft de “Inbox” nodig: daar komen nieuwe transacties. Staat die uit, dan vraagt de app “„Inbox” inschakelen?”. Zonder kan het afschrift niet worden geïmporteerd. Meer over de “Inbox” — in het artikel [“Transactieformulier”](#entry-inbox).
+
+### Welke bestanden {#statement-files}
+
+| Bestand | Wat nodig is |
+|---|---|
+| CSV | Eenmalig de kolommen aangeven — [hieronder](#statement-columns). |
+| XLSX | Net als CSV. |
+| OFX, QFX | Niets: alles staat al benoemd in het bestand. |
+
+Bijna elke bank geeft het afschrift als bestand: zoek op de website of in de app van de bank naar *Afschrift*, *Exporteren* of *Downloaden*, in CSV- of Excel-formaat.
+
+*Waarom geen PDF:*
+Een PDF is een afbeelding van een pagina voor mensen: kolommen heeft het niet, en elke bank deelt het anders in. Betrouwbaar lezen kan niet, en een fout bedrag is erger dan geen import. Geeft uw bank alleen PDF, zoek dan op de website naar een export als CSV of Excel — die is er vaak, alleen dieper in het menu.
+
+### Kolommen {#statement-columns}
+
+CSV en XLSX zijn gewone tabellen, en elke bank noemt de kolommen anders. Daarom vraagt de app per rekening één keer wat waar staat, op het scherm “Kolommen van het afschrift”.
+
+1. Bovenaan — één transactie uit het bestand, zoals de app die ziet. Met de pijlen “‹ ›” bladert u: controleer er twee of drie.
+2. Daaronder — de velden: datum, bedrag, omschrijving. Elk heeft een kolom van het bestand gekozen, bijvoorbeeld “Kolom 3”, met ernaast de waarde in deze transactie.
+3. Niet de juiste — tik op het veld en kies een andere kolom. Voor een kolom die het bestand niet heeft — “Leeg — niet uit het bestand”.
+4. “De kolommen worden onthouden voor deze rekening”: de volgende keer verschijnt dit scherm niet.
+
+Banken schrijven het bedrag op drie manieren — kies de uwe:
+
+| Manier | Zo staat het in het bestand |
+|---|---|
+| “Eén kolom met teken” | −250,00 is af, 1.000,00 is bij. |
+| “Bij en af — twee kolommen” | Bijschrijvingen in de ene kolom, afschrijvingen in de andere. |
+| “Zonder teken — af of bij volgens een woord” | Het bedrag heeft geen min, en ernaast staat een woord: *Af* en *Bij*, *debet* en *credit*. Vink bij “Bij is” de woorden voor bijschrijvingen aan — de rest is af. |
+
+De datum herkent de app zelf. Zijn dag en maand verwisseld, pas dan de volgorde aan bij “Bestandsindeling”. Vreemde tekens in plaats van tekst — wijzig de “Codering”.
+
+### Wat de app laat zien {#statement-result}
+
+Voor het importeren deelt het scherm “Afschrift” het bestand in delen op. Er is nog niets opgeslagen.
+
+| Deel | Wat het is |
+|---|---|
+| “Nieuw — naar „Inbox”” | Deze transacties staan niet in het budget. Ze gaan naar de “Inbox”. |
+| “Al ingevoerd” | Uw transactie met hetzelfde bedrag en een datum dichtbij is gevonden. De app markeert haar als bevestigd door de bank. Er komt geen nieuwe bij. |
+| “Bedrag wijkt af” | De transactie is gevonden, maar het bedrag is anders. Bedragen veranderen nooit vanzelf. “Wijzigen naar …” zet het bedrag van de bank. “Mijn bedrag houden” laat het uwe staan en zet het slot erop — daarna laten afschriften die transactie met rust. Een afschrift wijzigt nooit een afgestemde transactie. |
+| “Eerder geïmporteerd” | Deze regels van het afschrift zijn al geïmporteerd. Ze worden overgeslagen. |
+
+Onderaan — “Importeren”.
+
+*Datumvergelijking:*
+De bank boekt een transactie een dag of twee later dan u haar invoerde. Dezelfde transactie is dus: dezelfde rekening, hetzelfde bedrag en een datum dichtbij. Hoe dichtbij kiest u bij “Datumvergelijking”: “dezelfde dag”, ±1, ±3 (standaard) of ±5 dagen. De app schrijft de regel in woorden direct boven de lijst “Al ingevoerd”.
+
+### Indelen {#statement-sort}
+
+Nieuwe transacties wachten in de “Inbox” met het label “Indelen”. Indelen gaat met hetzelfde formulier als invoeren: controleer categorie, begunstigde en rekening, tik op “Opslaan” — de volgende opent.
+
+- **De banktekst** (*BETAALAUTOMAAT… WINKEL 1234*) gaat naar de “Notitie”: er staat vaak een winkel- of terminalnummer in, dus als begunstigde is hij ongeschikt.
+- **Begunstigde.** Hebt u dezelfde banktekst al eens ingedeeld, dan vult de app dezelfde begunstigde in. Zo niet — kies er een bij het indelen, en de volgende keer komt die vanzelf.
+- **De categorie** komt van de begunstigde — die hij het vaakst heeft.
+
+### Opnieuw importeren {#statement-again}
+
+Importeer overlappende afschriften zonder angst voor dubbele: elke regel van het afschrift wordt onthouden, en de tweede import slaat hem over. Uw andere apparaten weten dat ook — het regelnummer reist mee met de synchronisatie.
+
+Na het importeren is het een goed moment om het [saldo af te stemmen](#accounts-reconcile): het saldo in de app en bij de bank hoort gelijk te zijn.
+
+### Heeft uw bank een API? {#statement-api}
+
+Sommige banken geven het afschrift niet als bestand, maar rechtstreeks — via een open API met een persoonlijk token. Dan importeert u transacties zonder bestanden, met één knop.
+
+Kan uw bank dat, stuur ons dan de naam en een link naar de API-documentatie: naar support@envelopesbudget.org of in de “Telegram-chat” (“Instellingen”, onderdeel “Help en contact”). Hoe meer mensen om één bank vragen, hoe eerder hij er komt.
 
 ## Widgets en snelkoppelingen {#widgets}
 
@@ -3930,7 +4165,7 @@ Uitgaven worden na terugbetalingen geteld. Betaalt de begunstigde vooral jou (ee
 Waaraan het geld voor deze begunstigde opging. Verschijnt bij twee of meer categorieën.
 
 *Hoe het werkt:*
-Op de schermafbeelding heeft Netflix twee categorieën: internet thuis in “Telefoon en internet” en het abonnement in “Abonnementen”.
+Op de schermafbeelding heeft Netflix twee categorieën: internet thuis in “Telecom” en het abonnement in “Abonnementen”.
 
 (I)
 #### Transacties
@@ -3958,7 +4193,7 @@ Het vergrootglas en “⋮” in de kop staan ook op dit tabblad: een tag zoeken
 
 Alles wat onder één tag ging — hoeveel, waaraan en wanneer. Hier stel je ook “Verrekening” in.
 
-[Tagscherm samsam: 10 november, 2 transacties, nog te innen 43, 50% verrekend, Uitgegeven 86, Ontvangen 43, Per categorie, transacties]
+[Tagscherm samsam: 10 december, 2 transacties, nog te innen 43, 50% verrekend, Uitgegeven 86, Ontvangen 43, Per categorie, transacties]
 
 (J)
 #### Periode en transacties
@@ -4006,7 +4241,7 @@ De nieuwe naam verschijnt op alle transacties met de tag. Een naam die al bezet 
 (P)
 #### “Tonen in Mijn tags”
 
-Voeg de tag toe aan het blok “Mijn tags” op “Overzicht”. Er zijn vier plaatsen; zijn ze vol, dan is het item grijs en zegt het waarom: “Mijn tags heeft al 4”.
+Voeg de tag toe aan het blok “Mijn tags” op “Overzicht”. Er zijn vier plaatsen; zijn ze vol, dan is het item grijs en zegt het waarom: “Je hebt al 4 tags in “Mijn tags””.
 
 (Q)
 #### Verrekening
@@ -4175,12 +4410,12 @@ Alleen een gewone transactie heeft de knop: een gesplitst bedrag en een overboek
 
 Op de vervaldatum begint de betaling te wachten op bevestiging. Ze wordt niet vanzelf ingevoerd: de huur kan een dag te laat betaald zijn, en de energierekening komt elke maand met een ander bedrag. Jij beslist.
 
-[Banner op Overzicht: Geplande betalingen: 2 wachten op bevestiging]
-Bovenaan “Overzicht” verschijnt een banner: “Geplande betalingen: 2 wachten op bevestiging”. Tik erop om het bevestigingsscherm te openen.
+[Banner op Overzicht: Te bevestigen geplande betalingen: 2]
+Bovenaan “Overzicht” verschijnt een banner: “Te bevestigen geplande betalingen: 2”. Tik erop om het bevestigingsscherm te openen.
 
 [Bevestigingsscherm: kaarten Werkgever +1.400 en Verhuurder −1.200, elk met een invoerdatum en pijlen, Overslaan, Bewerken, Bevestigen]
 
-[Dezelfde kaart met de datum een dag verschoven: opschriften verschoven en teruggezet]
+[Dezelfde kaart met de datum een dag verschoven: opschriften verschoven en Herstellen]
 
 (A)
 ##### Betalingskaart
@@ -4190,7 +4425,7 @@ Wie, hoeveel, categorie, rekening en frequentie. De oudste vervaldatum bovenaan.
 (B)
 ##### Invoerdatum
 
-Begint als de vervaldatum. “‹ ›” schuiven haar een dag eerder of later, en tikken op de datum opent een kalender — een maand naar beide kanten. Na het verschuiven verschijnen “verschoven” en “teruggezet” ernaast (tweede schermafbeelding); “teruggezet” haalt de vervaldatum terug.
+Begint als de vervaldatum. “‹ ›” schuiven haar een dag eerder of later, en tikken op de datum opent een kalender — een maand naar beide kanten. Na het verschuiven verschijnen “verschoven” en “Herstellen” ernaast (tweede schermafbeelding); “Herstellen” haalt de vervaldatum terug.
 
 (C)
 ##### “Bevestigen”
@@ -4234,7 +4469,7 @@ Het salaris wordt vastgelegd op de dag dat het binnenkwam. De vervaldatum is afg
 
 De vervaldatum is al voorbij — de betaling wacht op het bevestigingsscherm.
 
-1. Tik op de banner “Geplande betalingen: … wachten op bevestiging” op “Overzicht”.
+1. Tik op de banner “Te bevestigen geplande betalingen: …” op “Overzicht”.
 2. Tik in de kaart van de betaling op “›” — de invoerdatum schuift een dag later. Tik op de datum zelf voor een kalender.
 3. “Bevestigen”.
 
@@ -4271,6 +4506,35 @@ De app herinnert je met een melding aan een vervaldatum: “Vandaag: …”, “
 **“Doelen”** — heeft een categorie een geplande betaling, dan stelt de doelkaart “Uit de geplande betaling: …” voor. Meer in het artikel [“Doelen”](#goals-new).
 
 **Weekoverzicht** — staat het aan, dan bevat het de komende geplande betalingen. Meer in [“Instellingen” → “Herinneringen”](#settings-reminders).
+
+## Weekrapport {#weekly}
+
+Eens per week een samenvatting als melding — en als je erop tikt een rapport: wat er binnenkwam en uitging, waaraan het meest, grote uitgaven, geplande betalingen en wat volgende week komt.
+
+*de melding “Weekoverzicht” of “Instellingen” → “Herinneringen” → “Laatste rapport”*
+
+### Aanzetten {#weekly-on}
+
+“Instellingen” → “Herinneringen” → sectie “Weekoverzicht” → “Overzicht sturen”. De samenvatting komt op de laatste dag van de week, op de tijd die je daar kiest. Welke dag de laatste is, hangt af van het begin van de week: een week vanaf maandag eindigt op zondag.
+
+### Wat erin staat {#weekly-inside}
+
+- “Weektotaal” — wat er binnenkwam, wat er is uitgegeven en het netto.
+- “Waar het geld heen ging” — de categorieën van de week, elk met haar deel van de uitgaven.
+- “Grootste uitgaven” — de grootste aankopen van de week.
+- “Geplande betalingen deze week” — welke geplande betalingen zijn geboekt en welke niet.
+- “Budget nu” — hoeveel niet toegewezen is, waar overschreden is en wat opraakt.
+- Volgende week — geplande uitgaven en doelen met een datum.
+
+De regels openen niets: het is een rapport, geen scherm om te bewerken.
+
+### Tegenover vorige week {#weekly-compare}
+
+Onder de titel: “Vergeleken met vorige week”. Uitgaven en categorieën zeggen hoeveel meer of minder, ook in kleur: meer roodachtig, minder groenachtig. Inkomsten en netto tonen het bedrag van vorige week.
+
+### Zonder melding {#weekly-last}
+
+Melding weggeveegd of de samenvatting staat uit? “Instellingen” → “Herinneringen” → “Laatste rapport” opent de laatste afgeronde week.
 
 ## Schermen en apparaten {#devices}
 
@@ -4380,6 +4644,8 @@ Het budget staat op je telefoon. Dit onderdeel van de instellingen beantwoordt d
 1. [Koppel een cloud](#sync-auth) — Google Drive, Dropbox of WebDAV (Nextcloud, ownCloud, pCloud, je eigen server).
 2. [Stel een wachtwoord in](#sync-password) als je niet wilt dat iemand anders je gegevens in de cloud kan lezen. Schrijf het op.
 3. Dat is alles. Synchronisatie en back-ups lopen vanaf dan vanzelf: elke keer dat je de app opent.
+
+**Zonder cloud blijven de back-ups op dezelfde telefoon.** De app maakt ook zonder cloud back-ups, maar bewaart ze in het geheugen van de telefoon — naast het budget. Raak je de telefoon kwijt, dan ben je het budget, de back-ups en de foto's van bonnen kwijt. Om de app volledig te gebruiken en je back-ups veilig te houden, heb je een cloud nodig.
 
 ### Autorisatie: een cloud koppelen {#sync-auth}
 
@@ -4500,7 +4766,11 @@ Wijzigingen van een ander apparaat die dit apparaat nog niet bereikt hadden, sta
 
 **“Foto's uit de cloud niet ontsleuteld: N”** — de gegevens kwamen aan, de foto's niet: ze zijn versleuteld met een wachtwoord dat hier niet of anders is ingesteld. Stel hetzelfde wachtwoord in als op het andere apparaat — de foto's komen bij de volgende synchronisatie.
 
-**“Conflict”** — hetzelfde record werd op twee apparaten gewijzigd. De kaart toont hoe de versies verschillen: “Behouden” houdt de versie van dit apparaat, “Overnemen” neemt die van de cloud.
+**“Foto's niet naar de cloud gestuurd: N”** — de synchronisatie is klaar, maar een deel van de foto's en pdf's is niet verstuurd. De app probeert het bij de volgende synchronisatie opnieuw; tot dan staan deze bestanden alleen op dit apparaat.
+
+**“Foto's en pdf's alleen op dit apparaat: N”** — in Overzicht, als er een cloud gekoppeld is maar “Foto's synchroniseren” en “Automatische back-up naar de cloud vanaf dit apparaat” uit staan. Deze bestanden staan niet in de cloud en niet in een cloudback-up. “Foto's synchroniseren” stuurt ze meteen. “Duidelijk” toont nog één waarschuwing; na de tweede “Duidelijk” herinnert de app je er niet meer aan.
+
+**“Conflict”** — hetzelfde record werd op twee apparaten gewijzigd. De kaart toont hoe de versies verschillen, met twee knoppen: “Apparaatversie behouden” en “Cloudversie gebruiken”.
 
 **“Niet overgenomen regels uit de cloud: N”** — de synchronisatie is gelukt en de rest van de gegevens is aangekomen, maar een paar regels uit de cloud konden niet worden verwerkt. Vanuit de app is dit niet te herstellen: stuur ons het gebeurtenislogboek — “Instellingen → Over de app → Gebeurtenislogboek”.
 
@@ -4574,7 +4844,7 @@ Voor het herstellen maakt de app een gewone handmatige back-up van wat je nu heb
 
 Je zet een back-up terug om van de laatste wijzigingen af te komen: de verkeerde rekening verwijderd, het verkeerde bestand geïmporteerd. Maar herstellen verandert het budget alleen op deze telefoon. In de cloud blijft het budget met precies die wijzigingen staan, en de synchronisatie voegt telefoon en cloud samen, waarbij de nieuwere wijziging wint: alles waar je vanaf wilde, zou binnen een halve minuut uit de cloud terugkomen.
 
-Daarom vraagt de app bij een gekoppelde cloud meteen na het herstellen “De cloud vervangen door deze back-up?”.
+Daarom vraagt de app bij een gekoppelde cloud meteen na het herstellen “De budgetgegevens in de cloud vervangen door deze back-up?”.
 
 - “Vervangen” — de cloud krijgt het herstelde budget. Het huidige cloudbestand bewaart de app naast de back-ups: bedenk je je, dan kun je het herstellen.
 - “Cloud behouden” — de cloud blijft zoals hij is, en de volgende synchronisatie haalt de gegevens ervan terug. Handig als je de back-up alleen hebt teruggezet om te kijken.
@@ -4683,9 +4953,9 @@ Een nieuwe telefoon, een herinstallatie of een tweede apparaat. Het budget staat
 *Hoe het werkt:*
 Geen lijst, of staat je budget er niet in? Tik op “Naam met de hand invoeren” en typ de naam precies zoals hij op het eerste apparaat heet: de naam van het budget is het adres van zijn map in de cloud. Hoofdletters maken niet uit. De naam staat op het eerste apparaat in de kop van “Overzicht”.
 
-Staan er op dit apparaat al gegevens, dan vraagt de app nog eens: “Gegevens vervangen door die uit de cloud?”: alles wat niet in de cloud staat, gaat verloren.
+Staan er op dit apparaat al gegevens, dan vraagt de app nog eens: “De budgetgegevens op dit apparaat vervangen door de kopie uit de cloud?”: alles wat niet in de cloud staat, gaat verloren.
 
-**Wachtwoord** — is er op het eerste apparaat een wachtwoord ingesteld, stel dan hier hetzelfde in. Zonder stopt de synchronisatie, en komen bonfoto's wel aan maar gaan ze niet open.
+**Wachtwoord** — is er op het eerste apparaat een wachtwoord ingesteld, stel dan hier hetzelfde in. Zonder wordt het budget niet uit de cloud geladen, en stopt de synchronisatie.
 
 ### Lokale overdracht: zonder cloud {#sync-local}
 
@@ -4750,6 +5020,12 @@ De lijsten van het budget en gegevens uitwisselen met andere programma's.
 
 **Begunstigden en Tags** — lijsten die vanzelf groeien terwijl je transacties vastlegt. Alles erover — in het artikel [“Begunstigden en tags”](#payees-tags).
 
+**Inbox** — bij de kassa alleen het bedrag; rekening en categorie kies je later. Hoe het werkt — in het artikel [“Transactieformulier”](#entry). **Direct na het installeren:** uit.
+
+#### Het scherm “Importeren en exporteren” {#settings-import-export}
+
+Een eigen scherm met twee secties — “Exporteren” en “Importeren”.
+
 **Exporteren naar CSV** — alle transacties van het huidige budget als spreadsheetbestand — om te openen in Excel of Google Spreadsheets.
 
 *Meer:*
@@ -4757,9 +5033,9 @@ In het bestand staat alles wat een transactie heeft: datum, rekening, begunstigd
 
 De kolomnamen zijn Engels (`date`, `amount`, `tags`…) en hangen niet af van de taal van de app: zo gaan formules en draaitabellen niet stuk als je de taal wijzigt. De getallen in het bestand zijn altijd echt, ook als “Bedragen verbergen” aanstaat. Het scheidingsteken tussen velden volgt de getalnotatie, zodat de tabel als kolommen opent en niet als één regel.
 
-**Importeren uit YNAB** — een budget overzetten uit YNAB 4 (een .y4backup-bestand) of uit de webversie van YNAB (een .zip-export): rekeningen, categorieën en de hele geschiedenis. Na het importeren laat een woordenlijst zien hoe elke YNAB-term hier heet.
+**Importeren uit CSV, QIF en Family 13-back-up** — de geschiedenis uit een andere app in een nieuw budget zetten: Wallet (BudgetBakers), Family 13, Quicken, GnuCash — of het bestand uit “Exporteren naar CSV” van deze app. Stap voor stap, met schermafbeeldingen — [“Overstappen van een andere app”](#migrate).
 
-**Inbox** — bij de kassa alleen het bedrag; rekening en categorie kies je later. Hoe het werkt — in het artikel [“Transactieformulier”](#entry). **Direct na het installeren:** uit.
+**Importeren uit YNAB** — een budget overzetten uit YNAB 4 (een .y4backup-bestand) of uit de webversie van YNAB (een .zip-export): rekeningen, categorieën en de hele geschiedenis. Na het importeren laat een woordenlijst zien hoe elke YNAB-term hier heet.
 
 ### Synchronisatie {#settings-s-sync}
 
@@ -4838,7 +5114,7 @@ Twee schermen: taal met notaties, en het hele uiterlijk van de app.
 
 **Bedragnotatie** — scheidingstekens voor duizendtallen en decimalen, aan welke kant het valutasymbool staat. Standaard — zoals gebruikelijk in de gekozen taal: “€ 1.234.567,89”.
 
-**Bedrag invoeren** — “Met komma” of “Vanaf centen, zoals een pinautomaat” (1-2-5-0 betekent 12,50). **Direct na het installeren:** met komma.
+**Bedrag invoeren** — “Met decimaalteken” of “Vanaf centen, zoals een pinautomaat” (1-2-5-0 betekent 12,50). **Direct na het installeren:** met komma.
 
 **Bedragtoetsen** — “Voor de rechterhand” — cijfers rechts, bewerkingen links; “Voor de linkerhand” — andersom. **Direct na het installeren:** voor de rechterhand.
 
@@ -4936,4 +5212,4 @@ Eén regel, en daarachter een scherm met de versie, documenten en onderhoudsitem
 **Alle gegevens wissen** — verwijder alle rekeningen, categorieën, transacties, geplande betalingen en doelen. De app vraagt nog eens: “Alle gegevens wissen?”. Dit kan niet ongedaan worden gemaakt.
 
 *Meer:*
-Is synchronisatie gekoppeld, dan komen de gegevens bij de volgende synchronisatie terug uit de cloud. Om ze voorgoed te verwijderen, koppel je de cloud los of verwijder je het synchronisatiebestand erin. Maak vóór het wissen een kopie in “Back-ups”.
+Is synchronisatie gekoppeld, dan komen de gegevens bij de volgende synchronisatie terug uit de cloud. Om te voorkomen dat ze terugkomen, koppel je de cloud los of verwijder je het synchronisatiebestand erin. Loskoppelen verwijdert niets: de gegevens en back-ups blijven in de cloud. Maak vóór het wissen een kopie in “Back-ups”.

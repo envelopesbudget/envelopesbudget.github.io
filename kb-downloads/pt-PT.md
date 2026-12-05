@@ -86,7 +86,7 @@ O método dos envelopes em dez minutos: por onde entra o dinheiro, como reparti-
 
 ### Envelopes: a ideia principal {#start-idea}
 
-Imagine que levantou o ordenado em dinheiro e o repartiu por envelopes: «Supermercado», «Contas de casa», «Férias». Quando compra comida, tira dinheiro só desse envelope. Envelope vazio quer dizer que acabou o dinheiro para isso. A aplicação faz exatamente isto, só que sem papel.
+Imagine que levantou o ordenado em dinheiro e o repartiu por envelopes: «Supermercado», «Contas», «Férias». Quando compra comida, tira dinheiro só desse envelope. Envelope vazio quer dizer que acabou o dinheiro para isso. A aplicação faz exatamente isto, só que sem papel.
 
 (1)
 ##### O dinheiro nas contas
@@ -105,7 +105,7 @@ Dinheiro — 200 €
 
 Supermercado — 550 €
 
-Contas de casa — 170 €
+Contas — 170 €
 
 …e assim por diante, até chegar a 0
 
@@ -139,7 +139,7 @@ Estamos a meio do mês e há 1400 € na conta. Quer uns auscultadores de 280 �
 *Como funciona:*
 **O registo de despesas** vê 1400 € e diz: «força». Mas a renda vence daqui a uma semana — 800 €, mais as contas de casa e a comida até ao ordenado. Os auscultadores estão comprados, e falta para a renda.
 
-**Os envelopes** veem os mesmos 1400 €, mas repartidos: «Renda» — 800 €, «Contas de casa» — 170 €, «Supermercado» — 260 €, «Lazer e hobbies» — 170 €. Para os auscultadores estão livres 170 €. Quer comprá-los já? Decida de que envelope saem os 110 € que faltam. A decisão é sua, e toma-a antes da compra, não depois.
+**Os envelopes** veem os mesmos 1400 €, mas repartidos: «Renda» — 800 €, «Contas» — 170 €, «Supermercado» — 260 €, «Lazer» — 170 €. Para os auscultadores estão livres 170 €. Quer comprá-los já? Decida de que envelope saem os 110 € que faltam. A decisão é sua, e toma-a antes da compra, não depois.
 
 (?)
 #### Então aqui não há registo de despesas?
@@ -161,17 +161,17 @@ Olhar pelo retrovisor é útil: vê de onde veio. Mas só o volante ajuda a avan
 
 Rode o telemóvel — o ecrã «Plano» passa a ser uma tabela, e os três números do envelope estão identificados nos próprios títulos das colunas.
 
-[Plano na horizontal: colunas Categoria, Planeado, Gasto, Disponível; Contas de casa 100, −92,74, 29,44]
+[Plano na horizontal: colunas Categoria, Planeado, Gasto, Disponível; Contas 100, −92,74, 29,44]
 Telemóvel na horizontal: o mesmo «Plano» em forma de tabela. Na vista normal, «Disponível» é o valor à direita da categoria, e «… de … gastos» é a linha por baixo da barra.
 
-1. **«Planeado»** — quanto pôs no envelope este mês. É uma decisão: «100 € para as contas de casa em novembro».
+1. **«Planeado»** — quanto pôs no envelope este mês. É uma decisão: «100 € para as contas de casa em dezembro».
 
 2. **«Gasto»** — quanto já saiu do envelope: todas as despesas desta categoria no mês, com sinal de menos. Um reembolso por um artigo devolvido diminui este número.
 
 3. **«Disponível»** — quanto ainda pode gastar: o que transitou do mês anterior + planeado − gasto.
 
    *Como funciona:*
-   Na captura, «Contas de casa» tem planeado 100 e gasto 92,74 — parece que sobram 7,26. Mas o disponível é 29,44: 22,18 € não foram gastos em outubro e transitaram para novembro. É assim que um envelope se vai enchendo.
+   Na captura, «Contas» tem planeado 100 e gasto 92,74 — parece que sobram 7,26. Mas o disponível é 29,44: 22,18 € não foram gastos em novembro e transitaram para dezembro. É assim que um envelope se vai enchendo.
 
    Chip verde quer dizer que há dinheiro no envelope, zero cinzento — que está vazio, vermelho — que está negativo: gastou mais do que havia.
 
@@ -185,7 +185,7 @@ Como fica no ecrã e onde tocar está no artigo [«Plano»](#budget). Aqui ficam
 O ordenado não cai num envelope sozinho: vai para «não alocado», e é o utilizador que o reparte.
 
 *Como funciona:*
-No formulário de transação, o rendimento é registado por predefinição como «Receita para novembro» — ou seja, no «não alocado» deste mês. Também pode escolher «Receita para dezembro» — veja a secção [«Idade do dinheiro em pormenor»](#overview) do artigo «Resumo».
+No formulário de transação, o rendimento é registado por predefinição como «Receita para dezembro» — ou seja, no «não alocado» deste mês. Também pode escolher «Receita para janeiro» — veja a secção [«Idade do dinheiro em pormenor»](#overview) do artigo «Resumo».
 
 (↺)
 #### O reembolso volta ao envelope
@@ -245,7 +245,7 @@ Comprou comida com o cartão de crédito por 35 € — o envelope «Supermercad
 (2)
 #### O dinheiro do pagamento põe-se de lado sozinho
 
-A aplicação passa estes 35 € para o grupo «Pagamentos de cartão», para a categoria do seu cartão de crédito.
+A aplicação passa estes 35 € para o grupo «Pagamento dos saldos dos cartões de crédito», para a categoria do seu cartão de crédito.
 
 *Como funciona:*
 Assim, na data do pagamento, o dinheiro para o liquidar já está separado, e não o gasta por engano. Não precisa de pôr nada de lado por si.
@@ -327,9 +327,9 @@ Gasta o dinheiro ganho há um mês. Este mês não precisa do novo ordenado — 
 
 Uma reserva de três a seis meses de despesas normais. Perder o emprego ou adoecer passa a ser um contratempo, não uma catástrofe.
 
-**Como saber que está aqui:** a «Reserva de emergência» guarda o equivalente a vários meses de despesas.
+**Como saber que está aqui:** o «Fundo de emergência» guarda o equivalente a vários meses de despesas.
 
-**Como a aplicação ajuda:** uma meta «Saldo» na categoria «Reserva de emergência»; a despesa média por mês — nos relatórios e no ecrã da categoria.
+**Como a aplicação ajuda:** uma meta «Saldo» na categoria «Fundo de emergência»; a despesa média por mês — nos relatórios e no ecrã da categoria.
 
 (5)
 #### O seu dinheiro trabalha para si
@@ -398,17 +398,17 @@ Invente um nome seu: «Família», «Pessoal». Se deixar o campo vazio, o orça
 (•)
 #### Passo 3. Onde está o seu dinheiro
 
-Adicione todos os sítios onde guarda dinheiro, com o saldo de hoje: a carteira, os cartões de todos os bancos, o cartão de crédito, a poupança.
+Adicione todos os sítios onde guarda dinheiro, com o saldo de hoje: a carteira, as contas de todos os bancos, o cartão de crédito, a poupança.
 
 *Como funciona:*
-Deixe de fora um único cartão, e o orçamento não vai coincidir com o que tem realmente. Toque em «+» ao lado do modelo adequado — abre a folha de nova conta com o tipo já escolhido. O saldo da conta vai diretamente para «não alocado» — na captura, duas contas trouxeram 1900 €. Mais sobre contas no artigo [«Contas»](#accounts).
+Deixe de fora uma única conta, e o orçamento não vai coincidir com o que tem realmente. Toque em «+» ao lado do modelo adequado — abre a folha de nova conta com o tipo já escolhido. O saldo da conta vai diretamente para «não alocado» — na captura, duas contas trouxeram 1900 €. Mais sobre contas no artigo [«Contas»](#accounts).
 
 [Passo 4. As suas categorias]
 
 (•)
 #### Passo 4. As suas categorias
 
-Os chips «Em que gasta» adicionam as categorias necessárias: «Carro», «Filhos», «Animais de estimação». Em baixo está a lista completa, e pode ajustá-la à sua medida.
+Os chips «Em que gasta» adicionam as categorias necessárias: «Carro», «Filhos», «Animais». Em baixo está a lista completa, e pode ajustá-la à sua medida.
 
 *Como funciona:*
 - toque numa categoria para lhe mudar o nome;
@@ -444,8 +444,8 @@ No topo do «Resumo» aparece um cartão com uma lista. Nele está o que o orça
 
 [Resumo com o cartão Primeiros passos: 3 de 6, Dinheiro alocado aberto, 1900 não alocado, botão Ir para o orçamento]
 
-1. **Dinheiro na carteira** — A carteira como conta à parte. O dinheiro vivo é o primeiro a desaparecer: sem conta própria, o orçamento afasta-se do dinheiro que tem na mão logo na primeira compra. Não usa dinheiro vivo? — «Não uso dinheiro vivo».
-2. **Cartões de todos os bancos** — Todos os cartões e contas estão adicionados. Se os adicionou no assistente, o ponto já vem marcado.
+1. **Dinheiro na carteira** — A carteira como conta à parte. O dinheiro vivo é o primeiro a desaparecer: sem conta própria, o orçamento afasta-se do dinheiro que tem na mão logo na primeira compra. Não tem numerário? — «Não tenho numerário».
+2. **As suas contas bancárias** — Cada conta bancária está adicionada uma única vez. Os cartões associados à mesma conta partilham o saldo. Se os adicionou no assistente, o ponto já vem marcado.
 3. **Categorias à sua medida** — A lista de categorias está ajustada. Passou pelo passo das categorias — está marcado. O botão abre o mesmo ecrã do assistente. Uma categoria que já tem transações não é eliminada pela cruz, mas ocultada: as transações ficam onde estão.
 4. **Dinheiro alocado** — «Não alocado» chegou a zero. Até lá, o ponto mostra quanto falta e leva ao «Plano».
 5. **Primeira transação** — Registou a primeira compra — o orçamento ganhou vida. O botão abre o formulário.
@@ -464,7 +464,7 @@ O primeiro por concluir — ou aquele em que tocou. Diz o que fazer e porquê.
 (3)
 #### O botão principal é uma porta
 
-Leva diretamente para onde o ponto se resolve: o formulário de conta, o «Plano», o formulário de transação, a entrada na nuvem. Às vezes há um segundo ao lado — a sua resposta: «Não uso dinheiro vivo», «Todos adicionados», «Deixar como está».
+Leva diretamente para onde o ponto se resolve: o formulário de conta, o «Plano», o formulário de transação, a entrada na nuvem. Às vezes há um segundo ao lado — a sua resposta: «Não tenho numerário», «Todas as contas adicionadas», «Deixar como está».
 
 (⋮)
 #### Ocultar a lista
@@ -483,6 +483,129 @@ Se veio do YNAB, a lista é outra: verificar os saldos das contas com o banco, o
 3. **Um envelope ficou vermelho — passe dinheiro** de outro. É normal: o primeiro mês mostra sempre o que subestimou.
 4. **Uma vez por semana, verifique as contas** com o banco — menu da conta, «Conciliação de saldo» (artigo [«Contas»](#accounts)).
 5. **No fim do mês, veja o «Resumo»**: «Para onde foi o dinheiro», «Gastos do mês». No mês seguinte vai alocar com base na experiência.
+
+## Vir de outra aplicação {#migrate}
+
+Leve consigo o histórico: contas, categorias, transferências e todas as transações — do Wallet, Family 13, Quicken, GnuCash e YNAB. Como preparar o orçamento, trazê-lo passo a passo e o que fazer se a sua aplicação não estiver na lista.
+
+*«Definições» → «Dados» → «Importar e exportar»*
+
+### O que se pode trazer {#migrate-formats}
+
+| De onde | Que ficheiro |
+|---|---|
+| Wallet (BudgetBakers) | Exportação CSV. Ao exportar, assinale «Include account transfers» — caso contrário, as transferências entre contas não vêm. Este ficheiro não tem os saldos das contas: introduz-os o utilizador. |
+| Family 13 | Cópia de segurança, ficheiro `.fbf`. As contas ocultas continuam ocultas. As cópias do Family 12 e anteriores não são lidas. |
+| Quicken, GnuCash, Moneydance e outros | Ficheiro QIF. O QIF não tem moeda — as contas ficam na moeda do orçamento. |
+| YNAB 4 e YNAB web | Com opção própria — [mais abaixo](#migrate-ynab). |
+| Esta aplicação | O ficheiro de «Exportar para CSV»: tudo como estava, com transferências, divisões e etiquetas. |
+
+Um extrato bancário é outra coisa: completa o histórico de uma conta, não traz um orçamento. Veja [Importar extrato](#statement).
+
+### Uma categoria é um envelope {#migrate-envelopes}
+
+A maioria das aplicações de finanças conta para onde o dinheiro **foi**. Podem ter cem categorias, e não faz mal: servem para o relatório. Aqui uma categoria é um envelope: nele põe-se dinheiro de lado **com antecedência** para as despesas. Todos os meses distribui o rendimento pelos envelopes. Cem envelopes são cem decisões por mês.
+
+Por isso, prepare o orçamento antes de o trazer:
+
+- **Em regra, 15–25 envelopes chegam.** Pense naquilo para que põe dinheiro de lado, não em como quer ver as despesas num relatório.
+- **Várias categorias do ficheiro podem ir para um envelope.** *Café*, *Restaurantes* e *Café para levar* são, quase de certeza, um só envelope, *Comer fora*. Juntam-se no passo «Categorias» — [mais abaixo](#migrate-how).
+- **Mantenha a aplicação antiga um ou dois meses.** Compare com ela os saldos e procure lá transações antigas se algo não bater certo.
+
+Se a mudança ficou confusa, comece do zero: um orçamento novo, os saldos atuais das contas — e só transações novas. O histórico fica na aplicação antiga.
+
+### Passo a passo {#migrate-how}
+
+#### 1. «Importar e exportar»
+
+«Definições» → secção «Dados» → «Importar e exportar».
+
+[Ecrã Importar e exportar: Exportar para CSV, Importar de CSV, QIF e cópia de segurança do Family 13, Importar do YNAB, Centro de ajuda]
+
+(1)
+**«Importar de CSV, QIF e cópia de segurança do Family 13»** — Wallet, Family 13, QIF e o ficheiro desta aplicação. Toque e escolha o ficheiro. A aplicação reconhece sozinha que ficheiro é.
+
+(2)
+**«Importar do YNAB»** — YNAB 4 e YNAB web, [mais abaixo](#migrate-ynab).
+
+(3)
+**«Centro de ajuda»** — este artigo.
+
+#### 2. «O que há no ficheiro»
+
+A aplicação lê o ficheiro e mostra o que contém. Ainda não foi guardado nada.
+
+[Folha O que há no ficheiro: contas, transações, meses de orçamento, nota sobre envelopes com ligação Centro de ajuda, contas com o seu tipo]
+
+(1)
+**Resumo** — quantas contas e transações, e de que datas.
+
+(2)
+**«Centro de ajuda»** — precisamente a secção [«Uma categoria é um envelope»](#migrate-envelopes). A ligação aparece em ficheiros de outras aplicações.
+
+(3)
+**Contas** — cada uma com o tipo que a aplicação sugeriu. Não é esse? Escolha outro: «Dinheiro», «Conta bancária», «Cartão de crédito», etc. Um ficheiro do Wallet não tem saldos: toque numa conta e introduza o saldo atual. O saldo que não indicar fica igual à soma das transações do ficheiro.
+
+Por baixo está o que o ficheiro não tem. Toque em «Avançar». Se o orçamento aberto não estiver vazio, a aplicação propõe criar um novo: a mudança vai só para um orçamento novo.
+
+#### 3. «As suas categorias»
+
+Monte os grupos e categorias do orçamento novo — os próprios envelopes.
+
+[Ecrã As suas categorias: grupos de despesas, categorias com cruzes, Adicionar categoria, botão Avançar]
+
+A aplicação propõe a sua lista predefinida. Toque numa categoria para lhe mudar o nome, retire a que sobra com a cruz — ou um grupo inteiro. «Adicionar categoria» está em cada grupo; um grupo novo, no fim. Depois toque em «Avançar».
+
+#### 4. «Categorias»: para onde vão as transações
+
+Aqui cada categoria do ficheiro recebe o seu envelope.
+
+[Folha Categorias: categorias do ficheiro e por baixo de cada uma a categoria do orçamento, Editar grupos e categorias, botão Importar]
+
+(1)
+**Categoria do ficheiro** — à esquerda o nome do ficheiro, por baixo para onde vão as transações dela. À direita, o total e o número de transações. «Presentes · nova» quer dizer que não tem essa categoria e a aplicação vai criá-la. Toque na linha para escolher outra categoria.
+
+(2)
+**«Editar grupos e categorias»** — volta ao passo «As suas categorias».
+
+(3)
+**«Importar»** — quando todas as linhas estiverem distribuídas. Nos meses passados, «Planeado» fica igual ao gasto; o mês atual distribui-o o utilizador.
+
+Para juntar várias categorias do ficheiro num envelope, escolha para elas a mesma categoria.
+
+#### 5. Escolher a categoria
+
+Tocar numa linha abre a escolha de categoria. A pesquisa já traz o nome do ficheiro.
+
+[Escolha de categoria: pesquisa com o nome do ficheiro, categorias parecidas encontradas, por baixo Criar no grupo e a lista de grupos]
+
+(1)
+**Pesquisa** — o nome da categoria do ficheiro. As categorias parecidas do orçamento estão na lista. Apague ou acrescente letras para encontrar outra.
+
+(2)
+**«Criar «Presentes» no grupo»** — se a categoria não existir, crie-a logo no grupo certo.
+
+Se o ficheiro tiver mais de dois níveis (Family, QIF), os que sobram entram no nome da categoria separados por `·`. É melhor levá-los já para as suas categorias: depois seria preciso movê-los através de um filtro.
+
+### Do YNAB {#migrate-ynab}
+
+«Importar do YNAB» traz um orçamento do YNAB 4 (ficheiro `.y4backup`) ou do YNAB web (exportação `.zip`): contas, categorias, o plano por mês e todo o histórico. As categorias do YNAB já são envelopes, não há nada para distribuir. Depois da importação, a aplicação mostra um glossário: como se chama aqui cada palavra do YNAB.
+
+Também pode começar pelo YNAB no assistente do primeiro arranque — a porta «Venho do YNAB»; detalhes em [«Primeiros passos»](#first-steps).
+
+### O que não vem {#migrate-missing}
+
+Estes ficheiros não têm objetivos, pagamentos agendados nem fotos de recibos. As contas de investimento do QIF são ignoradas. De uma cópia do Family não vêm o plano do orçamento, os objetivos nem os pagamentos agendados. Uma comissão retida numa transferência no Family passa a transação separada sem categoria, e uma alteração de saldo, a ajuste de reconciliação.
+
+### A sua aplicação não está? {#migrate-send}
+
+Quer vir de uma aplicação cujo formato não está na lista? Envie-nos uma exportação de teste. O que precisamos:
+
+- o ficheiro tal como a sua aplicação o dá, e o nome da aplicação;
+- de preferência um orçamento de teste, não o verdadeiro: algumas contas, receita, uma transferência entre as suas contas, uma compra dividida e, se tiver, uma conta noutra moeda;
+- algumas linhas sobre onde fica cada coisa na sua aplicação.
+
+Escreva para support@envelopesbudget.org ou no grupo t.me/Envelopes_My_Budget. E esteja preparado para ser um pouco testador: enviaremos uma versão que já lê o seu formato e pediremos que a teste com dados reais.
 
 ## Um orçamento em vários dispositivos {#scenario-devices}
 
@@ -710,12 +833,12 @@ Cada um tem o seu orçamento no seu telemóvel: com a sua nuvem ou sem nuvem nen
 
 ##### Como configurar — cada um no seu telemóvel
 
-1. Crie uma categoria para a sua parte das despesas comuns — por exemplo, «Família» no grupo «Despesas fixas». Todos os meses, ponha nela quanto combinaram contribuir para o bolo comum.
+1. Crie uma categoria para a sua parte das despesas comuns — por exemplo, «Família» no grupo «Fixas». Todos os meses, ponha nela quanto combinaram contribuir para o bolo comum.
 2. Pagou algo comum — as compras da casa, as contas? Registe a compra nesta categoria.
 3. No campo «Tags», crie a tag «comum» e ponha-a em cada compra destas.
 4. No «Resumo», no bloco «Minhas tags» → «⋮» → «Escolher tags…», marque «comum» e escolha o período «Total deste mês».
 
-*Porquê uma só categoria, e não «Supermercado» e «Contas de casa»:*
+*Porquê uma só categoria, e não «Supermercado» e «Contas»:*
 O seu orçamento pessoal responde à pergunta «quanto gasto eu». A sua parte da casa comum é uma só rubrica, como a renda: «Família». Se quiser ver para onde vai o dinheiro comum, abra o ecrã da tag «comum»: lá está «Por categoria». Nesse caso, registe as despesas comuns nas categorias normais, e a tag junta-as.
 
 ### Fim do mês: quem deve a quem {#scenario-couple-month}
@@ -756,7 +879,7 @@ Cada telemóvel tem dois orçamentos: o seu e o comum, «A nossa casa». Cada um
 
 A troca vai nos dois sentidos: o Rui recebe as alterações da Inês, e as dele vão para a Inês — tanto as transações como as fotos dos recibos. Não importa qual dos dois envia e qual recebe.
 
-**«Ao que parece, é outro orçamento» — toque em «Cancelar».** Se um de vocês tiver aberto o próprio orçamento em vez de «A nossa casa», os dois orçamentos não têm nenhuma conta nem transação em comum, e a aplicação pergunta antes de juntar. «Continuar à mesma» despejaria as despesas pessoais no orçamento comum, e não haveria forma de as separar outra vez.
+**«Ao que parece, é outro orçamento» — toque em «Cancelar».** Se um de vocês tiver aberto o próprio orçamento em vez de «A nossa casa», os dois orçamentos não têm nenhuma conta nem transação em comum, e a aplicação pergunta antes de juntar. «Juntar ao orçamento aberto» despejaria as despesas pessoais no orçamento comum, e não haveria forma de as separar outra vez.
 
 *E se os orçamentos se juntaram?:*
 Separá-los à mão não é possível, mas pode repor os dois a partir de uma cópia de segurança automática — a aplicação fá-las sozinha, por predefinição de 5 em 5 dias. A troca vai nos dois sentidos, por isso são dois orçamentos estragados: o pessoal do Rui (entrou nele «A nossa casa») e «A nossa casa» da Inês (entraram nela as despesas pessoais do Rui). Cada um corrige o seu no próprio telemóvel.
@@ -820,13 +943,13 @@ Registe cada pagamento não para este mês, mas para o **seguinte**. Assim, no d
 
 1. «+ Transação» → «+ Entradas», beneficiário — o cliente, valor.
 2. Toque no campo «Categoria» — abre «Onde lançar a receita».
-3. Escolha «Receita para dezembro» em vez de «Receita para novembro». Guarde.
+3. Escolha «Receita para janeiro» em vez de «Receita para dezembro». Guarde.
 
 A data da transação continua a real. Muda só o mês do orçamento em que o dinheiro aparece.
 
 ##### Por onde começar
 
-No primeiro mês terá de gastar o que tem e ao mesmo tempo juntar para o seguinte. Comece por um pagamento ainda não alocado. Até ter o suficiente para um mês à frente, ponha pelo menos parte dele no mês seguinte: a aplicação mostra quanto já lá está no «Orçamento do mês» do «Resumo» — a linha «Orçamento de dezembro».
+No primeiro mês terá de gastar o que tem e ao mesmo tempo juntar para o seguinte. Comece por um pagamento ainda não alocado. Até ter o suficiente para um mês à frente, ponha pelo menos parte dele no mês seguinte: a aplicação mostra quanto já lá está no «Orçamento do mês» do «Resumo» — a linha «Orçamento de janeiro».
 
 O objetivo é uma «Idade do dinheiro» de 30 dias ou mais: quer dizer que gasta o dinheiro do mês anterior. Mais no artigo [«Resumo»](#overview-age-month).
 
@@ -836,7 +959,7 @@ Mesmo com dinheiro um mês à frente, acontecem dois meses fracos seguidos. A al
 
 ##### Como configurar
 
-1. A categoria «Reserva de emergência» — ou uma sua, «Almofada».
+1. A categoria «Fundo de emergência» — ou uma sua, «Almofada».
 2. Uma meta «Saldo»: o valor é a sua despesa habitual de 3–6 meses. Quanto é isso — «Rendimento médio por mês» e «Tendência de gastos», mais abaixo.
 3. Num mês bom, ponha na almofada tudo o que passar do habitual.
 
@@ -844,7 +967,7 @@ A meta «Saldo» garante que a reserva não se derrete: gastou uma parte, e a ap
 
 ##### Um mês fraco
 
-Não chegou para os envelopes, e as despesas ficaram negativas. Toque no valor vermelho no «Plano» → «Cobrir de outra categoria» → na linha «Reserva de emergência», «Tirar …». O dinheiro passa da almofada para onde está o negativo. Mais no artigo [«Plano»](#budget-screen).
+Não chegou para os envelopes, e as despesas ficaram negativas. Toque no valor vermelho no «Plano» → «Cobrir de outra categoria» → na linha «Fundo de emergência», «Tirar …». O dinheiro passa da almofada para onde está o negativo. Mais no artigo [«Plano»](#budget-screen).
 
 ### Impostos — diretamente para o seu envelope {#scenario-freelance-taxes}
 
@@ -868,7 +991,7 @@ Repartir cada pagamento à mão cansa. A alocação automática «Por percentage
 ##### Configure uma vez
 
 1. No «Plano», toque em «não alocado» no cabeçalho — abre «Alocação automática do orçamento».
-2. «Por percentagem» → «Definir percentagens»: por exemplo, «Impostos» — 5%, «Reserva de emergência» — 20%, «Investimentos» — 10%.
+2. «Por percentagem» → «Definir percentagens»: por exemplo, «Impostos» — 5%, «Fundo de emergência» — 20%, «Investimentos» — 10%.
 3. As percentagens ficam guardadas. O que não estiver coberto por uma percentagem fica em «não alocado» — aloque-o aos envelopes do mês por si.
 
 A partir daí: entrou dinheiro — toque em «não alocado» → «Por percentagem». A aplicação reparte exatamente o que está não alocado neste momento.
@@ -901,7 +1024,7 @@ Enquanto o pagamento não for confirmado, não está no orçamento: os envelopes
 
 | Onde | O que diz |
 |---|---|
-| «Resumo» → «Orçamento do mês» | O «Rendimento médio por mês» em 12 meses e o «Orçamento de dezembro» — quanto já tem para o mês seguinte. |
+| «Resumo» → «Orçamento do mês» | O «Rendimento médio por mês» em 12 meses e o «Orçamento de janeiro» — quanto já tem para o mês seguinte. |
 | «Resumo» → «Idade do dinheiro» | 30 dias ou mais — vive com o dinheiro do mês anterior. |
 | «Resumo» → «Gastos do mês» | Se está a gastar mais do que o habitual neste momento. |
 | «Relatórios» → «Receitas e despesas» | Uma tabela mês a mês: as receitas por origem — cada cliente na sua linha —, as despesas por grupo e a «Taxa de poupança». Vê tanto a sazonalidade como quem paga quanto. |
@@ -1011,7 +1134,7 @@ O objetivo não é só sobreviver, mas um dia viver com dinheiro ganho um mês a
 (1)
 ##### Uma pequena almofada
 
-A categoria «Reserva de emergência» com uma meta «Saldo» — para começar, o suficiente para pelo menos uma semana de despesas. O telemóvel avariou — o dinheiro sai daqui, não do envelope da comida. Mais no artigo [«Metas»](#goals-balance).
+A categoria «Fundo de emergência» com uma meta «Saldo» — para começar, o suficiente para pelo menos uma semana de despesas. O telemóvel avariou — o dinheiro sai daqui, não do envelope da comida. Mais no artigo [«Metas»](#goals-balance).
 
 (2)
 ##### Despesas irregulares — um pouco de cada vez
@@ -1021,15 +1144,15 @@ O seguro, as prendas e o arranjo dos sapatos deixam de estragar o mês se puser 
 (3)
 ##### Dinheiro um mês à frente
 
-Todos os meses, deixe um pouco a mais. Quando tiver juntado um mês inteiro, registe o ordenado para o mês seguinte: «Categoria» → «Receita para dezembro». A partir daí, cada mês está pago de antemão, e o dia do pagamento deixa de importar.
+Todos os meses, deixe um pouco a mais. Quando tiver juntado um mês inteiro, registe o ordenado para o mês seguinte: «Categoria» → «Receita para janeiro». A partir daí, cada mês está pago de antemão, e o dia do pagamento deixa de importar.
 
-Quanto já tem para o mês seguinte — «Orçamento do mês» no «Resumo», a linha «Orçamento de dezembro». Como está a correr — a «Idade do dinheiro»: 30 dias ou mais quer dizer que saiu da corrida dos ratos. Mais no artigo [«Resumo»](#overview-age-month) e no artigo [«Como funciona o orçamento»](#start-ladder).
+Quanto já tem para o mês seguinte — «Orçamento do mês» no «Resumo», a linha «Orçamento de janeiro». Como está a correr — a «Idade do dinheiro»: 30 dias ou mais quer dizer que saiu da corrida dos ratos. Mais no artigo [«Resumo»](#overview-age-month) e no artigo [«Como funciona o orçamento»](#start-ladder).
 
 ## Cartões de crédito e dívidas {#scenario-credit}
 
 Um cartão de crédito, um crédito automóvel, uma dívida de antes da aplicação. Como configurar, como pagar para o orçamento não mentir e como ver a dívida a diminuir.
 
-*«Contas», «Plano» → «Pagamentos de cartão», «Relatórios» → «Dívida dos cartões» e «Património»*
+*«Contas», «Plano» → «Pagamento dos saldos dos cartões de crédito», «Relatórios» → «Dívida dos cartões» e «Património»*
 
 ### Cartão de crédito {#scenario-credit-card}
 
@@ -1040,7 +1163,7 @@ A regra é só uma: uma compra com cartão de crédito gasta o dinheiro do envel
 1. «Contas» → «⋮» → «Adicionar conta».
 2. Tipo — «Cartão de crédito». Nome — como chama ao cartão.
 3. Valor — quanto deve ao banco neste momento. Introduza-o e toque em «±» para o tornar negativo.
-4. Guarde. O cartão vai para a secção «Cartões de crédito», e no «Plano» aparece no grupo «Pagamentos de cartão» uma categoria com o mesmo nome.
+4. Guarde. O cartão vai para a secção «Cartões de crédito», e no «Plano» aparece no grupo «Pagamento dos saldos dos cartões de crédito» uma categoria com o mesmo nome.
 
 Não mexa nessa categoria: é por ela que a aplicação conta a dívida deste cartão. Mais no artigo [«Contas»](#accounts-screen).
 
@@ -1101,7 +1224,7 @@ Um crédito automóvel, um crédito à habitação, um pagamento a prestações 
 
 ##### Um envelope para a prestação
 
-Crie uma categoria para a prestação mensal — por exemplo, «Empréstimos» no grupo «Despesas fixas» — e uma meta «Por mês» com o valor da prestação. Todos os meses a meta lembra-o de pôr o dinheiro de lado. Mais no artigo [«Metas»](#goals-monthly).
+Crie uma categoria para a prestação mensal — por exemplo, «Empréstimos» no grupo «Fixas» — e uma meta «Por mês» com o valor da prestação. Todos os meses a meta lembra-o de pôr o dinheiro de lado. Mais no artigo [«Metas»](#goals-monthly).
 
 ### A prestação do empréstimo {#scenario-credit-loan-payment}
 
@@ -1120,7 +1243,7 @@ Crie um pagamento programado como transferência: «Definições» → «Pagamen
 | Onde | O que diz |
 |---|---|
 | «Contas» | As secções «Cartões de crédito» e «Dívidas» — quanto deve neste momento. |
-| «Plano» → «Pagamentos de cartão» | Quanto está posto de lado para liquidar cada cartão. |
+| «Plano» → «Pagamento dos saldos dos cartões de crédito» | Quanto está posto de lado para liquidar cada cartão. |
 | «Relatórios» → «Dívida dos cartões» | A dívida de todos os cartões de crédito mês a mês: se está a diminuir ou a crescer. Disponível se tiver um cartão de crédito. |
 | «Relatórios» → «Património» | Tudo o que tem menos todas as dívidas. Cada prestação do empréstimo empurra a linha para cima. |
 
@@ -1136,7 +1259,7 @@ Um portátil, umas obras, um carro, a entrada de uma casa. Como pôr de lado um 
 
 O dinheiro do portátil misturado com o dinheiro para viver é o primeiro a ser gasto. Um envelope à parte protege-o: enquanto está em «Portátil», não aparece no «Supermercado».
 
-1. No «Plano», encontre o grupo que tem «Compras grandes» e «Viagens e férias».
+1. No «Plano», encontre o grupo que tem «Compras grandes» e «Férias».
 2. Toque em «⊕» ao lado do nome dele — uma categoria nova. Dê-lhe o nome da compra: «Portátil».
 3. Ou poupe na categoria já existente «Compras grandes», se a compra for só uma.
 
@@ -1198,7 +1321,7 @@ Também funciona: o dinheiro de «Portátil» é posto de lado para o pagamento 
 
 ### Quanto poupo {#scenario-saving-pay-yourself}
 
-O bloco «Pague-se primeiro» no «Resumo» mostra que percentagem do rendimento põe de lado — no mês, em três meses e no ano. O normal é 10%. Que categorias contam como «poupado» escolhe-se em «Definições → Orçamento → Pague-se primeiro»: «Compras grandes», «Portátil», «Reserva de emergência». Mais no artigo [«Resumo»](#overview-blocks).
+O bloco «Pague-se primeiro» no «Resumo» mostra que percentagem do rendimento põe de lado — no mês, em três meses e no ano. O normal é 10%. Que categorias contam como «poupado» escolhe-se em «Definições → Orçamento → Pague-se primeiro»: «Compras grandes», «Portátil», «Fundo de emergência». Mais no artigo [«Resumo»](#overview-blocks).
 
 ## Viagem com amigos {#scenario-trip}
 
@@ -1208,11 +1331,11 @@ Pagou o alojamento de quatro pessoas, um amigo pagou o jantar, a gasolina é a m
 
 ### Antes da viagem {#scenario-trip-before}
 
-Poupe em «Viagens e férias» com uma meta «até à data»: o valor é quanto espera gastar, o mês é quando vai viajar. A aplicação calcula a contribuição mensal. Mais no cenário [«Poupar para algo grande»](#scenario-saving-goal).
+Poupe em «Férias» com uma meta «até à data»: o valor é quanto espera gastar, o mês é quando vai viajar. A aplicação calcula a contribuição mensal. Mais no cenário [«Poupar para algo grande»](#scenario-saving-goal).
 
 ### Uma tag para a viagem {#scenario-trip-tag}
 
-As despesas da viagem caem em categorias diferentes — «Supermercado», «Transportes», «Viagens e férias». Uma tag junta-as.
+As despesas da viagem caem em categorias diferentes — «Supermercado», «Transportes», «Férias». Uma tag junta-as.
 
 1. Logo na primeira compra da viagem, abra «Adicional» → «Tags» → escreva um nome, por exemplo «Suíça», → «Criar tag «…»».
 2. Ponha esta tag em cada compra da viagem.
@@ -1228,8 +1351,8 @@ Pagou o alojamento de quatro pessoas: 800 €. A sua parte é 200 €, e os outr
 
 1. Registe a compra de 800 €, conta — o seu cartão, tag — «Suíça».
 2. «Categoria» → «Dividir o valor».
-3. A primeira parte é «Viagens e férias», 200 €: é a sua parte.
-4. A segunda parte também é «Viagens e férias», 600 €, e nela «+ tag» → uma tag nova «Suíça: amigos devem».
+3. A primeira parte é «Férias», 200 €: é a sua parte.
+4. A segunda parte também é «Férias», 600 €, e nela «+ tag» → uma tag nova «Suíça: amigos devem».
 5. Abra o ecrã da tag «Suíça: amigos devem» → «⋮» → «Acerto de contas».
 
 Agora o ecrã da tag diz «cobrar 600 €»: é quanto lhe devem. Mais sobre valores divididos no artigo [«Formulário de transação»](#entry-split).
@@ -1240,7 +1363,7 @@ O «Acerto de contas» calcula gasto menos recebido. Se o ligasse em «Suíça»
 ### Um amigo devolveu {#scenario-trip-paid-back}
 
 1. «+ Transação» → «Entradas». Beneficiário — o amigo, valor — quanto devolveu, conta — onde o dinheiro chegou.
-2. «Categoria» → «Para uma categoria de despesa…» → «Viagens e férias». Isto não é uma receita — é o seu dinheiro a voltar ao envelope.
+2. «Categoria» → «Para uma categoria de despesa…» → «Férias». Isto não é uma receita — é o seu dinheiro a voltar ao envelope.
 3. Tags — «Suíça» e «Suíça: amigos devem».
 
 Quando os três tiverem devolvido, o ecrã da tag «Suíça: amigos devem» diz «Quitado» a verde. E em «Suíça», o «Líquido» será 600 € menor do que o «Gasto» — no alojamento fica exatamente a sua parte. Mais no artigo [«Formulário de transação»](#entry-refund).
@@ -1249,7 +1372,7 @@ Quando os três tiverem devolvido, o ecrã da tag «Suíça: amigos devem» diz 
 
 Um amigo pagou o jantar, e a sua parte é 50 €. Do seu cartão ainda não saiu dinheiro — não há nada para registar.
 
-Quando pagar ao amigo, registe nessa altura: uma despesa, beneficiário — o amigo, categoria — «Viagens e férias», tag — «Suíça». Até pagar, guarde a dívida de cabeça ou numa nota — a aplicação não acompanha a carteira dos outros.
+Quando pagar ao amigo, registe nessa altura: uma despesa, beneficiário — o amigo, categoria — «Férias», tag — «Suíça». Até pagar, guarde a dívida de cabeça ou numa nota — a aplicação não acompanha a carteira dos outros.
 
 ### No estrangeiro {#scenario-trip-abroad}
 
@@ -1263,10 +1386,10 @@ Crie uma conta «Dinheiro CHF»: «Contas» → «⋮» → «Adicionar conta»,
 
 ##### Câmbio e despesas em dinheiro vivo
 
-1. Trocou dinheiro — registe uma transferência do cartão para «Dinheiro CHF». Por baixo do beneficiário aparecem «Será creditado» e «Taxa»: quantos francos recebeu.
-2. A conta está fora do orçamento, por isso a aplicação pede uma categoria: «Viagens e férias». O dinheiro saiu do envelope logo no câmbio.
+1. Trocou dinheiro — registe uma transferência do cartão para «Dinheiro CHF». Por baixo do beneficiário aparecem «Será creditado» e «Taxa de câmbio»: quantos francos recebeu.
+2. A conta está fora do orçamento, por isso a aplicação pede uma categoria: «Férias». O dinheiro saiu do envelope logo no câmbio.
 3. Registe as despesas em dinheiro vivo em francos na conta «Dinheiro CHF» — sem categoria, o envelope já pagou. Ponha a tag «Suíça» como de costume.
-4. Sobraram francos e trocou-os de volta? Uma transferência de «Dinheiro CHF» para o cartão, «Categoria» → «Para uma categoria de despesa…» → «Viagens e férias». O dinheiro volta ao envelope.
+4. Sobraram francos e trocou-os de volta? Uma transferência de «Dinheiro CHF» para o cartão, «Categoria» → «Para uma categoria de despesa…» → «Férias». O dinheiro volta ao envelope.
 
 Mais sobre moedas no cenário [«Várias moedas e casos especiais»](#scenario-currencies).
 
@@ -1274,13 +1397,13 @@ Mais sobre moedas no cenário [«Várias moedas e casos especiais»](#scenario-c
 
 - O ecrã da tag «Suíça»: o «Líquido» é quanto lhe custou a viagem depois de todas as devoluções, «Por categoria» mostra para onde foi o dinheiro. Útil quando poupar para a próxima. As despesas em francos ficam numa linha à parte: não há conversão pela taxa, e o próprio câmbio é uma transferência, por isso não entra no «Gasto».
 - Já não precisa da tag na seleção? «⋮» da tag → «Ocultar da seleção». Continua nas transações.
-- Sobrou dinheiro em «Viagens e férias»? Deixe-o lá até às próximas férias: o saldo positivo transita de mês para mês.
+- Sobrou dinheiro em «Férias»? Deixe-o lá até às próximas férias: o saldo positivo transita de mês para mês.
 
 ## Várias moedas e casos especiais {#scenario-currencies}
 
 O ordenado numa moeda, a poupança noutra, um pouco de bitcoin e viagens ao estrangeiro. O que a aplicação faz com moedas, onde estão os limites e como manter as contas para os envelopes não mentirem.
 
-*«Definições» → «Moeda do orçamento», contas fora do orçamento, uma transferência com taxa*
+*«Definições» → «Moeda do orçamento», contas fora do orçamento, uma transferência com conversão de moeda*
 
 ### A regra principal {#scenario-currencies-rule}
 
@@ -1311,12 +1434,12 @@ A conta vai para a secção «Fora do orçamento», com os valores no próprio s
 
 ### Câmbio {#scenario-currencies-exchange}
 
-Comprou dólares com euros? É uma transferência entre as suas próprias contas, só que com taxa.
+Comprou dólares com euros? É uma transferência entre as suas próprias contas, com conversão de moeda.
 
 1. «+ Transação», conta — o seu cartão em euros, «Beneficiário» → «Transferências» → a conta em dólares.
 2. Valor — quantos euros saíram.
-3. Por baixo do beneficiário estão «Será creditado» e «Taxa». Introduza a taxa ou quantos dólares entraram — o outro é calculado. O botão ao lado da taxa inverte o sentido dela: euros por um dólar ou dólares por um euro.
-4. A conta em dólares está fora do orçamento — a aplicação pede uma categoria: de que envelope saiu o dinheiro. Por exemplo, «Reserva de emergência» ou «Investimentos».
+3. Por baixo do beneficiário estão «Será creditado» e «Taxa de câmbio». Introduza a taxa ou quantos dólares entraram — o outro é calculado. O botão ao lado da taxa inverte o sentido dela: euros por um dólar ou dólares por um euro.
+4. A conta em dólares está fora do orçamento — a aplicação pede uma categoria: de que envelope saiu o dinheiro. Por exemplo, «Fundo de emergência» ou «Investimentos».
 
 Mais no artigo [«Formulário de transação»](#entry-transfer).
 
@@ -1400,7 +1523,7 @@ Toque em qualquer captura para a abrir em ecrã inteiro.
    *Como funciona:*
    O rótulo muda com o número:
 
-   - **«Não alocado»** — há dinheiro para distribuir. Na captura são 300 €: entrou um ordenado, e os envelopes de novembro já estão cheios.
+   - **«Não alocado»** — há dinheiro para distribuir. Na captura são 300 €: entrou um ordenado, e os envelopes de dezembro já estão cheios.
    - **«Tudo alocado»**, a verde — cada euro tem uma tarefa. É o objetivo.
    - **«Alocado em excesso»**, a vermelho — foi posto nos envelopes mais do que há nas contas. Tire o excesso de alguma categoria no ecrã «Plano».
 
@@ -1447,7 +1570,7 @@ Os envelopes que pedem atenção já. Toque numa linha para abrir o ecrã dessa 
 
 *Como funciona:*
 - **«Gasto excedido»**, a vermelho — a categoria está negativa: gastou mais do que pôs de lado. Ícone de carteira quer dizer negativo do seu próprio dinheiro; vai tirar do «não alocado» do mês seguinte. Ícone de cartão e amarelo querem dizer negativo no cartão de crédito: passou a dívida do cartão em vez de comer o seu dinheiro. Para acabar com o negativo — no ecrã [«Plano»](#budget).
-- **«A acabar»**, a amarelo — o envelope ainda tem dinheiro suficiente, mas está a gastar mais depressa do que o mês avança. A aplicação reparte o plano do mês igualmente pelos dias e dá uma margem de 15%. Na captura, hoje é 10 de novembro, e no «Supermercado» foi gasto mais do que o devido até esta data, mesmo com a margem.
+- **«A acabar»**, a amarelo — o envelope ainda tem dinheiro suficiente, mas está a gastar mais depressa do que o mês avança. A aplicação reparte o plano do mês igualmente pelos dias e dá uma margem de 15%. Na captura, hoje é 10 de dezembro, e no «Supermercado» foi gasto mais do que o devido até esta data, mesmo com a margem.
 - **«Tudo sob controlo»** — sem negativos, sem avisos. O bloco mostra isto em vez de ficar vazio.
 
 As categorias com exatamente zero não aparecem aqui: o plano foi cumprido ao cêntimo.
@@ -1459,7 +1582,7 @@ As categorias com exatamente zero não aparecem aqui: o plano foi cumprido ao c�
 As cinco categorias mais caras do mês: valor, percentagem de todas as despesas e uma barra do mesmo comprimento.
 
 *Como funciona:*
-Na captura, a «Renda» é 76% das despesas de novembro: a renda paga-se no dia 1, de uma vez, enquanto as outras despesas se vão acumulando dia a dia. Até ao fim do mês as percentagens equilibram-se.
+Na captura, a «Renda» é 76% das despesas de dezembro: a renda paga-se no dia 1, de uma vez, enquanto as outras despesas se vão acumulando dia a dia. Até ao fim do mês as percentagens equilibram-se.
 
 Deslize o cartão para a direita com o dedo para ver o mês anterior, para a esquerda para o seguinte. Para voltar ao mês atual — o chip «Hoje», que aparece no cabeçalho do cartão quando foi para outro mês.
 
@@ -1470,7 +1593,7 @@ Deslize o cartão para a direita com o dedo para ver o mês anterior, para a esq
 Os pagamentos programados mais próximos e as metas a que falta dinheiro — até seis linhas, por data.
 
 *Como funciona:*
-Um pagamento programado tem ícone de calendário, uma meta tem uma bandeirinha. Há duas metas na captura: na «Reserva de emergência» faltam 1124,53 € até ao fim de novembro, em «Viagens e férias» — 100 €. O valor a amarelo é quanto ainda falta pôr.
+Um pagamento programado tem ícone de calendário, uma meta tem uma bandeirinha. Há duas metas na captura: no «Fundo de emergência» faltam 1124,53 € até ao fim de dezembro, em «Férias» — 100 €. O valor a amarelo é quanto ainda falta pôr.
 
 As linhas não se podem tocar: para pôr dinheiro numa categoria — o ecrã [«Plano»](#budget), pagamentos programados — «Definições → Planeamento».
 
@@ -1483,14 +1606,14 @@ De onde veio o número de «Não alocado»: uma escada do saldo do mês anterior
 *Como funciona:*
 Leia de cima para baixo, como um talão:
 
-- **Trazido de outubro** — quanto não foi alocado no mês anterior.
-- **Orçamento de novembro** — o rendimento deste mês: na captura, dois ordenados de 1400 € cada.
-- **Alocado em novembro** — quanto já foi repartido pelos envelopes.
+- **Trazido de novembro** — quanto não foi alocado no mês anterior.
+- **Orçamento de dezembro** — o rendimento deste mês: na captura, dois ordenados de 1400 € cada.
+- **Alocado em dezembro** — quanto já foi repartido pelos envelopes.
 - **Não alocado** — o total, o mesmo número do chip no topo do ecrã.
 
-Por baixo da linha fica o «Planeamento»: quanto já há para dezembro, o rendimento médio por mês e quanto as suas metas pedem por mês, com a percentagem do rendimento. Às vezes aparecem mais linhas — o gasto excedido do mês anterior, dinheiro vindo das poupanças, dinheiro posto de lado para a frente; o bloco esconde as linhas vazias.
+Por baixo da linha fica o «Planeamento»: quanto já há para janeiro, o rendimento médio por mês e quanto as suas metas pedem por mês, com a percentagem do rendimento. Às vezes aparecem mais linhas — o gasto excedido do mês anterior, dinheiro vindo das poupanças, dinheiro posto de lado para a frente; o bloco esconde as linhas vazias.
 
-O cartão desliza para os dois lados, também para a frente: pode alocar dinheiro para dezembro já em novembro.
+O cartão desliza para os dois lados, também para a frente: pode alocar dinheiro para janeiro já em dezembro.
 
 [O bloco «Património» na captura do «Resumo»]
 
@@ -1523,9 +1646,9 @@ Que percentagem do rendimento põe de lado para o seu eu do futuro — num mês,
 *Como funciona:*
 A regra é antiga e simples: de cada ordenado, pague primeiro a si mesmo, e só depois a todos os outros. O normal é 10% do rendimento.
 
-Na captura, em novembro estão postos de lado 11,2% — 34,00 € acima do normal. Se ficar abaixo do normal, por baixo da percentagem aparece «em falta», com um valor.
+Na captura, em dezembro estão postos de lado 11,2% — 34,00 € acima do normal. Se ficar abaixo do normal, por baixo da percentagem aparece «em falta», com um valor.
 
-Que categorias contam como «poupado» escolhe o utilizador: «Definições → Orçamento → Pague-se primeiro». Normalmente são as poupanças: «Reserva de emergência», «Investimentos». Sem nenhuma escolhida, o bloco não aparece.
+Que categorias contam como «poupado» escolhe o utilizador: «Definições → Orçamento → Pague-se primeiro». Normalmente são as poupanças: «Fundo de emergência», «Investimentos». Sem nenhuma escolhida, o bloco não aparece.
 
 [O bloco «Grandes gastos» na captura do «Resumo»]
 
@@ -1575,7 +1698,7 @@ Em letra grande — as despesas desde o dia 1: 1620,99 €. À direita — a dif
 
 O bloco mais vivo do «Resumo»: um mês inteiro num cartão. Passe os olhos — e vê que dias foram caros e quais passaram sem despesa nenhuma.
 
-[O bloco «Calendário»: chips Despesas, Receitas, Programados, a grelha de novembro, hoje — dia 10, «3 dias sem despesas»]
+[O bloco «Calendário»: chips Despesas, Receitas, Programados, a grelha de dezembro, hoje — dia 10, «3 dias sem despesas»]
 
 (E)
 #### Modos
@@ -1626,7 +1749,7 @@ Uma célula vazia no passado é um dia sem despesas. Se a única coisa nesse dia
 
 Sobe uma folha a partir de baixo: a data e o total do dia no cabeçalho, e por baixo cada transação. Um valor dividido aparece em partes: na captura, «Worten» — 61 € de supermercado e 25 € de produtos de limpeza.
 
-[Folha do dia 10 de novembro: total −43,00 €, duas partes da compra na «Worten», o reembolso do André]
+[Folha do dia 10 de dezembro: total −43,00 €, duas partes da compra na «Worten», o reembolso do André]
 
 Como abrir: no «Resumo», encontre o «Calendário» e toque no número do dia que quer — na captura acima é o 10, com o contorno de «hoje» (G). A folha mostra o que o calendário colore: no modo «Despesas» — as despesas do dia, em «Receitas» — o dinheiro que entrou. Para ver os dois de uma vez, ligue «Dia inteiro na folha do dia» no menu do calendário (F). Para fechar a folha, deslize-a para baixo ou toque fora dela.
 
@@ -1682,7 +1805,7 @@ Como as suas despesas já são pagas pelo último ordenado, este mês não preci
 
 1. Registe o ordenado como sempre: «+ Transação» → «Entradas», beneficiário, valor.
 2. Toque no campo «Categoria». Abre a folha «Onde lançar a receita».
-3. Escolha «Receita para dezembro» — o mês seguinte — em vez de «Receita para novembro». Guarde.
+3. Escolha «Receita para janeiro» — o mês seguinte — em vez de «Receita para dezembro». Guarde.
 
 A data da transação continua a real — o dia em que o dinheiro chegou. Muda só o mês do orçamento em que aparece. Um ordenado já registado passa-se da mesma forma: abra-o e mude a categoria.
 
@@ -1693,7 +1816,7 @@ Por aquele que ainda não repartiu pelos envelopes. Passá-lo diminui o «não a
 ##### Como muda o orçamento
 
 - **Este mês** vive do que entrou antes. O novo ordenado já não cai no «não alocado» dele.
-- **O mês seguinte** recebe o dinheiro de antemão. No ecrã «Plano», avance com a seta «›» — o ordenado já está no «não alocado» dele, e pode encher os envelopes antes do dia 1. No «Resumo», no «Orçamento do mês» por baixo da linha — a linha «Orçamento de dezembro».
+- **O mês seguinte** recebe o dinheiro de antemão. No ecrã «Plano», avance com a seta «›» — o ordenado já está no «não alocado» dele, e pode encher os envelopes antes do dia 1. No «Resumo», no «Orçamento do mês» por baixo da linha — a linha «Orçamento de janeiro».
 - **No dia 1** o mês inteiro já está pago. O dinheiro aloca-se uma vez, no início do mês, em vez de aos bocados depois de cada pagamento. «Alocado no mês passado» na alocação automática fá-lo com um toque.
 - **As metas «% renda»** com base no rendimento do mês conhecem-se desde o primeiro dia: o rendimento do mês chegou no mês anterior.
 - **Os relatórios** («Receitas e despesas», «Pague-se primeiro») contam esse ordenado no mês para o qual foi posto de lado.
@@ -1768,7 +1891,7 @@ Os seus envelopes. É aqui que decide quanto dinheiro pôr de lado para a comida
 
 ### Para que serve este ecrã {#budget-why}
 
-Imagine uma pilha de envelopes com os nomes «Supermercado», «Renda», «Contas de casa». No dia do pagamento reparte o dinheiro por eles. Quando gasta, tira-o do envelope certo. O envelope esvaziou — acabou o dinheiro para isso este mês, a não ser que passe algum de outro.
+Imagine uma pilha de envelopes com os nomes «Supermercado», «Renda», «Contas». No dia do pagamento reparte o dinheiro por eles. Quando gasta, tira-o do envelope certo. O envelope esvaziou — acabou o dinheiro para isso este mês, a não ser que passe algum de outro.
 
 O ecrã «Plano» é essa pilha de envelopes. Cada linha é um envelope (na aplicação chama-se categoria), e o valor à direita é quanto está nele agora. A regra principal é só uma: distribua todo o seu dinheiro pelos envelopes até aparecer «Tudo alocado» no topo.
 
@@ -1778,7 +1901,7 @@ Entrou dinheiro — apareceu «não alocado» no topo. Distribua-o pelos envelop
 
 ##### Verificar antes de comprar
 
-«Posso comprar uns ténis novos?» — veja o valor ao lado de «Roupas e calçados».
+«Posso comprar uns ténis novos?» — veja o valor ao lado de «Roupa».
 
 ##### Acabar com o vermelho
 
@@ -1818,9 +1941,9 @@ Toque em qualquer captura para a abrir em ecrã inteiro.
 5. **Grupo** — uma prateleira de envelopes semelhantes.
 
    *Como funciona:*
-   «Despesas fixas», «Despesas do dia a dia»… À direita — quanto há em todos os envelopes deste grupo. Toque no nome para recolher o grupo e o tirar do caminho. Mantenha o dedo para um menu: «Renomear o grupo», adicionar uma categoria ou um grupo novo, eliminar.
+   «Fixas», «Dia a dia»… À direita — quanto há em todos os envelopes deste grupo. Toque no nome para recolher o grupo e o tirar do caminho. Mantenha o dedo para um menu: «Renomear o grupo», adicionar uma categoria ou um grupo novo, eliminar.
 
-   Ligue «Percentagem do rendimento» no menu «⋮» — e por baixo do valor do grupo vê que percentagem do rendimento do mês pôs em todos os envelopes dele juntos. Vê-se logo que as «Despesas fixas» levam, digamos, metade do ordenado, e as «Despesas do dia a dia», um terço. A percentagem conta todos os envelopes do grupo, mesmo que o grupo esteja recolhido ou alguns envelopes estejam escondidos por um filtro.
+   Ligue «Percentagem do rendimento» no menu «⋮» — e por baixo do valor do grupo vê que percentagem do rendimento do mês pôs em todos os envelopes dele juntos. Vê-se logo que as «Fixas» levam, digamos, metade do ordenado, e o «Dia a dia», um terço. A percentagem conta todos os envelopes do grupo, mesmo que o grupo esteja recolhido ou alguns envelopes estejam escondidos por um filtro.
 
 6. **⊕ ao lado de um grupo** — um envelope novo neste grupo.
 
@@ -1844,7 +1967,7 @@ Toque em qualquer captura para a abrir em ecrã inteiro.
    1. Toque no valor à direita.
    2. Abre uma janela com um teclado. Mostra não o saldo, mas quanto já pôs de lado neste envelope este mês.
    3. Introduza o novo valor — o primeiro dígito substitui o antigo. Quer somar? Toque em «+», introduza 35 e «=».
-   4. O envelope tem meta? Toque em «Para a meta: …» — o valor necessário preenche-se sozinho.
+   4. O envelope tem meta? Toque em «Definir montante como …» — o valor necessário preenche-se sozinho.
    5. Toque em «Concluir».
 
    O dinheiro sai do «não alocado» no topo — diminui exatamente no mesmo valor.
@@ -1854,14 +1977,14 @@ Toque em qualquer captura para a abrir em ecrã inteiro.
    1. Toque no valor vermelho.
    2. Abre a folha «Gasto excedido: Supermercado» com dois itens. «Alterar o orçamento» abre o teclado de valor deste envelope, para o completar com o «não alocado». «Cobrir de outra categoria» passa dinheiro de outros envelopes; mais sobre isso abaixo.
    3. Toque em «Cobrir de outra categoria». Em cima — «A cobrir: 35 €», em baixo — «De onde tirar o dinheiro»: a primeira linha é «Não alocado», depois todos os envelopes que têm dinheiro, com o saldo de cada um.
-   4. Cada linha tem um botão «Tirar …»: a aplicação já calculou quanto se pode tirar dali. Toque nele ao lado de um envelope que possa dispensar. Por exemplo, «Lazer e hobbies».
+   4. Cada linha tem um botão «Tirar …»: a aplicação já calculou quanto se pode tirar dali. Toque nele ao lado de um envelope que possa dispensar. Por exemplo, «Lazer».
    5. Abre um teclado com esse valor. Concorda — toque em «Tirar …». Quer tirar menos? Introduza o seu valor.
    6. Um envelope não chegou? Tire o resto do seguinte. Quando o negativo acabar, a folha diz «Excesso coberto!».
 
 9. **Barra** — quanto do que pôs de lado já foi gasto.
 
    *Como funciona:*
-   Em «Contas de casa», na captura, a barra está quase cheia: quase tudo o que foi posto de lado para o mês já se foi. Passou do fim, e a barra fica vermelha.
+   Em «Contas», na captura, a barra está quase cheia: quase tudo o que foi posto de lado para o mês já se foi. Passou do fim, e a barra fica vermelha.
 
    Se o envelope tem meta, a barra já não mostra as despesas, mas quanto da meta está cumprido. As barras podem desligar-se no menu «⋮».
 
@@ -1870,7 +1993,7 @@ Toque em qualquer captura para a abrir em ecrã inteiro.
 10. **«… de … gastos»** — as despesas deste mês comparadas com o que pôs de lado este mês.
 
     *Como funciona:*
-    «92,74 € de 100,00 € gastos» em «Contas de casa»: pôs de lado 100 €, gastou 92,74 €. Então porque é que à direita aparece 29,44, e não 7,26? Porque no envelope havia também dinheiro dos meses anteriores — o saldo acompanha o envelope.
+    «92,74 € de 100,00 € gastos» em «Contas»: pôs de lado 100 €, gastou 92,74 €. Então porque é que à direita aparece 29,44, e não 7,26? Porque no envelope havia também dinheiro dos meses anteriores — o saldo acompanha o envelope.
 
     Pelo mesmo motivo o «Supermercado» tem uma linha vermelha — «133,28 € gasto acima de 400,00 €» — enquanto o valor à direita está verde: o plano do mês foi ultrapassado, mas a reserva dos meses anteriores cobriu o excesso. O envelope está positivo, está tudo bem.
 
@@ -1949,7 +2072,7 @@ Que percentagem do rendimento do mês põe de lado em cada envelope.
 *Como funciona:*
 Ao lado do valor aparece uma etiqueta como «12%»: a renda come 40% do rendimento, o supermercado, 15%. Cada grupo mostra a sua percentagem total por baixo do valor dele, somando todos os seus envelopes. As despesas não mudam a percentagem — só quanto põe de lado e o próprio rendimento do mês.
 
-**De onde se calcula a percentagem.** Não de todo o dinheiro que distribui, mas da linha «Orçamento de novembro» no cartão «Orçamento do mês» do «Resumo»: o rendimento atribuído a este mês. O «Trazido de outubro» não entra nela. Distribua também a sobra do mês anterior, e as percentagens saem maiores do que realmente são, e juntas podem passar de 100%. Quanto do que alocou é rendimento deste mês e quanto é sobra — vê-se no mesmo cartão ([«Resumo»](#overview-blocks)).
+**De onde se calcula a percentagem.** Não de todo o dinheiro que distribui, mas da linha «Orçamento de dezembro» no cartão «Orçamento do mês» do «Resumo»: o rendimento atribuído a este mês. O «Trazido de novembro» não entra nela. Distribua também a sobra do mês anterior, e as percentagens saem maiores do que realmente são, e juntas podem passar de 100%. Quanto do que alocou é rendimento deste mês e quanto é sobra — vê-se no mesmo cartão ([«Resumo»](#overview-blocks)).
 
 **Logo após a instalação:** desligado. **Veja também:** a alocação automática «Por percentagem» — toque em «não alocado».
 
@@ -1983,7 +2106,7 @@ Não há botões «editar» e «eliminar» na linha. Em vez disso, desliza a lin
 | Deslize para a direita | Aparece à esquerda um botão vermelho «Eliminar». Um envelope vazio, sem uma única compra, é eliminado depois da pergunta «Eliminar a categoria?». Se houve despesas, a aplicação diz «Não é possível eliminar — há transações» e propõe «Ocultar»: o envelope desaparece da lista, e o histórico fica. Para voltar a mostrar um oculto — o menu «⋮» → «Categorias ocultas». |
 | Mantenha o dedo num grupo | O menu do grupo: mudar o nome, adicionar uma categoria ou um grupo novo, eliminar o grupo. |
 
-Os envelopes do grupo «Pagamentos de cartão» não deslizam: quem trata deles é o próprio cartão de crédito, e o dinheiro é posto de lado neles automaticamente.
+Os envelopes do grupo «Pagamento dos saldos dos cartões de crédito» não deslizam: quem trata deles é o próprio cartão de crédito, e o dinheiro é posto de lado neles automaticamente.
 
 ## Metas {#goals}
 
@@ -1997,7 +2120,7 @@ Um envelope responde a «quanto está aqui». Uma meta responde a «quanto devia
 
 **«A comida leva 400 € por mês»** — uma meta «Por mês» no «Supermercado». Todos os meses a aplicação lembra-o de pôr de lado esses 400 €.
 
-**«Férias em março, preciso de 2000 €»** — uma meta «Até à data». A aplicação reparte o valor pelos meses sozinha: tanto em novembro, tanto em dezembro.
+**«Férias em abril, preciso de 2000 €»** — uma meta «Até à data». A aplicação reparte o valor pelos meses sozinha: tanto em dezembro, tanto em janeiro.
 
 **«A reserva de emergência deve ter 4000 €»** — uma meta «Saldo». Gastou uma parte, e a aplicação pede para a repor.
 
@@ -2005,9 +2128,9 @@ A meta em si não mexe no dinheiro: só conta. Quem põe o dinheiro no envelope 
 
 ### O que está onde no ecrã {#goals-screen}
 
-O ecrã «Metas» abre a partir do «Plano»: «⋮» → «Metas». Tem todas as categorias com as suas metas para o mês escolhido. A captura mostra novembro no orçamento demo: cinco metas de cinco tipos.
+O ecrã «Metas» abre a partir do «Plano»: «⋮» → «Metas». Tem todas as categorias com as suas metas para o mês escolhido. A captura mostra dezembro no orçamento demo: cinco metas de cinco tipos.
 
-[Ecrã Metas: mês novembro de 2026, resumo Total 5 metas, Custo mensal 2543,53, Em falta 1609,53; grupos de categorias; Supermercado — por mês 400, Atingida; Presentes — lista 175; Viagens — até à data 2000; Reserva de emergência — saldo 4000; Investimentos — % renda 280]
+[Ecrã Metas: mês novembro de 2026, resumo Total 5 metas, Metas do mês 2543,53, Em falta 1609,53; grupos de categorias; Supermercado — por mês 400, Atingida; Presentes — lista 175; Viagens — até à data 2000; Fundo de emergência — saldo 4000; Investimentos — % renda 280]
 
 (1)
 **Mês** — as setas «‹ ›» passam os meses, um toque no nome abre a escolha do mês. As metas calculam-se para este mês. Saia do atual, e aparece um botão «Hoje» em baixo.
@@ -2016,7 +2139,7 @@ O ecrã «Metas» abre a partir do «Plano»: «⋮» → «Metas». Tem todas a
 **O menu «⋮»** — que categorias mostrar, barras de progresso, dicas — [mais abaixo](#goals-menu).
 
 (3)
-**Resumo** — «Total» é quantas metas há. «Custo mensal» é quanto todas as metas precisam este mês. «Em falta» é quanto ainda não foi posto.
+**Resumo** — «Total» é quantas metas há. «Metas do mês» é quanto todas as metas precisam este mês. «Em falta» é quanto ainda não foi posto.
 
 (4)
 **Grupo** — os mesmos grupos do «Plano». Por baixo do nome — quantas metas o grupo tem e quanto lhes falta, ou «tudo coberto». Um toque recolhe o grupo.
@@ -2030,7 +2153,7 @@ O ecrã «Metas» abre a partir do «Plano»: «⋮» → «Metas». Tem todas a
 *Como funciona:*
 A primeira linha: o nome da categoria, o tipo de meta («por mês», «até à data», «saldo», «% renda», «lista») e o valor da meta. A segunda: uma barra — quanto está feito — e o estado: uma bandeirinha verde e «Atingida», ou uma bandeirinha e «faltam …» — quanto acrescentar. A terceira: a condição da meta em palavras e a percentagem feita.
 
-Na captura, o «Supermercado» está atingido: os 400 € já estão postos de lado no envelope em novembro. E em «Viagens e férias» faltam 100 € este mês — é quanto é preciso por mês para chegar a 2000 € até março.
+Na captura, o «Supermercado» está atingido: os 400 € já estão postos de lado no envelope em dezembro. E em «Férias» faltam 100 € este mês — é quanto é preciso por mês para chegar a 2000 € até abril.
 
 #### O menu «⋮» {#goals-menu}
 
@@ -2083,7 +2206,7 @@ O tipo de meta é a regra com que a aplicação calcula «quanto é preciso este
 **Como se calcula** — todos os meses é preciso pôr de lado o mesmo valor. A meta olha para quanto pôs no envelope **este mês**, não para quanto resta nele.
 
 *Como funciona:*
-«Supermercado», 400 € por mês. Pôs 400 € em novembro — a meta está «Atingida», mesmo que metade já esteja gasta. Gastar é exatamente para o que serve este dinheiro. Pôs 270 € — «faltam 130 €».
+«Supermercado», 400 € por mês. Pôs 400 € em dezembro — a meta está «Atingida», mesmo que metade já esteja gasta. Gastar é exatamente para o que serve este dinheiro. Pôs 270 € — «faltam 130 €».
 
 Para o supermercado, a internet, os transportes, as subscrições.
 
@@ -2094,7 +2217,7 @@ Para o supermercado, a internet, os transportes, as subscrições.
 **Como se calcula** — o que ainda falta do valor inteiro divide-se pelos meses restantes, contando este. Isso dá a contribuição do mês.
 
 *Como funciona:*
-«Viagens e férias», 2000 € até março. No início de novembro o envelope tem 750 €, por isso faltam 1250 €. Até março, contando novembro, são cinco meses — 250 € por mês. Em novembro já estão postos de lado 150 € — a meta diz «faltam 100 €».
+«Férias», 2000 € até abril. No início de dezembro o envelope tem 750 €, por isso faltam 1250 €. Até abril, contando dezembro, são cinco meses — 250 € por mês. Em dezembro já estão postos de lado 150 € — a meta diz «faltam 100 €».
 
 Falhou um mês, e o que faltou reparte-se pelos restantes, por isso a contribuição cresce sozinha. Pôs mais, e as próximas contribuições diminuem.
 
@@ -2107,15 +2230,15 @@ A barra mostra outra coisa: quanto do valor inteiro já está no envelope. Na ca
 **Como se calcula** — o envelope deve ter sempre este valor. O que faltar no início do mês, é isso que a meta pede.
 
 *Como funciona:*
-«Reserva de emergência», 4000 €. O envelope tem agora 2875,47 € — a meta pede «faltam 1124,53 €». Não há prazo: complete quando puder. Tirou uma parte da reserva para uma reparação? A meta volta a pedir para a repor.
+«Fundo de emergência», 4000 €. O envelope tem agora 2875,47 € — a meta pede «faltam 1124,53 €». Não há prazo: complete quando puder. Tirou uma parte da reserva para uma reparação? A meta volta a pedir para a repor.
 
 Para um fundo de emergência, o armário dos medicamentos, uma reserva para reparações do carro.
 
 #### «% renda» — pôr de lado uma percentagem do rendimento {#goals-percent}
 
-[Folha Editar a meta: Tipo de meta % renda, Percentagem do rendimento 10%, Do rendimento deste mês escolhido, Do rendimento médio; Rendimento de novembro 2800, Meta do mês 280]
+[Folha Editar a meta: Tipo de meta % renda, Percentagem do rendimento 10%, Do rendimento deste mês escolhido, Do rendimento médio; Rendimento de dezembro 2800, Meta do mês 280]
 
-**Como se calcula** — a meta do mês é a sua percentagem do rendimento. A aplicação mostra o valor diretamente na folha: «Rendimento de novembro: 2 800,00 € · Meta do mês: 280,00 €».
+**Como se calcula** — a meta do mês é a sua percentagem do rendimento. A aplicação mostra o valor diretamente na folha: «Rendimento de dezembro: 2 800,00 € · Meta do mês: 280,00 €».
 
 **«Do rendimento deste mês»** — calcula-se a partir do dinheiro que **já chegou**. Chegou a primeira parte do pagamento — uma meta; chegou a segunda — a meta cresceu. Enquanto não há rendimento no mês, a meta é zero e conta como cumprida. **Por predefinição:** é esta a escolhida.
 
@@ -2127,13 +2250,13 @@ Para um fundo de emergência, o armário dos medicamentos, uma reserva para repa
 
 Uma meta feita de linhas: anote em que vai ser gasto o dinheiro da categoria este mês — e o valor da meta soma-se sozinho. Cada mês tem a sua lista.
 
-[Folha Editar a meta: Tipo de meta Lista, Lista de novembro: Aniversário da mãe 100, Bolo 40 — registado 43, Colega 35 — registado 24 · 2 transações; Adicionar linha; Meta para novembro 175]
+[Folha Editar a meta: Tipo de meta Lista, Lista de dezembro: Aniversário da mãe 100, Bolo 40 — registado 43, Colega 35 — registado 24 · 2 transações; Adicionar linha; Meta para dezembro 175]
 
-[Ecrã da categoria Presentes e festas: cartão Meta — 175 por mês, pela lista; Alocar mais 105; linhas da lista]
+[Ecrã da categoria Presentes: cartão Meta — 175 por mês, pela lista; Alocar mais 105; linhas da lista]
 
 [Folha Linha da lista: Colega, Valor previsto 35; Registado 24 de 35, Reduzir para 24; duas transações — 20 e 4; Registar transação; Eliminar, Guardar]
 
-**Linhas** — escolha «Lista» em «Tipo de meta», e as linhas do mês aparecem diretamente na folha. «⊕ Adicionar linha» — um nome e um valor. Em baixo — «Meta para novembro»: o total de todas as linhas. Enquanto não houver linhas, «Guardar» fica cinzento.
+**Linhas** — escolha «Lista» em «Tipo de meta», e as linhas do mês aparecem diretamente na folha. «⊕ Adicionar linha» — um nome e um valor. Em baixo — «Meta para dezembro»: o total de todas as linhas. Enquanto não houver linhas, «Guardar» fica cinzento.
 
 **No ecrã da categoria** — as linhas vivem no cartão «Meta», por baixo da barra. É aí que trabalha com elas: toque numa linha para a editar, deslize para a esquerda — «Lançar», para a direita — «Eliminar» (com «Desfazer» na mensagem em baixo).
 
@@ -2142,15 +2265,15 @@ Uma meta feita de linhas: anote em que vai ser gasto o dinheiro da categoria est
 *Como funciona:*
 Uma linha pode ser lançada de novo: uma compra às vezes são vários pagamentos — os pneus, depois a montagem. O formulário sugere o que falta do previsto, e a linha mostra o total dos lançamentos e quantos são. A folha dela tem uma ligação para cada transação e «Registar transação»; o botão «Reduzir para …» iguala o previsto ao que foi registado. Uma linha registada não pode ser passada para outro mês.
 
-**Passar para outro mês** — mantenha o dedo numa linha para ligar a seleção. Marque as que quiser; em baixo — o total delas e «⋮»: «Passar para dezembro», «Passar para outro mês…», «Eliminar».
+**Passar para outro mês** — mantenha o dedo numa linha para ligar a seleção. Marque as que quiser; em baixo — o total delas e «⋮»: «Passar para janeiro», «Passar para outro mês…», «Eliminar».
 
-**Um mês novo** — a lista está vazia: «A lista de dezembro está vazia» e um botão «Copiar as linhas de novembro · valor»: as linhas do mês anterior são copiadas (sem as marcas de «registado»), e o mês anterior não muda.
+**Um mês novo** — a lista está vazia: «A lista de janeiro está vazia» e um botão «Copiar as linhas de dezembro · valor»: as linhas do mês anterior são copiadas (sem as marcas de «registado»), e o mês anterior não muda.
 
 ### O cartão «Meta» no ecrã da categoria {#goals-card}
 
 Toque numa categoria no «Plano» — abre [o ecrã dela](#category). O cartão «Meta» mostra a meta do mês do ecrã e diz quanto pôr.
 
-[Ecrã da categoria Viagens e férias: resumo, cartão Meta — Juntar 2000 até março, Alocar mais 100 neste mês, seletor Por valor / Por prazo, Guardar por mês 400, cursor, Juntar até o mês Fevereiro de 2027, 1 mês antes do prazo, Usar como prazo da meta]
+[Ecrã da categoria Férias: resumo, cartão Meta — Juntar 2000 até abril, Alocar mais 100 neste mês, seletor Por valor / Por prazo, Guardar por mês 400, cursor, Juntar até o mês Março de 2027, 1 mês antes do prazo, Usar como prazo da meta]
 
 **Cabeçalho** — a descrição da meta e um lápis para editar. Em baixo — uma barra e «Alocar mais … neste mês» ou «A meta do mês foi cumprida».
 
@@ -2159,7 +2282,7 @@ Toque numa categoria no «Plano» — abre [o ecrã dela](#category). O cartão 
 *Como funciona:*
 A estimativa não guarda nada: saia do ecrã, e fica tudo como estava. Gostou da nova data? Toque em «Usar como prazo da meta: …», e a meta fica com ela.
 
-Na captura: pondo 400 € por mês, o dinheiro das férias fica pronto em fevereiro — um mês antes do prazo.
+Na captura: pondo 400 € por mês, o dinheiro das férias fica pronto em março — um mês antes do prazo.
 
 **Sem meta** — o cartão tem um só botão, «Adicionar meta». Se houver um pagamento programado, aparece ao lado a sugestão «Do pagamento programado: …».
 
@@ -2167,15 +2290,15 @@ Na captura: pondo 400 € por mês, o dinheiro das férias fica pronto em fevere
 
 O ordenado chegou — reparta-o por todas as metas com um só botão. «Plano» → «⋮» → «Alocar nas metas».
 
-[Janela Alocar nas metas: 230 para 3 categorias — Presentes e festas +105, Viagens e férias +100, Reserva de emergência +25; ficará 0,00; Cancelar, Alocar]
+[Janela Alocar nas metas: 230 para 3 categorias — Presentes +105, Férias +100, Fundo de emergência +25; ficará 0,00; Cancelar, Alocar]
 
 **O que faz** — tira dinheiro do «não alocado» e põe-no nos envelopes a cujas metas falta algo este mês. Primeiro mostra o plano — quanto vai para que envelope; «Alocar» faz, «Cancelar» não muda nada.
 
-**Se não chegar para tudo** — as metas cobrem-se por ordem, de cima para baixo, tal como as categorias estão organizadas no «Plano», e a última recebe o que sobrar. Na captura, 230 € chegaram para «Presentes e festas» e «Viagens e férias» por inteiro, enquanto a «Reserva de emergência» recebeu 25 € de 1124,53 €. Mantenha o mais importante mais acima — a ordem muda-se no «Plano»: «⋮» → «Começar a reorganizar».
+**Se não chegar para tudo** — as metas cobrem-se por ordem, de cima para baixo, tal como as categorias estão organizadas no «Plano», e a última recebe o que sobrar. Na captura, 230 € chegaram para «Presentes» e «Férias» por inteiro, enquanto o «Fundo de emergência» recebeu 25 € de 1124,53 €. Mantenha o mais importante mais acima — a ordem muda-se no «Plano»: «⋮» → «Começar a reorganizar».
 
 **Se não houver nada para alocar** — o «não alocado» está vazio — a aplicação avisa. Não há metas — diz onde as definir. Todas as metas já estão cumpridas — mostra para cada uma quanto está posto de lado e quanto é preciso.
 
-**O mesmo na alocação automática** — toque em «não alocado» no cabeçalho do «Plano» — o modo «Subfinanciado» faz o mesmo. E a calculadora do valor da categoria no «Plano» tem um botão «Para a meta: …» — preenche exatamente o que falta.
+**O mesmo na alocação automática** — toque em «não alocado» no cabeçalho do «Plano» — o modo «Subfinanciado» faz o mesmo. E a calculadora do valor da categoria no «Plano» tem um botão «Definir montante como …» — preenche exatamente o que falta.
 
 ### Onde mais aparecem as metas {#goals-elsewhere}
 
@@ -2225,7 +2348,7 @@ O ecrã desliza: o resumo no topo, depois os cartões «Meta», «Nota» e «Ten
 
 3. **Mês** — «‹ ›» passam os meses: passados e futuros, sem limite. Pormenores — [mais abaixo](#category-months).
 
-4. **«De …»** — quanto sobrou no envelope do mês anterior.
+4. **«Saldo transitado de …»** — quanto sobrou no envelope do mês anterior.
 
 5. **«Planeado para …»** — quanto pôs de lado neste envelope este mês. Em letra pequena por baixo do valor — que percentagem do rendimento do mês isso representa. Toque no valor para abrir a calculadora — a mesma da linha no «Plano».
 
@@ -2251,11 +2374,11 @@ O ecrã desliza: o resumo no topo, depois os cartões «Meta», «Nota» e «Ten
 
 As quatro linhas do resumo formam uma só fórmula:
 
-**«De …»** + **«Planeado»** − **«Gasto»** = **«Disponível»**
+**«Saldo transitado de …»** + **«Planeado»** − **«Gasto»** = **«Disponível»**
 
 ##### O positivo passa para o mês seguinte, o negativo não
 
-Não gastou tudo? O resto fica no envelope e aparece no mês seguinte na linha «De …». Gastou mais do que havia? Este mês o «Disponível» fica vermelho. Na passagem do mês, o negativo é anulado: no mês seguinte o «De …» será 0.
+Não gastou tudo? O resto fica no envelope e aparece no mês seguinte na linha «Saldo transitado de …». Gastou mais do que havia? Este mês o «Disponível» fica vermelho. Na passagem do mês, o negativo é anulado: no mês seguinte o «Saldo transitado de …» será 0.
 
 *Como funciona:*
 Para onde vai o negativo anulado depende de como pagou. Com dinheiro vivo ou cartão de débito, diminui o «não alocado» do mês seguinte. Com cartão de crédito, passou a dívida do cartão. Mais no artigo [«Plano»](#budget).
@@ -2341,9 +2464,9 @@ Se houver transações, a aplicação diz «Não é possível eliminar — há t
 
 #### Mudar o nome e passar para outro grupo {#category-edit}
 
-[Folha Editar a categoria: Nome Supermercado, Grupo Despesas do dia a dia, botões Eliminar e Guardar]
+[Folha Editar a categoria: Nome Supermercado, Grupo Dia a dia, botões Eliminar e Guardar]
 
-[Folha Grupo: Despesas fixas, Despesas do dia a dia, Despesas ocasionais, Poupança]
+[Folha Grupo: Fixas, Dia a dia, Ocasionais, Poupança]
 
 (E)
 ##### «Nome»
@@ -2356,7 +2479,7 @@ O nome novo da categoria. As transações, a meta e o dinheiro ficam com ela.
 Toque para abrir a lista de grupos. Escolha outro e toque em «Guardar»: a categoria passa para o fim desse grupo juntamente com o dinheiro e o histórico.
 
 *Como funciona:*
-As categorias do grupo «Pagamentos de cartão» não têm este campo: quem trata do grupo delas é a aplicação.
+As categorias do grupo «Pagamento dos saldos dos cartões de crédito» não têm este campo: quem trata do grupo delas é a aplicação.
 
 (G)
 ##### «Eliminar»
@@ -2371,6 +2494,17 @@ O mesmo que «Eliminar a categoria» no menu.
 4. «Guardar».
 
 Pode fazer o mesmo diretamente no «Plano»: deslize a linha da categoria para a esquerda → «Editar».
+
+#### Juntar duas categorias numa {#category-merge}
+
+Não há um comando próprio: mova as transações e depois elimine a categoria vazia.
+
+1. «Transações» → «⋮» → «Filtro» → «Categoria» — escolha a categoria de onde vai mover. «Aplicar».
+2. «⋮» → «Selecionar transações», depois «Todas».
+3. «⋮» ao lado do total em baixo → «Categoria» — escolha para onde as levar.
+4. Abra a categoria antiga: «⋮» → «Eliminar a categoria».
+
+**Se as categorias vieram de uma importação**, nos meses passados têm «Planeado». Isso fica com a categoria antiga: depois de a eliminar, esse dinheiro volta para «não alocado», e a nova mostra gasto acima do previsto nesses meses. Por isso é melhor juntar as categorias logo na importação — na folha «Categorias», escolha a mesma categoria para as duas do ficheiro.
 
 ### No tablet {#category-tablet}
 
@@ -2552,9 +2686,9 @@ Assim, uma única foto de recibo de 300 KB pode ocupar quase 6 MB nas cópias, e
 Uma compra — várias categorias. No formulário é «Dividir o valor» na lista de categorias; no cartão da transação, as partes ficam sob o título «Divisão».
 
 *Como funciona:*
-Na «Worten» da captura pagou 86 € num só pagamento, mas comprou comida e produtos de limpeza. Se registasse tudo em «Supermercado», o envelope do supermercado diminuiria 25 € a mais, enquanto «Itens de casa» ficaria intocado — e o orçamento começaria a mentir.
+Na «Worten» da captura pagou 86 € num só pagamento, mas comprou comida e produtos de limpeza. Se registasse tudo em «Supermercado», o envelope do supermercado diminuiria 25 € a mais, enquanto «Casa» ficaria intocado — e o orçamento começaria a mentir.
 
-Por isso o valor divide-se: 61 € para «Supermercado», 25 € para «Itens de casa». No feed, uma transação destas tem um chip para cada parte, e o cartão dela tem a secção «Divisão». Pode dividir o valor no formulário de transação, ao escolher a categoria.
+Por isso o valor divide-se: 61 € para «Supermercado», 25 € para «Casa». No feed, uma transação destas tem um chip para cada parte, e o cartão dela tem a secção «Divisão». Pode dividir o valor no formulário de transação, ao escolher a categoria.
 
 ##### Levantar dinheiro na caixa da loja também é divisão
 
@@ -2673,7 +2807,7 @@ O cartão da transação sobe a partir de baixo: tudo o que registou sobre ela, 
 [Cartão da transação «Continente»: valor, beneficiário, categoria, conta, data, recibo eletrónico, nota, tag «casa de campo», foto do recibo, botões «Repetir», «Editar», «Criar pagamento programado»]
 **Uma compra com recibo e foto.**
 
-[Cartão da divisão «Worten»: partes da divisão — Supermercado 61 € e Itens de casa 25 €]
+[Cartão da divisão «Worten»: partes da divisão — Supermercado 61 € e Casa 25 €]
 **Um valor dividido.** Em baixo — as partes da divisão.
 
 - **Grande no topo** — o valor com sinal: menos é despesa, mais é receita.
@@ -2701,7 +2835,7 @@ Dez relatórios: para onde vai o seu dinheiro, como mudam as despesas, de onde v
 
 Um relatório de cada vez no ecrã. No topo está que relatório e de que período, por baixo o próprio relatório. A aplicação lembra-se do relatório e do período: abra a «Tendência de gastos» de seis meses, e da próxima vez é ela que abre.
 
-[Relatório Para onde foi o dinheiro de setembro — novembro: anel, total 5893, lista de categorias]
+[Relatório Para onde foi o dinheiro de outubro — dezembro: anel, total 5893, lista de categorias]
 
 1. **Nome do relatório** — toque para abrir a lista de todos os relatórios (captura abaixo).
 
@@ -2710,7 +2844,7 @@ Um relatório de cada vez no ecrã. No topo está que relatório e de que perío
    *Como funciona:*
    Desligue a categoria «Renda» — desaparece dos relatórios de despesas, e o quadro das despesas do dia a dia fica mais claro. Os filtros ficam guardados para cada orçamento.
 
-3. **Período** — as setas «‹ ›» movem a janela um mês para trás ou para a frente, e um toque no rótulo abre a escolha do período: um mês, 3, 6, 12 meses, o ano até agora ou um intervalo seu.
+3. **Período** — as setas «‹ ›» movem a janela um mês para trás ou para a frente, e um toque no rótulo abre a escolha do período: um mês, 3, 6, 12 meses, o ano até agora ou um intervalo seu. O chip define a duração, e o botão do mês, a posição: um mês e o ano até agora têm um único botão; com 3, 6 e 12 meses, escolher um extremo ajusta o outro; duas datas livres só com um intervalo próprio.
 
    *Como funciona:*
    Saiu do mês atual? Ao lado aparece «Hoje», para voltar. Cada relatório tem o seu período: as despesas são práticas de ver por mês, e a tendência por ano.
@@ -2763,7 +2897,7 @@ Quer ver as despesas do dia a dia sem a renda e as contas de casa? Tire-as no fi
 
 Se as suas despesas estão a subir ou a descer — por mês, com a média e uma linha de tendência.
 
-[Tendência de gastos junho — novembro: barras por mês, dinâmica, linhas de tendência e de média, Total do período 11 590,28]
+[Tendência de gastos julho — dezembro: barras por mês, dinâmica, linhas de tendência e de média, Total do período 11 590,28]
 
 (•)
 #### No topo
@@ -2784,7 +2918,7 @@ Cada mês e quanto se afasta da média — em euros e em percentagem. Toque num 
 
 A tendência geral não o diz: tem todas as despesas juntas, e o crescimento de uma categoria perde-se no resto. Deixe só uma categoria no relatório.
 
-[Filtros do relatório: Categorias 1 de 18, Desmarcar tudo, só Contas de casa marcada]
+[Filtros do relatório: Categorias 1 de 18, Desmarcar tudo, só Contas marcada]
 **O filtro.** Ficou uma só categoria no relatório.
 
 [Tendência de gastos só das contas de casa: 97,27 €/mês, a descer ≈ 3,87 €/mês, outubro −20% em relação à média]
@@ -2794,7 +2928,7 @@ A tendência geral não o diz: tem todas as despesas juntas, e o crescimento de 
 
 7. **«Desmarcar tudo»** — desmarca todas as categorias de uma vez, em vez de uma a uma.
 
-8. **A categoria de que precisa** — marque «Contas de casa». Por baixo de «Categorias» aparece agora «1 de 18». Feche a folha: deslize-a para baixo ou toque fora dela.
+8. **A categoria de que precisa** — marque «Contas». Por baixo de «Categorias» aparece agora «1 de 18». Feche a folha: deslize-a para baixo ou toque fora dela.
 
 9. **O número no funil** — quantos filtros estão ligados. Enquanto está aceso, o relatório não mostra todas as despesas.
 
@@ -2802,7 +2936,7 @@ Agora o relatório é só sobre as contas de casa: 97,27 € por mês em média,
 
 #### Principais beneficiários {#reports-r-payees}
 
-O mesmo que «Para onde foi o dinheiro», mas por beneficiário: a quem paga mais.
+O mesmo que «Para onde foi o dinheiro», mas por beneficiário: a quem paga mais — ou de quem vem o dinheiro.
 
 [Principais beneficiários: anel, Senhorio 3600, Continente, IKEA, Pingo Doce]
 
@@ -2812,15 +2946,25 @@ O mesmo que «Para onde foi o dinheiro», mas por beneficiário: a quem paga mai
 Anel, bolhas ou blocos — este relatório guarda a sua própria escolha.
 
 (•)
+#### Despesas e receitas
+
+Os chips «Despesas» e «Receitas» estão à esquerda dos ícones de vista. «Receitas» mostra quem lhe pagou e quanto no período. Só conta o dinheiro registado como receita: um reembolso não é receita. Um beneficiário com ambos aparece nas duas listas. O relatório guarda a sua escolha.
+
+(•)
+#### Total do período
+
+Em bolhas e mosaicos o total é a primeira linha da lista; no anel, o centro.
+
+(•)
 #### Toques
 
-Uma linha ou uma fatia abre o ecrã do beneficiário: todas as despesas com ele, por categoria e por mês (artigo [«Beneficiários e tags»](#payees-tags)).
+Uma linha ou uma fatia abre o ecrã do beneficiário: todas as despesas com ele ou todo o dinheiro recebido dele, por categoria e por mês (artigo [«Beneficiários e tags»](#payees-tags)).
 
 #### Desvio {#reports-r-deviation}
 
 Onde está a gastar mais ou menos do que o habitual este mês — de relance. A comparação é feita com os seus 12 meses anteriores ao período: o mês em curso é comparado com os mesmos dias dos meses anteriores, do dia 1 até à data de hoje, e um período de vários meses com um mês habitual multiplicado pelo número deles.
 
-[Desvio de novembro: blocos por categoria, a cor mostra mais ou menos do que o habitual]
+[Desvio de dezembro: blocos por categoria, a cor mostra mais ou menos do que o habitual]
 
 (•)
 #### Blocos
@@ -2830,7 +2974,7 @@ O tamanho de um bloco é quanto se gastou, a cor é quanto a mais (avermelhado) 
 (•)
 #### «O habitual»
 
-O meio dos seus meses anteriores no ano: um mês invulgarmente caro não o desloca. No mês atual — «o habitual até esta data»: 10 de novembro é comparado com os mesmos dias dos meses anteriores.
+O meio dos seus meses anteriores no ano: um mês invulgarmente caro não o desloca. No mês atual — «o habitual até esta data»: 10 de dezembro é comparado com os mesmos dias dos meses anteriores.
 
 (•)
 #### O resumo em palavras
@@ -2959,6 +3103,8 @@ Quanto deve nos cartões de crédito — e se a dívida está a crescer.
 
 A dívida de todos os cartões de crédito no fim do período e quanto cresceu ou diminuiu no período.
 
+Um saldo a favor num cartão não reduz a dívida de outro: o dinheiro no cartão é seu, e continua a dever ao banco. O saldo a favor aparece no relatório [Património](#reports-r-networth), entre os ativos.
+
 (•)
 #### Quando aparece
 
@@ -3020,11 +3166,11 @@ Toque em qualquer captura para a abrir em ecrã inteiro.
 6. **«Cartões de crédito»** — uma secção à parte para os cartões de crédito. O total vermelho é quanto deve ao banco. Para cada cartão de crédito, a aplicação cria sozinha uma categoria especial no ecrã «Plano» — não mexa nela.
 
    *Como funciona:*
-   As despesas com cartão de crédito diminuem os envelopes tal como as despesas com cartão de débito. Mas o dinheiro para o pagar põe-no de lado a própria aplicação — no grupo «Pagamentos de cartão» do ecrã «Plano». O pagamento do cartão de crédito é uma transferência do seu cartão de débito para o cartão de crédito.
+   As despesas com cartão de crédito diminuem os envelopes tal como as despesas com cartão de débito. Mas o dinheiro para o pagar põe-no de lado a própria aplicação — no grupo «Pagamento dos saldos dos cartões de crédito» do ecrã «Plano». O pagamento do cartão de crédito é uma transferência do seu cartão de débito para o cartão de crédito.
 
-   **A categoria especial.** Quando cria uma conta do tipo «Cartão de crédito», a aplicação cria uma categoria com o mesmo nome do cartão no grupo «Pagamentos de cartão» do ecrã «Plano». Por baixo do nome dela aparece «Dívida do cartão …». A aplicação põe nela de lado o dinheiro do pagamento: gastou 35 € com o cartão de crédito — vieram para aqui 35 € do envelope da compra.
+   **A categoria especial.** Quando cria uma conta do tipo «Cartão de crédito», a aplicação cria uma categoria com o mesmo nome do cartão no grupo «Pagamento dos saldos dos cartões de crédito» do ecrã «Plano». Por baixo do nome dela aparece «Dívida do cartão …». A aplicação põe nela de lado o dinheiro do pagamento: gastou 35 € com o cartão de crédito — vieram para aqui 35 € do envelope da compra.
 
-   **Não mexa nesta categoria** — e a aplicação nem deixa: não se lhe pode mudar o nome, eliminá-la nem passá-la para outro grupo, e não pode adicionar uma categoria sua ao grupo «Pagamentos de cartão». É por ela que a aplicação conta a dívida deste cartão. Mude o nome do cartão no ecrã «Contas» — a categoria muda o nome sozinha. Mude o cartão para outro tipo — a categoria desaparece, e o dinheiro dela volta para «não alocado».
+   **Não mexa nesta categoria** — e a aplicação nem deixa: não se lhe pode mudar o nome, eliminá-la nem passá-la para outro grupo, e não pode adicionar uma categoria sua ao grupo «Pagamento dos saldos dos cartões de crédito». É por ela que a aplicação conta a dívida deste cartão. Mude o nome do cartão no ecrã «Contas» — a categoria muda o nome sozinha. Mude o cartão para outro tipo — a categoria desaparece, e o dinheiro dela volta para «não alocado».
 
    Uma coisa nela continua a ser sua: **a dívida que o cartão já tinha antes de começar a acompanhar**. A aplicação não põe dinheiro de lado para ela — para a liquidar, põe dinheiro nesta categoria como em qualquer envelope, aos poucos ou de uma vez.
 
@@ -3125,7 +3271,7 @@ Verificar se a aplicação e o banco mostram o mesmo.
 2. Em «Contas», mantenha o dedo nesta conta e escolha «Conciliação de saldo».
 3. A janela diz «Na aplicação: …». Em baixo, no campo «Saldo real no banco», introduza o valor do banco e toque em «Conciliar».
 4. Coincide — a aplicação diz «Saldo conciliado ✓». Todas as transações da conta até hoje levam um cadeado, e por baixo da conta aparece «Conciliado em» com a data.
-5. Não coincide — a janela «O saldo não confere» mostra a diferença. Primeiro procure uma transação esquecida ou a mais. Não encontra? Toque em «Criar ajuste»: a aplicação adiciona uma transação com essa diferença, e preenche a categoria, o beneficiário e a nota por si.
+5. Não coincide — a janela «O saldo não bate certo» mostra a diferença. Primeiro procure uma transação esquecida ou a mais. Não encontra? Toque em «Criar ajuste»: a aplicação adiciona uma transação com essa diferença, e preenche a categoria, o beneficiário e a nota por si.
 
 As transações com cadeado contam como verificadas: editar uma pede confirmação, para que o que está conciliado não mude por engano.
 
@@ -3181,7 +3327,7 @@ Valor, categoria e conta. O beneficiário, a nota e tudo o resto são opcionais.
 
 ##### Não só à mão
 
-A câmara por cima do «+» lê o código QR do recibo, o microfone, uma frase como «café 6 Lazer e hobbies». Os dois botões abrem este mesmo formulário, já preenchido.
+A câmara por cima do «+» lê o código QR do recibo, o microfone, uma frase como «café 6 Lazer». Os dois botões abrem este mesmo formulário, já preenchido.
 
 ### O que está onde no ecrã {#entry-screen}
 
@@ -3342,19 +3488,21 @@ A compra no «Continente» do artigo «Transações»: com uma tag, um recibo el
 
 Levantou dinheiro, pagou o cartão de crédito, passou dinheiro para um depósito — isto não é uma despesa, é dinheiro a mudar de sítio. Registe estas transações como transferências, senão o orçamento conta-as como despesas.
 
-[Uma transferência de 300 registada como a sair da Conta à ordem: Saídas, Transferência: Visa, conta Conta à ordem, brilho vermelho]
+[Uma transferência de 300 registada como a sair da Conta à ordem: Saídas, Para: Visa, conta Conta à ordem, brilho vermelho]
 **Forma 1.** A sair da Conta à ordem: «Saídas».
 
-[A mesma transferência de 300 registada como a chegar ao Visa: Entradas, Transferência: Conta à ordem, conta Visa, brilho verde]
+[A mesma transferência de 300 registada como a chegar ao Visa: Entradas, De: Conta à ordem, conta Visa, brilho verde]
 **Forma 2.** A chegar ao Visa: «Entradas».
 
 (E)
-#### Para onde — no campo «Beneficiário»
+#### A outra conta — no campo «Beneficiário»
 
-Escolha uma conta na secção «Transferências». O cabeçalho do formulário fica cinzento.
+Toque em «Beneficiário» e escolha uma conta na secção «Transferências». O campo passa a chamar-se «Para» ou «De», conforme o seletor no topo, e o cabeçalho do formulário fica cinzento.
 
 *Como funciona:*
 A captura mostra o pagamento de um cartão de crédito: 300 € da «Conta à ordem» para o «Visa». No feed aparecem duas linhas: um menos na conta à ordem e um mais no cartão de crédito.
+
+Mudou de ideias? O ✕ no campo desfaz a transferência: o campo e a categoria ficam vazios, e a transação passa a ser uma despesa ou uma receita, conforme o que está escolhido no topo: «Saídas» ou «Entradas».
 
 (F)
 #### «Categoria não é necessária»
@@ -3370,7 +3518,7 @@ A exceção é uma transferência entre uma conta do orçamento e uma de fora de
 O sentido é do ponto de vista da conta do campo «Conta».
 
 *Como funciona:*
-**«Saídas»** — o dinheiro sai desta conta para a conta do campo «Beneficiário». Um círculo vermelho brilha suavemente atrás do valor. **«Entradas»** — o dinheiro chega a esta conta vindo da do «Beneficiário». O círculo é verde. O cabeçalho de uma transferência é cinzento de qualquer forma.
+**«Saídas»** — o dinheiro sai desta conta para a conta do campo «Para». Um círculo vermelho brilha suavemente atrás do valor. **«Entradas»** — o dinheiro chega a esta conta vindo da conta do campo «De». O círculo é verde. O cabeçalho de uma transferência é cinzento de qualquer forma.
 
 (!)
 #### Uma transferência — duas formas de a registar
@@ -3378,8 +3526,8 @@ O sentido é do ponto de vista da conta do campo «Conta».
 Um pagamento de 300 € da «Conta à ordem» para o «Visa» pode ser registado de qualquer um dos lados. O resultado é o mesmo.
 
 *Como funciona:*
-1. **A sair da conta à ordem** (captura da esquerda): «Conta» — Conta à ordem, «Beneficiário» — «Transferência: Visa», «Saídas», brilho vermelho.
-2. **A chegar ao cartão de crédito** (captura da direita): «Conta» — Visa, «Beneficiário» — «Transferência: Conta à ordem», «Entradas», brilho verde.
+1. **A sair da conta à ordem** (captura da esquerda): «Conta» — Conta à ordem, «Para» — Visa, «Saídas», brilho vermelho.
+2. **A chegar ao cartão de crédito** (captura da direita): «Conta» — Visa, «De» — Conta à ordem, «Entradas», brilho verde.
 
 De qualquer forma aparecem no feed as mesmas duas linhas: −300 na Conta à ordem e +300 no Visa, ambas com o ícone de transferência. Escolha o que for mais prático: está a verificar o extrato da conta à ordem — registe como a sair da conta à ordem; a aplicação do banco diz «pagamento do cartão recebido» — registe como a chegar ao cartão. A partir do ecrã de uma conta, o formulário abre sozinho com essa conta.
 
@@ -3391,13 +3539,13 @@ De qualquer forma aparecem no feed as mesmas duas linhas: −300 na Conta à ord
 De um cartão em euros para uma conta em dólares — o formulário propõe a conversão sozinho.
 
 *Como funciona:*
-Por baixo do beneficiário aparecem campos: «Será creditado» — quanto chega à segunda conta — e «Taxa», com um botão que inverte o sentido da taxa. Mude o valor, e o «Será creditado» é recalculado; mude a taxa — o mesmo; introduza o «Será creditado» — e a taxa é recalculada.
+Por baixo do beneficiário aparecem campos: «Será creditado» — quanto chega à segunda conta — e «Taxa de câmbio», com um botão que inverte o sentido da taxa. Mude o valor, e o «Será creditado» é recalculado; mude a taxa — o mesmo; introduza o «Será creditado» — e a taxa é recalculada.
 
 ### Um valor dividido {#entry-split}
 
-Uma compra — vários envelopes: na «Worten» comprou comida por 61 € e produtos de limpeza por 25 €. Registe-a como uma só transação, mas em duas categorias — assim os dois envelopes diminuem com honestidade.
+Na Worten, gastou 61 € em alimentos e 25 € em produtos de limpeza. Registe uma única transação e divida o valor pelas duas categorias. São descontados 61 € do envelope da alimentação e 25 € do envelope da limpeza.
 
-[Divisão da Worten 86: Divisão, Total, Supermercado 61, Itens de casa 25, Adicionar parte]
+[Divisão da Worten 86: Divisão, Total, Supermercado 61, Casa 25, Adicionar parte]
 
 (I)
 #### «Divisão»
@@ -3488,7 +3636,7 @@ O envelope «Supermercado» é completado, o «não alocado» não.
 - O «Não alocado» não muda: não ganhou esse dinheiro, recebeu de volta o seu.
 - Nos ecrãs da categoria e da loja, as despesas contam-se descontados os reembolsos.
 - No calendário do «Resumo», um dia só com reembolsos é marcado com um anel vazio.
-- Reembolsou no cartão de crédito? A dívida do cartão diminui, e com ela o valor posto de lado para o pagar em «Pagamentos de cartão».
+- Reembolsou no cartão de crédito? A dívida do cartão diminui, e com ela o valor posto de lado para o pagar em «Pagamento dos saldos dos cartões de crédito».
 
 (R)
 #### E se o registar como receita
@@ -3559,7 +3707,7 @@ O botão do microfone é verde, por cima de «+ Transação» no «Resumo», nas
 
 ### A primeira vez {#voice-first}
 
-[Folha de introdução por voz: microfone, Diga o valor e os seus próprios nomes: categoria, loja, conta; Por exemplo: «70 Supermercado»; O que for reconhecido vai para o formulário — lá pode verificar e corrigir; botões Cancelar e Falar]
+[Folha de introdução por voz: microfone, Diga o montante e os nomes da categoria, da loja e da conta usados no orçamento; Por exemplo: «70 Supermercado»; O que for reconhecido vai para o formulário — lá pode verificar e corrigir; botões Cancelar e Falar]
 
 1. **O que dizer** — o valor e os seus próprios nomes: categoria, loja, conta.
 
@@ -3637,7 +3785,7 @@ Uma transferência entre contas e um valor dividido: precisam das duas contas ou
 | Na folha | O que aconteceu |
 |---|---|
 | «Não entendi nada — tente de novo» | O telemóvel não reconheceu nenhuma palavra. Fale mais perto do microfone e toque em «Tentar de novo». |
-| «Não reconheci nem o valor nem nenhum dos seus nomes» | A frase foi reconhecida, mas não tem número nem nenhum nome conhecido. O formulário não abre — veja o exemplo e toque em «Tentar de novo». |
+| «Não foi reconhecido nenhum montante nem nome de categoria, loja ou conta» | A frase foi reconhecida, mas não tem número nem nenhum nome conhecido. O formulário não abre — veja o exemplo e toque em «Tentar de novo». |
 | «Sem acesso ao microfone, ou o reconhecimento não está disponível…» | A aplicação não recebeu o microfone, ou o telemóvel não tem reconhecimento de fala. Verifique as autorizações da aplicação nas definições do telemóvel. |
 
 Se não foi reconhecido nada, o exemplo na folha fica um passo mais simples. Se um nome foi reconhecido, mas o valor não, o exemplo fica igual: o mais provável é que a frase tenha sido cortada.
@@ -3715,7 +3863,7 @@ No primeiro recibo de uma loja nova, a aplicação preenche só o valor e a data
 
 [Folha de beneficiários sobre o formulário: pesquisa, transferências, beneficiários]
 
-[O formulário depois da escolha: 713,00, Beneficiário Continente, Categoria Supermercado, Conta vazia, Data 9 de novembro, Recibo eletrónico com uma ligação para o recibo]
+[O formulário depois da escolha: 713,00, Beneficiário Continente, Categoria Supermercado, Conta vazia, Data 9 de dezembro, Recibo eletrónico com uma ligação para o recibo]
 
 1. Encontre a loja na lista ou escreva um nome novo.
 2. A categoria preenche-se sozinha se já comprou a este beneficiário antes.
@@ -3766,6 +3914,93 @@ Precisamos só do código QR, do valor e da data. Os últimos dígitos do cartã
 
 *Quando não vai funcionar:*
 Se o código QR do recibo tem só uma ligação para um site — sem valor e sem data —, os dados estão nesse site. A aplicação não vai lá: promete funcionar sem servidor e sem registo. Esses recibos ficam sem o leitor, mas pode sempre guardar o código deles no campo «Recibo eletrónico (URL ou código)».
+
+## Importar extrato {#statement}
+
+Um extrato bancário em ficheiro — CSV, XLSX ou OFX — completa o orçamento com o que se esqueceu de registar e marca o que já está registado. O que é novo vai para a «Caixa de entrada» e espera ser organizado.
+
+*ecrã da conta → «⋮» → «Importar e exportar» → «Importar extrato» ou «Definições» → «Importar e exportar» → «Importar extrato»*
+
+### Para quê {#statement-why}
+
+O mais prático é registar uma transação no momento, na caixa. Mas algo escapa: uma subscrição, uma comissão, um café pago com cartão. Uma vez por semana ou por mês, o extrato do banco encontra o que ficou esquecido e mostra onde o seu valor e o do banco divergem.
+
+A aplicação não regista nada nas suas costas. As transações novas vão para a «Caixa de entrada» sem categoria, e organiza-as com um só formulário.
+
+### Onde começar {#statement-where}
+
+- No ecrã de uma conta: «⋮» → «Importar e exportar» → «Importar extrato», logo abaixo de «Conciliação de saldo». O extrato vai para esta conta.
+- «Definições» → secção «Dados» → «Importar e exportar» → «Importar extrato». Primeiro a aplicação pergunta a «Conta do extrato».
+
+O extrato precisa da «Caixa de entrada»: é para lá que vão as transações novas. Se estiver desativada, a aplicação pergunta «Ativar “Caixa de entrada”?». Sem ela o extrato não pode ser importado. Mais sobre a «Caixa de entrada» — no artigo [«Formulário de transação»](#entry-inbox).
+
+### Que ficheiros {#statement-files}
+
+| Ficheiro | O que é preciso |
+|---|---|
+| CSV | Indicar as colunas uma vez — [abaixo](#statement-columns). |
+| XLSX | Como o CSV. |
+| OFX, QFX | Nada: no ficheiro já está tudo identificado. |
+
+Quase todos os bancos fornecem o extrato em ficheiro: no site ou na aplicação do banco procure *Extrato*, *Exportar* ou *Descarregar*, em formato CSV ou Excel.
+
+*Porque não PDF:*
+Um PDF é a imagem de uma página para uma pessoa: não tem colunas, e cada banco compõe-no à sua maneira. Não é possível lê-lo de forma fiável, e um valor errado é pior do que não importar. Se o seu banco só dá PDF, procure no site uma exportação em CSV ou Excel — muitas vezes existe, só que mais fundo no menu.
+
+### Colunas {#statement-columns}
+
+CSV e XLSX são tabelas simples, e cada banco dá às colunas o nome que quer. Por isso, para cada conta a aplicação pergunta uma vez o que está onde, no ecrã «Colunas do extrato».
+
+1. Em cima — uma transação do ficheiro, tal como a aplicação a vai ver. As setas «‹ ›» passam as transações: confirme duas ou três.
+2. Por baixo — os campos: data, valor, descrição. Cada um tem uma coluna do ficheiro escolhida, por exemplo «Coluna 3», e ao lado o valor dela nesta transação.
+3. Não é essa — toque no campo e escolha outra coluna. Para uma coluna que o ficheiro não tem — «Vazio — não tirar do ficheiro».
+4. «As colunas serão lembradas para esta conta»: da próxima vez este ecrã não aparece.
+
+Os bancos escrevem o valor de três maneiras — escolha a sua:
+
+| Maneira | Como aparece no ficheiro |
+|---|---|
+| «Uma coluna com sinal» | −250,00 é saída, 1000,00 é entrada. |
+| «Entrada e saída — duas colunas» | Entradas numa coluna, saídas noutra. |
+| «Sem sinal — saída ou entrada por uma palavra» | O valor não tem sinal de menos, e ao lado há uma palavra: *débito* e *crédito*, *D* e *C*. Em «Entrada é» marque as palavras de entrada — o resto será saída. |
+
+A data a aplicação reconhece sozinha. Se o dia e o mês se trocaram, corrija a ordem em «Formato». Símbolos estranhos em vez de texto — mude a «Codificação».
+
+### O que a aplicação mostra {#statement-result}
+
+Antes de importar, o ecrã «Extrato» separa o ficheiro em partes. Ainda nada foi guardado.
+
+| Parte | O que é |
+|---|---|
+| «Novas — para “Caixa de entrada”» | Estas transações não estão no orçamento. Vão para a «Caixa de entrada». |
+| «Já lançadas» | Foi encontrada a sua transação com o mesmo valor e uma data próxima. A aplicação marca-a como confirmada pelo banco. Não é criada nenhuma nova. |
+| «Valor diferente» | A transação foi encontrada, mas o valor é outro. Os valores nunca mudam sozinhos. «Corrigir para …» põe o valor do banco. «Manter o meu montante» mantém o seu e põe o cadeado — a partir daí, os extratos não voltam a mexer nessa transação. Um extrato nunca altera uma transação conciliada. |
+| «Importadas antes» | Estas linhas do extrato já foram importadas. São ignoradas. |
+
+Em baixo — «Importar».
+
+*Correspondência de data:*
+O banco regista uma transação um ou dois dias depois de a ter registado. Por isso a mesma transação é a mesma conta, o mesmo valor e uma data próxima. Quão próxima escolhe-se em «Correspondência de data»: «no mesmo dia», ±1, ±3 (predefinição) ou ±5 dias. A aplicação escreve a regra em palavras mesmo acima da lista «Já lançadas».
+
+### Organizar {#statement-sort}
+
+As transações novas esperam na «Caixa de entrada» com a marca «Organizar». Organizam-se no mesmo formulário do registo: confirme a categoria, o beneficiário e a conta, toque em «Guardar» — abre a seguinte.
+
+- **O texto do banco** (*COMPRA CARTAO… LOJA 1234*) vai para a «Nota»: costuma ter um número de loja ou de terminal, por isso não deve ser o beneficiário.
+- **Beneficiário.** Se já organizou o mesmo texto do banco, a aplicação preenche o mesmo beneficiário. Se não — escolha-o ao organizar, e da próxima vez vem sozinho.
+- **A categoria** vem do beneficiário — a que ele tem com mais frequência.
+
+### Importar de novo {#statement-again}
+
+Importe extratos que se sobrepõem sem medo de duplicados: cada linha do extrato fica memorizada, e a segunda importação ignora-a. Os seus outros dispositivos também o sabem — o número da linha segue com a sincronização.
+
+Depois de importar, é um bom momento para a [conciliação de saldo](#accounts-reconcile): o saldo na aplicação e no banco deve coincidir.
+
+### O seu banco tem API? {#statement-api}
+
+Alguns bancos fornecem o extrato não em ficheiro, mas diretamente — através de uma API aberta com um token pessoal. Assim as transações importam-se sem ficheiros, com um só botão.
+
+Se o seu banco o permite, envie-nos o nome e uma ligação para a documentação da API: para support@envelopesbudget.org ou na «Conversa no Telegram» («Definições», secção «Ajuda e contacto»). Quanto mais pessoas pedirem um banco, mais cedo ele aparece.
 
 ## Widgets e atalhos {#widgets}
 
@@ -3928,7 +4163,7 @@ As despesas contam-se descontados os reembolsos. Se o beneficiário sobretudo lh
 Para que foi o dinheiro dado a este beneficiário. Aparece quando há duas categorias ou mais.
 
 *Como funciona:*
-Na captura, a Netflix tem duas categorias: a internet de casa em «Telefone e internet» e a subscrição em «Assinaturas».
+Na captura, a Netflix tem duas categorias: a internet de casa em «Comunicações» e a subscrição em «Assinaturas».
 
 (I)
 #### Transações
@@ -3956,7 +4191,7 @@ A lupa e o «⋮» do cabeçalho também estão neste separador: pesquisa de tag
 
 Tudo o que foi registado com uma tag — quanto, em quê e quando. É também aqui que se configura o «Acerto de contas».
 
-[Ecrã da tag a meias: 10 de novembro, 2 transações, cobrar 43, 50% quitado, Gasto 86, Recebido 43, Por categoria, transações]
+[Ecrã da tag a meias: 10 de dezembro, 2 transações, cobrar 43, 50% quitado, Gasto 86, Recebido 43, Por categoria, transações]
 
 (J)
 #### Período e transações
@@ -4004,7 +4239,7 @@ O nome novo aparece em todas as transações com a tag. A aplicação não aceit
 (P)
 #### Mostrar em «Minhas tags»
 
-Adicionar a tag ao bloco «Minhas tags» do «Resumo». São quatro lugares; quando estão cheios, o item fica cinzento e diz porquê: «Minhas tags já tem 4».
+Adicionar a tag ao bloco «Minhas tags» do «Resumo». São quatro lugares; quando estão cheios, o item fica cinzento e diz porquê: «Já tem 4 tags em «Minhas tags»».
 
 (Q)
 #### Acerto de contas
@@ -4144,7 +4379,7 @@ O pagamento do cartão de crédito, a prestação de um empréstimo, um reforço
 - O pagamento aparece nos ecrãs das **duas** contas, no bloco «O que vem»: como menos na conta à ordem, como mais no empréstimo.
 - No ecrã de confirmação, no lembrete e no resumo da semana, tem o nome do caminho: «Conta à ordem → Empréstimo».
 - «Confirmar» regista a transferência nas duas contas de uma vez, como faz o formulário.
-- Contas em moedas diferentes — aparecem «Será creditado» e «Taxa» por baixo do beneficiário: introduza a taxa logo, ao criar. Quando chegar o vencimento, «Confirmar» abre o formulário com esses números — verifique a taxa do dia e guarde.
+- Contas em moedas diferentes — aparecem «Será creditado» e «Taxa de câmbio» por baixo do beneficiário: introduza a taxa logo, ao criar. Quando chegar o vencimento, «Confirmar» abre o formulário com esses números — verifique a taxa do dia e guarde.
 - Uma transferência para uma conta fora do orçamento (um empréstimo, um depósito) tira dinheiro de um envelope — a aplicação pede uma categoria, como numa transferência normal. Uma transferência entre contas do orçamento (conta à ordem → cartão de crédito) não precisa de categoria.
 - No «Calendário» do «Resumo», o pagamento do cartão de crédito não é pintado como despesa: o dinheiro ficou no orçamento. A prestação de um empréstimo fora do orçamento é pintada.
 
@@ -4178,7 +4413,7 @@ No topo do «Resumo» aparece uma faixa: «Pagamentos programados: 2 a aguardar 
 
 [Ecrã de confirmação: cartões Entidade patronal +1400 e Senhorio −1200, cada um com uma data de registo e setas, Saltar, Editar, Confirmar]
 
-[O mesmo cartão com a data deslocada um dia: rótulos adiado e reinício]
+[O mesmo cartão com a data deslocada um dia: rótulos data alterada e Repor]
 
 (A)
 ##### O cartão do pagamento
@@ -4188,7 +4423,7 @@ Quem, quanto, categoria, conta e frequência. O vencimento mais antigo no topo.
 (B)
 ##### A data de registo
 
-Começa como a data do vencimento. «‹ ›» passam-na um dia para trás ou para a frente, e um toque na data abre um calendário — um mês para cada lado. Depois de mudada, aparecem ao lado «adiado» e «reinício» (segunda captura); «reinício» repõe a data do vencimento.
+Começa como a data do vencimento. «‹ ›» passam-na um dia para trás ou para a frente, e um toque na data abre um calendário — um mês para cada lado. Depois de mudada, aparecem ao lado «data alterada» e «Repor» (segunda captura); «Repor» repõe a data do vencimento.
 
 (C)
 ##### «Confirmar»
@@ -4211,7 +4446,7 @@ Desta vez não houve pagamento. Não se regista nenhuma transação, e o vencime
 *Se se acumularam vários vencimentos:*
 Não abriu a aplicação durante dois meses? Um pagamento mensal tem dois vencimentos para trás. O cartão mostra o mais antigo; confirme-o ou salte-o — aparece o seguinte, até chegar a hoje. Quando já não houver nada para resolver, o ecrã diz «Sem pagamentos para confirmar».
 
-Uma transferência programada regista-se como transferência — nas duas contas de uma vez. Se as contas estiverem em moedas diferentes, «Confirmar» abre o formulário com os campos «Será creditado» e «Taxa» preenchidos na criação — ajuste à taxa do dia e guarde.
+Uma transferência programada regista-se como transferência — nas duas contas de uma vez. Se as contas estiverem em moedas diferentes, «Confirmar» abre o formulário com os campos «Será creditado» e «Taxa de câmbio» preenchidos na criação — ajuste à taxa do dia e guarde.
 
 ### Antes ou depois do vencimento {#scheduled-early-late}
 
@@ -4269,6 +4504,35 @@ A aplicação lembra o vencimento com uma notificação: «Hoje: …», «Amanh�
 **«Metas»** — se uma categoria tem um pagamento programado, o cartão da meta sugere «Do pagamento programado: …». Mais no artigo [«Metas»](#goals-new).
 
 **Resumo da semana** — se estiver ligado, inclui os próximos pagamentos programados. Mais em [«Definições» → «Lembretes»](#settings-reminders).
+
+## Relatório da semana {#weekly}
+
+Uma vez por semana, um resumo em notificação — e ao tocar nele, um relatório: o que entrou e saiu, para onde foi a maior parte, compras grandes, pagamentos programados e o que vem na próxima semana.
+
+*a notificação «Resumo semanal» ou «Definições» → «Lembretes» → «Último relatório»*
+
+### Como ligar {#weekly-on}
+
+«Definições» → «Lembretes» → secção «Resumo semanal» → «Enviar resumo». O resumo chega no último dia da semana, à hora escolhida aí. Qual é o último dia depende do início da semana: uma semana que começa à segunda termina ao domingo.
+
+### O que contém {#weekly-inside}
+
+- «Total da semana» — o que entrou, o que foi gasto e o saldo líquido.
+- «Para onde foi o dinheiro» — as categorias da semana, cada uma com a sua parte da despesa.
+- «Maiores gastos» — as maiores compras da semana.
+- «Pagamentos programados da semana» — que pagamentos programados foram registados e quais não.
+- «Orçamento agora» — quanto está por distribuir, onde houve excesso e o que está a acabar.
+- A próxima semana — gastos previstos e metas com data.
+
+As linhas não abrem nada: é um relatório, não um ecrã de edição.
+
+### Face à semana passada {#weekly-compare}
+
+Por baixo do título: «Em comparação com a semana passada». Despesas e categorias dizem quanto a mais ou a menos, também com cor: a mais avermelhado, a menos esverdeado. Receitas e líquido mostram o valor da semana passada.
+
+### Sem notificação {#weekly-last}
+
+Afastou a notificação ou o resumo está desligado? «Definições» → «Lembretes» → «Último relatório» abre a última semana terminada.
 
 ## Ecrãs e dispositivos {#devices}
 
@@ -4378,6 +4642,8 @@ O orçamento vive no seu telemóvel. Esta secção das definições responde a t
 1. [Ligue uma nuvem](#sync-auth) — Google Drive, Dropbox ou WebDAV (Nextcloud, ownCloud, pCloud, o seu próprio servidor).
 2. [Defina uma palavra-passe](#sync-password) se não quiser que mais ninguém consiga ler os seus dados na nuvem. Anote-a.
 3. Está feito. A sincronização e as cópias funcionam sozinhas a partir daí: sempre que abre a aplicação.
+
+**Sem nuvem, as cópias de segurança ficam no mesmo telemóvel.** A aplicação faz cópias de segurança também sem nuvem, mas guarda-as na memória do telemóvel, junto do orçamento. Se perder o telemóvel, perde o orçamento, as cópias e as fotos dos recibos. Para usar a aplicação por completo e manter as cópias seguras, precisa de uma nuvem.
 
 ### Autorização: ligar uma nuvem {#sync-auth}
 
@@ -4498,7 +4764,11 @@ As alterações de outro dispositivo que ainda não tinham chegado a este ficam 
 
 **«Fotos da nuvem não desencriptadas: N»** — os dados chegaram, mas as fotos não: estão encriptadas com uma palavra-passe que aqui não está definida ou é diferente. Defina a mesma palavra-passe do outro dispositivo — as fotos chegam na próxima sincronização.
 
-**«Conflito»** — o mesmo registo foi alterado em dois dispositivos. O cartão mostra em que diferem as versões: «Manter» fica com a versão deste dispositivo, «Usar» fica com a da nuvem.
+**«Fotos não enviadas para a nuvem: N»** — a sincronização terminou, mas parte das fotos e PDF não foi enviada. A aplicação tenta de novo na próxima sincronização; até lá esses ficheiros estão só neste dispositivo.
+
+**«Fotos e PDFs só neste dispositivo: N»** — no Resumo, quando uma nuvem está ligada, mas «Sincronizar fotos» e «Cópia de segurança automática na nuvem a partir deste dispositivo» estão desativadas. Esses ficheiros não estão nem na nuvem nem numa cópia na nuvem. «Sincronizar fotos» envia-os de imediato. «Entendi» mostra um último aviso; depois do segundo «Entendi» a aplicação não voltará a lembrar.
+
+**«Conflito»** — o mesmo registo foi alterado em dois dispositivos. O cartão mostra em que diferem as versões e dois botões: «Manter versão do dispositivo» e «Usar versão da nuvem».
 
 **«Linhas da nuvem não aceites: N»** — a sincronização passou e o resto dos dados chegou, mas algumas linhas da nuvem não puderam ser aplicadas. Isto não se corrige na aplicação: envie-nos o registo de eventos — «Definições → Sobre → Registo de eventos».
 
@@ -4572,7 +4842,7 @@ Antes de restaurar, a aplicação faz uma cópia de segurança manual normal do 
 
 Uma cópia é restaurada para se livrar das últimas alterações: apagou a conta errada, importou o ficheiro errado. Mas a restauração muda o orçamento só neste telemóvel. Na nuvem continua o orçamento com essas mesmas alterações, e a sincronização junta telemóvel e nuvem, e vence a alteração mais recente: tudo aquilo de que se queria livrar voltaria da nuvem em meio minuto.
 
-Por isso, se houver uma nuvem ligada, logo depois da restauração a aplicação pergunta «Substituir a nuvem por esta cópia?».
+Por isso, se houver uma nuvem ligada, logo depois da restauração a aplicação pergunta «Substituir os dados do orçamento na nuvem por esta cópia de segurança?».
 
 - «Substituir» — a nuvem recebe o orçamento restaurado. A aplicação guarda o ficheiro atual da nuvem junto das cópias de segurança: se mudar de ideias, pode restaurá-lo.
 - «Manter a nuvem» — a nuvem fica como está, e a próxima sincronização traz os dados dela de volta. Serve se restaurou a cópia só para ver.
@@ -4681,9 +4951,9 @@ Um telemóvel novo, uma reinstalação ou um segundo dispositivo. O orçamento e
 *Como funciona:*
 Não há lista, ou o seu orçamento não está nela? Toque em «Escrever o nome à mão» e escreva o nome exatamente como se chama no primeiro dispositivo: o nome do orçamento é o endereço da pasta dele na nuvem. Maiúsculas e minúsculas não importam. O nome aparece no cabeçalho do «Resumo» no primeiro dispositivo.
 
-Se este dispositivo já tem dados, a aplicação volta a perguntar: «Substituir os dados pelos da nuvem?»: tudo o que não está na nuvem perde-se.
+Se este dispositivo já tem dados, a aplicação volta a perguntar: «Substituir os dados do orçamento neste dispositivo pela cópia da nuvem?»: tudo o que não está na nuvem perde-se.
 
-**Palavra-passe** — se há uma palavra-passe definida no primeiro dispositivo, defina aqui a mesma. Sem ela, a sincronização para, e as fotos dos recibos chegam, mas não abrem.
+**Palavra-passe** — se há uma palavra-passe definida no primeiro dispositivo, defina aqui a mesma. Sem ela, o orçamento não carrega a partir da nuvem, e a sincronização para.
 
 ### Transferência local: sem nuvem {#sync-local}
 
@@ -4748,6 +5018,12 @@ As listas do orçamento e a troca de dados com outros programas.
 
 **Beneficiários e Tags** — listas que se formam sozinhas à medida que regista transações. Tudo sobre elas — no artigo [«Beneficiários e tags»](#payees-tags).
 
+**Caixa de entrada** — na caixa, só o valor; a conta e a categoria escolhe-as depois. Como funciona — no artigo [«Formulário de transação»](#entry). **Logo após a instalação:** desligado.
+
+#### O ecrã «Importar e exportar» {#settings-import-export}
+
+Um ecrã próprio com duas secções — «Exportar» e «Importar».
+
 **Exportar para CSV** — todas as transações do orçamento atual como um ficheiro de folha de cálculo — para abrir no Excel ou no Google Sheets.
 
 *Mais:*
@@ -4755,9 +5031,9 @@ O ficheiro tem tudo o que uma transação tem: data, conta, beneficiário, categ
 
 Os nomes das colunas estão em inglês (`date`, `amount`, `tags`…) e não dependem do idioma da aplicação: assim as fórmulas e as tabelas dinâmicas não se estragam se mudar o idioma. Os números no ficheiro são sempre os reais, mesmo com «Ocultar valores» ligado. O separador dos campos segue o formato dos números, por isso a tabela abre em colunas, e não numa só linha.
 
-**Importar do YNAB** — passar um orçamento do YNAB 4 (um ficheiro .y4backup) ou do YNAB web (uma exportação .zip): contas, categorias e todo o histórico. Depois da importação, um glossário mostra como se chama aqui cada termo do YNAB.
+**Importar de CSV, QIF e cópia de segurança do Family 13** — trazer para um orçamento novo o histórico de outra aplicação: Wallet (BudgetBakers), Family 13, Quicken, GnuCash — ou o ficheiro de «Exportar para CSV» desta aplicação. Passo a passo, com imagens — [«Vir de outra aplicação»](#migrate).
 
-**Caixa de entrada** — na caixa, só o valor; a conta e a categoria escolhe-as depois. Como funciona — no artigo [«Formulário de transação»](#entry). **Logo após a instalação:** desligado.
+**Importar do YNAB** — passar um orçamento do YNAB 4 (um ficheiro .y4backup) ou do YNAB web (uma exportação .zip): contas, categorias e todo o histórico. Depois da importação, um glossário mostra como se chama aqui cada termo do YNAB.
 
 ### Sincronização {#settings-s-sync}
 
@@ -4934,4 +5210,4 @@ Uma linha, e por trás dela um ecrã com a versão, os documentos e os itens de 
 **Redefinir todos os dados** — eliminar todas as contas, categorias, transações, pagamentos programados e metas. A aplicação volta a perguntar: «Redefinir todos os dados?». Isto não se pode desfazer.
 
 *Mais:*
-Se a sincronização estiver ligada, os dados voltam da nuvem na próxima sincronização. Para eliminar de vez, desligue a nuvem ou elimine o ficheiro de sincronização nela. Antes de redefinir, faça uma cópia em «Cópias de segurança».
+Se a sincronização estiver ligada, os dados voltam da nuvem na próxima sincronização. Para que não voltem, desligue a nuvem ou elimine o ficheiro de sincronização nela. Desligar não elimina nada: os dados e as cópias continuam na nuvem. Antes de redefinir, faça uma cópia em «Cópias de segurança».

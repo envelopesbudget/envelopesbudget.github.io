@@ -139,7 +139,7 @@ It's the middle of the month and there's $1,400 in checking. You want headphones
 *How it works:*
 **Expense tracking** sees $1,400 and says: “go ahead”. But rent is due in a week — $800, plus utilities and groceries until payday. The headphones are bought, and rent is short.
 
-**Envelopes** see the same $1,400, but divided up: “Rent” — $800, “Utilities” — $170, “Groceries” — $260, “Fun & hobbies” — $170. There's $170 free for headphones. Want to buy them now? Decide which envelope the missing $110 comes from. You make the decision, and you make it before buying, not after.
+**Envelopes** see the same $1,400, but divided up: “Rent” — $800, “Utilities” — $170, “Groceries” — $260, “Fun” — $170. There's $170 free for headphones. Want to buy them now? Decide which envelope the missing $110 comes from. You make the decision, and you make it before buying, not after.
 
 (?)
 #### So is there expense tracking here?
@@ -164,14 +164,14 @@ Turn your phone sideways — the “Budget” screen becomes a table, and the en
 [Budget in landscape: columns Category, Planned, Spent, Available; Utilities 100, −92.74, 29.44]
 Phone turned sideways: the same “Budget” as a table. In the regular view, “Available” is the amount to the right of the category, and “spent … of …” is the line under the bar.
 
-1. **“Planned”** — how much you put into the envelope this month. It's a decision: “$100 for utilities in November”.
+1. **“Planned”** — how much you put into the envelope this month. It's a decision: “$100 for utilities in December”.
 
 2. **“Spent”** — how much has already left the envelope: all spending in this category this month, with a minus sign. A refund for a returned item reduces this number.
 
 3. **“Available”** — how much you can still spend: carried over from last month + planned − spent.
 
    *How it works:*
-   In the screenshot, “Utilities” shows planned 100, spent 92.74 — so you'd think 7.26 is left. But 29.44 is available: $22.18 went unspent in October and carried over into November. That's how an envelope builds up.
+   In the screenshot, “Utilities” shows planned 100, spent 92.74 — so you'd think 7.26 is left. But 29.44 is available: $22.18 went unspent in November and carried over into December. That's how an envelope builds up.
 
    A green chip means there's money in the envelope, a gray zero means it's empty, and red means a minus: you spent more than there was.
 
@@ -185,7 +185,7 @@ What it looks like on screen and what to tap is in the article [“Budget”](#b
 Your paycheck doesn't land in an envelope by itself: it goes to “unassigned”, and you divide it up.
 
 *How it works:*
-In the transaction form, income is recorded to “Income for November” by default — that is, to this month's “unassigned”. You can also choose “Income for December” — see the section [“Age of money in detail”](#overview) of the “Overview” article.
+In the transaction form, income is recorded to “Income for December” by default — that is, to this month's “unassigned”. You can also choose “Income for January” — see the section [“Age of money in detail”](#overview) of the “Overview” article.
 
 (↺)
 #### A refund goes back to the envelope
@@ -245,7 +245,7 @@ You bought groceries on a credit card for $35 — the “Groceries” envelope g
 (2)
 #### Money for the payment sets itself aside
 
-The app moves these $35 into the “Card payments” group, into your credit card's category.
+The app moves these $35 into the “Credit card repayments” group, into your credit card's category.
 
 *How it works:*
 So by the payment date the money for paying it off is already set apart, and you can't spend it by accident. You don't need to put anything aside yourself.
@@ -327,9 +327,9 @@ You spend money you earned a month ago. This month doesn't need the new paycheck
 
 A reserve of three to six months of normal spending. Losing a job or getting sick becomes a setback, not a disaster.
 
-**How to tell you're here:** “Rainy day fund” holds several months' worth of expenses.
+**How to tell you're here:** “Emergency fund” holds several months' worth of expenses.
 
-**How the app helps:** a “Balance” goal on the “Rainy day fund” category; average monthly spending — in the reports and on the category screen.
+**How the app helps:** a “Balance” goal on the “Emergency fund” category; average monthly spending — in the reports and on the category screen.
 
 (5)
 #### Your money works for you
@@ -398,10 +398,10 @@ Come up with a name of your own: “Family”, “Personal”. Leave the field e
 (•)
 #### Step 3. Where your money is
 
-Add every place you keep money, with today's balance: your wallet, cards at every bank, a credit card, savings.
+Add every place you keep money, with today's balance: your wallet, accounts at every bank, a credit card, savings.
 
 *How it works:*
-Leave out even one card, and the budget won't match what you actually have. Tap “+” next to a matching template — the new account sheet opens with the type already chosen. The account balance goes straight into “unassigned” — in the screenshot, two accounts brought in $1,900. More about accounts in the article [“Accounts”](#accounts).
+Leave out even one account, and the budget won't match what you actually have. Tap “+” next to a matching template — the new account sheet opens with the type already chosen. The account balance goes straight into “unassigned” — in the screenshot, two accounts brought in $1,900. More about accounts in the article [“Accounts”](#accounts).
 
 [Step 4. Your categories]
 
@@ -445,7 +445,7 @@ A list card appears at the top of “Overview”. It holds what the budget needs
 [Overview with the First steps card: 3 of 6, Money assigned expanded, 1,900 unassigned, Go to budget button]
 
 1. **Cash in your wallet** — Your wallet as a separate account. Cash is the first thing to go missing: without its own account, the budget drifts away from the money in your hands with the very first purchase. No cash? — “No cash”.
-2. **Cards from every bank** — All cards and accounts are added. If you added them in the wizard, the item is already checked.
+2. **Your bank accounts** — Each bank account is added once. Cards linked to the same account share its balance. If you added them in the wizard, the item is already checked.
 3. **Categories that fit you** — The category list is adjusted. Went through the categories step — it's checked. The button opens the same screen as in the wizard. A category that already has transactions isn't deleted by the cross but hidden: the transactions stay where they are.
 4. **Money assigned** — “Unassigned” has reached zero. Until then, the item shows how much is left and takes you to “Budget”.
 5. **First transaction** — You've recorded your first purchase — the budget has come to life. The button opens the form.
@@ -464,7 +464,7 @@ The first unfinished one — or the one you tapped. It says what to do and why.
 (3)
 #### The main button is a door
 
-It leads straight to where the item gets done: the account form, “Budget”, the transaction form, cloud sign-in. Sometimes there's a second one next to it — your answer: “No cash”, “All added”, “Keep as is”.
+It leads straight to where the item gets done: the account form, “Budget”, the transaction form, cloud sign-in. Sometimes there's a second one next to it — your answer: “No cash”, “All accounts added”, “Keep as is”.
 
 (⋮)
 #### Hide the list
@@ -483,6 +483,129 @@ If you moved from YNAB, the list is different: reconciling account balances with
 3. **An envelope turned red — move money** from another one. That's normal: the first month always shows what you underestimated.
 4. **Once a week, reconcile your accounts** with the bank — account menu, “Balance reconciliation” (article [“Accounts”](#accounts)).
 5. **At the end of the month, look at “Overview”**: “Where the money went”, “Month spending”. Next month you'll assign based on experience.
+
+## Moving from another app {#migrate}
+
+Take your history with you: accounts, categories, transfers and every transaction — from Wallet, Family 13, Quicken, GnuCash and YNAB. How to prepare the budget, move it step by step, and what to do if your app isn’t listed.
+
+*“Settings” → “Data” → “Import and export”*
+
+### What can be moved {#migrate-formats}
+
+| From | Which file |
+|---|---|
+| Wallet (BudgetBakers) | CSV export. Check “Include account transfers” when exporting — otherwise transfers between accounts won’t come over. This file has no account balances: you enter them yourself. |
+| Family 13 | Backup, a `.fbf` file. Hidden accounts stay hidden. Backups of Family 12 and older can’t be read. |
+| Quicken, GnuCash, Moneydance and others | QIF file. QIF has no currency — accounts get the budget’s currency. |
+| YNAB 4 and web YNAB | Its own item — [below](#migrate-ynab). |
+| This app | The “Export to CSV” file: everything as it was, with transfers, splits and tags. |
+
+A bank statement is a different thing: it adds to the history of one account rather than moving a budget. See [Statement import](#statement).
+
+### A category is an envelope {#migrate-envelopes}
+
+Most money apps track where money **went**. They can have a hundred categories, and that’s fine: categories are there for the report. Here a category is an envelope: you set money aside in it **in advance** for spending. Every month you split your income across the envelopes. A hundred envelopes means a hundred decisions every month.
+
+So prepare the budget before the move:
+
+- **15–25 envelopes are usually enough.** Think about what you set money aside for, not how you want to see spending in a report.
+- **Several file categories can go into one envelope.** *Cafes*, *Restaurants* and *Coffee to go* are most likely one envelope, *Eating out*. You combine them at the “Categories” step — [below](#migrate-how).
+- **Keep the old app for a month or two.** Compare balances with it and look up old transactions there if something doesn’t add up.
+
+If the move turned out messy, start from scratch: a new budget, the current account balances — and only new transactions. The history stays in the old app.
+
+### Step by step {#migrate-how}
+
+#### 1. “Import and export”
+
+“Settings” → the “Data” section → “Import and export”.
+
+[Import and export screen: Export to CSV, Import from CSV, QIF and a Family 13 backup, Import from YNAB, Help Center]
+
+(1)
+**“Import from CSV, QIF and a Family 13 backup”** — Wallet, Family 13, QIF and this app’s file. Tap it and choose the file. The app recognizes the file type itself.
+
+(2)
+**“Import from YNAB”** — YNAB 4 and web YNAB, [below](#migrate-ynab).
+
+(3)
+**“Help Center”** — this article.
+
+#### 2. “What is in the file”
+
+The app reads the file and shows what’s in it. Nothing is saved yet.
+
+[What is in the file sheet: accounts, transactions, budget months, a note on envelopes with a Help Center link, accounts with their types]
+
+(1)
+**Summary** — how many accounts and transactions, and for which dates.
+
+(2)
+**“Help Center”** — the section [“A category is an envelope”](#migrate-envelopes). The link is shown for files from other apps.
+
+(3)
+**Accounts** — each with the type the app suggested. Wrong one — pick another: “Cash”, “Bank account”, “Credit card” and so on. A Wallet file has no balances: tap an account and enter its current balance. A balance you don’t enter will equal the sum of the file’s transactions.
+
+Below is what the file doesn’t have. Tap “Next”. If the open budget isn’t empty, the app offers to create a new one: a move goes only into a new budget.
+
+#### 3. “Your categories”
+
+Put together the groups and categories of the new budget — the envelopes themselves.
+
+[Your categories screen: expense groups, categories with crosses, Add a category, Next button]
+
+The app suggests its default list. Tap a category to rename it, remove an extra one with the cross — or a whole group. “Add a category” is in each group, a new group is at the bottom. Then tap “Next”.
+
+#### 4. “Categories”: where transactions go
+
+Here each file category gets its envelope.
+
+[Categories sheet: file categories with the budget category under each, Edit groups and categories, Import button]
+
+(1)
+**File category** — the name from the file on the left, below it where its transactions will go. On the right, the total and the number of transactions. “Gifts · new” means you have no such category, and the app will create it. Tap the row to pick another category.
+
+(2)
+**“Edit groups and categories”** — back to the “Your categories” step.
+
+(3)
+**“Import”** — when every row is sorted. In past months “Planned” will equal what was spent; you assign the current month yourself.
+
+To put several file categories into one envelope, pick the same category for them.
+
+#### 5. Choosing a category
+
+Tapping a row opens the category picker. The search already has the name from the file.
+
+[Category picker: search filled with the file category name, similar categories found, below them Create in group and the list of groups]
+
+(1)
+**Search** — the category name from the file. Similar budget categories are in the list. Erase or add letters to find another.
+
+(2)
+**“Create “Gifts” in group”** — if there’s no such category, create it right in the right group.
+
+If the file has more than two levels (Family, QIF), the extra ones become part of the category name, joined with `·`. It’s better to map those to your own categories right away: later you’d have to move them through a filter.
+
+### From YNAB {#migrate-ynab}
+
+“Import from YNAB” moves a budget from YNAB 4 (a `.y4backup` file) or from web YNAB (a `.zip` export): accounts, categories, the plan by month and the whole history. YNAB categories are already envelopes, so there’s nothing to sort. After the import the app shows a glossary: what each YNAB word is called here.
+
+You can also start from YNAB in the first-run wizard — the “I’m moving from YNAB” door; details in [“First steps”](#first-steps).
+
+### What won’t come over {#migrate-missing}
+
+These files have no goals, scheduled payments or receipt photos. QIF investment accounts are skipped. A Family backup brings no budget plan, goals or scheduled payments. A fee withheld on a transfer in Family becomes a separate transaction without a category, and a balance change becomes a reconciliation adjustment.
+
+### Your app isn’t listed? {#migrate-send}
+
+Want to move from an app whose format isn’t listed? Send us a sample export. What we need:
+
+- the file exactly as your app gives it, and the app’s name;
+- preferably a test budget rather than your real one: a couple of accounts, income, a transfer between your own accounts, a purchase split into parts and, if you have one, an account in another currency;
+- a couple of lines on where things are in your app.
+
+Write to support@envelopesbudget.org or to the group t.me/Envelopes_My_Budget. And be ready to be a bit of a tester: we’ll send a build that already reads your format and ask you to check it on real data.
 
 ## One budget on several devices {#scenario-devices}
 
@@ -710,7 +833,7 @@ Each has their own budget on their own phone: their own cloud, or no cloud at al
 
 ##### How to set it up — each on your own phone
 
-1. Create a category for your share of shared spending — for example, “Family” in the “Fixed expenses” group. Every month, put in as much as you agreed to contribute to the shared pot.
+1. Create a category for your share of shared spending — for example, “Family” in the “Bills” group. Every month, put in as much as you agreed to contribute to the shared pot.
 2. Paid for something shared — groceries for home, utilities? Record the purchase in this category.
 3. In the “Tags” field, create a “shared” tag and put it on every such purchase.
 4. On “Overview”, in the “My tags” block → “⋮” → “Choose tags…”, check “shared”, and set the period to “Total for this month”.
@@ -756,7 +879,7 @@ Each phone has two budgets: your own and the shared “Our home”. Each of you 
 
 The exchange goes both ways: Peter gets Olivia's edits, and his edits go to Olivia — transactions and receipt photos alike. It doesn't matter which of you sends and which receives.
 
-**“This looks like a different budget” — tap “Cancel”.** If one of you has your own budget open instead of “Our home”, the two budgets share no accounts or transactions, and the app asks before merging. “Continue anyway” would pour personal spending into the shared budget, and there'd be no way to separate it again.
+**“This looks like a different budget” — tap “Cancel”.** If one of you has your own budget open instead of “Our home”, the two budgets share no accounts or transactions, and the app asks before merging. “Merge with the open budget” would pour personal spending into the shared budget, and there'd be no way to separate it again.
 
 *What if the budgets did merge?:*
 You can't separate them by hand, but you can roll both back to an automatic backup — the app makes these itself, every 5 days by default. The exchange goes both ways, so two budgets are spoiled: Peter's personal one (“Our home” came into it), and Olivia's “Our home” (Peter's personal spending came into it). Each fixes their own on their own phone.
@@ -820,13 +943,13 @@ Record each payment not to this month but to the **next** one. Then by the 1st, 
 
 1. “+ Transaction” → “+ Incoming”, payee — the client, amount.
 2. Tap the “Category” field — “Where to put the income” opens.
-3. Choose “Income for December” instead of “Income for November”. Save.
+3. Choose “Income for January” instead of “Income for December”. Save.
 
 The transaction date stays the real one. Only the budget month the money shows up in changes.
 
 ##### Where to start
 
-For the first month you'll have to both spend what you have and save for the next one. Start with a payment you haven't assigned yet. Until you have enough for a month ahead, put at least part of it into next month: the app shows how much is already there in “Month budget” on “Overview” — the “December budget” line.
+For the first month you'll have to both spend what you have and save for the next one. Start with a payment you haven't assigned yet. Until you have enough for a month ahead, put at least part of it into next month: the app shows how much is already there in “Month budget” on “Overview” — the “January budget” line.
 
 The goal is an “Age of money” of 30 days or more: it means you're spending last month's money. More in the article [“Overview”](#overview-age-month).
 
@@ -836,7 +959,7 @@ Even with money a month ahead, two lean months in a row happen. A cushion is an 
 
 ##### How to set it up
 
-1. The “Rainy day fund” category — or one of your own, “Cushion”.
+1. The “Emergency fund” category — or one of your own, “Cushion”.
 2. A “Balance” goal: the amount is your usual spending for 3–6 months. How much that is — “Average income per month” and “Spending trend”, below.
 3. In a good month, put everything above the usual into the cushion.
 
@@ -844,7 +967,7 @@ The “Balance” goal makes sure the reserve doesn't melt away: spend part of i
 
 ##### A lean month
 
-There wasn't enough for the envelopes, and spending went into the red. Tap the red amount on “Budget” → “Cover from another category” → on the “Rainy day fund” row, “Take …”. The money moves from the cushion to where the minus is. More in the article [“Budget”](#budget-screen).
+There wasn't enough for the envelopes, and spending went into the red. Tap the red amount on “Budget” → “Cover from another category” → on the “Emergency fund” row, “Take …”. The money moves from the cushion to where the minus is. More in the article [“Budget”](#budget-screen).
 
 ### Taxes — straight into their own envelope {#scenario-freelance-taxes}
 
@@ -868,13 +991,13 @@ Dividing up each payment by hand gets tiring. The “By percentage” auto-assig
 ##### Set it up once
 
 1. On “Budget”, tap “unassigned” in the header — “Auto-assign the budget” opens.
-2. “By percentage” → “Set percentages”: for example, “Taxes” — 5%, “Rainy day fund” — 20%, “Investments” — 10%.
+2. “By percentage” → “Set percentages”: for example, “Taxes” — 5%, “Emergency fund” — 20%, “Investments” — 10%.
 3. The percentages are remembered. Whatever isn't covered by a percentage stays in “unassigned” — assign it to the month's envelopes yourself.
 
 From then on: money came in — tap “unassigned” → “By percentage”. The app divides up exactly what's unassigned right now.
 
 *Why percentages and not amounts:*
-With an irregular income, a fixed amount is impossible one month and laughable the next. A percentage rises and falls along with your income. Rounding — the “To whole”, “To 10”, “To 100” chips on the same sheet.
+With an irregular income, a fixed amount is impossible one month and laughable the next. A percentage rises and falls along with your income. Rounding — the “Whole units”, “To 10”, “To 100” chips on the same sheet.
 
 ### Clients and projects {#scenario-freelance-clients}
 
@@ -901,7 +1024,7 @@ Until the payment is confirmed, it isn't in the budget: envelopes don't get fill
 
 | Where | What it tells you |
 |---|---|
-| “Overview” → “Month budget” | “Average income per month” over 12 months and “December budget” — how much you already have for next month. |
+| “Overview” → “Month budget” | “Average income per month” over 12 months and “January budget” — how much you already have for next month. |
 | “Overview” → “Age of money” | 30 days or more — you're living on last month's money. |
 | “Overview” → “Month spending” | Whether you're spending more than usual right now. |
 | “Reports” → “Income and expenses” | A month-by-month table: income by source — each client gets its own row — expenses by group, and “Savings rate”. You see both seasonality and who pays how much. |
@@ -1011,7 +1134,7 @@ The goal isn't just to scrape by, but one day to live on money earned a month ag
 (1)
 ##### A small cushion
 
-The “Rainy day fund” category with a “Balance” goal — to start, enough for at least a week of spending. Your phone breaks — the money comes from here, not from the food envelope. More in the article [“Goals”](#goals-balance).
+The “Emergency fund” category with a “Balance” goal — to start, enough for at least a week of spending. Your phone breaks — the money comes from here, not from the food envelope. More in the article [“Goals”](#goals-balance).
 
 (2)
 ##### Irregular expenses — a little at a time
@@ -1021,15 +1144,15 @@ Insurance, gifts and shoe repairs stop wrecking the month if you set money aside
 (3)
 ##### Money a month ahead
 
-Every month, leave a little on top. Once you've saved a whole month, record your paycheck for next month: “Category” → “Income for December”. From then on every month is paid for in advance, and payday no longer matters.
+Every month, leave a little on top. Once you've saved a whole month, record your paycheck for next month: “Category” → “Income for January”. From then on every month is paid for in advance, and payday no longer matters.
 
-How much you already have for next month — “Month budget” on “Overview”, the “December budget” line. How it's going — “Age of money”: 30 days or more means you're out of the rat race. More in the article [“Overview”](#overview-age-month) and in the article [“How the budget works”](#start-ladder).
+How much you already have for next month — “Month budget” on “Overview”, the “January budget” line. How it's going — “Age of money”: 30 days or more means you're out of the rat race. More in the article [“Overview”](#overview-age-month) and in the article [“How the budget works”](#start-ladder).
 
 ## Credit cards and debt {#scenario-credit}
 
 A credit card, a car loan, a debt you had before the app. How to set them up, how to pay so the budget doesn't lie, and how to watch the debt shrink.
 
-*“Accounts”, “Budget” → “Card payments”, “Reports” → “Card debt” and “Net worth”*
+*“Accounts”, “Budget” → “Credit card repayments”, “Reports” → “Card debt” and “Net worth”*
 
 ### Credit card {#scenario-credit-card}
 
@@ -1040,7 +1163,7 @@ There's one rule: a purchase on a credit card spends envelope money just like a 
 1. “Accounts” → “⋮” → “Add an account”.
 2. Type — “Credit card”. Name — whatever you call the card.
 3. Amount — how much you owe the bank right now. Type it and tap “±” to make it negative.
-4. Save. The card goes to the “Credit cards” section, and on “Budget” a category with the same name appears in the “Card payments” group.
+4. Save. The card goes to the “Credit cards” section, and on “Budget” a category with the same name appears in the “Credit card repayments” group.
 
 Leave that category alone: the app uses it to count the debt of this particular card. More in the article [“Accounts”](#accounts-screen).
 
@@ -1101,7 +1224,7 @@ A car loan, a mortgage, an installment plan — money you've already spent and a
 
 ##### An envelope for the payment
 
-Create a category for the monthly payment — for example, “Loans” in the “Fixed expenses” group — and a “Monthly” goal for the payment amount. Every month the goal reminds you to set the money aside. More in the article [“Goals”](#goals-monthly).
+Create a category for the monthly payment — for example, “Loans” in the “Bills” group — and a “Monthly” goal for the payment amount. Every month the goal reminds you to set the money aside. More in the article [“Goals”](#goals-monthly).
 
 ### Paying a loan {#scenario-credit-loan-payment}
 
@@ -1120,7 +1243,7 @@ Create a scheduled payment as a transfer: “Settings” → “Scheduled paymen
 | Where | What it tells you |
 |---|---|
 | “Accounts” | The “Credit cards” and “Debts” sections — how much you owe right now. |
-| “Budget” → “Card payments” | How much is set aside to pay off each card. |
+| “Budget” → “Credit card repayments” | How much is set aside to pay off each card. |
 | “Reports” → “Card debt” | The debt on all credit cards month by month: is it shrinking or growing. Available if you have a credit card. |
 | “Reports” → “Net worth” | Everything you own minus all debts. Every loan payment moves the line up. |
 
@@ -1136,7 +1259,7 @@ A laptop, a renovation, a car, a down payment on an apartment. How to set aside 
 
 Money for a laptop mixed in with money for living gets spent first. A separate envelope protects it: while it sits in “Laptop”, it doesn't show up in “Groceries”.
 
-1. On “Budget”, find the group that holds “Big purchases” and “Travel & vacation”.
+1. On “Budget”, find the group that holds “Big purchases” and “Travel”.
 2. Tap “⊕” next to its name — a new category. Name it after the purchase: “Laptop”.
 3. Or save in the ready-made “Big purchases” if there's only one purchase.
 
@@ -1198,7 +1321,7 @@ That works too: the money from “Laptop” is set aside for paying off the card
 
 ### How much I save {#scenario-saving-pay-yourself}
 
-The “Pay yourself” block on “Overview” shows what percent of your income you set aside — for the month, three months and the year. The norm is 10%. Choose which categories count as “saved” in “Settings → Budget → Pay yourself”: “Big purchases”, “Laptop”, “Rainy day fund”. More in the article [“Overview”](#overview-blocks).
+The “Pay yourself” block on “Overview” shows what percent of your income you set aside — for the month, three months and the year. The norm is 10%. Choose which categories count as “saved” in “Settings → Budget → Pay yourself”: “Big purchases”, “Laptop”, “Emergency fund”. More in the article [“Overview”](#overview-blocks).
 
 ## A trip with friends {#scenario-trip}
 
@@ -1208,11 +1331,11 @@ You paid for lodging for four, a friend paid for dinner, gas is split in half, a
 
 ### Before the trip {#scenario-trip-before}
 
-Save in “Travel & vacation” with a “By date” goal: the amount is what you expect to spend, the month is when you're going. The app works out the monthly contribution. More in the scenario [“Saving up for something big”](#scenario-saving-goal).
+Save in “Travel” with a “By date” goal: the amount is what you expect to spend, the month is when you're going. The app works out the monthly contribution. More in the scenario [“Saving up for something big”](#scenario-saving-goal).
 
 ### A tag for the trip {#scenario-trip-tag}
 
-Trip spending lands in different categories — “Groceries”, “Transport”, “Travel & vacation”. A tag gathers it together.
+Trip spending lands in different categories — “Groceries”, “Transport”, “Travel”. A tag gathers it together.
 
 1. On the very first purchase of the trip, open “Additional” → “Tags” → type a name, for example “Tahoe”, → “Create tag “…””.
 2. Put this tag on every trip purchase.
@@ -1228,8 +1351,8 @@ You paid for lodging for four: $800. Your share is $200, and the other $600 shou
 
 1. Record the $800 purchase, account — your card, tag — “Tahoe”.
 2. “Category” → “Split the amount”.
-3. The first part is “Travel & vacation”, $200: that's your share.
-4. The second part is also “Travel & vacation”, $600, and on it “+ tag” → a new tag “Tahoe: friends owe”.
+3. The first part is “Travel”, $200: that's your share.
+4. The second part is also “Travel”, $600, and on it “+ tag” → a new tag “Tahoe: friends owe”.
 5. Open the “Tahoe: friends owe” tag screen → “⋮” → “Settle up”.
 
 Now the tag screen says “to collect $600”: that's how much you're owed. More about split amounts in the article [“Transaction form”](#entry-split).
@@ -1240,7 +1363,7 @@ Now the tag screen says “to collect $600”: that's how much you're owed. More
 ### A friend paid you back {#scenario-trip-paid-back}
 
 1. “+ Transaction” → “Incoming”. Payee — the friend, amount — how much they paid back, account — where the money arrived.
-2. “Category” → “To an expense category…” → “Travel & vacation”. This isn't income — it's your money returning to the envelope.
+2. “Category” → “To an expense category…” → “Travel”. This isn't income — it's your money returning to the envelope.
 3. Tags — “Tahoe” and “Tahoe: friends owe”.
 
 Once all three have paid you back, the “Tahoe: friends owe” tag screen says “Settled” in green. And for “Tahoe”, “Net” will be $600 less than “Spent” — for lodging, exactly your share remains. More in the article [“Transaction form”](#entry-refund).
@@ -1249,7 +1372,7 @@ Once all three have paid you back, the “Tahoe: friends owe” tag screen says 
 
 A friend paid for dinner, and your share is $50. No money has left your card yet — there's nothing to record.
 
-When you pay the friend back, record it then: an expense, payee — the friend, category — “Travel & vacation”, tag — “Tahoe”. Until you pay, keep the debt in your head or in a note — the app doesn't track other people's wallets.
+When you pay the friend back, record it then: an expense, payee — the friend, category — “Travel”, tag — “Tahoe”. Until you pay, keep the debt in your head or in a note — the app doesn't track other people's wallets.
 
 ### Abroad {#scenario-trip-abroad}
 
@@ -1264,9 +1387,9 @@ Create a “Cash €” account: “Accounts” → “⋮” → “Add an acco
 ##### Exchanging and spending cash
 
 1. You exchanged money — record a transfer from your card to “Cash €”. Under the payee, “Credited” and “Rate” appear: how many euros you got.
-2. The account is off budget, so the app asks for a category: “Travel & vacation”. The money left the envelope right at the exchange.
+2. The account is off budget, so the app asks for a category: “Travel”. The money left the envelope right at the exchange.
 3. Record cash spending in euros on the “Cash €” account — no category needed, the envelope has already paid. Add the “Tahoe” tag as usual.
-4. Euros left over and exchanged back? A transfer from “Cash €” to your card, “Category” → “To an expense category…” → “Travel & vacation”. The money returns to the envelope.
+4. Euros left over and exchanged back? A transfer from “Cash €” to your card, “Category” → “To an expense category…” → “Travel”. The money returns to the envelope.
 
 More about currencies in the scenario [“Several currencies and the exotic”](#scenario-currencies).
 
@@ -1274,7 +1397,7 @@ More about currencies in the scenario [“Several currencies and the exotic”](
 
 - The “Tahoe” tag screen: “Net” is what the trip cost you after all paybacks, “By category” shows where the money went. Handy when you save for the next one. Spending in euros is on a separate line: there's no conversion at a rate, and the exchange itself is a transfer, so it isn't in “Spent”.
 - Don't need the tag in the picker anymore? The tag's “⋮” → “Hide from picker”. It stays on the transactions.
-- Money left in “Travel & vacation”? Let it sit until the next vacation: a plus carries over from month to month.
+- Money left in “Travel”? Let it sit until the next vacation: a plus carries over from month to month.
 
 ## Several currencies and the exotic {#scenario-currencies}
 
@@ -1316,7 +1439,7 @@ Bought euros with dollars? That's a transfer between your own accounts, just wit
 1. “+ Transaction”, account — your dollar card, “Payee” → “Transfers” → the euro account.
 2. Amount — how many dollars left.
 3. Under the payee are “Credited” and “Rate”. Enter either the rate or how many euros arrived — the other is calculated. The button next to the rate flips its direction: dollars per one euro or euros per one dollar.
-4. The euro account is off budget — the app asks for a category: which envelope the money left. For example, “Rainy day fund” or “Investments”.
+4. The euro account is off budget — the app asks for a category: which envelope the money left. For example, “Emergency fund” or “Investments”.
 
 More in the article [“Transaction form”](#entry-transfer).
 
@@ -1337,7 +1460,7 @@ The number of decimal places is chosen once: once the account has transactions, 
 
 ### Currencies without cents {#scenario-currencies-no-cents}
 
-The yen, won and dong have no minor units, but the app still shows “.00”. It's only the display: type whole numbers as usual. With “With a decimal point” entry, 1500 is 1,500, not 15.00. How amounts are typed — “Settings” → “Language and formats” → “Amount entry”.
+The yen, won and dong have no minor units, but the app still shows “.00”. It's only the display: type whole numbers as usual. With “With a decimal separator” entry, 1500 is 1,500, not 15.00. How amounts are typed — “Settings” → “Language and formats” → “Amount entry”.
 
 ### How amounts are written {#scenario-currencies-format}
 
@@ -1400,7 +1523,7 @@ Tap any screenshot to open it full screen.
    *How it works:*
    The label changes along with the number:
 
-   - **“Unassigned”** — there's money to hand out. In the screenshot it's $300: a paycheck arrived, and the envelopes for November are already filled.
+   - **“Unassigned”** — there's money to hand out. In the screenshot it's $300: a paycheck arrived, and the envelopes for December are already filled.
    - **“All assigned”**, in green — every dollar has a job. That's the goal.
    - **“Over-assigned”**, in red — more was put into envelopes than there is in the accounts. Take the extra out of some category on the “Budget” screen.
 
@@ -1447,7 +1570,7 @@ Envelopes that need attention right now. Tap a row to open that category's scree
 
 *How it works:*
 - **“Overspent”**, in red — the category is in the minus: you spent more than you set aside. A wallet icon means a minus from your own money; it will take from next month's “unassigned”. A card icon and yellow mean a minus on a credit card: it grew into card debt rather than eating your money. To clear a minus — on the [“Budget”](#budget) screen.
-- **“Running out”**, in yellow — the envelope still has enough money, but you're spending faster than the month is going. The app divides the month's plan evenly by days and allows a 15% margin. In the screenshot, today is November 10, and more has been spent on “Groceries” than due by this date, even with the margin.
+- **“Running out”**, in yellow — the envelope still has enough money, but you're spending faster than the month is going. The app divides the month's plan evenly by days and allows a 15% margin. In the screenshot, today is December 10, and more has been spent on “Groceries” than due by this date, even with the margin.
 - **“All under control”** — no minuses, no warnings. The block shows this instead of being empty.
 
 Categories with exactly zero left don't appear here: the plan was met to the cent.
@@ -1459,7 +1582,7 @@ Categories with exactly zero left don't appear here: the plan was met to the cen
 The month's five most expensive categories: amount, percent of all spending, and a bar of the same length.
 
 *How it works:*
-In the screenshot, “Rent” is 76% of November spending: rent is paid on the 1st, all at once, while other spending builds up day by day. By the end of the month the percentages even out.
+In the screenshot, “Rent” is 76% of December spending: rent is paid on the 1st, all at once, while other spending builds up day by day. By the end of the month the percentages even out.
 
 Swipe the card right with your finger to see last month, left for the next one. To get back to the current month — the “Today” chip, which appears in the card's header when you've moved to another month.
 
@@ -1470,7 +1593,7 @@ Swipe the card right with your finger to see last month, left for the next one. 
 The nearest scheduled payments and goals that are short of money — up to six rows, by date.
 
 *How it works:*
-A scheduled payment has a calendar icon, a goal has a flag. There are two goals in the screenshot: “Rainy day fund” is $1,124.53 short by the end of November, “Travel & vacation” — $100. The amount in yellow is how much more needs to go in.
+A scheduled payment has a calendar icon, a goal has a flag. There are two goals in the screenshot: “Emergency fund” is $1,124.53 short by the end of December, “Travel” — $100. The amount in yellow is how much more needs to go in.
 
 The rows aren't tappable: to put money into a category — the [“Budget”](#budget) screen, scheduled payments — “Settings → Planning”.
 
@@ -1483,14 +1606,14 @@ Where the “Unassigned” number came from: a ladder from last month's balance 
 *How it works:*
 Read it top to bottom, like a receipt:
 
-- **Carried over from October** — how much wasn't assigned last month.
-- **November budget** — this month's income: in the screenshot, two paychecks of $1,400 each.
-- **Assigned in November** — how much has already been divided among envelopes.
+- **Carried over from November** — how much wasn't assigned last month.
+- **December budget** — this month's income: in the screenshot, two paychecks of $1,400 each.
+- **Assigned in December** — how much has already been divided among envelopes.
 - **Unassigned** — the total, the same number as on the chip at the top of the screen.
 
-Below the line is the “Plan”: how much is already there for December, the average income per month, and how much your goals ask for per month, with the percent of income. Sometimes more rows appear — last month's overspending, money from savings, money set aside ahead; the block hides empty rows.
+Below the line is the “Plan”: how much is already there for January, the average income per month, and how much your goals ask for per month, with the percent of income. Sometimes more rows appear — last month's overspending, money from savings, money set aside ahead; the block hides empty rows.
 
-The card can be swiped both ways, forward too: you can assign money for December already in November.
+The card can be swiped both ways, forward too: you can assign money for January already in December.
 
 [The “Net worth” block in the “Overview” screenshot]
 
@@ -1523,9 +1646,9 @@ What percent of your income you set aside for your future self — over a month,
 *How it works:*
 The rule is old and simple: from every paycheck, first pay yourself, and only then everyone else. The norm is 10% of income.
 
-In the screenshot, 11.2% is set aside in November — $34.00 above the norm. If it's below the norm, the percent has “short” under it, with an amount.
+In the screenshot, 11.2% is set aside in December — $34.00 above the norm. If it's below the norm, the percent has “short” under it, with an amount.
 
-Which categories count as “saved” is your choice: “Settings → Budget → Pay yourself”. Usually it's savings: “Rainy day fund”, “Investments”. With none selected, there's no block.
+Which categories count as “saved” is your choice: “Settings → Budget → Pay yourself”. Usually it's savings: “Emergency fund”, “Investments”. With none selected, there's no block.
 
 [The “Big expenses” block in the “Overview” screenshot]
 
@@ -1551,7 +1674,7 @@ A detailed look with the modes and menu — [below](#overview-heatmap).
 
 #### My tags
 
-Up to four tags: how much was spent under them, over what span, and how many transactions.
+Up to four tags: the net total of each — spending with a minus, income with a plus — over what span, and how many transactions.
 
 *How it works:*
 A tag with “Settle up” shows on the right how much to collect or to return to break even: in the screenshot, “#split” shows “to collect $43.00”: a purchase at “Target” was split with a friend, and he has already paid back half. Tap a tag to open its screen. “All tags ›” at the bottom of the block — the whole list.
@@ -1575,7 +1698,7 @@ In large type — spending since the 1st: $1,620.99. On the right — the differ
 
 The liveliest block on “Overview”: a whole month on one card. Run your eyes over it — and you see which days were expensive and which passed with no spending at all.
 
-[The “Calendar” block: Spending, Income, Scheduled chips, the November grid, today — day 10, “3 days without spending”]
+[The “Calendar” block: Spending, Income, Scheduled chips, the December grid, today — day 10, “3 days without spending”]
 
 (E)
 #### Modes
@@ -1626,7 +1749,7 @@ An empty cell in the past is a day without spending. If the only thing that day 
 
 A sheet slides up from the bottom: the date and the day's total in the header, and below it each transaction. A split amount is shown in parts: in the screenshot, “Target” — $61 for groceries and $25 for cleaning supplies.
 
-[Day sheet for November 10: total −$43.00, two parts of the purchase at “Target”, Andrew's refund]
+[Day sheet for December 10: total −$43.00, two parts of the purchase at “Target”, Andrew's refund]
 
 How to open it: on “Overview”, find the “Calendar” and tap the number of the day you want — in the screenshot above that's the 10th, outlined as “today” (G). The sheet shows what the calendar colors: in “Spending” mode — the day's spending, in “Income” — incoming money. To see both at once, turn on “Whole day in the day sheet” in the calendar menu (F). To close the sheet, swipe it down or tap outside it.
 
@@ -1682,7 +1805,7 @@ Since your spending is already paid for by the last paycheck, this month doesn't
 
 1. Record the paycheck as usual: “+ Transaction” → “Incoming”, payee, amount.
 2. Tap the “Category” field. The “Where to put the income” sheet opens.
-3. Choose “Income for December” — next month — instead of “Income for November”. Save.
+3. Choose “Income for January” — next month — instead of “Income for December”. Save.
 
 The transaction date stays the real one — the day the money arrived. Only the budget month it shows up in changes. A paycheck you've already recorded is moved the same way: open it and change the category.
 
@@ -1693,7 +1816,7 @@ The one you haven't divided among envelopes yet. Moving it reduces this month's 
 ##### How the budget changes
 
 - **This month** lives on what came in before. The new paycheck no longer lands in its “unassigned”.
-- **Next month** gets its money in advance. On the “Budget” screen, flip forward with the “›” arrow — the paycheck is already in its “unassigned”, and you can fill the envelopes before the 1st. On “Overview”, in “Month budget” below the line — the “December budget” row.
+- **Next month** gets its money in advance. On the “Budget” screen, flip forward with the “›” arrow — the paycheck is already in its “unassigned”, and you can fill the envelopes before the 1st. On “Overview”, in “Month budget” below the line — the “January budget” row.
 - **On the 1st** the whole month is already paid for. Money is assigned once, at the start of the month, rather than in bits after every payment. “Assigned last month” in auto-assign does it in one tap.
 - **“% income” goals** based on the month's income are known from the first day: the month's income arrived last month.
 - **Reports** (“Income and expenses”, “Pay yourself”) count such a paycheck in the month it's set aside for.
@@ -1778,7 +1901,7 @@ Money came in — “unassigned” appeared at the top. Hand it out to the envel
 
 ##### Check before buying
 
-“Can I afford new sneakers?” — look at the amount next to “Clothing & shoes”.
+“Can I afford new sneakers?” — look at the amount next to “Clothing”.
 
 ##### Clear the red
 
@@ -1818,9 +1941,9 @@ Tap any screenshot to open it full screen.
 5. **Group** — a shelf of similar envelopes.
 
    *How it works:*
-   “Fixed expenses”, “Everyday expenses”… On the right — how much is in all of this group's envelopes. Tap the name to collapse the group out of the way. Press and hold for a menu: rename, add a category or a new group, delete.
+   “Bills”, “Everyday”… On the right — how much is in all of this group's envelopes. Tap the name to collapse the group out of the way. Press and hold for a menu: rename, add a category or a new group, delete.
 
-   Turn on “Percent of income” in the “⋮” menu — and under the group's amount you'll see what percent of the month's income you put into all its envelopes together. You can see right away that “Fixed expenses” take, say, half your paycheck, and “Everyday expenses” get a third. The percent counts every envelope in the group, even if the group is collapsed or some envelopes are hidden by a filter.
+   Turn on “Percent of income” in the “⋮” menu — and under the group's amount you'll see what percent of the month's income you put into all its envelopes together. You can see right away that “Bills” take, say, half your paycheck, and “Everyday” get a third. The percent counts every envelope in the group, even if the group is collapsed or some envelopes are hidden by a filter.
 
 6. **⊕ next to a group** — a new envelope in this group.
 
@@ -1844,7 +1967,7 @@ Tap any screenshot to open it full screen.
    1. Tap the amount on the right.
    2. A dialog with a keypad opens. It shows not the balance but how much you've already set aside in this envelope this month.
    3. Type the new amount — the first digit replaces the old one. Want to add to it instead? Tap “+”, type 35 and “=”.
-   4. The envelope has a goal? Tap “To goal: …” — the needed amount fills in by itself.
+   4. The envelope has a goal? Tap “Set amount to …” — the needed amount fills in by itself.
    5. Tap “Done”.
 
    The money comes from “unassigned” at the top — it goes down by exactly the same amount.
@@ -1854,7 +1977,7 @@ Tap any screenshot to open it full screen.
    1. Tap the red amount.
    2. The “Overspent: Groceries” sheet opens with two items. “Change the budget” opens the amount keypad for this envelope, to top it up from “unassigned”. “Cover from another category” moves money from other envelopes; more on that below.
    3. Tap “Cover from another category”. At the top — “To cover: $35”, below — “Where to take the money from”: the first row is “Unassigned”, then every envelope that has money, with each one's balance.
-   4. Each row has a “Take …” button: the app has already worked out how much can be taken from there. Tap it next to an envelope you can spare. For example, “Fun & hobbies”.
+   4. Each row has a “Take …” button: the app has already worked out how much can be taken from there. Tap it next to an envelope you can spare. For example, “Fun”.
    5. A keypad opens with that amount. Agree — tap “Take …”. Want to take less? Type your own amount.
    6. One envelope wasn't enough? Take the rest from the next. When the minus is cleared, the sheet says “Overspending covered!”.
 
@@ -1949,7 +2072,7 @@ What percent of the month's income you set aside in each envelope.
 *How it works:*
 A label like “12%” appears next to the amount: rent eats 40% of income, groceries 15%. Each group shows its own total percent under its amount, across all its envelopes. Spending doesn't change the percent — only how much you set aside and the month's income itself.
 
-**What the percent is counted from.** Not from all the money you hand out, but from the “November budget” line in the “Month budget” card on “Overview”: the income assigned to this month. “Carried over from October” isn't part of it. Hand out last month's leftover too, and the percentages come out higher than they really are, and together they can go over 100%. How much of what you assigned is this month's income and how much is the leftover — you can see in the same card ([“Overview”](#overview-blocks)).
+**What the percent is counted from.** Not from all the money you hand out, but from the “December budget” line in the “Month budget” card on “Overview”: the income assigned to this month. “Carried over from November” isn't part of it. Hand out last month's leftover too, and the percentages come out higher than they really are, and together they can go over 100%. How much of what you assigned is this month's income and how much is the leftover — you can see in the same card ([“Overview”](#overview-blocks)).
 
 **Right after installing:** off. **See also:** the “By percentage” auto-assign — tap “unassigned”.
 
@@ -1983,7 +2106,7 @@ There are no “edit” and “delete” buttons in the row. Instead, you swipe 
 | Swipe right | A red “Delete” button appears on the left. An empty envelope, without a single purchase, is deleted after the question “Delete the category?”. If there was spending, the app says “Cannot delete — there are transactions” and offers “Hide”: the envelope disappears from the list, and its history stays. To bring a hidden one back — the “⋮” menu → “Hidden categories”. |
 | Press and hold a group | The group menu: rename, add a category or a new group, delete the group. |
 
-Envelopes in the “Card payments” group can't be swiped: the credit card itself manages them, and money is set aside in them automatically.
+Envelopes in the “Credit card repayments” group can't be swiped: the credit card itself manages them, and money is set aside in them automatically.
 
 ## Goals {#goals}
 
@@ -1997,17 +2120,17 @@ An envelope answers “how much is in here”. A goal answers “how much should
 
 **“Food takes $400 a month”** — a “Monthly” goal on “Groceries”. Every month the app reminds you to set aside that $400.
 
-**“Vacation in March, I need $2,000”** — a “By date” goal. The app splits the amount across the months by itself: this much in November, this much in December.
+**“Vacation in April, I need $2,000”** — a “By date” goal. The app splits the amount across the months by itself: this much in December, this much in January.
 
-**“The rainy day fund should hold $4,000”** — a “Balance” goal. Spend part of it, and the app asks you to put it back.
+**“The emergency fund should hold $4,000”** — a “Balance” goal. Spend part of it, and the app asks you to put it back.
 
 The goal itself doesn't move money: it only counts. You put the money into the envelope — on the “Budget” screen or with a single “Assign to goals” button (more on it [below](#goals-allocate)). Each category has one goal.
 
 ### What's where on the screen {#goals-screen}
 
-The “Goals” screen opens from “Budget”: “⋮” → “Goals”. It has all the categories with their goals for the selected month. The screenshot shows November in the demo budget: five goals of five kinds.
+The “Goals” screen opens from “Budget”: “⋮” → “Goals”. It has all the categories with their goals for the selected month. The screenshot shows December in the demo budget: five goals of five kinds.
 
-[Goals screen: month November 2026, summary Total 5 goals, Monthly cost 2,543.53, Short 1,609.53; category groups; Groceries — per month 400, Reached; Gifts — list 175; Travel — by date 2,000; Rainy day fund — balance 4,000; Investments — % income 280]
+[Goals screen: month November 2026, summary Total 5 goals, Monthly goal total 2,543.53, Short 1,609.53; category groups; Groceries — per month 400, Reached; Gifts — list 175; Travel — by date 2,000; Emergency fund — balance 4,000; Investments — % income 280]
 
 (1)
 **Month** — the “‹ ›” arrows flip through months, tapping the name opens a month picker. Goals are calculated for this month. Leave the current one, and a “Today” button appears at the bottom.
@@ -2016,7 +2139,7 @@ The “Goals” screen opens from “Budget”: “⋮” → “Goals”. It ha
 **The “⋮” menu** — which categories to show, progress bars, hints — [below](#goals-menu).
 
 (3)
-**Summary** — “Total” is how many goals there are. “Monthly cost” is how much all goals need this month. “Short” is how much hasn't been put in yet.
+**Summary** — “Total” is how many goals there are. “Monthly goal total” is how much all goals need this month. “Short” is how much hasn't been put in yet.
 
 (4)
 **Group** — the same groups as on “Budget”. Under the name — how many goals the group has and how short they are, or “all covered”. Tapping collapses the group.
@@ -2030,7 +2153,7 @@ The “Goals” screen opens from “Budget”: “⋮” → “Goals”. It ha
 *How it works:*
 The first line: the category name, the kind of goal (“per month”, “by date”, “balance”, “% income”, “list”) and the goal amount. The second: a bar — how much is done — and the state: a green flag and “Reached”, or a flag and “… to go” — how much to add. The third: the goal's condition in words and the percent done.
 
-In the screenshot, “Groceries” is reached: $400 is already set aside in the envelope in November. And “Travel & vacation” is $100 short this month — that's how much is needed per month to reach $2,000 by March.
+In the screenshot, “Groceries” is reached: $400 is already set aside in the envelope in December. And “Travel” is $100 short this month — that's how much is needed per month to reach $2,000 by April.
 
 #### The “⋮” menu {#goals-menu}
 
@@ -2083,7 +2206,7 @@ The kind of goal is the rule the app uses to work out “how much is needed this
 **How it's calculated** — every month you need to set aside the same amount. The goal looks at how much you put into the envelope **this month**, not at how much is left in it.
 
 *How it works:*
-“Groceries”, $400 a month. Put $400 in for November — the goal is “Reached”, even if half is already spent. Spending is exactly what this money is for. Put in $270 — “$130 to go”.
+“Groceries”, $400 a month. Put $400 in for December — the goal is “Reached”, even if half is already spent. Spending is exactly what this money is for. Put in $270 — “$130 to go”.
 
 For groceries, internet, transport, subscriptions.
 
@@ -2094,7 +2217,7 @@ For groceries, internet, transport, subscriptions.
 **How it's calculated** — how much is still missing from the whole amount is divided by the remaining months, counting this one. That gives the month's contribution.
 
 *How it works:*
-“Travel & vacation”, $2,000 by March. At the start of November the envelope holds $750, so $1,250 is missing. Until March, counting November, there are five months — $250 a month. In November $150 is already set aside — the goal says “$100 to go”.
+“Travel”, $2,000 by April. At the start of December the envelope holds $750, so $1,250 is missing. Until April, counting December, there are five months — $250 a month. In December $150 is already set aside — the goal says “$100 to go”.
 
 Skip a month, and the shortfall is spread over the remaining ones, so the contribution grows by itself. Put in more, and the next contributions shrink.
 
@@ -2107,15 +2230,15 @@ The bar shows something else: how much of the whole amount is already in the env
 **How it's calculated** — the envelope should always hold this amount. However much is missing at the start of the month, that's what the goal asks for.
 
 *How it works:*
-“Rainy day fund”, $4,000. The envelope has $2,875.47 now — the goal asks for “$1,124.53 to go”. There's no deadline: top it up when you can. Took some of the reserve for a repair? The goal asks you to put it back again.
+“Emergency fund”, $4,000. The envelope has $2,875.47 now — the goal asks for “$1,124.53 to go”. There's no deadline: top it up when you can. Took some of the reserve for a repair? The goal asks you to put it back again.
 
 For an emergency fund, a medicine cabinet, a car repair reserve.
 
 #### “% income” — set aside a percent of income {#goals-percent}
 
-[Edit the goal sheet: Goal type % income, Percent of income 10%, From this month's income selected, From average income; Income for November 2,800, Goal for the month 280]
+[Edit the goal sheet: Goal type % income, Percent of income 10%, From this month's income selected, From average income; Income for December 2,800, Goal for the month 280]
 
-**How it's calculated** — the month's goal is your percent of income. The app shows the amount right in the sheet: “Income for November: $2,800.00 · Goal for the month: $280.00”.
+**How it's calculated** — the month's goal is your percent of income. The app shows the amount right in the sheet: “Income for December: $2,800.00 · Goal for the month: $280.00”.
 
 **“From this month's income”** — calculated from money that has **already arrived**. The first part of your pay arrived — one goal; the second arrived — the goal grew. While there's no income in the month, the goal is zero and counts as met. **By default:** this one is selected.
 
@@ -2127,13 +2250,13 @@ For an emergency fund, a medicine cabinet, a car repair reserve.
 
 A goal made of lines: write down what the category's money will go to this month — and the goal amount adds up by itself. Each month has its own list.
 
-[Edit the goal sheet: Goal type List, List for November: Mom's birthday 100, Cake 40 — recorded 43, Colleague 35 — recorded 24 · 2 transactions; Add a line; Goal for November 175]
+[Edit the goal sheet: Goal type List, List for December: Mom's birthday 100, Cake 40 — recorded 43, Colleague 35 — recorded 24 · 2 transactions; Add a line; Goal for December 175]
 
-[Gifts & holidays category screen: Goal card — 175 a month, from a list; Assign 105 more; list lines]
+[Gifts category screen: Goal card — 175 a month, from a list; Assign 105 more; list lines]
 
 [List line sheet: Colleague, Planned amount 35; Recorded 24 of 35, Reduce to 24; two transactions — 20 and 4; Record transaction; Delete, Save]
 
-**Lines** — choose “List” in “Goal type”, and the month's lines appear right in the sheet. “⊕ Add a line” — a name and an amount. At the bottom — “Goal for November”: the total of all lines. Until there are lines, “Save” is gray.
+**Lines** — choose “List” in “Goal type”, and the month's lines appear right in the sheet. “⊕ Add a line” — a name and an amount. At the bottom — “Goal for December”: the total of all lines. Until there are lines, “Save” is gray.
 
 **On the category screen** — the lines live in the “Goal” card under the bar. That's where you work with them: tap a line to edit it, swipe left — “Enter”, swipe right — “Delete” (with “Undo” in the message at the bottom).
 
@@ -2142,15 +2265,15 @@ A goal made of lines: write down what the category's money will go to this month
 *How it works:*
 You can record a line again: one purchase can take several payments — tyres, then fitting. The form fills in what is left of the plan, and the line shows the total of all records and their number. The line's sheet has a link to each transaction and “Record transaction”; the “Reduce to …” button makes the plan equal to what you recorded. A recorded line can't be moved to another month.
 
-**Move to another month** — press and hold a line to turn on selection. Check the ones you want; at the bottom — their total and “⋮”: “Move to December”, “Move to another month…”, “Delete”.
+**Move to another month** — press and hold a line to turn on selection. Check the ones you want; at the bottom — their total and “⋮”: “Move to January”, “Move to another month…”, “Delete”.
 
-**A new month** — the list is empty: “The list for December is empty” and a “Copy lines from November · amount” button: last month's lines are copied (without the “recorded” marks), and last month doesn't change.
+**A new month** — the list is empty: “The list for January is empty” and a “Copy lines from December · amount” button: last month's lines are copied (without the “recorded” marks), and last month doesn't change.
 
 ### The “Goal” card on the category screen {#goals-card}
 
 Tap a category on “Budget” — [its screen](#category) opens. Its “Goal” card shows the goal for the screen's month and tells you how much to put in.
 
-[Travel & vacation category screen: summary, Goal card — Save up 2,000 by March, Assign 100 more this month, By amount / By date switch, Save per month 400, slider, Save up by month February 2027, 1 mo. before the deadline, Make it the goal date]
+[Travel category screen: summary, Goal card — Save up 2,000 by April, Assign 100 more this month, By amount / By date switch, Save per month 400, slider, Save up by month March 2027, 1 mo. before the deadline, Make it the goal date]
 
 **Header** — the goal's description and a pencil to edit. Below — a bar and “Assign … more this month” or “The month goal is met”.
 
@@ -2159,7 +2282,7 @@ Tap a category on “Budget” — [its screen](#category) opens. Its “Goal”
 *How it works:*
 The estimate doesn't save anything: leave the screen, and everything is as it was. Like the new date? Tap “Make it the goal date: …”, and the goal takes it.
 
-In the screenshot: putting in $400 a month, the vacation money is ready in February — a month before the deadline.
+In the screenshot: putting in $400 a month, the vacation money is ready in March — a month before the deadline.
 
 **No goal** — the card has a single button, “Add a goal”. If there's a scheduled payment, a “From the scheduled payment: …” suggestion appears next to it.
 
@@ -2167,15 +2290,15 @@ In the screenshot: putting in $400 a month, the vacation money is ready in Febru
 
 Your paycheck arrived — divide it among all the goals with one button. “Budget” → “⋮” → “Assign to goals”.
 
-[Assign to goals dialog: 230 to 3 categories — Gifts & holidays +105, Travel & vacation +100, Rainy day fund +25; 0.00 will remain; Cancel, Assign]
+[Assign to goals dialog: 230 to 3 categories — Gifts +105, Travel +100, Emergency fund +25; 0.00 will remain; Cancel, Assign]
 
 **What it does** — takes money from “unassigned” and puts it into the envelopes whose goals are short of something this month. First it shows the plan — how much goes to which envelope; “Assign” does it, “Cancel” changes nothing.
 
-**If there isn't enough for everything** — goals are covered in order, top to bottom, as the categories are arranged on “Budget”, and the last one gets what's left. In the screenshot, $230 was enough for “Gifts & holidays” and “Travel & vacation” in full, while “Rainy day fund” got $25 of $1,124.53. Keep what matters higher up — the order is changed on “Budget”: “⋮” → “Start rearranging”.
+**If there isn't enough for everything** — goals are covered in order, top to bottom, as the categories are arranged on “Budget”, and the last one gets what's left. In the screenshot, $230 was enough for “Gifts” and “Travel” in full, while “Emergency fund” got $25 of $1,124.53. Keep what matters higher up — the order is changed on “Budget”: “⋮” → “Start rearranging”.
 
 **If there's nothing to assign** — “unassigned” is empty — the app says so. No goals — it tells you where to set them. All goals are already met — it shows for each how much is set aside and how much is needed.
 
-**The same in auto-assign** — tap “unassigned” in the “Budget” header — the “Underfunded” mode does the same thing. And the category amount calculator on “Budget” has a “To goal: …” button — it fills in exactly what's missing.
+**The same in auto-assign** — tap “unassigned” in the “Budget” header — the “Underfunded” mode does the same thing. And the category amount calculator on “Budget” has a “Set amount to …” button — it fills in exactly what's missing.
 
 ### Where else goals show up {#goals-elsewhere}
 
@@ -2225,7 +2348,7 @@ The screen scrolls: the summary at the top, then the “Goal”, “Note” and 
 
 3. **Month** — “‹ ›” flip through months: past and future, with no limit. Details — [below](#category-months).
 
-4. **“From …”** — how much was left in the envelope from last month.
+4. **“Carried over from …”** — how much was left in the envelope from last month.
 
 5. **“Planned for …”** — how much you set aside in this envelope this month. In small print under the amount — what percent of the month's income that is. Tap the amount to open the calculator — the same one as for a row on “Budget”.
 
@@ -2251,11 +2374,11 @@ The screen scrolls: the summary at the top, then the “Goal”, “Note” and 
 
 The summary's four rows add up to one formula:
 
-**“From …”** + **“Planned”** − **“Spent”** = **“Available”**
+**“Carried over from …”** + **“Planned”** − **“Spent”** = **“Available”**
 
 ##### A plus carries over to the next month, a minus doesn't
 
-Didn't spend it all? The rest stays in the envelope and shows up next month in the “From …” row. Spent more than there was? This month “Available” is red. When the month turns over, the minus is reset: next month “From …” will be 0.
+Didn't spend it all? The rest stays in the envelope and shows up next month in the “Carried over from …” row. Spent more than there was? This month “Available” is red. When the month turns over, the minus is reset: next month “Carried over from …” will be 0.
 
 *How it works:*
 Where the reset minus goes depends on how you paid. With cash or a debit card, it reduces next month's “unassigned”. With a credit card, it became card debt. More in the article [“Budget”](#budget).
@@ -2276,9 +2399,9 @@ Write what belongs in this category, what you're saving for, what you agreed on 
 
 How much usually goes out of this category. It counts the 12 full months before this one; the current month isn't included because it isn't over yet. Spending is after refunds.
 
-[Spending trends card for the Big purchases category: Average in an active month 480, Average monthly spending 96, Spent last month 0]
+[Spending trends card for the Big purchases category: Average in an active month 480, Monthly average 96, Spent last month 0]
 
-**“Average monthly spending”** — how much goes out on average per month, counting months with no spending too. That's how much is worth setting aside every month so the envelope doesn't go negative.
+**“Monthly average”** — how much goes out on average per month, counting months with no spending too. That's how much is worth setting aside every month so the envelope doesn't go negative.
 
 **“Average in an active month”** — the average only over months with spending. It appears when there wasn't spending every month: in the screenshot, “Big purchases” has $480 in a month with a purchase, and $96 on average across every month.
 
@@ -2341,9 +2464,9 @@ If there are transactions, the app says “Cannot delete — there are transacti
 
 #### Rename and move to another group {#category-edit}
 
-[Edit the category sheet: Name Groceries, Group Everyday expenses, Delete and Save buttons]
+[Edit the category sheet: Name Groceries, Group Everyday, Delete and Save buttons]
 
-[Group sheet: Fixed expenses, Everyday expenses, Occasional expenses, Savings]
+[Group sheet: Bills, Everyday, Occasional, Savings]
 
 (E)
 ##### “Name”
@@ -2356,7 +2479,7 @@ The category's new name. The transactions, goal and money stay with it.
 Tap it to open the list of groups. Pick another one and tap “Save”: the category moves to the end of that group together with its money and history.
 
 *How it works:*
-Categories in the “Card payments” group don't have this field: the app manages their group.
+Categories in the “Credit card repayments” group don't have this field: the app manages their group.
 
 (G)
 ##### “Delete”
@@ -2371,6 +2494,17 @@ The same as “Delete the category” in the menu.
 4. “Save”.
 
 You can do the same right on “Budget”: swipe the category row left → “Edit”.
+
+#### Merge two categories into one {#category-merge}
+
+There is no single command: move the transactions, then delete the emptied category.
+
+1. “Activity” → “⋮” → “Filter” → “Category” — pick the category you move from. “Apply”.
+2. “⋮” → “Select transactions”, then “All”.
+3. “⋮” next to the total at the bottom → “Category” — pick where to put them.
+4. Open the old category: “⋮” → “Delete the category”.
+
+**If the categories came from an import**, they have “Planned” in past months. It stays with the old category: once you delete it, that money goes back to “unassigned”, and the new one shows overspending in those months. So it is better to merge categories during the import itself — on the “Categories” sheet, pick the same category for both file categories.
 
 ### On a tablet {#category-tablet}
 
@@ -2552,9 +2686,9 @@ So a single 300 KB receipt photo can take up almost 6 MB in backups, and a hundr
 One purchase — several categories. In the form it's “Split the amount” in the category list; in the transaction card the parts sit under the “Split” heading.
 
 *How it works:*
-At “Target” in the screenshot you paid $86 in one payment, but bought both food and cleaning supplies. If you recorded it all in “Groceries”, the groceries envelope would shrink by an extra $25, while “Household supplies” would stay untouched — and the budget would start lying.
+At “Target” in the screenshot you paid $86 in one payment, but bought both food and cleaning supplies. If you recorded it all in “Groceries”, the groceries envelope would shrink by an extra $25, while “Household” would stay untouched — and the budget would start lying.
 
-So the amount is split: $61 to “Groceries”, $25 to “Household supplies”. In the feed such a transaction has a chip for each part, and its card has a “Split” section. You can split the amount in the transaction form when choosing the category.
+So the amount is split: $61 to “Groceries”, $25 to “Household”. In the feed such a transaction has a chip for each part, and its card has a “Split” section. You can split the amount in the transaction form when choosing the category.
 
 ##### Cash back at the checkout is a split too
 
@@ -2673,7 +2807,7 @@ The transaction card slides up from the bottom: everything you recorded about it
 [“Whole Foods” transaction card: amount, payee, category, account, date, e-receipt, note, “cottage” tag, receipt photo, “Repeat”, “Edit”, “Create a scheduled payment” buttons]
 **A purchase with a receipt and a photo.**
 
-[“Target” split card: split parts — Groceries $61 and Household supplies $25]
+[“Target” split card: split parts — Groceries $61 and Household $25]
 **A split amount.** At the bottom — the split parts.
 
 - **Big at the top** — the signed amount: minus is an expense, plus is income.
@@ -2701,7 +2835,7 @@ Ten reports: where your money goes, how spending changes, where income comes fro
 
 One report on screen at a time. At the top is which report and for what period, below it the report itself. The app remembers the report and the period: open “Spending trend” for six months, and next time that's what opens.
 
-[Where the money went report for September — November: donut, total 5,893, list of categories]
+[Where the money went report for October — December: donut, total 5,893, list of categories]
 
 1. **Report name** — tap it to open the list of all reports (screenshot below).
 
@@ -2710,7 +2844,7 @@ One report on screen at a time. At the top is which report and for what period, 
    *How it works:*
    Turn off the “Rent” category — it disappears from the spending reports, and your everyday spending picture gets clearer. Filters are remembered for each budget.
 
-3. **Period** — the “‹ ›” arrows move the window one month back or forward, and tapping the label opens the period picker: a month, 3, 6, 12 months, year to date, or your own range.
+3. **Period** — the “‹ ›” arrows move the window one month back or forward, and tapping the label opens the period picker: a month, 3, 6, 12 months, year to date, or your own range. The chip sets the length and the month button sets the place: a month and year-to-date have one button; for 3, 6 and 12 months, picking one end moves the other to match; two free dates only with a custom range.
 
    *How it works:*
    Moved away from the current month? “Today” appears next to it, to get back. Each report has its own period: spending is handy to view by month, and the trend by year.
@@ -2763,7 +2897,7 @@ Want to see everyday spending without rent and utilities? Remove them in the “
 
 Is your spending rising or falling — by month, with the average and a trend line.
 
-[Spending trend June — November: bars by month, change, trend and average lines, Period total 11,590.28]
+[Spending trend July — December: bars by month, change, trend and average lines, Period total 11,590.28]
 
 (•)
 #### At the top
@@ -2802,7 +2936,7 @@ Now the report is about utilities alone: $97.27 a month on average, the bills ar
 
 #### Top payees {#reports-r-payees}
 
-The same as “Where the money went”, but by payee: who you pay the most.
+The same as “Where the money went”, but by payee: who you pay the most — or who the money comes from.
 
 [Top payees: donut, Landlord 3,600, Whole Foods, IKEA, Trader Joe's]
 
@@ -2812,15 +2946,25 @@ The same as “Where the money went”, but by payee: who you pay the most.
 Donut, bubbles or tiles — this report keeps its own choice.
 
 (•)
+#### Spending and income
+
+The “Spending” and “Income” chips are to the left of the view icons. “Income” shows who paid you and how much in the period. Only money recorded as income counts: a refund is not income. A payee with both shows up in both lists. The report remembers your choice.
+
+(•)
+#### Total for the period
+
+Bubbles and tiles show the total as the first row of the list; the donut shows it in its centre.
+
+(•)
 #### Tapping
 
-A row or a slice opens the payee screen: all spending with them, by category and by month (article [“Payees and tags”](#payees-tags)).
+A row or a slice opens the payee screen: all spending with them, or all money from them, by category and by month (article [“Payees and tags”](#payees-tags)).
 
 #### Deviation {#reports-r-deviation}
 
 Where you're spending more or less than usual this month — at a glance. It compares with your 12 months before the period: the month in progress is compared with the same days of past months, from the 1st to today's date, and a period of several months with a usual month multiplied by their number.
 
-[Deviation for November: tiles by category, color shows more or less than usual]
+[Deviation for December: tiles by category, color shows more or less than usual]
 
 (•)
 #### Tiles
@@ -2830,7 +2974,7 @@ A tile's size is how much was spent, its color is how much more (reddish) or les
 (•)
 #### “Usually”
 
-The middle of your past months over the year: one unusually expensive month won't shift it. For the current month — “usually by this date”: November 10 is compared with the same days of past months.
+The middle of your past months over the year: one unusually expensive month won't shift it. For the current month — “usually by this date”: December 10 is compared with the same days of past months.
 
 (•)
 #### The summary in words
@@ -2959,6 +3103,8 @@ How much you owe on credit cards — and whether the debt is growing.
 
 The debt on all credit cards at the end of the period and how much it grew or shrank over the period.
 
+An overpayment on one card does not reduce the debt on another: the money on the card is yours, and you still owe the bank. The overpayment shows up in the [Net worth](#reports-r-networth) report under assets.
+
 (•)
 #### When you see it
 
@@ -2972,7 +3118,7 @@ Every place your money is kept: cards, your wallet, savings, credit cards. And h
 
 ### Why this screen {#accounts-why}
 
-Here you see where your money is right now: how much is in checking, how much is in your wallet, how much you owe on the credit card. The envelopes on the “Budget” screen answer “for what”, and accounts answer “where”.
+Here you see where your money is right now: how much is in your everyday bank account (checking, current or chequing), how much is in your wallet, how much you owe on the credit card. The envelopes on the “Budget” screen answer “for what”, and accounts answer “where”.
 
 ##### Add your accounts
 
@@ -3020,11 +3166,11 @@ Tap any screenshot to open it full screen.
 6. **“Credit cards”** — a separate section for credit cards. The red total is how much you owe the bank. For each credit card the app creates a special category on the “Budget” screen by itself — leave it alone.
 
    *How it works:*
-   Credit card spending shrinks envelopes just like debit card spending. But the app sets aside the money for paying it off by itself — into the “Card payments” group on the “Budget” screen. A credit card payment is a transfer from your debit card to the credit card.
+   Credit card spending shrinks envelopes just like debit card spending. But the app sets aside the money for paying it off by itself — into the “Credit card repayments” group on the “Budget” screen. A credit card payment is a transfer from your debit card to the credit card.
 
-   **The special category.** When you create an account of the “Credit card” type, the app creates a category with the same name as the card in the “Card payments” group on the “Budget” screen. Under its name it says “Card debt …”. The app sets money aside in it for the payment: spent $35 on the credit card — $35 moved here from the purchase's envelope.
+   **The special category.** When you create an account of the “Credit card” type, the app creates a category with the same name as the card in the “Credit card repayments” group on the “Budget” screen. Under its name it says “Card debt …”. The app sets money aside in it for the payment: spent $35 on the credit card — $35 moved here from the purchase's envelope.
 
-   **Leave this category alone** — and the app won't let you touch it anyway: it can't be renamed, deleted or moved to another group, and you can't add your own category to the “Card payments” group. The app uses it to count the debt of this particular card. Rename the card on the “Accounts” screen — the category renames itself. Change the card to another type — the category disappears, and its money goes back to “unassigned”.
+   **Leave this category alone** — and the app won't let you touch it anyway: it can't be renamed, deleted or moved to another group, and you can't add your own category to the “Credit card repayments” group. The app uses it to count the debt of this particular card. Rename the card on the “Accounts” screen — the category renames itself. Change the card to another type — the category disappears, and its money goes back to “unassigned”.
 
    One thing with it is still yours: **the debt the card had before you started tracking**. The app doesn't set money aside for it — to pay it off, you put money into this category like any envelope, a little at a time or all at once.
 
@@ -3181,7 +3327,7 @@ Amount, category and account. The payee, note and everything else are optional.
 
 ##### Not only by hand
 
-The camera above the “+” reads the receipt's QR code, the microphone a phrase like “coffee 6 Fun & hobbies”. Both buttons open this same form, already filled in.
+The camera above the “+” reads the receipt's QR code, the microphone a phrase like “coffee 6 Fun”. Both buttons open this same form, already filled in.
 
 ### What's where on the screen {#entry-screen}
 
@@ -3234,7 +3380,7 @@ Type 120, tap “+”, type 35 and tap “=” — the amount becomes 155. “+�
 How to type the fractional part is up to you.
 
 *How it works:*
-**With a decimal point** — like a calculator: 12, point, 50 is 12.50. While you're typing the cents, the decimal point key is highlighted.
+**With a decimal separator** — like a calculator: 12, point, 50 is 12.50. While you're typing the cents, the decimal point key is highlighted.
 
 **From cents** — like a card terminal: 1250 is 12.50. Instead of a decimal point the keypad has a “00” key: “3”, “00”, “00” is 300.00.
 
@@ -3342,19 +3488,21 @@ The purchase at “Whole Foods” from the “Activity” article: with a tag, a
 
 Withdrew cash, paid off a credit card, moved money to a deposit — that's not spending, it's money moving. Record such transactions as transfers, otherwise the budget will count them as expenses.
 
-[A 300 transfer recorded as leaving Checking: Outgoing, Transfer: Visa, account Checking, red glow]
+[A 300 transfer recorded as leaving Checking: Outgoing, To: Visa, account Checking, red glow]
 **Way 1.** Leaving Checking: “Outgoing”.
 
-[The same 300 transfer recorded as arriving on the Visa: Incoming, Transfer: Checking, account Visa, green glow]
+[The same 300 transfer recorded as arriving on the Visa: Incoming, From: Checking, account Visa, green glow]
 **Way 2.** Arriving on the Visa: “Incoming”.
 
 (E)
-#### Where to — in the “Payee” field
+#### The other account — in the “Payee” field
 
-Choose an account in the “Transfers” section. The form's header turns gray.
+Tap “Payee” and choose an account in the “Transfers” section. The field becomes “To” or “From”, following the switch at the top, and the form's header turns gray.
 
 *How it works:*
 The screenshot shows a credit card payment: $300 from “Checking” to “Visa”. Two rows appear in the feed: a minus on checking and a plus on the credit card.
+
+Changed your mind? The ✕ in the field removes the transfer: the field and the category are cleared, and the transaction becomes an expense or income, depending on what's selected at the top: “Outgoing” or “Incoming”.
 
 (F)
 #### “No category needed”
@@ -3370,7 +3518,7 @@ The exception is a transfer between a budget account and an off-budget one (to s
 The direction is from the point of view of the account in the “Account” field.
 
 *How it works:*
-**“Outgoing”** — money leaves this account for the account in the “Payee” field. A red circle glows softly behind the amount. **“Incoming”** — money arrives on this account from the one in “Payee”. The circle is green. A transfer's header is gray either way.
+**“Outgoing”** — money leaves this account for the account in the “To” field. A red circle glows softly behind the amount. **“Incoming”** — money arrives on this account from the account in the “From” field. The circle is green. A transfer's header is gray either way.
 
 (!)
 #### One transfer — two ways to record it
@@ -3378,8 +3526,8 @@ The direction is from the point of view of the account in the “Account” fiel
 A $300 payment from “Checking” to “Visa” can be recorded from either side. The result is the same.
 
 *How it works:*
-1. **Leaving checking** (left screenshot): “Account” — Checking, “Payee” — “Transfer: Visa”, “Outgoing”, red glow.
-2. **Arriving on the credit card** (right screenshot): “Account” — Visa, “Payee” — “Transfer: Checking”, “Incoming”, green glow.
+1. **Leaving checking** (left screenshot): “Account” — Checking, “To” — Visa, “Outgoing”, red glow.
+2. **Arriving on the credit card** (right screenshot): “Account” — Visa, “From” — Checking, “Incoming”, green glow.
 
 Either way the same two rows appear in the feed: −300 on Checking and +300 on Visa, both with the transfer icon. Choose whichever is handier: reconciling the checking statement — record it as leaving checking; your bank's app says “credit card payment received” — record it as arriving on the card. From an account screen, the form opens with that account by itself.
 
@@ -3388,16 +3536,16 @@ Either way the same two rows appear in the feed: −300 on Checking and +300 on 
 (H)
 #### Different currencies
 
-From a dollar card to a euro account — the form offers conversion by itself.
+When you transfer money from a dollar card to a euro account, the form automatically shows the currency conversion fields.
 
 *How it works:*
 Under the payee, fields appear: “Credited” — how much arrives on the second account — and “Rate”, with a button that flips the rate's direction. Change the amount, and “Credited” is recalculated; change the rate — the same; enter “Credited” — and the rate is recalculated.
 
 ### A split amount {#entry-split}
 
-One purchase — several envelopes: at “Target” you bought food for $61 and cleaning supplies for $25. Record it as one transaction, but in two categories — then both envelopes shrink honestly.
+At Target, you spend $61 on groceries and $25 on cleaning supplies. Record the purchase as one transaction and split it between the two categories. This takes $61 from your groceries envelope and $25 from your cleaning supplies envelope.
 
-[Target split 86: Split, Total, Groceries 61, Household supplies 25, Add a part]
+[Target split 86: Split, Total, Groceries 61, Household 25, Add a part]
 
 (I)
 #### “Split”
@@ -3488,7 +3636,7 @@ The “Groceries” envelope is topped up, “unassigned” isn't.
 - “Unassigned” doesn't change: you didn't earn it, you got your own money back.
 - On the category and store screens, spending is counted after refunds.
 - In the “Overview” calendar, a day with only refunds is marked with an empty ring.
-- Refunded to a credit card? The card's debt goes down, and with it the amount set aside for paying it in “Card payments”.
+- Refunded to a credit card? The card's debt goes down, and with it the amount set aside for paying it in “Credit card repayments”.
 
 (R)
 #### What if you record it as income
@@ -3559,7 +3707,7 @@ The microphone button is green, above “+ Transaction” on “Overview”, in 
 
 ### The first time {#voice-first}
 
-[Voice input sheet: microphone, Say the amount and your own names: category, store, account; For example: “70 Groceries”; What is recognised goes into the form — check and fix it there; Cancel and Speak buttons]
+[Voice input sheet: microphone, Say the amount and the names you use for the category, shop and account; For example: “70 Groceries”; What is recognised goes into the form — check and fix it there; Cancel and Speak buttons]
 
 1. **What to say** — the amount and your own names: category, store, account.
 
@@ -3637,7 +3785,7 @@ A transfer between accounts and a split amount: they need both accounts or all t
 | On the sheet | What happened |
 |---|---|
 | “Did not catch anything — please try again” | The phone didn't recognize a single word. Speak closer to the microphone and tap “Try again”. |
-| “Caught neither an amount nor any of your names” | The phrase was recognized, but it has no number and no familiar name. The form won't open — look at the example and tap “Try again”. |
+| “No amount, category, shop or account name was recognised” | The phrase was recognized, but it has no number and no familiar name. The form won't open — look at the example and tap “Try again”. |
 | “No microphone access, or recognition is unavailable…” | The app wasn't given the microphone, or the phone has no speech recognition. Check the app's permissions in the phone settings. |
 
 If nothing was recognized, the example on the sheet becomes one step simpler. If a name was recognized but not the amount, the example stays the same: most likely the phrase just got cut off.
@@ -3715,7 +3863,7 @@ For the first receipt from a new store, the app fills in only the amount and dat
 
 [Payee sheet over the form: search, transfers, payees]
 
-[The form after choosing: 713.00, Payee Whole Foods, Category Groceries, Account empty, Date November 9, E-receipt with a link to the receipt]
+[The form after choosing: 713.00, Payee Whole Foods, Category Groceries, Account empty, Date December 9, E-receipt with a link to the receipt]
 
 1. Find the store in the list or type a new name.
 2. The category fills in by itself if you've bought from this payee before.
@@ -3766,6 +3914,93 @@ We need only the QR code, the amount and the date. The last digits of your card,
 
 *When it won't work:*
 If the receipt's QR code holds only a link to a website — no amount and no date — the data is on that website. The app doesn't go there: it promises to work without a server and without registration. Such receipts stay without the scanner, but you can always save their code in the “E-receipt” field.
+
+## Bank statement import {#statement}
+
+A bank statement file — CSV, XLSX or OFX — fills in what you forgot to enter and marks what is already entered. New transactions go to the “Inbox” and wait to be sorted.
+
+*account screen → “⋮” → “Import statement” or “Settings” → “Import and export” → “Import bank statement”*
+
+### Why {#statement-why}
+
+It is easiest to enter a transaction right away, at the till. But some things slip: a subscription, a fee, a coffee paid by card. Once a week or once a month a bank statement finds what you forgot and shows where your amount and the bank's differ.
+
+The app never adds anything behind your back. New transactions go to the “Inbox” without a category, and you sort them with one form.
+
+### Where to start {#statement-where}
+
+- On an account screen: “⋮” → “Import statement”, right under “Balance reconciliation”. The statement goes into this account.
+- “Settings” → “Data” section → “Import and export” → “Import bank statement”. The app first asks for the “Account for the statement”.
+
+A statement needs the “Inbox”: that is where new transactions go. If it is off, the app asks “Turn on “Inbox”?”. Without it the statement cannot be imported. More about the “Inbox” — in the article [“Transaction form”](#entry-inbox).
+
+### Which files {#statement-files}
+
+| File | What is needed |
+|---|---|
+| CSV | Set the columns once — [below](#statement-columns). |
+| XLSX | The same as CSV. |
+| OFX, QFX | Nothing: the file is already labelled. |
+
+Almost every bank gives a statement as a file: in the bank's website or app look for *Statement*, *Export* or *Download*, in CSV or Excel format.
+
+*Why not PDF:*
+A PDF is a picture of a page for a person: it has no columns, and every bank lays it out its own way. It cannot be read reliably, and a wrong amount is worse than no import. If your bank only gives PDF, look for an export to CSV or Excel on its website — it often exists, just deeper in the menu.
+
+### Columns {#statement-columns}
+
+CSV and XLSX are plain tables, and every bank names its columns its own way. So for each account the app asks once what is where, on the “Statement columns” screen.
+
+1. At the top — one transaction from the file, as the app will see it. The “‹ ›” arrows page through transactions: check two or three.
+2. Below — the fields: date, amount, description. Each has a file column chosen, for example “Column 3”, with its value in this transaction next to it.
+3. Wrong one — tap the field and pick another column. For a column the file does not have — “Empty — not taken from the file”.
+4. “The columns will be remembered for this account”: next time this screen will not appear.
+
+Banks write the amount in three ways — choose yours:
+
+| Way | How it looks in the file |
+|---|---|
+| “One column with a sign” | −250.00 is an outflow, 1,000.00 is an inflow. |
+| “Inflow and outflow — two columns” | Inflows in one column, outflows in another. |
+| “Unsigned — outflow or inflow by a word” | The amount has no minus, and next to it is a word: *debit* and *credit*, *withdrawal* and *deposit*. In “Inflow is”, tick the inflow words — everything else is an outflow. |
+
+The app recognises the date by itself. If day and month got swapped, fix the order in “Format”. Strange symbols instead of text — change the “Encoding”.
+
+### What the app shows {#statement-result}
+
+Before importing, the “Statement” screen sorts the file into parts. Nothing is written yet.
+
+| Part | What it is |
+|---|---|
+| “New — to “Inbox”” | These transactions are not in the budget. They go to the “Inbox”. |
+| “Already entered” | Your transaction with the same amount and a close date was found. The app marks it as confirmed by the bank. No new one is added. |
+| “Amount differs” | The transaction was found, but the amount is different. Amounts never change by themselves. “Change to …” sets the bank’s amount. “Keep mine” keeps yours and puts the lock on it — after that, statements leave the transaction alone. A statement never changes a reconciled transaction. |
+| “Imported before” | These statement rows were imported already. They are skipped. |
+
+At the bottom — “Import”.
+
+*Date match:*
+A bank posts a transaction a day or two later than you entered it. So the same transaction means the same account, the same amount and a date nearby. How near is chosen in “Date match”: “same day”, ±1, ±3 (the default) or ±5 days. The app writes the rule in words right above the “Already entered” list.
+
+### Sorting {#statement-sort}
+
+New transactions wait in the “Inbox” marked “Sort”. Sorting is the same form you enter transactions with: check the category, payee and account, tap “Save” — the next one opens.
+
+- **The bank's text** (*CARD PAYMENT… SHOP 1234*) goes to the “Note”: it often holds a shop or terminal number, so it should not become the payee.
+- **Payee.** If you have already sorted the same bank text, the app fills in the same payee. If not — choose one while sorting, and next time it is filled in by itself.
+- **Category** is filled in from the payee — the one it has most often.
+
+### Importing again {#statement-again}
+
+Import overlapping statements without fear of duplicates: every statement row is remembered, and the second import skips it. Your other devices remember it too — the row number travels with sync.
+
+After importing, it is a good moment for a [balance reconciliation](#accounts-reconcile): the balance in the app and at the bank should match.
+
+### Does your bank have an API? {#statement-api}
+
+Some banks give a statement not as a file but directly — through an open API with a personal token. Then transactions can be imported without files, with one button.
+
+If your bank can do this, send us its name and a link to the API documentation: to support@envelopesbudget.org or in the “Telegram chat” (“Settings”, “Help & contact” section). The more people ask for one bank, the sooner it appears.
 
 ## Widgets and shortcuts {#widgets}
 
@@ -3928,7 +4163,7 @@ Spending is counted after refunds. If the payee mostly pays you (an employer, a 
 What the money to this payee went toward. Shows up when there are two or more categories.
 
 *How it works:*
-In the screenshot, Netflix has two categories: home internet in “Phone & internet” and the subscription in “Subscriptions”.
+In the screenshot, Netflix has two categories: home internet in “Phone” and the subscription in “Subscriptions”.
 
 (I)
 #### Transactions
@@ -3941,7 +4176,7 @@ Labels on top of categories: “#cottage”, “#vacation”, “#split”. How 
 
 [Tags tab: split — to collect 43, collected 43 of 86; cottage — 118.26, two transactions]
 
-7. **Tag** — the name, the total over the tag's whole span, the span itself and the number of transactions. For a tag with “Settle up”, the right side shows how much to collect or to return.
+7. **Tag** — the name, the net total over the tag's whole span (spending with a minus, income with a plus), the span itself and the number of transactions. For a tag with “Settle up”, the right side shows how much to collect or to return.
 
    *How it works:*
    The order is: tags with an open settlement first, then by how recent the last transaction is, and tags without transactions at the end. Hidden tags are gathered in a separate “Hidden tags” block at the bottom.
@@ -3956,7 +4191,7 @@ The magnifier and “⋮” in the header are on this tab too: search a tag by n
 
 Everything that went under one tag — how much, on what and when. This is also where “Settle up” is set up.
 
-[Tag screen split: November 10, 2 transactions, to collect 43, 50% settled, Spent 86, Received 43, By category, transactions]
+[Tag screen split: December 10, 2 transactions, to collect 43, 50% settled, Spent 86, Received 43, By category, transactions]
 
 (J)
 #### Span and transactions
@@ -4004,7 +4239,7 @@ The new name appears on all transactions with the tag. The app won't accept a na
 (P)
 #### Show in “My tags”
 
-Add the tag to the “My tags” block on “Overview”. There are four spots; when they're full, the item is gray and says why: “My tags already has 4”.
+Add the tag to the “My tags” block on “Overview”. There are four spots; when they're full, the item is gray and says why: “You already have 4 tags in “My tags””.
 
 (Q)
 #### Settle up
@@ -4178,7 +4413,7 @@ At the top of “Overview” a banner appears: “Scheduled payments: 2 awaiting
 
 [Confirmation screen: cards Employer +1,400 and Landlord −1,200, each with an entry date and arrows, Skip, Edit, Confirm]
 
-[The same card with the date moved by a day: shifted and reset labels]
+[The same card with the date moved by a day: shifted and Reset labels]
 
 (A)
 ##### Payment card
@@ -4188,7 +4423,7 @@ Who, how much, category, account and frequency. The oldest due date at the top.
 (B)
 ##### Entry date
 
-It starts as the due date. “‹ ›” move it a day earlier or later, and tapping the date opens a calendar — a month either way. Once moved, “shifted” and “reset” appear next to it (second screenshot); “reset” brings back the due date.
+It starts as the due date. “‹ ›” move it a day earlier or later, and tapping the date opens a calendar — a month either way. Once moved, “shifted” and “Reset” appear next to it (second screenshot); “Reset” brings back the due date.
 
 (C)
 ##### “Confirm”
@@ -4269,6 +4504,35 @@ The app reminds you of a due date with a notification: “Today: …”, “Tomo
 **“Goals”** — if a category has a scheduled payment, the goal card suggests “From the scheduled payment: …”. More in the article [“Goals”](#goals-new).
 
 **Weekly summary** — if it's on, it includes upcoming scheduled payments. More in [“Settings” → “Reminders”](#settings-reminders).
+
+## Weekly report {#weekly}
+
+Once a week, a summary notification — and when you tap it, a report: what came in and went out, where most of it went, big purchases, scheduled payments and what is ahead next week.
+
+*the “Weekly summary” notification or “Settings” → “Reminders” → “Latest report”*
+
+### Turn it on {#weekly-on}
+
+“Settings” → “Reminders” → the “Weekly summary” section → “Send a summary”. The summary arrives on the last day of the week, at the time you choose there. Which day is last depends on the start of the week: a week starting on Monday ends on Sunday.
+
+### What is in it {#weekly-inside}
+
+- “Week total” — what came in, what was spent and the net.
+- “Where the money went” — the week’s categories, each with its share of spending.
+- “Largest expenses” — the week’s biggest purchases.
+- “Scheduled this week” — which scheduled payments were entered and which were not.
+- “Budget now” — how much is unassigned, where you overspent and what is running low.
+- Next week — planned expenses and goals with a date.
+
+The rows don’t open anything: it is a report, not a screen for editing.
+
+### Against last week {#weekly-compare}
+
+Under the title — “Compared with last week”. Spending and categories say how much more or less, in color too: more is reddish, less is greenish. Income and the net show last week’s amount.
+
+### Without the notification {#weekly-last}
+
+Swiped the notification away, or the summary is off? “Settings” → “Reminders” → “Latest report” opens the last finished week.
 
 ## Screens and devices {#devices}
 
@@ -4378,6 +4642,8 @@ The budget lives on your phone. This section of the settings answers three quest
 1. [Connect a cloud](#sync-auth) — Google Drive, Dropbox or WebDAV (Nextcloud, ownCloud, pCloud, your own server).
 2. [Set a password](#sync-password) if you don't want anyone else to be able to read your data in the cloud. Write it down.
 3. That's it. Sync and backups run by themselves from then on: every time you open the app.
+
+**Without a cloud, backups stay on the same phone.** The app makes backups without a cloud too, but keeps them in the phone's memory — next to the budget. Lose the phone and you lose the budget, the backups and the receipt photos. To use the app fully and keep your backups safe, you need a cloud.
 
 ### Authorization: connect a cloud {#sync-auth}
 
@@ -4498,7 +4764,11 @@ Edits from another device that hadn't reached this one yet remain only in the da
 
 **“Photos from the cloud were not decrypted: N”** — the data arrived, but the photos didn't: they're encrypted with a password that isn't set here or is different. Set the same password as on the other device — the photos arrive on the next sync.
 
-**“Conflict”** — the same record was changed on two devices. The card shows how the versions differ: “Keep” keeps this device's version, “Take” takes the cloud's.
+**“Photos not sent to the cloud: N”** — the sync finished, but some photos and PDFs did not go. The app tries again with the next sync; until then these files are only on this device.
+
+**“Photos and PDFs only on this device: N”** — on Overview, when a cloud is connected but “Sync photos” and “Auto backup to the cloud from this device” are off. These files are neither in the cloud nor in a cloud backup. “Sync photos” sends them right away. “Got it” shows one last warning; after the second “Got it” the app will not remind you again.
+
+**“Conflict”** — the same record was changed on two devices. The card shows how the versions differ and two buttons: “Keep device version” and “Use cloud version”.
 
 **“Rows not taken from the cloud: N”** — the sync went through and the rest of the data arrived, but a few rows from the cloud couldn’t be applied. This can’t be fixed from the app: send us the event log — “Settings → About → Event log”.
 
@@ -4572,7 +4842,7 @@ Before restoring, the app makes an ordinary manual backup of what you have now �
 
 A backup is restored to get rid of recent edits: deleted the wrong account, imported the wrong file. But a restore changes the budget only on this phone. The cloud still holds the budget with those very edits, and syncing combines the phone and the cloud, with the more recent edit winning: everything you were getting rid of would come back from the cloud within half a minute.
 
-So if a cloud is connected, right after the restore the app asks “Replace the cloud with this backup?”.
+So if a cloud is connected, right after the restore the app asks “Replace the budget data in the cloud with this backup?”.
 
 - “Replace” — the cloud gets the restored budget. The app keeps the current cloud file next to the backups: change your mind, and it can be restored.
 - “Keep the cloud” — the cloud stays as it is, and the next sync brings its data back. Use it if you restored the backup only to have a look.
@@ -4681,9 +4951,9 @@ A new phone, a reinstall, or a second device. The budget sits in the cloud under
 *How it works:*
 No list, or your budget isn't in it? Tap “Enter the name by hand” and type the name exactly as it's called on the first device: the budget name is the address of its folder in the cloud. Upper and lower case don't matter. The name is shown in the “Overview” header on the first device.
 
-If this device already has data, the app asks again: “Replace the data with the cloud copy?”: everything that isn't in the cloud is lost.
+If this device already has data, the app asks again: “Replace this device’s budget data with the cloud copy?”: everything that isn't in the cloud is lost.
 
-**Password** — if a password is set on the first device, set the same one here. Without it, sync stops, and receipt photos arrive but won't open.
+**Password** — if a password is set on the first device, set the same one here. Without it, the budget won't load from the cloud, and sync stops.
 
 ### Local transfer: without a cloud {#sync-local}
 
@@ -4734,7 +5004,7 @@ Everything that repeats: regular payments and reminders.
 
 **Daily spending** — “Remind me to add spending” — in the evening, if you haven't recorded anything today. If you have, it stays quiet. **Right after installing:** off, at 9:00 PM.
 
-**Weekly summary** — “Send a summary” — on the last day of the week: how much was spent and on what the most, which categories are running out, which scheduled payments are coming. **Right after installing:** off.
+**Weekly summary** — “Send a summary” — on the last day of the week: how much was spent and on what the most, which categories are running out, which scheduled payments are coming. Tap the notification to open the weekly report: week total, where the money went, largest expenses, scheduled this week, budget now and next week; spending is compared with last week. The “Latest report” row opens the report for the last week even without the notification. **Right after installing:** off.
 
 **All reminders** — “Allow exact time”. The row appears only while Android doesn't give the app exact timing (usually on Android 14 and newer): without this permission a reminder can be hours late. Tapping it opens the Android settings where the permission is granted. Once it is granted, the section disappears: reminders arrive exactly at the chosen time.
 
@@ -4748,6 +5018,12 @@ The budget's lists and exchanging data with other programs.
 
 **Payees and Tags** — lists that build up by themselves as you record transactions. All about them — in the article [“Payees and tags”](#payees-tags).
 
+**Inbox** — at the checkout, just the amount; you choose the account and category later. How it works — in the article [“Transaction form”](#entry). **Right after installing:** off.
+
+#### The “Import and export” screen {#settings-import-export}
+
+A screen of its own with two sections — “Export” and “Import”.
+
 **Export to CSV** — all of the current budget's transactions as a spreadsheet file — to open in Excel or Google Sheets.
 
 *More:*
@@ -4755,9 +5031,9 @@ The file has everything a transaction has: date, account, payee, category and it
 
 Column names are in English (`date`, `amount`, `tags`…) and don't depend on the app's language: that way formulas and pivot tables don't break if you change the language. Numbers in the file are always real, even if “Hide amounts” is on. The field separator follows the number format, so the table opens as columns rather than one line.
 
-**Import from YNAB** — move a budget from YNAB 4 (a .y4backup file) or from web YNAB (a .zip export): accounts, categories and the whole history. After the import, a glossary shows what each YNAB term is called here.
+**Import from CSV, QIF and a Family 13 backup** — move the history from another app into a new budget: Wallet (BudgetBakers), Family 13, Quicken, GnuCash — or this app’s “Export to CSV” file. Step by step, with screenshots — [“Moving from another app”](#migrate).
 
-**Inbox** — at the checkout, just the amount; you choose the account and category later. How it works — in the article [“Transaction form”](#entry). **Right after installing:** off.
+**Import from YNAB** — move a budget from YNAB 4 (a .y4backup file) or from web YNAB (a .zip export): accounts, categories and the whole history. After the import, a glossary shows what each YNAB term is called here.
 
 ### Sync {#settings-s-sync}
 
@@ -4836,7 +5112,7 @@ Two screens: language with formats, and the whole look of the app.
 
 **Amount format** — thousands and decimal separators, which side the currency symbol goes on. By default — as is usual for the chosen language: “$1,234,567.89”.
 
-**Amount entry** — “With a decimal point” or “From cents, like a card terminal” (1-2-5-0 means 12.50). **Right after installing:** with a decimal point.
+**Amount entry** — “With a decimal separator” or “From cents, like a card terminal” (1-2-5-0 means 12.50). **Right after installing:** with a decimal point.
 
 **Amount keypad** — “For the right hand” — digits on the right, operators on the left; “For the left hand” — the other way round. **Right after installing:** for the right hand.
 
@@ -4934,4 +5210,4 @@ One row, and behind it a screen with the version, documents and service items.
 **Reset all data** — delete all accounts, categories, transactions, scheduled payments and goals. The app asks again: “Reset all data?”. This can't be undone.
 
 *More:*
-If sync is connected, the data comes back from the cloud on the next sync. To delete it for good, disconnect the cloud or delete the sync file in it. Before resetting, make a copy in “Backups”.
+If sync is connected, the data comes back from the cloud on the next sync. To keep it from coming back, disconnect the cloud or delete the sync file in it. Disconnecting deletes nothing: the data and backups stay in the cloud. Before resetting, make a copy in “Backups”.
