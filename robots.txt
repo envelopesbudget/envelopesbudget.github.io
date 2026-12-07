@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /kb-downloads/
 Sitemap: https://envelopesbudget.org/sitemap.xml
